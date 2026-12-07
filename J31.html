@@ -148,7 +148,7 @@
 <p class="cite">Parrish Bergquist, Gabriel De Roche, Erick Lachapelle, Matto Mildenberger and Kathryn Harrison (2022). <em>British Journal of Political Science</em> published online 2022.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0007123422000266">10.1017/S0007123422000266</a></dd>
-<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its online supplement; 10 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>e7b80869920870d66e76d1436f3796e55c9b797330458b4f35952868a4a5d6a1</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and script</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
@@ -160,23 +160,111 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (4)</li>
+<li><a href="#notes">Notes</a> (8)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports four studies of whether the COVID-19 pandemic changed how people think about climate policy. A panel of Canadians was surveyed before and during the pandemic. Conjoint experiments in the United States and Canada in 2021 asked whether bundling climate measures into pandemic recovery packages changed support. Survey experiments in both countries compared climate change with the exponential growth of the pandemic.</p>
-<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>The paper reports four studies of whether the COVID-19 pandemic changed how people think about climate policy. A panel of Canadians was surveyed before and during the pandemic. Conjoint experiments in the United States and Canada in 2021 asked whether adding climate measures to pandemic recovery packages changed support. Survey experiments in both countries compared climate change with the exponential growth of the pandemic.</p>
+<p>The paper's findings reproduce from the posted files. Every climate measure raises support for a recovery package in both countries. In the Canadian panel, local COVID-19 prevalence shows no effect on the importance of climate change or on support for carbon pricing. Pooled across the four framing experiments, the comparison raises worry about climate change slightly.</p>
+<p>What the studies can carry. The conjoint experiments, with 1,695 and 1,058 respondents, estimate each element's effect with standard errors of 1.2 to 2.0 points of probability; they separate elements whose effects differ by about five points, not those within one or two points of each other. For the panel, footnote 4 says the design could detect an effect of about 0.2 standard deviations on climate importance and 0.25 on carbon pricing; rerun as scripted, the simulation gives power of 0.826 and 0.809 at those sizes. The simulation's effect is that of a yes-or-no exposure, which is not the scale of Table 1's coefficient (<a class="id" href="#J31-4">J31-4</a>). Each framing experiment alone is small; the pooled estimate, 0.085 standard deviations with a standard error of 0.035, is the paper's evidence there.</p>
+<p>This page has eight notes, in order of how much each changes what a reader takes from the paper. None changes a conclusion the paper draws.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with each number printed in the main text: the three sample sizes, the two models in Table 1, the two predicted changes in support from adding climate measures to a recovery package, and the pooled estimate from the four framing experiments. All fifteen reproduce, exactly or to rounding. I checked the completeness of each variable the analyses use, by experimental group and by survey wave. I compared the regenerated Figures 2 and 3 with the published ones: every estimate and interval printed in Figure 3 matches, and the points in Figure 2 match by eye. I read the online supplement for the fielding dates, the table of other issues and the power simulation.</p>
-<p>Not examined. The tables and figures of the online supplement were not compared with the script's output, apart from the education column of its Table 7 (<a class="id" href="#J31-1">J31-1</a>). The follow-up study of November 2021, reported in the supplement, was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with each number printed in the main text. All seventeen reproduce, exactly or to rounding, the two in footnote 4 from a rerun of the power simulation. I checked the completeness of each variable the analyses use, by experimental group and by survey wave, and compared Figures 1 to 3 with the regenerated ones: Figure 3's fifteen printed numbers match and Figure 2 matches by eye. Where the text compares policy elements, I ran the formal test of the difference.</p>
+<p>The online supplement is covered, part by part: the panel and prevalence data (Sections 1.1 and 1.2), the conjoint design, subgroup analysis, package comparison and follow-up study (2.1 to 2.1.3, Tables 1 and 2, Figures 1 and 3), the conjoint tables (Tables 3 to 6), the panel models and power curves (2.2, Tables 7 and 8, Figures 4 and 5), the framing experiments and meta-analysis (2.3 to 2.5, Figure 7, Tables 9 to 12 and the F tests), and the robustness checks (Section 3, Figures 8 to 10). Across main-text Figure 3 and the supplement, 384 of 413 printed cells match; the others are in the notes. I reran the November 2021 follow-up study from its posted file.</p>
+<p>One difference is not a difference in results. The supplement's conjoint tables, which it says &quot;show the results underlying the figures presented in the main text&quot;, and its Figures 1 (Canada panel) and 8 to 10, measure the cost of a package against its highest cost in the US ($3 trillion) and against $100 billion in Canada. Main-text Figure 2 and the posted script measure it against the lowest ($500 billion and $25 billion). A reader comparing the cost rows of the two should expect different numbers. Refitted with the supplement's reference levels, the cost rows match.</p>
+<p>Not examined. The posted files cannot produce the 1,190 panelists recontacted for the fifth wave and the 147 who answered in French (Section 1.1), which would need the wave-4 sample frame and a language variable; the US prevalence range and median (Section 1.2), which would need the prevalence data merged with the US 2020 survey; the fielding dates, which would need a date variable; and whether the May 2020 samples exclude respondents who failed the manipulation check, which would need the check in those files. The example choice screen (Figure 2), the vignettes and their images (Figure 6), and the paragraph on how perceptible prevalence was, which cites government web pages, were read but not checked against anything. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J31-1">
 <header>
 <span class="id"><a href="#J31-1">J31-1</a></span>
+<h3>The intervals drawn in the supplement's figure for the November 2021 follow-up study are not clustered by respondent. With respondent clustering, the supplement's statements about the follow-up hold.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one robustness figure. In the drawn figure, the intervals for a national vaccine requirement and a national mask mandate cross zero, and the interval for fossil fuel infrastructure is far narrower than the data support. With respondent clustering, as in the posted script and the paper's other conjoint figures, each COVID-19 measure raises support, as the supplement's text says, and every interval is of similar width.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Supplement, Section 2.1.3</p>
+<blockquote>
+<p>We also find that including a vaccine requirement, mask mandate, or funding for at-home COVID-19 tests increases support for the bundle.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The points in Figure 3 of the supplement match the rerun. The figure carries no note on its intervals. Their half-widths, read from the published figure, run from 0.006 to 0.080. Clustered by respondent, the half-widths run from 0.031 to 0.040; clustered on the respondent's party, from 0.014 to 0.084. The drawn widths correlate 0.99 with the party-clustered ones and 0.21 with the respondent-clustered ones. The posted script clusters by respondent, so it does not produce the published figure.</p>
+<p>With respondent clustering, funding for tests raises support by 0.069 (P &lt; 0.001), a vaccine requirement by 0.042 (P 0.022) and a mask mandate by 0.044 (P 0.015). In the drawn figure the last two have half-widths of 0.080.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-2">
+<header>
+<span class="id"><a href="#J31-2">J31-2</a></span>
+<h3>Three comparative sentences about the conjoint experiments differ from what formal tests of the differences show.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How firmly to hold three comparisons. Conditioning business support on pollution reduction has the largest estimated effect in both countries, but it is not distinguishable from the next largest. The results differ somewhat between faster and slower respondents. Left-leaning Canadians may dislike fossil fuel infrastructure in a package. The paper's conclusions about which elements raise support stand, and so does its statement that no climate measure lowers support in any group.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>Conditioning business support on pollution reductions boosts support by the greatest amount in both countries.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>It is the largest point estimate in both countries. Against the next largest element, monthly cash payments in the US and clean energy in Canada, the differences are 0.003 (P 0.89) and 0.009 (P 0.72). Within the climate action dimension, it exceeds retraining by 0.011 in the US (P 0.47) and 0.049 in Canada (P 0.006). As a description of the estimates the sentence is true; as a ranking of the elements in the two populations it is not established.</p>
+<p>The supplement's Section 3 says that by respondents' attention &quot;we do not find meaningful systematic differences between these groups.&quot; Whether a difference is meaningful is a judgment of size. A test of whether the effects differ between respondents above and below the median time gives P &lt; 0.001 in the US and P 0.026 in Canada, so the differences Figure 9 shows are more than noise. By task number, the supplement finds no strong pattern; the tests give P 0.12 and 0.98, which fits.</p>
+<p>Section 2.1.1 says that among Canadians &quot;we do not see a decline in support among other groups when packages include these policies&quot;, after naming clean energy and fossil fuel infrastructure. For left-leaning Canadians, fossil fuel infrastructure lowers support by 0.085 (P 0.066): a decline that is suggestive, not established. The other negative subgroup estimates are smaller and uncertain: −0.033 for centrists on fossil fuel infrastructure (P 0.23) and −0.034 for right-leaning Canadians on excluding fossil fuel companies (P 0.36). Fossil fuel infrastructure is not a climate measure, so the section's closing sentence, that climate policy reduces support in no group, stands. The differences the section says are &quot;driven by&quot; one group are each distinguishable between groups (P 0.002 to 0.033).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-3">
+<header>
+<span class="id"><a href="#J31-3">J31-3</a></span>
+<h3>The supplement says the priority question was asked only in 2021, but the posted file for the May 2020 US survey holds it, and the framing estimate there is negative and uncertain.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the framing experiments' evidence on climate priority. Three samples, not two, measure it. In the US in May 2020 the framing lowered the priority given to climate change by 0.094 on the four-point scale (standard error 0.068, P 0.17). In the 2021 samples it raised it, by 0.092 in Canada and 0.147 in the US. The pooled result on worry, which is the paper's main-text result for the framing experiments, does not change.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Supplement, note to Figure 7</p>
+<blockquote>
+<p>whether government should make climate change a priority (2021 samples only, measured on a four-point scale)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The posted file for the May 2020 US survey carries the priority item for all 1,049 respondents, and the posted script estimates the effect on it. It is not shown in Figure 7 or Table 10. In the same survey the framing had no effect on worry (−0.010). The files do not show whether the 2020 item was asked in the same words as in 2021.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-4">
+<header>
+<span class="id"><a href="#J31-4">J31-4</a></span>
+<h3>The power simulation behind footnote 4 reproduces as printed, but it simulates a yes-or-no exposure rather than the prevalence measure the panel models use.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read footnote 4 beside Table 1. The panel's finding of no effect stands, and so do the footnote's numbers as a description of the simulation. They are not on the scale of Table 1's coefficient, which is per unit of a logged prevalence measure. The direct measure of what the panel can rule out is Table 1's own standard errors, 0.118 and 0.195 standard deviations per unit of that measure.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Footnote 4</p>
+<blockquote>
+<p>Our samples are large enough to enable us to detect an effect of about 0.2 standard deviations on the issue-priority variable and 0.25 standard deviations on support for carbon pricing.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Rerun as scripted, with 1,000 simulated datasets at each effect size, the simulation reaches power of 0.826 at 0.20 standard deviations for climate importance (1,668 rows) and 0.809 at 0.25 for carbon pricing (1,010 rows); at 0.20, carbon pricing has power of 0.587. The simulated exposure is a yes-or-no indicator drawn at random for every row of both waves, and the outcome is drawn afresh for every row. The supplement describes a second-wave outcome built from the first-wave one.</p>
+<p>In Table 1 the prevalence measure is the log of the percent infected plus one, with the pre-pandemic wave set to zero. The notes to Table 1 and to Table 8 describe it as the natural log of the percent.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-5">
+<header>
+<span class="id"><a href="#J31-5">J31-5</a></span>
 <h3>In the supplement's Table 7, the education column repeats the estimate for jobs and the economy.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
@@ -189,13 +277,13 @@
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J31-2">
+<article class="entry" id="J31-6">
 <header>
-<span class="id"><a href="#J31-2">J31-2</a></span>
-<h3>The paper gives two different months for the second survey of Americans.</h3>
+<span class="id"><a href="#J31-6">J31-6</a></span>
+<h3>The paper and its supplement give three different months for the second survey of Americans.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One printed date. The Methods and the note to Figure 3 give different months for the second survey of Americans, and the replication data cannot settle which is right. No estimate changes.</p>
+<p>One printed date. The Methods give April 2021, the note to Figure 3 and most of the supplement give February 2021, and the heading of one supplementary table gives June 2021. The replication data cannot settle which is right. No estimate changes.</p>
 </div>
 <div class="part"><p class="lab">As printed · Methods</p>
 <blockquote>
@@ -203,45 +291,48 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The note to Figure 3 describes the same survey as fielded in February 2021, and so does the label in the replication script. The online supplement repeats both: its account of the surveys says April 2021, and its tables and figure notes say February 2021. The replication data carry no dates, so which month is right cannot be settled from them.</p>
+<p>The note to Figure 3 describes the same survey as fielded in February 2021, and so do the supplement's Tables 9 to 11, the note to its Figure 7 and the labels in the replication script. The supplement's Table 12 is headed &quot;US Jun. 2021&quot;; its model is the same survey. No posted file has a date variable, so which month is right cannot be settled from them.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J31-3">
+<article class="entry" id="J31-7">
 <header>
-<span class="id"><a href="#J31-3">J31-3</a></span>
-<h3>In Table 1, on the Canadian panel, &quot;Observations&quot; counts respondents. Each model uses two survey waves per respondent.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>How to read one row of Table 1. Observations there is the number of respondents in each model, each observed in two survey waves, so the models rest on 1,668 and 1,010 responses. No result the paper reports changes.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Table 1</p>
-<blockquote>
-<p>Observations 834 505</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>The first model uses 834 respondents and 1,668 responses. The second uses 505 respondents and 1,010 responses. The second is smaller because the carbon pricing question was answered by 61 percent of respondents in the earlier of the two waves.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="J31-4">
-<header>
-<span class="id"><a href="#J31-4">J31-4</a></span>
-<h3>The replication script does not run as posted.</h3>
+<span class="id"><a href="#J31-7">J31-7</a></span>
+<h3>The replication script does not run as posted, and cannot produce two of the supplement's results.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing in the results. With the script fixed so that it runs, every number printed in the main text reproduces.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The script reads two of its data files under misspelt names, so it stops at the first. It loads one package that it never uses and that is no longer available, and it calls a function from a package it does not load. The file describing the replication materials lists only some of the data files and contains an unfinished line.</p>
+<p>The script reads two of its data files under misspelt names, so it stops at the first. It loads one package that it never uses and that is no longer available, and it calls a function from a package it does not load. The power simulation behind footnote 4 is in the script, but the script reads its results from two files that are not among the posted files; rerun, it reproduces the footnote (<a class="id" href="#J31-4">J31-4</a>). The script does not produce the intervals drawn in the supplement's Figure 3 (<a class="id" href="#J31-1">J31-1</a>). The file describing the replication materials lists only some of the data files and contains an unfinished line.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
+<p>A corrected script is posted here: <a href="J31/J31_replication.R">J31_replication.R</a>, with <a href="J31/J31_replication_output.txt">the output it prints</a>. It is the posted script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed, including the education column in <a class="id" href="#J31-5">J31-5</a>. The power simulation is kept behind a switch, because it takes about twenty minutes. It reads the posted replication files, which are not posted here.</p>
+</div>
+</article>
+<article class="entry" id="J31-8">
+<header>
+<span class="id"><a href="#J31-8">J31-8</a></span>
+<h3>Small slips in the tables, figures and supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>In Table 1, &quot;Observations&quot; counts respondents. Each model uses two survey waves per respondent, so the models rest on 1,668 and 1,010 responses.</li>
+<li>Section 1.2 gives Canadian prevalence as ranging from 0 percent, with a median of 0.0431 percent. Those two values reproduce only when the 65 panelists with no prevalence value are counted as zero; among the others the minimum is 0.0018 and the median 0.0620.</li>
+<li>In the supplement's Table 3, the standard errors of the two cash-payment rows are printed .02; they are 0.0148.</li>
+<li>In Tables 4 and 6, eight and twelve P values differ from the rerun by 0.005 to 0.015, and in Table 5 one does (.63 against 0.617). Where tested, neither the package the paper names nor the one the script uses produces the printed digits. No estimate is affected.</li>
+<li>In Table 6, the $25 billion rows carry &quot;none&quot; in the ideology column, though they hold estimates for each group.</li>
+<li>Table 11's cells are blank except the sample sizes; 1,618 is the size of the US data and the model uses 1,609. Recomputed, the text-only and text-plus-image effects on worry are 0.145 and 0.135 in Canada in 2020, and 0.098 and 0.139 in the US in 2021.</li>
+<li>In the Canadian panels of supplementary Figures 1, 9 and 10, the axis limits cut off the ends of one, four and six 95 percent intervals, in the published and the regenerated versions alike.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -249,13 +340,14 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J31-4">J31-4</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-4">J31-4</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-2">J31-2</a>, <a class="id" href="#J31-3">J31-3</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-3">J31-3</a>, <a class="id" href="#J31-4">J31-4</a></td></tr>
-<tr><td><code>04_scaled_education_variable.R</code></td><td>The standardised model for the importance of education, as scripted and as intended</td><td><a class="id" href="#J31-1">J31-1</a></td></tr>
-<tr><td><code>05_supplement_text.py</code></td><td>The paper's online supplement, and the passages on fielding dates, the table of other issues and the power simulation</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-1">J31-1</a>, <a class="id" href="#J31-2">J31-2</a></td></tr>
-<tr><td><code>06_power_simulation.R</code></td><td>The power simulation behind footnote 4, rerun as scripted</td><td></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J31-7">J31-7</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-7">J31-7</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-6">J31-6</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-4">J31-4</a>, <a class="id" href="#J31-7">J31-7</a></td></tr>
+<tr><td><code>04_scaled_education_variable.R</code></td><td>The standardised model for the importance of education, as scripted and as intended</td><td><a class="id" href="#J31-5">J31-5</a></td></tr>
+<tr><td><code>05_supplement_text.py</code></td><td>The paper's online supplement, and the passages on fielding dates, the table of other issues and the power simulation</td><td><a class="id" href="#J31-6">J31-6</a></td></tr>
+<tr><td><code>06_power_simulation.R</code></td><td>The power simulation behind footnote 4, rerun as scripted</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-4">J31-4</a>, <a class="id" href="#J31-7">J31-7</a></td></tr>
+<tr><td><code>07_standard.R</code></td><td>Every table and figure of the online supplement against the posted files, the November 2021 follow-up study, and formal tests of the comparative sentences</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-1">J31-1</a>, <a class="id" href="#J31-2">J31-2</a>, <a class="id" href="#J31-3">J31-3</a>, <a class="id" href="#J31-4">J31-4</a>, <a class="id" href="#J31-5">J31-5</a>, <a class="id" href="#J31-6">J31-6</a>, <a class="id" href="#J31-8">J31-8</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>

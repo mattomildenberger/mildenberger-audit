@@ -1,0 +1,1065 @@
+Output of J30_canada.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files CanadaReplicationData.csv and ReplicationData_CanadianSurveysonEnergyandEnvironment.csv.
+Run as: Rscript J30_canada.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+Package start-up messages are omitted. The script prints summaries only (means, tables of shares, test and regression results); no line of the run was removed other than those messages.
+
+===== Rscript J30_canada.R =====
+===== Panel file after the wave-specific block: rows by wave =====
+
+wave1 wave2 wave3 wave4 wave5 
+ 3313  2189  1509  1190   899 
+
+===== Figure 1: share supporting carbon pricing by province and wave, five-wave panel =====
+  monthindex supportBC supportAB supportSK supportON supportQC       seBC
+1          1 0.3517588 0.2254335 0.2699387 0.4564103 0.5029586 0.03393581
+2          3 0.4271357 0.3294798 0.2760736 0.4564103 0.5384615 0.03515412
+3          6 0.4321608 0.3294798 0.3251534 0.4666667 0.5857988 0.03520487
+4         10 0.4371859 0.3085714 0.3809524 0.4226804 0.5502959 0.03525194
+5         14 0.4600000 0.2784091 0.3229814 0.4766839 0.5207101 0.03533046
+        seAB       seSK       seON       seQC  opposeBC  opposeAB  opposeSK
+1 0.03186210 0.03487825 0.03576123 0.03857516 0.5376884 0.6936416 0.6012270
+2 0.03583902 0.03512385 0.03576123 0.03846154 0.5075377 0.6300578 0.6441718
+3 0.03583902 0.03680350 0.03581805 0.03800365 0.4623116 0.6184971 0.6380368
+4 0.03501684 0.03850215 0.03555880 0.03838017 0.4773869 0.6228571 0.5476190
+5 0.03388194 0.03696826 0.03604514 0.03854273 0.4250000 0.6306818 0.5900621
+   opposeON  opposeQC
+1 0.4307692 0.3431953
+2 0.4564103 0.3609467
+3 0.4461538 0.3254438
+4 0.4432990 0.3017751
+5 0.4145078 0.3254438
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+PaperFiguresFinal/Figure1.pdf written
+
+===== Figure 2: support by wave-1 party, rebate vs non-rebate provinces, five-wave panel =====
+  monthindex supportLIBnorebate supportLIBrebate supportCONnorebate
+1          1          0.5955056        0.6923077          0.2678571
+2          3          0.7303371        0.7435897          0.2946429
+3          6          0.6853933        0.7692308          0.3750000
+4         10          0.7078652        0.7021277          0.3214286
+5         14          0.6292135        0.7662338          0.3303571
+  supportCONrebate seLIBnorebate seLIBrebate seCONnorebate seCONrebate
+1        0.1654676    0.05231881  0.05259719    0.04203277  0.03163287
+2        0.1726619    0.04730760  0.04976099    0.04327041  0.03217364
+3        0.2086331    0.04950084  0.04801444    0.04595091  0.03458924
+4        0.1940299    0.04847587  0.05234146    0.04432804  0.03404073
+5        0.2116788    0.05148961  0.04854726    0.04464286  0.03502844
+PaperFiguresFinal/Figure2.pdf written
+
+===== Table 1 Data (Perceived Rebate Amount by Province) =====
+[1] 63.28904
+[1] 83.16832
+[1] 54.16667
+[1] 8.973842
+[1] 9.064834
+[1] 10.35183
+[1] 149.1694
+[1] 268.4211
+[1] 10.29858
+[1] 12.5992
+[1] 216.7794
+[1] 443.5424
+[1] 197.7707
+[1] 314.8889
+[1] 12.90159
+[1] 13.49428
+
+===== FIGURE 4: EXPERIMENTAL RESULTS AND COEFFICIENT PLOT =====
+
+Call:
+lm(formula = supportDV ~ treat, data = exp_analysis)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.2409 -1.2067 -0.2067  0.7933  1.7933 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  2.24091    0.07379  30.368   <2e-16 ***
+treatTreat  -0.03418    0.10585  -0.323    0.747    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 1.095 on 426 degrees of freedom
+  (46 observations deleted due to missingness)
+Multiple R-squared:  0.0002447,	Adjusted R-squared:  -0.002102 
+F-statistic: 0.1043 on 1 and 426 DF,  p-value: 0.7469
+
+
+Call:
+lm(formula = netcostdv ~ treat, data = exp_analysis)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-0.7582 -0.6217  0.2418  0.3783  1.3783 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.24180    0.04611  -5.244 2.37e-07 ***
+treatTreat  -0.13646    0.06619  -2.062   0.0398 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.7202 on 472 degrees of freedom
+Multiple R-squared:  0.008925,	Adjusted R-squared:  0.006825 
+F-statistic:  4.25 on 1 and 472 DF,  p-value: 0.03979
+
+
+Call:
+lm(formula = netcostdv ~ treat, data = exp_analysis[which(exp_analysis$wave4_party == 
+    "Conservatives"), ])
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-0.5904 -0.5904 -0.3778  0.4096  1.6222 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.40964    0.07376  -5.553 1.05e-07 ***
+treatTreat  -0.21258    0.10227  -2.079   0.0391 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.672 on 171 degrees of freedom
+Multiple R-squared:  0.02464,	Adjusted R-squared:  0.01894 
+F-statistic: 4.321 on 1 and 171 DF,  p-value: 0.03914
+
+
+===== Figure 4 (top): support by treatment and wave-4 party =====
+    treat   N supportDV        sd         se        ci        group
+1 Control 220  2.240909 1.0858825 0.07321018 0.1442867          all
+2   Treat 208  2.206731 1.1035966 0.07652066 0.1508597          all
+3 Control  58  3.017241 0.8683798 0.11402385 0.2283288      Liberal
+4   Treat  46  3.239130 0.7939992 0.11706880 0.2357887      Liberal
+5 Control  41  2.341463 1.1315864 0.17672411 0.3571727          NDP
+6   Treat  38  2.526316 1.1563419 0.18758343 0.3800801          NDP
+7 Control  77  1.610390 0.8453564 0.09633731 0.1918724 Conservative
+8   Treat  84  1.583333 0.7946862 0.08670737 0.1724575 Conservative
+PaperFiguresFinal/Figure4_top.pdf written
+
+===== Figure 4 (bottom): net-cost belief by treatment and wave-4 party =====
+    treat   N   netcostdv        sd         se         ci        group
+1 Control 244 -0.24180328 0.7390730 0.04731430 0.09319849          all
+2   Treat 230 -0.37826087 0.6996297 0.04613221 0.09089787          all
+3 Control  64 -0.17187500 0.7249453 0.09061816 0.18108594      Liberal
+4   Treat  49 -0.08163265 0.6719603 0.09599433 0.19300953      Liberal
+5 Control  43 -0.16279070 0.7537283 0.11494248 0.23196332          NDP
+6   Treat  44 -0.25000000 0.7193343 0.10844373 0.21869762          NDP
+7 Control  83 -0.40963855 0.7331214 0.08047052 0.16008151 Conservative
+8   Treat  90 -0.62222222 0.6103559 0.06433716 0.12783657 Conservative
+PaperFiguresFinal/Figure4_bottom.pdf written
+
+===== EXTENDED DATA FIGURE 1: CARBON PRICING OPPOSITION BY PROVINCE AND SURVEY WAVE =====
+PaperFiguresFinal/ExtendedDataFigure1.pdf written
+
+===== EXTENDED DATA FIGURE 2: CARBON PRICING SUPPORT BY REBATE AND PARTY PRESENCE (INCLUDING ALBERTA) =====
+PaperFiguresFinal/ExtendedDataFigure3.pdf written
+
+===== EXTENDED DATA FIGURE 3: CARBON PRICING SUPPORT BY PARTY AND COST EXPOSURE =====
+PaperFiguresFinal/ExtendedDataFigure3.pdf written
+
+===== EXTENDED DATA FIGURE 4: DISTRIBUTION OF PERCEIVED REBATE SIZES IN CANADA =====
+PaperFigures/ExtendedDataFigure4_topleft.pdf written
+PaperFigures/ExtendedDataFigure4_topright.pdf written
+PaperFigures/ExtendedDataFigure4_centerleft.pdf written
+PaperFigures/ExtendedDataFigure4_centerright.pdf written
+PaperFigures/ExtendedDataFigure4_bottomleft.pdf written
+PaperFigures/ExtendedDataFigure4_bottomright.pdf written
+
+===== SI SECTION 3: CARBON PRICING SUPPORT ACROSS FIRST FOUR PANEL WAVES =====
+PaperFiguresFinal/support_overtime4.pdf written
+
+===== SI SECTION 4: STRONG CARBON PRICING OPPOSITION OVER TIME =====
+PaperFiguresFinal/strongoppose_overtime5.pdf written
+
+===== SI SECTION 5: DIFFERENTIAL TRENDS IN CARBON PRICING SUPPORT ACROSS REBATE AND NON-REBATE PROVINCES =====
+PaperFiguresFinal/tax_overtime_wordingA.pdf written
+PaperFiguresFinal/cap_overtime.pdf written
+
+===== Table A1 =====
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.492436   0.013756 35.7971 < 2.2e-16 ***
+postperiod_1_2           0.040210   0.021786  1.8457   0.06501 .  
+fedprice                -0.122707   0.019102 -6.4239 1.469e-10 ***
+postperiod_1_2:fedprice -0.051577   0.030201 -1.7078   0.08774 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.484536   0.016924 28.6301 < 2.2e-16 ***
+postperiod_1_2           0.048110   0.023914  2.0118   0.04432 *  
+fedprice                -0.130725   0.023384 -5.5903  2.44e-08 ***
+postperiod_1_2:fedprice -0.043559   0.033078 -1.3168   0.18798    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.421196   0.025774 16.3418   <2e-16 ***
+postperiod_1_2           0.057065   0.036664  1.5564   0.1198    
+fedprice                -0.049687   0.036309 -1.3685   0.1714    
+postperiod_1_2:fedprice -0.054272   0.051519 -1.0534   0.2923    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.532646   0.016898 31.5217 < 2.2e-16 ***
+postperiod_2_3          -0.020167   0.026492 -0.7613   0.44657    
+fedprice                -0.174284   0.023398 -7.4486 1.232e-13 ***
+postperiod_2_3:fedprice  0.061805   0.036892  1.6753   0.09398 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.477308   0.019782 24.1285 < 2.2e-16 ***
+postperiod_2_3           0.011689   0.031681  0.3690    0.7122    
+fedprice                -0.154417   0.030321 -5.0927 3.911e-07 ***
+postperiod_2_3:fedprice  0.066116   0.048686  1.3580    0.1746    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                          Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.4782609  0.0260756 18.3413 < 2.2e-16 ***
+postperiod_2_3           0.0244565  0.0368936  0.6629  0.507505    
+fedprice                -0.1039592  0.0365504 -2.8443  0.004514 ** 
+postperiod_2_3:fedprice  0.0034764  0.0518712  0.0670  0.946575    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                          Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.4924357  0.0137582 35.7921 < 2.2e-16 ***
+postperiod_1_5          -0.0046308  0.0294482 -0.1573    0.8751    
+fedprice                -0.1227068  0.0191042 -6.4230 1.523e-10 ***
+postperiod_1_5:fedprice  0.0416816  0.0415374  1.0035    0.3157    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.421196   0.025774 16.3418  < 2e-16 ***
+postperiod_1_5           0.066609   0.036651  1.8174  0.06936 .  
+fedprice                -0.049687   0.036309 -1.3685  0.17138    
+postperiod_1_5:fedprice -0.031338   0.051777 -0.6052  0.54511    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+===== Table A2 (dropping Ontario) =====
+
+t test of coefficients:
+
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.492436   0.013758 35.7917  < 2e-16 ***
+postperiod_1_2           0.040210   0.021790  1.8454  0.06507 .  
+fedprice                -0.208005   0.022234 -9.3553  < 2e-16 ***
+postperiod_1_2:fedprice -0.051293   0.035112 -1.4608  0.14415    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.484536   0.016927 28.6246 < 2.2e-16 ***
+postperiod_1_2           0.048110   0.023919  2.0114   0.04439 *  
+fedprice                -0.215743   0.027109 -7.9582 2.574e-15 ***
+postperiod_1_2:fedprice -0.043554   0.038388 -1.1346   0.25666    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.421196   0.025787 16.3335 < 2.2e-16 ***
+postperiod_1_2           0.057065   0.036682  1.5557 0.1200896    
+fedprice                -0.151257   0.043343 -3.4898 0.0005033 ***
+postperiod_1_2:fedprice -0.050930   0.061563 -0.8273 0.4082583    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.532646   0.016902 31.5146  < 2e-16 ***
+postperiod_2_3          -0.020167   0.026498 -0.7611  0.44669    
+fedprice                -0.259298   0.027183 -9.5388  < 2e-16 ***
+postperiod_2_3:fedprice  0.075766   0.043392  1.7461  0.08093 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                          Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.4740608  0.0211478 22.4165 < 2.2e-16 ***
+postperiod_2_3           0.0085981  0.0342178  0.2513    0.8016    
+fedprice                -0.1466799  0.0332321 -4.4138 1.089e-05 ***
+postperiod_2_3:fedprice  0.0582118  0.0531184  1.0959    0.2733    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.478261   0.026089 18.3320 < 2.2e-16 ***
+postperiod_2_3           0.024457   0.036912  0.6626    0.5078    
+fedprice                -0.202187   0.043719 -4.6247 4.216e-06 ***
+postperiod_2_3:fedprice  0.024623   0.062806  0.3921    0.6951    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.4924357  0.0137610 35.7849   <2e-16 ***
+postperiod_1_5          -0.0046308  0.0294541 -0.1572   0.8751    
+fedprice                -0.2080046  0.0222381 -9.3535   <2e-16 ***
+postperiod_1_5:fedprice  0.0431811  0.0503293  0.8580   0.3910    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+                         Estimate Std. Error t value  Pr(>|t|)    
+(Intercept)              0.421196   0.025787 16.3335 < 2.2e-16 ***
+postperiod_1_5           0.066609   0.036669  1.8165 0.0695800 .  
+fedprice                -0.151257   0.043343 -3.4898 0.0005033 ***
+postperiod_1_5:fedprice -0.013567   0.062622 -0.2166 0.8285306    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+===== SI SECTION 6: CARBON PRICING SUPPORT THROUGH TIME BY PARTY PREFERENCE =====
+
+===== Table A3 =====
+[1] 0.7633136
+[1] 0.2233503
+[1] 0.5619048
+[1] 0.5079365
+[1] 0.2761905
+[1] 0.6923077
+[1] 0.09863946
+[1] 0.3981481
+[1] 0.4827586
+[1] 0.2321429
+[1] 0.7614679
+[1] 0.2189781
+[1] 0.5522388
+[1] 0.5333333
+[1] 0.2535211
+[1] 0.6865672
+[1] 0.08374384
+[1] 0.358209
+[1] 0.6666667
+[1] 0.2428571
+[1] 0.7875
+[1] 0.2424242
+[1] 0.5102041
+[1] 0.5454545
+[1] 0.3255814
+[1] 0.8636364
+[1] 0.1205674
+[1] 0.4081633
+[1] 0.6363636
+[1] 0.254902
+[1] 0.7209302
+[1] 0.2333333
+[1] 0.4090909
+[1] 0.4444444
+[1] 0.1428571
+[1] 0.8125
+[1] 0.171875
+[1] 0.5882353
+[1] 0.25
+[1] 0.3636364
+[1] 0.75
+[1] 0.3220339
+[1] 0.5833333
+[1] 0.3076923
+[1] 0.1923077
+[1] 0.8095238
+[1] 0.1282051
+[1] 0.6818182
+[1] 0.4
+[1] 0.25
+
+===== SI SECTION 9: PERSISTENCE OF REBATER MISPERCEPTIONS IN WAVE 4 =====
+          
+                   AB         BC         ON         QC         SK
+  No       0.53310105 0.51027397 0.16549296 0.61855670 0.07973422
+  Not sure 0.33449477 0.38013699 0.28169014 0.36426117 0.17275748
+  Yes      0.13240418 0.10958904 0.55281690 0.01718213 0.74750831
+[1] 83.33333
+[1] 87.1179
+[1] 67.41803
+[1] 12.7469
+[1] 12.24174
+[1] 14.12726
+
+===== SI SECTION 10: DISTRIBUTION OF REBATE PERCEPTIONS AMONG ONTARIO AND SASKATCHEWAN RESIDENTS =====
+PaperFiguresFinal/FigureA5.pdf written
+
+FALSE  TRUE 
+  228    73 
+[1] 0.2425249
+
+FALSE  TRUE 
+  247    57 
+[1] 0.1938776
+
+FALSE  TRUE 
+  116   185 
+[1] 0.6125828
+
+FALSE  TRUE 
+   75   229 
+[1] 0.7532895
+
+FALSE  TRUE 
+  258    43 
+[1] 0.1428571
+
+FALSE  TRUE 
+  286    18 
+[1] 0.05921053
+[1] NaN
+[1] NaN
+[1] NaN
+[1] NaN
+[1] NA
+[1] NA
+[1] NA
+[1] NA
+
+	Welch Two Sample t-test
+
+data:  subset_wave3$divestimate[which(subset_wave3$votertype14 == "Consistent Conservatives" & subset_wave3$prov_clean == "SK")] and subset_wave3$divestimate[which(subset_wave3$votertype14 == "Consistent Liberals" & subset_wave3$prov_clean == "SK")]
+t = -0.85399, df = 18.858, p-value = 0.4038
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -224.62742   94.48853
+sample estimates:
+mean of x mean of y 
+ 275.5556  340.6250 
+
+
+	Welch Two Sample t-test
+
+data:  subset_wave3$divestimate[which(subset_wave3$votertype14 == "Consistent Conservatives" & subset_wave3$prov_clean == "ON")] and subset_wave3$divestimate[which(subset_wave3$votertype14 == "Consistent Liberals" & subset_wave3$prov_clean == "ON")]
+t = -0.58797, df = 104.38, p-value = 0.5578
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -72.87576  39.54242
+sample estimates:
+mean of x mean of y 
+ 164.8148  181.4815 
+
+
+===== SI SECTION 11: DO CANADIANS CORRECTLY REPORT PROVINCIAL VS. FEDERAL TAX REGIME? =====
+
+                 Not sure    The federal government The provincial government 
+                0.2921687                 0.4314759                 0.2763554 
+
+                 Not sure    The federal government The provincial government 
+                0.1342435                 0.6723549                 0.1934016 
+
+                 Not sure    The federal government The provincial government 
+                0.1520661                 0.6677686                 0.1801653 
+
+                 Not sure    The federal government The provincial government 
+                0.1666667                 0.6118143                 0.2215190 
+
+                 Not sure    The federal government The provincial government 
+                0.3872920                 0.2057489                 0.4069592 
+
+                 Not sure    The federal government The provincial government 
+                0.3035510                 0.2348225                 0.4616266 
+
+                 Not sure    The federal government The provincial government 
+                0.2995008                 0.2262895                 0.4742097 
+
+                 Not sure    The federal government The provincial government 
+                0.3347023                 0.1868583                 0.4784394 
+
+                 Not sure    The federal government The provincial government 
+                0.1794872                 0.1809955                 0.6395173 
+
+                 Not sure    The federal government The provincial government 
+                0.1189931                 0.1464531                 0.7345538 
+
+                          Not sure             The federal government 
+                        0.06270627                         0.31353135 
+         The provincial government There is currently no carbon price 
+                        0.21452145                         0.40924092 
+numeric(0)
+
+===== SI SECTION 13: EXPERIMENTAL BALANCE IN CANADA =====
+
+	Welch Two Sample t-test
+
+data:  cpanel$genderBIN[which(cpanel$treat == "Control")] and cpanel$genderBIN[which(cpanel$treat == "Treat")]
+t = 0.045778, df = 470.33, p-value = 0.9635
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.08815210  0.09235738
+sample estimates:
+mean of x mean of y 
+0.5368852 0.5347826 
+
+[fix 5] age balance test not run: not enough 'x' observations (the posted data hold no variable age)
+Warning messages:
+1: In t.test(as.numeric(cpanel$age[which(cpanel$treat == "Control")]),  :
+  NAs introduced by coercion
+2: In t.test.default(as.numeric(cpanel$age[which(cpanel$treat == "Control")]),  :
+  NAs introduced by coercion
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$bachelorsBIN[which(cpanel$treat == "Control")]) and as.numeric(cpanel$bachelorsBIN[which(cpanel$treat == "Treat")])
+t = -1.2536, df = 468.21, p-value = 0.2106
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.1431110  0.0316356
+sample estimates:
+mean of x mean of y 
+0.3442623 0.4000000 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$ideology[which(cpanel$treat == "Control")]) and as.numeric(cpanel$ideology[which(cpanel$treat == "Treat")])
+t = 0.42506, df = 402.53, p-value = 0.671
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.03252742  0.05047390
+sample estimates:
+mean of x mean of y 
+0.5194444 0.5104712 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$trust.CRA[which(cpanel$treat == "Control")]) and as.numeric(cpanel$trust.CRA[which(cpanel$treat == "Treat")])
+t = -0.112, df = 471.94, p-value = 0.9109
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.5167998  0.4610621
+sample estimates:
+mean of x mean of y 
+ 5.172131  5.200000 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$trust.FED[which(cpanel$treat == "Control")]) and as.numeric(cpanel$trust.FED[which(cpanel$treat == "Treat")])
+t = 0.81251, df = 471.48, p-value = 0.4169
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.2973341  0.7165786
+sample estimates:
+mean of x mean of y 
+ 4.270492  4.060870 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$own[which(cpanel$treat == "Control")]) and as.numeric(cpanel$own[which(cpanel$treat == "Treat")])
+t = -0.45294, df = 471.37, p-value = 0.6508
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.09778653  0.06115075
+sample estimates:
+mean of x mean of y 
+0.7295082 0.7478261 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$numbercars[which(cpanel$treat == "Control")]) and as.numeric(cpanel$numbercars[which(cpanel$treat == "Treat")])
+t = 0.87033, df = 467.72, p-value = 0.3846
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.09278917  0.24033015
+sample estimates:
+mean of x mean of y 
+  1.57377   1.50000 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$heat_perceived[which(cpanel$treat == "Control")]) and as.numeric(cpanel$heat_perceived[which(cpanel$treat == "Treat")])
+t = -0.39474, df = 344.79, p-value = 0.6933
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.2952248  0.1965320
+sample estimates:
+mean of x mean of y 
+ 3.038889  3.088235 
+
+
+	Welch Two Sample t-test
+
+data:  as.numeric(cpanel$gas_perceived[which(cpanel$treat == "Control")]) and as.numeric(cpanel$gas_perceived[which(cpanel$treat == "Treat")])
+t = -0.14501, df = 327.86, p-value = 0.8848
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.2589996  0.2234376
+sample estimates:
+mean of x mean of y 
+ 3.135593  3.153374 
+
+
+===== SI SECTION 14: MANIPULATION CHECK =====
+
+	Welch Two Sample t-test
+
+data:  as.numeric(treatedgroup$divestimate_posttreatment) and as.numeric(newrespondent_control$perceived_rebatecategory)
+t = 4.9119, df = 189.86, p-value = 1.94e-06
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.7698798 1.8031637
+sample estimates:
+mean of x mean of y 
+ 3.256522  1.970000 
+
+[1] 2.199509
+[1] 2.180978
+
+	Welch Two Sample t-test
+
+data:  as.numeric(treatedgroup$divestimate_posttreatment) and as.numeric(treatedgroup$perceivedrebate.category_wave3)
+t = 5.1806, df = 452.56, p-value = 3.337e-07
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.6260559 1.3913354
+sample estimates:
+mean of x mean of y 
+ 3.256522  2.247826 
+
+[1] 2.199509
+[1] 1.970164
+[1] 230
+[1] 88
+[1] 26
+[1] 116
+
+===== SI SECTION 18: PARTISAN DIFFERENCES IN POLITIAL AD RECOLLECTION =====
+[1] 0.4820359
+[1] 0.5004269
+[1] 0.4395604
+[1] 0.4977028
+
+	Welch Two Sample t-test
+
+data:  cpanel$adexposure[which(cpanel$votertype34 == "Consistent Conservatives" & cpanel$wave == "wave4")] and cpanel$adexposure[which(cpanel$votertype34 == "Consistent Liberals" & cpanel$wave == "wave4")]
+t = 0.92451, df = 373.71, p-value = 0.3558
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.04786491  0.13281588
+sample estimates:
+mean of x mean of y 
+0.4820359 0.4395604 
+
+[1] 0.2155689
+[1] 0.4118334
+[1] 0.1428571
+[1] 0.3508924
+
+	Welch Two Sample t-test
+
+data:  cpanel$adnegative[which(cpanel$votertype34 == "Consistent Conservatives" & cpanel$wave == "wave4")] and cpanel$adnegative[which(cpanel$votertype34 == "Consistent Liberals" & cpanel$wave == "wave4")]
+t = 2.1129, df = 424.66, p-value = 0.0352
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.005068876 0.140354562
+sample estimates:
+mean of x mean of y 
+0.2155689 0.1428571 
+
+[1] 0.1616766
+[1] 0.3687063
+[1] 0.02747253
+[1] 0.1639067
+
+	Welch Two Sample t-test
+
+data:  cpanel$adinfluence[which(cpanel$votertype34 == "Consistent Conservatives" & cpanel$wave == "wave4")] and cpanel$adinfluence[which(cpanel$votertype34 == "Consistent Liberals" & cpanel$wave == "wave4")]
+t = 5.6985, df = 497.86, p-value = 2.071e-08
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.08793329 0.18047494
+sample estimates:
+ mean of x  mean of y 
+0.16167665 0.02747253 
+
+
+===== SI SECTION 19: PARTISAN ACCURACY OF POST-TREATMENT REBATE ESTIMATES =====
+[1] -846
+[1] 607
+[1] 71.89211
+[1] 198.0195
+[1] -2.88125
+[1] 126.3629
+
+	Welch Two Sample t-test
+
+data:  exp_treatedgroup$estimate_difference[which(exp_treatedgroup$votertype34 == "Consistent Conservatives")] and exp_treatedgroup$estimate_difference[which(exp_treatedgroup$votertype34 == "Consistent Liberals")]
+t = 2.3471, df = 88.945, p-value = 0.02114
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+  11.47168 138.07503
+sample estimates:
+mean of x mean of y 
+ 71.89211  -2.88125 
+
+
+===== SI SECTION 20: EXPLORING SURVEY DESIGN EFFECTS =====
+[1] 0.935587
+[1] 0.9403579
+[1] 0.9462185
+[1] 0.8928571
+[1] 0.8924303
+[1] 0.92
+[1] 0.6596619
+[1] 0.6832339
+[1] 0.6529412
+[1] 0.6428571
+[1] 0.6454183
+[1] 0.592
+[1] 0.4303335
+[1] 0.4360504
+[1] 0.4563492
+[1] 0.4462151
+[1] 0.484
+[1] 0.2571951
+[1] 0.2617628
+[1] 0.2352941
+[1] 0.2738095
+[1] 0.3067729
+[1] 0.248
+[1] 0.4540886
+[1] 0.4565938
+[1] 0.5442248
+[1] 0.4603175
+[1] 0.438247
+[1] 0.525
+
+===== SI SECTION 21: SAMPLE REPRESENTATIVENESS IN CANADA =====
+   
+        AB     BC     ON     QC     SK
+  0 0.5106 0.5045 0.5023 0.5061 0.4204
+  1 0.4894 0.4955 0.4977 0.4939 0.5796
+   
+        AB     BC     ON     QC     SK
+  0 0.9578 0.9546 0.9545 0.1891 0.9671
+  1 0.0422 0.0454 0.0455 0.8109 0.0329
+              
+                   AB     BC     ON     QC     SK
+  18-34        0.2805 0.2848 0.2955 0.2784 0.2680
+  35-54        0.3605 0.3848 0.3803 0.3722 0.3428
+  55 and older 0.3590 0.3303 0.3242 0.3495 0.3892
+                          
+                               AB     BC     ON     QC     SK
+  College                  0.2413 0.2405 0.2848 0.2375 0.2290
+  Graduate or prof. degree 0.0920 0.1195 0.1091 0.0938 0.0943
+  High school              0.1735 0.1392 0.1364 0.2042 0.2335
+  Less than high school    0.0332 0.0242 0.0258 0.0575 0.0374
+  Some college             0.4600 0.4766 0.4439 0.4070 0.4057
+                  
+                       AB     BC     ON     QC     SK
+  100,000 and over 0.3148 0.2224 0.3099 0.2403 0.2513
+  20,000-40,000    0.1426 0.1698 0.1461 0.1540 0.1460
+  40,000-60,000    0.1357 0.1749 0.1690 0.2030 0.2020
+  60,000-80,000    0.1843 0.1477 0.1426 0.1387 0.1409
+  80,000-100,000   0.1530 0.1800 0.1444 0.1455 0.1732
+  Less than 20,000 0.0696 0.1053 0.0880 0.1184 0.0866
+
+===== SI SECTION 22: PANEL ATTRITION =====
+
+===== Table A11 =====
+[1] 3313
+[1] 1124
+[1] 2189
+[1] 680
+[1] 1509
+[1] 319
+[1] 1190
+[1] 291
+[1] 899
+
+===== Table A12 =====
+[1] 0.5113464
+[1] 0.5044643
+
+	Welch Two Sample t-test
+
+data:  cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave1_IDs] and cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit12]
+t = 0.39799, df = 1930, p-value = 0.6907
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.02703135  0.04079567
+sample estimates:
+mean of x mean of y 
+0.5113464 0.5044643 
+
+[1] 0.5148741
+[1] 0.5501475
+
+	Welch Two Sample t-test
+
+data:  cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave2_IDs] and cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit23]
+t = -1.6101, df = 1132.5, p-value = 0.1077
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.078256781  0.007710079
+sample estimates:
+mean of x mean of y 
+0.5148741 0.5501475 
+
+[1] 0.4990046
+[1] 0.490566
+
+	Welch Two Sample t-test
+
+data:  cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave3_IDs] and cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit34]
+t = 0.27316, df = 460.26, p-value = 0.7849
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.05226980  0.06914701
+sample estimates:
+mean of x mean of y 
+0.4990046 0.4905660 
+
+[1] 0.5012616
+[1] 0.4364261
+
+	Welch Two Sample t-test
+
+data:  cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave4_IDs] and cpanel$genderBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit45]
+t = 1.9928, df = 445.07, p-value = 0.0469
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.0008928593 0.1287780357
+sample estimates:
+mean of x mean of y 
+0.5012616 0.4364261 
+
+[1] 0.5222717
+[1] 0.1949894
+[1] 0.1957295
+
+	Welch Two Sample t-test
+
+data:  cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave1_IDs] and cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit12]
+t = -0.054039, df = 1935.7, p-value = 0.9569
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.02759993  0.02611972
+sample estimates:
+mean of x mean of y 
+0.1949894 0.1957295 
+
+[1] 0.1946094
+[1] 0.1823529
+
+	Welch Two Sample t-test
+
+data:  cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave2_IDs] and cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit23]
+t = 0.71821, df = 1156.1, p-value = 0.4728
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.02122586  0.04573880
+sample estimates:
+mean of x mean of y 
+0.1946094 0.1823529 
+
+[1] 0.2001325
+[1] 0.1912226
+
+	Welch Two Sample t-test
+
+data:  cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave3_IDs] and cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit34]
+t = 0.36604, df = 467.28, p-value = 0.7145
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.03892183  0.05674176
+sample estimates:
+mean of x mean of y 
+0.2001325 0.1912226 
+
+[1] 0.202521
+[1] 0.2508591
+
+	Welch Two Sample t-test
+
+data:  cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave4_IDs] and cpanel$frenchBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit45]
+t = -1.7265, df = 419.82, p-value = 0.08499
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.103370989  0.006694792
+sample estimates:
+mean of x mean of y 
+0.2025210 0.2508591 
+
+[1] 0.1868743
+[1] 79524.38
+[1] 82374.25
+
+	Welch Two Sample t-test
+
+data:  cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% wave1_IDs] and cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% attrit12]
+t = -1.4084, df = 1646.4, p-value = 0.1592
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -6818.755  1119.028
+sample estimates:
+mean of x mean of y 
+ 79524.38  82374.25 
+
+[1] 78047.45
+[1] 75574.04
+
+	Welch Two Sample t-test
+
+data:  cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% wave2_IDs] and cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% attrit23]
+t = 1.0384, df = 1015.5, p-value = 0.2993
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -2200.569  7147.373
+sample estimates:
+mean of x mean of y 
+ 78047.45  75574.04 
+
+[1] 79176.16
+[1] 81527.27
+
+	Welch Two Sample t-test
+
+data:  cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% wave3_IDs] and cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% attrit34]
+t = -0.66564, df = 388.11, p-value = 0.506
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -9295.602  4593.372
+sample estimates:
+mean of x mean of y 
+ 79176.16  81527.27 
+
+[1] 78555.66
+[1] 83582.38
+
+	Welch Two Sample t-test
+
+data:  cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% wave4_IDs] and cpanel$income.NUM[cpanel$wave == "wave1" & cpanel$responseid %in% attrit45]
+t = -1.4125, df = 399.34, p-value = 0.1586
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -12022.749   1969.322
+sample estimates:
+mean of x mean of y 
+ 78555.66  83582.38 
+
+[1] 76875.8
+[1] 0.3483248
+[1] 0.3336299
+
+	Welch Two Sample t-test
+
+data:  cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave1_IDs] and cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit12]
+t = 0.90014, df = 1955.7, p-value = 0.3682
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.01732146  0.04671123
+sample estimates:
+mean of x mean of y 
+0.3483248 0.3336299 
+
+[1] 0.3558703
+[1] 0.35
+
+	Welch Two Sample t-test
+
+data:  cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave2_IDs] and cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit23]
+t = 0.27991, df = 1135.6, p-value = 0.7796
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.03527759  0.04701811
+sample estimates:
+mean of x mean of y 
+0.3558703 0.3500000 
+
+[1] 0.3585156
+[1] 0.3730408
+
+	Welch Two Sample t-test
+
+data:  cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave3_IDs] and cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit34]
+t = -0.48744, df = 459.39, p-value = 0.6262
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.07308455  0.04403419
+sample estimates:
+mean of x mean of y 
+0.3585156 0.3730408 
+
+[1] 0.3546218
+[1] 0.3780069
+
+	Welch Two Sample t-test
+
+data:  cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% wave4_IDs] and cpanel$bachelorsBIN[cpanel$wave == "wave1" & cpanel$responseid %in% attrit45]
+t = -0.73831, df = 438.03, p-value = 0.4607
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.08563674  0.03886669
+sample estimates:
+mean of x mean of y 
+0.3546218 0.3780069 
+
+[1] 0.3470523
+
+===== Files written =====
+PaperFigures/ExtendedDataFigure4_bottomleft.pdf  (4935 bytes)
+PaperFigures/ExtendedDataFigure4_bottomright.pdf  (4935 bytes)
+PaperFigures/ExtendedDataFigure4_centerleft.pdf  (4979 bytes)
+PaperFigures/ExtendedDataFigure4_centerright.pdf  (4935 bytes)
+PaperFigures/ExtendedDataFigure4_topleft.pdf  (4923 bytes)
+PaperFigures/ExtendedDataFigure4_topright.pdf  (4927 bytes)
+PaperFiguresFinal/ExtendedDataFigure1.pdf  (7256 bytes)
+PaperFiguresFinal/ExtendedDataFigure3.pdf  (6792 bytes)
+PaperFiguresFinal/Figure1.pdf  (7228 bytes)
+PaperFiguresFinal/Figure2.pdf  (6801 bytes)
+PaperFiguresFinal/Figure4_bottom.pdf  (5863 bytes)
+PaperFiguresFinal/Figure4_top.pdf  (5844 bytes)
+PaperFiguresFinal/FigureA5.pdf  (4787 bytes)
+PaperFiguresFinal/cap_overtime.pdf  (6747 bytes)
+PaperFiguresFinal/strongoppose_overtime5.pdf  (7209 bytes)
+PaperFiguresFinal/support_overtime4.pdf  (6760 bytes)
+PaperFiguresFinal/tax_overtime_wordingA.pdf  (6391 bytes)

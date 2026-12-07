@@ -1,0 +1,245 @@
+# Output of Rscript J19_replication.R, run from a folder holding only the posted files and the script (exit 0).
+# Package start-up messages removed. The script prints summaries only; no rows of survey data appear here.
+
+[1] "Start date and time: 2026-12-07 20:35:25.782695"
+
+
+Facebook propensity-score weights: summary:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.09393 0.54240 0.87999 1.00000 1.15240 7.39418 
+
+GfK propensity-score weights: summary:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.3884  0.7380  0.9122  1.0000  1.1505  3.2217 
+
+Correlation of GfK-provided weights with the GfK propensity-score weights:
+[1] 0.6362068
+
+Table 1:
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:35:39
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+variables & GfK & Facebook & ACS.u & GfK.1 & Facebook.1 & ACS.w \\ 
+\hline \\[-1.8ex] 
+Weighted & No & No & No & Yes & Yes & Yes \\ 
+N & 1317.00 & 2432.00 & 2503750 & 1317.00 & 2432.00 & 2503750 \\ 
+Prop. Male & 0.50 & 0.48 & 0.48 & 0.48 & 0.47 & 0.49 \\ 
+Prop. Age 18-24 & 0.08 & 0.19 & 0.11 & 0.12 & 0.12 & 0.12 \\ 
+Prop. Age 25-34 & 0.14 & 0.16 & 0.15 & 0.17 & 0.20 & 0.18 \\ 
+Prop. Age 35-44 & 0.14 & 0.15 & 0.15 & 0.17 & 0.17 & 0.16 \\ 
+Prop. Age 45-64 & 0.39 & 0.29 & 0.35 & 0.35 & 0.33 & 0.34 \\ 
+Prop. Age 65 and Above & 0.26 & 0.21 & 0.24 & 0.19 & 0.18 & 0.20 \\ 
+Prop. with College Degree & 0.21 & 0.23 & 0.18 & 0.20 & 0.19 & 0.18 \\ 
+Prop. with Graduate Degree & 0.16 & 0.16 & 0.11 & 0.11 & 0.12 & 0.11 \\ 
+Prop. Hispanic & 0.11 & 0.13 & 0.13 & 0.15 & 0.13 & 0.16 \\ 
+Prop. Black & 0.09 & 0.06 & 0.10 & 0.11 & 0.11 & 0.12 \\ 
+Prop. White & 0.74 & 0.61 & 0.78 & 0.66 & 0.68 & 0.74 \\ 
+Prop. Democrat & 0.43 & 0.42 &  & 0.44 & 0.41 &  \\ 
+Prop. Republican & 0.36 & 0.27 &  & 0.33 & 0.27 &  \\ 
+Prop. Independent & 0.10 & 0.18 &  & 0.10 & 0.17 &  \\ 
+Mean Political Ideology & 3.05 & 2.77 &  & 3.04 & 2.76 &  \\ 
+Prop. Registered to Vote & 0.83 & 0.81 &  & 0.79 & 0.81 &  \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+Figure 1 written: replication_output/figure_1.pdf
+
+Figure 1 estimates (mean and HC1 standard error):
+                                              compare_name       type
+1                              Global warming is happening Unweighted
+2                              Global warming is happening Unweighted
+3                              Global warming is happening   Weighted
+4                              Global warming is happening   Weighted
+5                              Global warming is happening   Weighted
+6                   Global warming is\nmostly human-caused Unweighted
+7                   Global warming is\nmostly human-caused Unweighted
+8                   Global warming is\nmostly human-caused   Weighted
+9                   Global warming is\nmostly human-caused   Weighted
+10                  Global warming is\nmostly human-caused   Weighted
+11      Most scientists think global\nwarming is happening Unweighted
+12      Most scientists think global\nwarming is happening Unweighted
+13      Most scientists think global\nwarming is happening   Weighted
+14      Most scientists think global\nwarming is happening   Weighted
+15      Most scientists think global\nwarming is happening   Weighted
+16                            Worried about global warming Unweighted
+17                            Worried about global warming Unweighted
+18                            Worried about global warming   Weighted
+19                            Worried about global warming   Weighted
+20                            Worried about global warming   Weighted
+21                 Global warming will harm\nme personally Unweighted
+22                 Global warming will harm\nme personally Unweighted
+23                 Global warming will harm\nme personally   Weighted
+24                 Global warming will harm\nme personally   Weighted
+25                 Global warming will harm\nme personally   Weighted
+26            Global warming will harm\nfuture generations Unweighted
+27            Global warming will harm\nfuture generations Unweighted
+28            Global warming will harm\nfuture generations   Weighted
+29            Global warming will harm\nfuture generations   Weighted
+30            Global warming will harm\nfuture generations   Weighted
+31            Global warming will harm\nplants and animals Unweighted
+32            Global warming will harm\nplants and animals Unweighted
+33            Global warming will harm\nplants and animals   Weighted
+34            Global warming will harm\nplants and animals   Weighted
+35            Global warming will harm\nplants and animals   Weighted
+36 Support funding research into\nrenewable energy sources Unweighted
+37 Support funding research into\nrenewable energy sources Unweighted
+38 Support funding research into\nrenewable energy sources   Weighted
+39 Support funding research into\nrenewable energy sources   Weighted
+40 Support funding research into\nrenewable energy sources   Weighted
+                   survey  mean      se
+1                Facebook 0.744 0.00885
+2                     GfK 0.712 0.01248
+3                Facebook 0.727 0.01125
+4                     GfK 0.711 0.01334
+5  Gfk (with Gfk Weights) 0.707 0.01465
+6                Facebook 0.577 0.01002
+7                     GfK 0.538 0.01374
+8                Facebook 0.569 0.01220
+9                     GfK 0.534 0.01469
+10 Gfk (with Gfk Weights) 0.534 0.01593
+11               Facebook 0.587 0.00999
+12                    GfK 0.491 0.01378
+13               Facebook 0.557 0.01241
+14                    GfK 0.475 0.01467
+15 Gfk (with Gfk Weights) 0.476 0.01587
+16               Facebook 0.642 0.00972
+17                    GfK 0.562 0.01368
+18               Facebook 0.643 0.01165
+19                    GfK 0.574 0.01449
+20 Gfk (with Gfk Weights) 0.576 0.01566
+21               Facebook 0.495 0.01014
+22                    GfK 0.382 0.01339
+23               Facebook 0.486 0.01238
+24                    GfK 0.400 0.01452
+25 Gfk (with Gfk Weights) 0.402 0.01575
+26               Facebook 0.706 0.00924
+27                    GfK 0.705 0.01257
+28               Facebook 0.704 0.01114
+29                    GfK 0.704 0.01349
+30 Gfk (with Gfk Weights) 0.698 0.01486
+31               Facebook 0.710 0.00920
+32                    GfK 0.707 0.01255
+33               Facebook 0.711 0.01104
+34                    GfK 0.707 0.01342
+35 Gfk (with Gfk Weights) 0.703 0.01468
+36               Facebook 0.876 0.00668
+37                    GfK 0.836 0.01021
+38               Facebook 0.876 0.00798
+39                    GfK 0.825 0.01159
+40 Gfk (with Gfk Weights) 0.820 0.01297
+
+Table A2:
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:35:39
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+survey\_item & fb & gfk \\ 
+\hline \\[-1.8ex] 
+Global warming is happening & 0.744 (0.009) & 0.712 (0.012) \\ 
+Global warming is mostly human-caused & 0.577 (0.010) & 0.538 (0.014) \\ 
+Most scientists think global warming is happening & 0.587 (0.010) & 0.491 (0.014) \\ 
+Worried about global warming & 0.642 (0.010) & 0.562 (0.014) \\ 
+Global warming will harm me personally & 0.495 (0.010) & 0.382 (0.013) \\ 
+Global warming will harm future generations & 0.706 (0.009) & 0.705 (0.013) \\ 
+Global warming will harm plants and animals & 0.710 (0.009) & 0.707 (0.013) \\ 
+Support funding research into renewable energy sources & 0.876 (0.007) & 0.836 (0.010) \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Table A3:
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:35:39
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+survey\_item & fb\_ipw & gfk\_ipw & gfk\_gfkw \\ 
+\hline \\[-1.8ex] 
+Global warming is happening & 0.727 (0.011) & 0.711 (0.013) & 0.707 (0.015) \\ 
+Global warming is mostly human-caused & 0.569 (0.012) & 0.534 (0.015) & 0.534 (0.016) \\ 
+Most scientists think global warming is happening & 0.557 (0.012) & 0.475 (0.015) & 0.476 (0.016) \\ 
+Worried about global warming & 0.643 (0.012) & 0.574 (0.014) & 0.576 (0.016) \\ 
+Global warming will harm me personally & 0.486 (0.012) & 0.400 (0.015) & 0.402 (0.016) \\ 
+Global warming will harm future generations & 0.704 (0.011) & 0.704 (0.013) & 0.698 (0.015) \\ 
+Global warming will harm plants and animals & 0.711 (0.011) & 0.707 (0.013) & 0.703 (0.015) \\ 
+Support funding research into renewable energy sources & 0.876 (0.008) & 0.825 (0.012) & 0.820 (0.013) \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Mean of Facebook-minus-GfK differences, unweighted then weighted:
+[1] 0.051
+[1] 0.043
+
+SD of Facebook-minus-GfK differences, unweighted then weighted:
+[1] 0.042
+[1] 0.034
+
+ACS share owning their residence (unweighted):
+[1] 0.6869172
+Figure A3 written: replication_output/figure_a3.pdf
+
+Table A4:
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:35:41
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+survey\_items & facebook\_u & facebook\_w & acs\_u & acs\_w \\ 
+\hline \\[-1.8ex] 
+Veteran & 0.123 (0.007) & 0.113 (0.007) & 0.084 & 0.074 \\ 
+Own Residence & 0.582 (0.010) & 0.570 (0.012) & 0.687 & 0.644 \\ 
+Born in the US & 0.862 (0.007) & 0.908 (0.006) & 0.845 & 0.818 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Cost per complete (USD):
+[1] 4.049137
+
+Link clicks per ad set: summary:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   2.000   4.000   6.677   9.000  59.000 
+
+Cost per link click (USD): summary, then SD:
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+ 0.06409  0.97759  1.59500  2.16232  2.72000 10.85000 
+[1] 1.725424
+
+Total link clicks:
+[1] 7064
+Figure A1 written: replication_output/figure_a1.pdf
+
+Summary statistics on page A4 (GfK, Fall 2017):
+            Variables Weighted Proportion
+1 Own their residence       No       0.74
+2 Own their residence      Yes       0.69
+3            Veterans       No       0.11
+4            Veterans      Yes       0.09
+5           U.S.-born       No       0.91
+6           U.S.-born      Yes       0.88
+[1] "End date and time: 2026-12-07 20:35:41.789099"
+
+Files written:
+  ./replication_output/figure_1.pdf (8285 bytes)
+  ./replication_output/figure_a1.pdf (4696 bytes)
+  ./replication_output/figure_a3.pdf (5468 bytes)

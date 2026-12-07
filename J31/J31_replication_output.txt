@@ -1,0 +1,1456 @@
+Output of J31_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J31_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+run_power_simulation was FALSE: the power simulation was not run.
+Package start-up messages are omitted, and so is the printout of R's library() function that line 15 of the posted script
+(a bare "library") produces. The posted data are survey responses; this file holds summaries only. The 8 lines printed by
+str(model.matrix(issue_climate_mod_sc)), which list the first values of the regressor and the first respondent identifiers,
+are omitted.
+
+===== Rscript J31_replication.R =====
+[1] "New qualtrics format detected."
+
+center   left  right 
+  2982   1212   1536 
+
+   0    1 
+3174 3174 
+[1] "Financial support to corporations if all workers keep their jobs"    
+[2] "Financial support to small businesses if all workers keep their jobs"
+[3] "None"                                                                
+[1] "No financial assistance for business"
+[2] "Assistance for small businesses"     
+[3] "Assistance for corporations"         
+[1] "A guaranteed minimum annual income for every Canadian"          
+[2] "A one-time cash payment for every Canadian"                     
+[3] "Monthly cash payments for every Canadian who has lost their job"
+[4] "None"                                                           
+[1] "No financial assistance for individuals"
+[2] "Universal basic income"                 
+[3] "One-time cash payments for all"         
+[4] "Monthly cash payments if lost job"      
+[1] "Exclude oil, coal, and gas companies from receiving assistance"                        
+[2] "None"                                                                                  
+[3] "Require that companies reduce pollution in exchange for receiving financial assistance"
+[4] "Retrain workers in polluting industries, such as oil, coal, and gas"                   
+[1] "No climate action"                          
+[2] "Exclude fossil fuel companies"              
+[3] "Condition assistance on pollution reduction"
+[4] "Retrain fossil fuel workers"                
+[1] "$100 billion" "$150 billion" "$25 billion"  "$50 billion" 
+[1] "$25 billion"  "$50 billion"  "$100 billion" "$150 billion"
+[1] "Investments in clean energy, like wind and solar"                                        
+[2] "Investments in clean transportation, like public transit and electric vehicle charging"  
+[3] "Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[4] "Investments in roads, bridges, and tunnels"                                              
+[5] "None"                                                                                    
+[1] "No infrastructure investments" "Clean energy"                 
+[3] "Clean transportation"          "Fossil fuel infrastructure"   
+[5] "Roads, bridges, and tunnels"  
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+ [1] "No financial assistance for business"       
+ [2] "Assistance for small businesses"            
+ [3] "Assistance for corporations"                
+ [4] "No financial assistance for individuals"    
+ [5] "Universal basic income"                     
+ [6] "One-time cash payments for all"             
+ [7] "Monthly cash payments if lost job"          
+ [8] "No climate action"                          
+ [9] "Exclude fossil fuel companies"              
+[10] "Condition assistance on pollution reduction"
+[11] "Retrain fossil fuel workers"                
+[12] "No infrastructure investments"              
+[13] "Clean energy"                               
+[14] "Clean transportation"                       
+[15] "Fossil fuel infrastructure"                 
+[16] "Roads, bridges, and tunnels"                
+[17] "$25 billion"                                
+[18] "$50 billion"                                
+[19] "$100 billion"                               
+[20] "$150 billion"                               
+[21] "Business assistance"                        
+[22] "Individual assistance"                      
+[23] "Climate action"                             
+[24] "Infrastructure"                             
+[25] "Cost"                                       
+[1] "New qualtrics format detected."
+
+   Democrat Independent  Republican 
+       5706        1500        2952 
+
+   0    1 
+4794 4794 
+[1] "Financial support to corporations if all workers keep their jobs"    
+[2] "Financial support to small businesses if all workers keep their jobs"
+[3] "None"                                                                
+[1] "No financial assistance for business"
+[2] "Assistance for small businesses"     
+[3] "Assistance for corporations"         
+[1] "A one-time cash payment for every American"                     
+[2] "Government-sponsored healthcare for unemployed workers"         
+[3] "Monthly cash payments for every American who has lost their job"
+[4] "None"                                                           
+[1] "No financial assistance for individuals"
+[2] "Government healthcare for unemployed"   
+[3] "One-time cash payments for all"         
+[4] "Monthly cash payments if lost job"      
+[1] "Exclude oil, coal, and gas companies from receiving assistance"                        
+[2] "None"                                                                                  
+[3] "Require that companies reduce pollution in exchange for receiving financial assistance"
+[4] "Retrain workers in polluting industries, such as oil, coal, and gas"                   
+[1] "No climate action"                          
+[2] "Exclude fossil fuel companies"              
+[3] "Condition assistance on pollution reduction"
+[4] "Retrain fossil fuel workers"                
+[1] "$1 trillion"  "$2 trillion"  "$3 trillion"  "$500 billion"
+[1] "$500 billion" "$1 trillion"  "$2 trillion"  "$3 trillion" 
+[1] "Investments in clean energy, like wind and solar"                                        
+[2] "Investments in clean transportation, like public transit and electric vehicle charging"  
+[3] "Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[4] "Investments in roads, bridges, and tunnels"                                              
+[5] "None"                                                                                    
+[1] "No infrastructure investments" "Clean energy"                 
+[3] "Clean transportation"          "Fossil fuel infrastructure"   
+[5] "Roads, bridges, and tunnels"  
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+[1] 1.372204
+ [1] "$3 trillion"                                
+ [2] "$2 trillion"                                
+ [3] "$1 trillion"                                
+ [4] "$500 billion"                               
+ [5] "Cost"                                       
+ [6] "Government healthcare for unemployed"       
+ [7] "One-time cash payments for all"             
+ [8] "Monthly cash payments if lost job"          
+ [9] "No financial assistance for individuals"    
+[10] "Individual assistance"                      
+[11] "Exclude fossil fuel companies"              
+[12] "Condition assistance on pollution reduction"
+[13] "Retrain fossil fuel workers"                
+[14] "No climate action"                          
+[15] "Climate action"                             
+[16] "Assistance for corporations"                
+[17] "Assistance for small businesses"            
+[18] "No financial assistance for business"       
+[19] "Business assistance"                        
+[20] "Roads, bridges, and tunnels"                
+[21] "Fossil fuel infrastructure"                 
+[22] "Clean transportation"                       
+[23] "Clean energy"                               
+[24] "No infrastructure investments"              
+[25] "Infrastructure"                             
+Warning messages:
+1: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+2: Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning messages:
+1: The `guide` argument in `scale_*()` cannot be `FALSE`. This was deprecated in
+ggplot2 3.3.4.
+ℹ Please use "none" instead. 
+2: Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning messages:
+1: Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_us_ca.png written
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 15 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 21 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning messages:
+1: Removed 15 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 21 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_ca_us_pid.png written
+cjus_main.tex written
+cjus_pid.tex written
+cjca_main.tex written
+cjca_ideo.tex written
+Rows: 1085 Columns: 67
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (67): Duration (in seconds), ResponseId, UserLanguage, Intro, expcheck, ...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ [1] "Climate Action-Exclude oil, coal, and gas companies from receiving assistance"                                      
+ [2] "Infrastructure Investments-Investments in roads, bridges, and tunnels"                                              
+ [3] "Cost-$150 billion"                                                                                                  
+ [4] "Assistance to individuals-A guaranteed minimum annual income for every Canadian"                                    
+ [5] "Assistance to corporations-Financial support to small businesses if all workers keep their jobs"                    
+ [6] "Climate Action-Retrain workers in polluting industries, such as oil, coal, and gas"                                 
+ [7] "Cost-$50 billion"                                                                                                   
+ [8] "Assistance to individuals-A one-time cash payment for every Canadian"                                               
+ [9] "Assistance to corporations-None"                                                                                    
+[10] "Infrastructure Investments-None"                                                                                    
+[11] "Assistance to corporations-Financial support to corporations if all workers keep their jobs"                        
+[12] "Infrastructure Investments-Investments in clean energy, like wind and solar"                                        
+[13] "Climate Action-None"                                                                                                
+[14] "Infrastructure Investments-Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[15] "Assistance to individuals-Monthly cash payments for every Canadian who has lost their job"                          
+[16] "Climate Action-Require that companies reduce pollution in exchange for receiving financial assistance"              
+[17] "Cost-$100 billion"                                                                                                  
+[18] "Cost-$25 billion"                                                                                                   
+[19] "Assistance to individuals-None"                                                                                     
+[20] "Infrastructure Investments-Investments in clean transportation, like public transit and electric vehicle charging"  
+ [1] "ResponseId"                                                                                                         
+ [2] "support"                                                                                                            
+ [3] "Climate Action-Exclude oil, coal, and gas companies from receiving assistance"                                      
+ [4] "Infrastructure Investments-Investments in roads, bridges, and tunnels"                                              
+ [5] "Cost-$150 billion"                                                                                                  
+ [6] "Assistance to individuals-A guaranteed minimum annual income for every Canadian"                                    
+ [7] "Assistance to corporations-Financial support to small businesses if all workers keep their jobs"                    
+ [8] "Climate Action-Retrain workers in polluting industries, such as oil, coal, and gas"                                 
+ [9] "Cost-$50 billion"                                                                                                   
+[10] "Assistance to individuals-A one-time cash payment for every Canadian"                                               
+[11] "Assistance to corporations-Financial support to corporations if all workers keep their jobs"                        
+[12] "Infrastructure Investments-Investments in clean energy, like wind and solar"                                        
+[13] "Infrastructure Investments-Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[14] "Assistance to individuals-Monthly cash payments for every Canadian who has lost their job"                          
+[15] "Climate Action-Require that companies reduce pollution in exchange for receiving financial assistance"              
+[16] "Cost-$100 billion"                                                                                                  
+[17] "Infrastructure Investments-Investments in clean transportation, like public transit and electric vehicle charging"  
+
+Predicted support (0-100), Canada, baseline bundle
+$fit
+       1 
+61.33929 
+
+$se.fit
+        1 
+0.9843495 
+
+
+Predicted support (0-100), Canada, bundle with climate policy
+$fit
+       1 
+75.46091 
+
+$se.fit
+       1 
+2.060999 
+
+Rows: 1900 Columns: 72
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (72): Duration (in seconds), ResponseId, Intro, expcheck, exprecheck, cl...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+ [1] "Assistance to corporations-Financial support to corporations if all workers keep their jobs"                        
+ [2] "Assistance to corporations-Financial support to small businesses if all workers keep their jobs"                    
+ [3] "Assistance to corporations-None"                                                                                    
+ [4] "Assistance to individuals-A one-time cash payment for every American"                                               
+ [5] "Assistance to individuals-Government-sponsored healthcare for unemployed workers"                                   
+ [6] "Assistance to individuals-Monthly cash payments for every American who has lost their job"                          
+ [7] "Assistance to individuals-None"                                                                                     
+ [8] "Climate Action-Exclude oil, coal, and gas companies from receiving assistance"                                      
+ [9] "Climate Action-None"                                                                                                
+[10] "Climate Action-Require that companies reduce pollution in exchange for receiving financial assistance"              
+[11] "Climate Action-Retrain workers in polluting industries, such as oil, coal, and gas"                                 
+[12] "Cost-$1 trillion"                                                                                                   
+[13] "Cost-$2 trillion"                                                                                                   
+[14] "Cost-$3 trillion"                                                                                                   
+[15] "Cost-$500 billion"                                                                                                  
+[16] "Infrastructure Investments-Investments in clean energy, like wind and solar"                                        
+[17] "Infrastructure Investments-Investments in clean transportation, like public transit and electric vehicle charging"  
+[18] "Infrastructure Investments-Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[19] "Infrastructure Investments-Investments in roads, bridges, and tunnels"                                              
+[20] "Infrastructure Investments-None"                                                                                    
+
+Predicted support (0-100), US, baseline bundle
+$fit
+       1 
+66.06614 
+
+$se.fit
+        1 
+0.9336204 
+
+
+Predicted support (0-100), US, bundle with climate policy
+$fit
+       1 
+77.70655 
+
+$se.fit
+       1 
+1.859669 
+
+bundlecompare.tex written
+[1] "New qualtrics format detected."
+[1] "Financial support to corporations if all workers keep their jobs"    
+[2] "Financial support to small businesses if all workers keep their jobs"
+[3] "None"                                                                
+[1] "No financial assistance for business"
+[2] "Assistance for small businesses"     
+[3] "Assistance for corporations"         
+[1] "A one-time cash payment for every American"                     
+[2] "Government-sponsored healthcare for unemployed workers"         
+[3] "Monthly cash payments for every American who has lost their job"
+[4] "None"                                                           
+[1] "No financial assistance for individuals"
+[2] "Government healthcare for unemployed"   
+[3] "One-time cash payments for all"         
+[4] "Monthly cash payments if lost job"      
+[1] "Exclude oil, coal, and gas companies from receiving assistance"                        
+[2] "None"                                                                                  
+[3] "Require that companies reduce pollution in exchange for receiving financial assistance"
+[4] "Retrain workers in polluting industries, such as oil, coal, and gas"                   
+[1] "No climate action"                          
+[2] "Exclude fossil fuel companies"              
+[3] "Condition assistance on pollution reduction"
+[4] "Retrain fossil fuel workers"                
+[1] "$1 trillion"  "$2 trillion"  "$3 trillion"  "$500 billion"
+[1] "$500 billion" "$1 trillion"  "$2 trillion"  "$3 trillion" 
+[1] "Investments in clean energy, like wind and solar"                                        
+[2] "Investments in clean transportation, like public transit and electric vehicle charging"  
+[3] "Investments in facilities to generate electricity from fossil fuels (oil, gas, and coal)"
+[4] "Investments in roads, bridges, and tunnels"                                              
+[5] "None"                                                                                    
+[1] "No infrastructure investments" "Clean energy"                 
+[3] "Clean transportation"          "Fossil fuel infrastructure"   
+[5] "Roads, bridges, and tunnels"  
+ [1] "respondent"                        "political_party"                  
+ [3] "zip"                               "task"                             
+ [5] "profile"                           "Assistance.to.corporations"       
+ [7] "Assistance.to.corporations.rowpos" "Assistance.to.individuals"        
+ [9] "Assistance.to.individuals.rowpos"  "Climate.Action"                   
+[11] "Climate.Action.rowpos"             "Cost"                             
+[13] "Cost.rowpos"                       "COVID-19.management"              
+[15] "COVID-19.management.rowpos"        "Infrastructure.Investments"       
+[17] "Infrastructure.Investments.rowpos" "selected"                         
+[19] "respondentIndex"                  
+[1] "Funding for  reliable at-home COVID-19 tests"  
+[2] "National COVID-19 vaccine requirement"         
+[3] "National mask mandate for indoor public spaces"
+[4] "None"                                          
+[1] "No COVID-19 management policy" "Funding for at-home tests"    
+[3] "National vaccine mandate"      "National mask mandate"        
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+ [1] No financial assistance for business       
+ [2] Assistance for small businesses            
+ [3] Assistance for corporations                
+ [4] No financial assistance for individuals    
+ [5] Government healthcare for unemployed       
+ [6] One-time cash payments for all             
+ [7] Monthly cash payments if lost job          
+ [8] No climate action                          
+ [9] Exclude fossil fuel companies              
+[10] Condition assistance on pollution reduction
+[11] Retrain fossil fuel workers                
+[12] No infrastructure investments              
+[13] Clean energy                               
+[14] Clean transportation                       
+[15] Fossil fuel infrastructure                 
+[16] Roads, bridges, and tunnels                
+[17] No COVID-19 management policy              
+[18] Funding for at-home tests                  
+[19] National vaccine mandate                   
+[20] National mask mandate                      
+[21] $500 billion                               
+[22] $1 trillion                                
+[23] $2 trillion                                
+[24] $3 trillion                                
+[25] Business assistance                        
+[26] Individual assistance                      
+[27] Climate action                             
+[28] Infrastructure                             
+[29] COVID-19 management                        
+[30] Cost                                       
+30 Levels: No financial assistance for business ...
+ [1] "$3 trillion"                                
+ [2] "$2 trillion"                                
+ [3] "$1 trillion"                                
+ [4] "$500 billion"                               
+ [5] "Cost"                                       
+ [6] "Government healthcare for unemployed"       
+ [7] "One-time cash payments for all"             
+ [8] "Monthly cash payments if lost job"          
+ [9] "No financial assistance for individuals"    
+[10] "Individual assistance"                      
+[11] "Exclude fossil fuel companies"              
+[12] "Condition assistance on pollution reduction"
+[13] "Retrain fossil fuel workers"                
+[14] "No climate action"                          
+[15] "Climate action"                             
+[16] "Assistance for corporations"                
+[17] "Assistance for small businesses"            
+[18] "No financial assistance for business"       
+[19] "Business assistance"                        
+[20] "Roads, bridges, and tunnels"                
+[21] "Fossil fuel infrastructure"                 
+[22] "Clean transportation"                       
+[23] "Clean energy"                               
+[24] "No infrastructure investments"              
+[25] "Infrastructure"                             
+[26] "Funding for at-home tests"                  
+[27] "National vaccine mandate"                   
+[28] "National mask mandate"                      
+[29] "No COVID-19 management policy"              
+[30] "COVID-19 management"                        
+Warning message:
+Removed 12 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Removed 12 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_us2.png written
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 20 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 24 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning messages:
+1: Removed 20 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 20 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+3: Removed 24 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_byattn.png written
+
+No financial assistance for business      Assistance for small businesses 
+                                2092                                 2180 
+         Assistance for corporations 
+                                2076 
+
+No financial assistance for individuals                  Universal basic income 
+                                   1625                                    1624 
+         One-time cash payments for all       Monthly cash payments if lost job 
+                                   1603                                    1496 
+
+                          No climate action 
+                                       1614 
+              Exclude fossil fuel companies 
+                                       1591 
+Condition assistance on pollution reduction 
+                                       1599 
+                Retrain fossil fuel workers 
+                                       1544 
+
+ $25 billion  $50 billion $100 billion $150 billion 
+        1732         1436         1596         1584 
+
+No infrastructure investments                  Clean energy 
+                         1236                          1319 
+         Clean transportation    Fossil fuel infrastructure 
+                         1241                          1256 
+  Roads, bridges, and tunnels 
+                         1296 
+
+   0    1 
+6346    2 
+
+   0    1 
+5822  526 
+
+$500 billion  $1 trillion  $2 trillion  $3 trillion 
+        2476         2524         2571         2599 
+
+    0     1 
+10159    11 
+
+   0    1 
+9442  728 
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+ [1] "$3 trillion"                                
+ [2] "$2 trillion"                                
+ [3] "$1 trillion"                                
+ [4] "$500 billion"                               
+ [5] "Cost"                                       
+ [6] "Government healthcare for unemployed"       
+ [7] "One-time cash payments for all"             
+ [8] "Monthly cash payments if lost job"          
+ [9] "No financial assistance for individuals"    
+[10] "Individual assistance"                      
+[11] "Exclude fossil fuel companies"              
+[12] "Condition assistance on pollution reduction"
+[13] "Retrain fossil fuel workers"                
+[14] "No climate action"                          
+[15] "Climate action"                             
+[16] "Assistance for corporations"                
+[17] "Assistance for small businesses"            
+[18] "No financial assistance for business"       
+[19] "Business assistance"                        
+[20] "Roads, bridges, and tunnels"                
+[21] "Fossil fuel infrastructure"                 
+[22] "Clean transportation"                       
+[23] "Clean energy"                               
+[24] "No infrastructure investments"              
+[25] "Infrastructure"                             
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning messages:
+1: Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 10 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_woextremes.png written
+Warning messages:
+1: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+2: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+3: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning messages:
+1: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+2: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+3: In logLik.svyglm(x) : svyglm not fitted by maximum likelihood.
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 30 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+Warning message:
+Removed 36 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+Warning messages:
+1: Removed 30 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+2: Removed 30 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+3: Removed 36 rows containing missing values or values outside the scale range
+(`geom_segment()`). 
+amces_splitbyround.png written
+
+                          1                           2 
+                         53                         326 
+                          3                           4 
+                        318                         524 
+                          5 Neither agree nor disagree3 
+                        184                         452 
+            Strongly agree5          Strongly disagree1 
+                        344                         138 
+                       <NA> 
+                          0 
+[1] "numeric"
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.046585   0.135251  0.3444   0.7306
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.064418   0.165878  0.3883   0.6979
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_climate ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+     Min.   1st Qu.    Median   3rd Qu.      Max. 
+-2.028124 -0.032971  0.000000  0.032971  2.028124 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev 0.046585   0.152082  0.3063   0.7594
+
+Total Sum of Squares:    231.94
+Residual Sum of Squares: 231.91
+R-Squared:      0.00011276
+Adj. R-Squared: -1.0034
+F-statistic: 0.0938276 on 1 and 832 DF, p-value: 0.75944
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.030252   0.155133   0.195   0.8454
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_health ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+    Min.  1st Qu.   Median  3rd Qu.     Max. 
+-1.98080 -0.02151  0.00000  0.02151  1.98080 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev 0.030252   0.138289  0.2188   0.8269
+
+Total Sum of Squares:    191.77
+Residual Sum of Squares: 191.75
+R-Squared:      5.7515e-05
+Adj. R-Squared: -1.0035
+F-statistic: 0.0478556 on 1 and 832 DF, p-value: 0.82689
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev  0.19811    0.17915  1.1058   0.2691
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_educ ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+       Min.     1st Qu.      Median     3rd Qu.        Max. 
+-2.0102e+00 -4.2222e-02 -2.2204e-16  4.2222e-02  2.0102e+00 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev  0.19811    0.17842  1.1103   0.2672
+
+Total Sum of Squares:    319.68
+Residual Sum of Squares: 319.21
+R-Squared:      0.0014796
+Adj. R-Squared: -1.0006
+F-statistic: 1.23286 on 1 and 832 DF, p-value: 0.26717
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev -0.11911    0.15716 -0.7579   0.4487
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_taxspend ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+     Min.   1st Qu.    Median   3rd Qu.      Max. 
+-1.520499 -0.032713  0.000000  0.032713  1.520499 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev -0.11911    0.16334 -0.7293    0.466
+
+Total Sum of Squares:    267.68
+Residual Sum of Squares: 267.51
+R-Squared:      0.00063879
+Adj. R-Squared: -1.0023
+F-statistic: 0.531817 on 1 and 832 DF, p-value: 0.46605
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev -0.14144    0.14401 -0.9821   0.3263
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_afford ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+       Min.     1st Qu.      Median     3rd Qu.        Max. 
+-1.5110e+00 -6.9862e-03 -2.1684e-19  6.9862e-03  1.5110e+00 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev -0.14144    0.14971 -0.9447   0.3451
+
+Total Sum of Squares:    224.98
+Residual Sum of Squares: 224.74
+R-Squared:      0.0010716
+Adj. R-Squared: -1.0015
+F-statistic: 0.892546 on 1 and 832 DF, p-value: 0.34506
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.035541   0.232983  0.1525   0.8788
+
+Twoways effects Within Model
+
+Call:
+plm(formula = issue_immig ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+    Min.  1st Qu.   Median  3rd Qu.     Max. 
+-2.03028 -0.46971  0.00000  0.46971  2.03028 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev 0.035541   0.222670  0.1596   0.8732
+
+Total Sum of Squares:    497.18
+Residual Sum of Squares: 497.16
+R-Squared:      3.062e-05
+Adj. R-Squared: -1.0035
+F-statistic: 0.0254764 on 1 and 832 DF, p-value: 0.87322
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev  -0.1217     0.2854 -0.4264     0.67
+
+Twoways effects Within Model
+
+Call:
+plm(formula = cp_support ~ lncovprev, data = twfedata_cpsupport, 
+    effect = "twoways", model = "within", index = c("responseid", 
+        "wave"))
+
+Balanced Panel: n = 505, T = 2, N = 1010
+
+Residuals:
+      Min.    1st Qu.     Median    3rd Qu.       Max. 
+-2.0410683 -0.0059541  0.0000000  0.0059541  2.0410683 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev -0.12170    0.21826 -0.5576   0.5774
+
+Total Sum of Squares:    257.48
+Residual Sum of Squares: 257.32
+R-Squared:      0.00061771
+Adj. R-Squared: -1.0047
+F-statistic: 0.3109 on 1 and 503 DF, p-value: 0.57738
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev  0.20676    0.20540  1.0066   0.3144
+
+Twoways effects Within Model
+
+Call:
+plm(formula = cp_fairavg ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+    Min.  1st Qu.   Median  3rd Qu.     Max. 
+-2.04357 -0.11219  0.00000  0.11219  2.04357 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev  0.20676    0.22071  0.9368   0.3491
+
+Total Sum of Squares:    488.97
+Residual Sum of Squares: 488.45
+R-Squared:      0.0010536
+Adj. R-Squared: -1.0015
+F-statistic: 0.87755 on 1 and 832 DF, p-value: 0.34915
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.033298   0.210773   0.158   0.8745
+
+Twoways effects Within Model
+
+Call:
+plm(formula = cp_negimpact ~ lncovprev, data = twfedata, effect = "twoways", 
+    model = "within", index = c("responseid", "wave"))
+
+Balanced Panel: n = 834, T = 2, N = 1668
+
+Residuals:
+       Min.     1st Qu.      Median     3rd Qu.        Max. 
+-2.0162e+00 -2.5739e-02  2.2204e-16  2.5739e-02  2.0162e+00 
+
+Coefficients:
+          Estimate Std. Error t-value Pr(>|t|)
+lncovprev 0.033298   0.236446  0.1408    0.888
+
+Total Sum of Squares:    560.59
+Residual Sum of Squares: 560.58
+R-Squared:      2.3837e-05
+Adj. R-Squared: -1.0036
+F-statistic: 0.0198327 on 1 and 832 DF, p-value: 0.88804
+
+Two-way fixed effects models, unstandardised outcomes
+
+\begin{table}[!h] \centering 
+  \caption{Results of two-way fixed effects models, showing no statistically significant effect of COVID-19 prevalence at the local level on (1) the importance Canadians assign to climate change and (2) support for carbon pricing. Local COVID-19 prevalence is measured as the natural log of the percent of the local population that had contracted COVID-19 (cumulative through May 18, 2020). Issue importance is measured on a five-point scale (1:5). Support for carbon pricing is measured on a five-point scale (1:5)} 
+  \label{tab:clim_issueimp_nonstandardized} 
+\begin{tabular}{@{\extracolsep{5pt}}lcc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & \multicolumn{2}{c}{\textit{Dependent variable:}} \\ 
+\cline{2-3} 
+\\[-1.8ex] & Importance of clim. chg. & Support for carbon pricing \\ 
+\\[-1.8ex] & (1) & (2)\\ 
+\hline \\[-1.8ex] 
+ COVID-19 prevalence (log) & .047 & $-$.122 \\ 
+  & (.135) & (.285) \\ 
+  & & \\ 
+\hline \\[-1.8ex] 
+Respondent fixed effects & Yes & Yes \\ 
+Wave fixed effects & Yes & Yes \\ 
+Waves & 2 & 2 \\ 
+Observations & 834 & 505 \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{2}{r}{$^{*}$p$<$0.05; $^{**}$p$<$0.01; $^{***}$p$<$0.001} \\ 
+ & \multicolumn{2}{r}{Robust standard errors clustered at the respondent level} \\ 
+\end{tabular} 
+\end{table} 
+tab1_twfe_results.tex written
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.040497   0.117577  0.3444   0.7306
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.076579   0.197192  0.3883   0.6979
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.043932   0.225283   0.195   0.8454
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.076579   0.197192  0.3883   0.6979
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev -0.14495    0.19125 -0.7579   0.4487
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev -0.18280    0.18612 -0.9821   0.3263
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.033537   0.219848  0.1525   0.8788
+
+
+t test of coefficients:
+
+           Estimate Std. Error t value Pr(>|t|)
+lncovprev -0.083136   0.194966 -0.4264     0.67
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev  0.16572    0.16463  1.0066   0.3144
+
+
+t test of coefficients:
+
+          Estimate Std. Error t value Pr(>|t|)
+lncovprev 0.027795   0.175935   0.158   0.8745
+
+
+Table 1: two-way fixed effects models, standardised outcomes
+
+\begin{table}[!htbp] \centering 
+  \caption{Results of two-way fixed effects models, showing no statistically significant effect of COVID-19 prevalence at the local level on (1) the importance Canadians assign to climate change and (2) support for carbon pricing. Local COVID-19 prevalence is measured as the natural log of the percent of the local population that had contracted COVID-19 (cumulative through May 18, 2020). Issue importance is measured on a five-point scale (1:5), but has been rescaled to have mean of zero and standard-deviation of one. Support for carbon pricing is measured on a five-point scale (1:5), but has also been rescaled to have mean of zero and standard-deviation of one. The table reports standardized coefficients, such that the effects should be interpreted in standard-deviation units.} 
+  \label{tab:clim_issueimp} 
+\begin{tabular}{@{\extracolsep{5pt}}lcc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & \multicolumn{2}{c}{\textit{Dependent variable:}} \\ 
+\cline{2-3} 
+\\[-1.8ex] & Importance of clim. chg. (st.dev.) & Support for carbon pricing (st.dev.) \\ 
+\\[-1.8ex] & (1) & (2)\\ 
+\hline \\[-1.8ex] 
+ COVID-19 prevalence (log) & .040 & $-$.083 \\ 
+  & (.118) & (.195) \\ 
+  & & \\ 
+\hline \\[-1.8ex] 
+Respondent fixed effects & Yes & Yes \\ 
+Wave fixed effects & Yes & Yes \\ 
+Waves & 2 & 2 \\ 
+Observations & 834 & 505 \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{2}{r}{$^{*}$p$<$0.05; $^{**}$p$<$0.01; $^{***}$p$<$0.001} \\ 
+ & \multicolumn{2}{r}{Robust standard errors clustered at the respondent level} \\ 
+\end{tabular} 
+\end{table} 
+tab1_twfe_results_standardized.tex written
+Twoways effects Within Model
+
+Call:
+plm(formula = cp_support_sc ~ lncovprev, data = twfedata_cpsupport, 
+    effect = "twoways", model = "within", index = c("responseid", 
+        "wave"))
+
+Balanced Panel: n = 505, T = 2, N = 1010
+
+Residuals:
+       Min.     1st Qu.      Median     3rd Qu.        Max. 
+-1.3943e+00 -4.0675e-03  5.5511e-17  4.0675e-03  1.3943e+00 
+
+Coefficients:
+           Estimate Std. Error t-value Pr(>|t|)
+lncovprev -0.083136   0.149101 -0.5576   0.5774
+
+Total Sum of Squares:    120.16
+Residual Sum of Squares: 120.08
+R-Squared:      0.00061771
+Adj. R-Squared: -1.0047
+F-statistic: 0.3109 on 1 and 503 DF, p-value: 0.57738
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.195906   0.043814  50.119   <2e-16 ***
+climexp_t_txt 0.044673   0.061361   0.728   0.4668    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.195906   0.043813 50.1201   <2e-16 ***
+climexp_t_img 0.050552   0.062803  0.8049   0.4211    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 2.195906   0.043792  50.144   <2e-16 ***
+climexp_trt 0.047647   0.053717   0.887   0.3753    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.932749   0.052173 37.0449   <2e-16 ***
+climexp_t_txt 0.084643   0.072217  1.1721   0.2416    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.932749   0.052172 37.0455   <2e-16 ***
+climexp_t_img 0.098413   0.073260  1.3433   0.1796    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 1.932749   0.052147 37.0633   <2e-16 ***
+climexp_trt 0.091607   0.063276  1.4477    0.148    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Warning message:
+Unreplaced values treated as NA as `.x` is not compatible.
+Please specify replacements exhaustively or supply `.default`. 
+Warning message:
+Unreplaced values treated as NA as `.x` is not compatible.
+Please specify replacements exhaustively or supply `.default`. 
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.086486   0.040402 51.6428  < 2e-16 ***
+climexp_t_txt 0.097882   0.056619  1.7288  0.08414 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.086486   0.040400 51.6453  < 2e-16 ***
+climexp_t_img 0.138739   0.054602  2.5409  0.01119 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 2.086486   0.040389 51.6597  < 2e-16 ***
+climexp_trt 0.119396   0.048559  2.4588  0.01405 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.864865   0.046573  40.041  < 2e-16 ***
+climexp_t_txt 0.151135   0.064532   2.342  0.01936 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.864865   0.046571 40.0433  < 2e-16 ***
+climexp_t_img 0.144128   0.063346  2.2753  0.02308 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+            Estimate Std. Error t value  Pr(>|t|)    
+(Intercept) 1.864865   0.046558 40.0545 < 2.2e-16 ***
+climexp_trt 0.147446   0.055907  2.6374  0.008436 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.693603   0.058135  29.132  < 2e-16 ***
+climexp_t_txt 0.145323   0.081189   1.790  0.07397 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   1.693603   0.058135 29.1321  < 2e-16 ***
+climexp_t_img 0.134680   0.079050  1.7037  0.08896 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 1.693603   0.058103 29.1485  < 2e-16 ***
+climexp_trt 0.140011   0.069963  2.0012  0.04567 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    2.060241   0.050727 40.6146   <2e-16 ***
+climexp_t_txt -0.045955   0.070856 -0.6486   0.5168    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)   2.060241   0.050725 40.6161   <2e-16 ***
+climexp_t_img 0.024228   0.069244  0.3499   0.7265    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  2.060241   0.050701 40.6355   <2e-16 ***
+climexp_trt -0.010032   0.061126 -0.1641   0.8697    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    1.840361   0.056315  32.680  < 2e-16 ***
+climexp_t_txt -0.137504   0.077861  -1.766  0.07784 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    1.840361   0.056313 32.6808   <2e-16 ***
+climexp_t_img -0.052896   0.078106 -0.6772   0.4985    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+t test of coefficients:
+
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  1.840361   0.056286  32.697   <2e-16 ***
+climexp_trt -0.094197   0.068011  -1.385   0.1663    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+svyexp_coefs_all_facet.png written
+
+\begin{table}[!htbp] \centering 
+  \caption{Average treatment effects of analogizing climate change to the exponential growth of COVID-19 on respondents’ level of worry about climate change.} 
+  \label{tab:svyexp_worry_bundled} 
+\begin{tabular}{@{\extracolsep{5pt}}lcccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & \multicolumn{4}{c}{DV: worry about climate change} \\ 
+\cline{2-5} 
+ & CAN: May 2020 & CAN: Jun. 2021 & US: May 2020 & US: Feb. 2021 \\ 
+\\[-1.8ex] & (1) & (2) & (3) & (4)\\ 
+\hline \\[-1.8ex] 
+ Average treatment effect & 0.140$^{*}$ & 0.048 & $-$0.010 & 0.119$^{*}$ \\ 
+  & (0.070) & (0.054) & (0.061) & (0.049) \\ 
+  & & & & \\ 
+ Constant & 1.694$^{***}$ & 2.196$^{***}$ & 2.060$^{***}$ & 2.086$^{***}$ \\ 
+  & (0.058) & (0.044) & (0.051) & (0.040) \\ 
+  & & & & \\ 
+\hline \\[-1.8ex] 
+Observations & 892 & 1,040 & 1,049 & 1,609 \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{4}{r}{$^{*}$p$<$0.05; $^{**}$p$<$0.01; $^{***}$p$<$0.001} \\ 
+ & \multicolumn{4}{r}{Robust standard errors in parentheses.} \\ 
+\end{tabular} 
+\end{table} 
+svyexp_worry_bundled.tex written
+
+\begin{table}[!htbp] \centering 
+  \caption{Average treatment effects of analogizing climate change to the exponential growth of COVID-19 on respondents’ belief that government should prioritize climate change.} 
+  \label{tab:svyexp_priority_bundled} 
+\begin{tabular}{@{\extracolsep{5pt}}lcc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & \multicolumn{2}{c}{DV: prioritization of climate change} \\ 
+\cline{2-3} 
+ & CAN: Jun. 2021 & US: Feb. 2021 \\ 
+\\[-1.8ex] & (1) & (2)\\ 
+\hline \\[-1.8ex] 
+ Average treatment effect & 0.092 & 0.147$^{**}$ \\ 
+  & (0.063) & (0.056) \\ 
+  & & \\ 
+ Constant & 1.933$^{***}$ & 1.865$^{***}$ \\ 
+  & (0.052) & (0.047) \\ 
+  & & \\ 
+\hline \\[-1.8ex] 
+Observations & 1,040 & 1,611 \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{2}{r}{$^{*}$p$<$0.05; $^{**}$p$<$0.01; $^{***}$p$<$0.001} \\ 
+ & \multicolumn{2}{r}{Robust standard errors in parentheses.} \\ 
+\end{tabular} 
+\end{table} 
+svyexp_priority_bundled.tex written
+
+Call:
+lm_robust(formula = climateworry ~ climexptxt + climexpimg, data = usasvy, 
+    se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)  2.08649    0.04040  51.644  0.00000  2.00724   2.1657 1606
+climexptxt   0.09788    0.05662   1.729  0.08404 -0.01317   0.2089 1606
+climexpimg   0.13874    0.05460   2.541  0.01115  0.03164   0.2458 1606
+
+Multiple R-squared:  0.00428 ,	Adjusted R-squared:  0.00304 
+F-statistic: 3.332 on 2 and 1606 DF,  p-value: 0.03597
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climateworry ~ climexptxt + climexpimg
+
+  Res.Df Df      F Pr(>F)
+1   1607                 
+2   1606  1 0.5711 0.4499
+
+Call:
+lm_robust(formula = climateworry ~ climexptxt + climexpimg, data = cansvy, 
+    se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)  2.19591    0.04381 50.1199 2.628e-279  2.10993   2.2819 1037
+climexptxt   0.04467    0.06136  0.7280  4.668e-01 -0.07573   0.1651 1037
+climexpimg   0.05055    0.06280  0.8049  4.210e-01 -0.07268   0.1738 1037
+
+Multiple R-squared:  0.0007585 ,	Adjusted R-squared:  -0.001169 
+F-statistic: 0.3951 on 2 and 1037 DF,  p-value: 0.6737
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climateworry ~ climexptxt + climexpimg
+
+  Res.Df Df      F Pr(>F)
+1   1038                 
+2   1037  1 0.0089 0.9247
+
+Call:
+lm_robust(formula = climate_worry ~ climexptxt + climexpimg, 
+    data = usa2020, se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)  2.06024    0.05072 40.6161 2.986e-217   1.9607  2.15977 1046
+climexptxt  -0.04596    0.07085 -0.6486  5.167e-01  -0.1850  0.09308 1046
+climexpimg   0.02423    0.06924  0.3499  7.265e-01  -0.1116  0.16010 1046
+
+Multiple R-squared:  0.001028 ,	Adjusted R-squared:  -0.0008826 
+F-statistic: 0.5387 on 2 and 1046 DF,  p-value: 0.5836
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climate_worry ~ climexptxt + climexpimg
+
+  Res.Df Df     F Pr(>F)
+1   1047                
+2   1046  1 1.055 0.3046
+
+Call:
+lm_robust(formula = climateworry ~ climexptxt + climexpimg, data = can2020, 
+    se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper  DF
+(Intercept)   1.6936    0.05814  29.132 1.595e-131  1.57950   1.8077 889
+climexptxt    0.1453    0.08119   1.790  7.380e-02 -0.01402   0.3047 889
+climexpimg    0.1347    0.07905   1.704  8.878e-02 -0.02047   0.2898 889
+
+Multiple R-squared:  0.004657 ,	Adjusted R-squared:  0.002418 
+F-statistic: 2.003 on 2 and 889 DF,  p-value: 0.1356
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climateworry ~ climexptxt + climexpimg
+
+  Res.Df Df      F Pr(>F)
+1    890                 
+2    889  1 0.0186 0.8915
+The table was written to the file './J31_output/tables/svyexp_worry_unbundled.tex'.
+
+svyexp_worry_unbundled.tex written
+
+Call:
+lm_robust(formula = climatepriority ~ climexptxt + climexpimg, 
+    data = usasvy, se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)   1.8649    0.04657  40.042 8.402e-244  1.77352   1.9562 1608
+climexptxt    0.1511    0.06453   2.342  1.930e-02  0.02456   0.2777 1608
+climexpimg    0.1441    0.06335   2.275  2.303e-02  0.01988   0.2684 1608
+
+Multiple R-squared:  0.004549 ,	Adjusted R-squared:  0.003311 
+F-statistic: 3.485 on 2 and 1608 DF,  p-value: 0.0309
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climatepriority ~ climexptxt + climexpimg
+
+  Res.Df Df      F Pr(>F)
+1   1609                 
+2   1608  1 0.0128   0.91
+
+Call:
+lm_robust(formula = climatepriority ~ climexptxt + climexpimg, 
+    data = cansvy, se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)  1.93275    0.05217  37.045 4.797e-192  1.83037   2.0351 1037
+climexptxt   0.08464    0.07222   1.172  2.414e-01 -0.05706   0.2263 1037
+climexpimg   0.09841    0.07326   1.343  1.795e-01 -0.04534   0.2422 1037
+
+Multiple R-squared:  0.002076 ,	Adjusted R-squared:  0.000151 
+F-statistic:  1.06 on 2 and 1037 DF,  p-value: 0.347
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climatepriority ~ climexptxt + climexpimg
+
+  Res.Df Df      F Pr(>F)
+1   1038                 
+2   1037  1 0.0369 0.8477
+
+Call:
+lm_robust(formula = climate_priority ~ climexptxt + climexpimg, 
+    data = usa2020, se_type = "HC1")
+
+Standard error type:  HC1 
+
+Coefficients:
+            Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper   DF
+(Intercept)   1.8404    0.05631 32.6809 5.259e-162   1.7299  1.95086 1046
+climexptxt   -0.1375    0.07786 -1.7661  7.767e-02  -0.2903  0.01527 1046
+climexpimg   -0.0529    0.07811 -0.6772  4.984e-01  -0.2062  0.10037 1046
+
+Multiple R-squared:  0.003001 ,	Adjusted R-squared:  0.001095 
+F-statistic:   1.6 on 2 and 1046 DF,  p-value: 0.2023
+
+Linear hypothesis test:
+climexptxt - climexpimg = 0
+
+Model 1: restricted model
+Model 2: climate_priority ~ climexptxt + climexpimg
+
+  Res.Df Df    F Pr(>F)
+1   1047               
+2   1046  1 1.23 0.2677
+The table was written to the file './J31_output/tables/svyexp_priority_unbundled.tex'.
+
+svyexp_priority_unbundled.tex written
+
+Mini meta-analysis of the four worry experiments, random effects (main text)
+
+Random-Effects Model (k = 4; tau^2 estimator: REML)
+
+  logLik  deviance       AIC       BIC      AICc   
+  3.6542   -7.3084   -3.3084   -5.1112    8.6916   
+
+tau^2 (estimated amount of total heterogeneity): 0.0010 (SE = 0.0041)
+tau (square root of estimated tau^2 value):      0.0317
+I^2 (total heterogeneity / total variability):   20.02%
+H^2 (total variability / sampling variability):  1.25
+
+Test for Heterogeneity:
+Q(df = 3) = 3.7634, p-val = 0.2882
+
+Model Results:
+
+estimate      se    zval    pval   ci.lb   ci.ub    
+  0.0846  0.0353  2.3951  0.0166  0.0154  0.1538  * 
+
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+pdf 
+  2 
+minimeta_forestplot.png written
+
+===== Files written =====
+J31_output/figures/amces_byattn.png  (630718 bytes)
+J31_output/figures/amces_ca_us_pid.png  (612822 bytes)
+J31_output/figures/amces_splitbyround.png  (628106 bytes)
+J31_output/figures/amces_us2.png  (489585 bytes)
+J31_output/figures/amces_us_ca.png  (551520 bytes)
+J31_output/figures/amces_woextremes.png  (574292 bytes)
+J31_output/figures/minimeta_forestplot.png  (425284 bytes)
+J31_output/figures/svyexp_coefs_all_facet.png  (176086 bytes)
+J31_output/tables/bundlecompare.tex  (991 bytes)
+J31_output/tables/cjca_ideo.tex  (3810 bytes)
+J31_output/tables/cjca_main.tex  (1349 bytes)
+J31_output/tables/cjus_main.tex  (1360 bytes)
+J31_output/tables/cjus_pid.tex  (2780 bytes)
+J31_output/tables/svyexp_priority_bundled.tex  (931 bytes)
+J31_output/tables/svyexp_priority_unbundled.tex  (1123 bytes)
+J31_output/tables/svyexp_worry_bundled.tex  (1065 bytes)
+J31_output/tables/svyexp_worry_unbundled.tex  (1274 bytes)
+J31_output/tables/tab1_twfe_results.tex  (1314 bytes)
+J31_output/tables/tab1_twfe_results_standardized.tex  (1593 bytes)

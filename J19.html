@@ -148,7 +148,7 @@
 <p class="cite">Baobao Zhang, Matto Mildenberger, Peter D. Howe, Jennifer Marlon, Seth A. Rosenthal and Anthony Leiserowitz (2020). <em>Political Science Research and Methods</em> 8: 558–564.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1017/psrm.2018.49">10.1017/psrm.2018.49</a></dd>
-<dt>Audited edition</dt><dd>Published article; 7 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 7 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>430f547299f4391ddf2733c9c9f649079c5cde39b70f9196c3f8e7f1197430f6</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and script</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
@@ -160,48 +160,89 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (3)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper describes a method for recruiting survey respondents through Facebook advertisements, with a separate quota for each demographic group. It tests the method with a 2016 survey of 2,432 Americans on climate change. It compares their answers with those of 1,317 respondents to the same questions in a probability-sampled online panel run by GfK, and compares the demographics of both with the American Community Survey.</p>
-<p>This page has three notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. The replication script runs and reproduces the paper's main comparison of the two surveys, Figure 1, exactly.</p>
+<p>The paper's main result reproduces exactly. Weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned; Figure 1 and the supplement's tables reproduce cell for cell. The two samples are large enough to compare the whole samples question by question, with standard errors of 0.7 to 1.5 points, and to compare Democrats and Republicans across samples: the smallest such group has 376 respondents. What they cannot carry is a claim about questions the study did not ask: it compares the Facebook sample with the panel on eight climate questions and with the census on three items.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's replication script and compared its output with every cell of Table 1, the Figure 1 estimates, the summary of the differences between the two surveys, the sample sizes, and the cost figures. I checked the completeness of each variable by survey and region, read the code that builds each variable in Table 1, and tested the statement about party breakdowns against the survey data.</p>
-<p>Not examined. The plotted estimates in Figure 1 were compared with the script's output, not point by point with the published image. The supplementary analyses were not rerun. The R package the paper describes was not tested. Several figures in the text cannot be produced from the replication files and were not checked: the GfK panel's sample, completion and recruitment figures, the statement that the panel cost nearly six times as much per response, and the number of Facebook users who clicked on the advertisements (printed 7,642; the advertising file records 7,064 link clicks, and does not hold the other click measures Facebook reports). The works the paper cites were not read against the sentences that cite them.</p>
+<p>I ran the paper's replication script and compared its output with every cell of Table 1, the summary of the differences between the two surveys, the sample sizes and the cost figures. Of 124 printed numbers and statements, 107 match or round to the printed value; the others are in the notes or below. I read the published Figure 1 point by point against the script: all 32 estimates and intervals match. I checked the completeness of each variable by survey and region, and recomputed the comparison of partisans across the two samples with formal tests.</p>
+<p>The posted script runs once its working folder and three unused package calls are dealt with. A copy with those changes, each marked in the file, is posted here: <a href="J19/J19_replication.R">J19_replication.R</a>, with <a href="J19/J19_replication_output.txt">the output it prints</a>. No analysis is changed, including the ideology coding in <a class="id" href="#J19-2">J19-2</a>. It reads the posted replication files, which are not posted here.</p>
+<p>The supplementary information is covered part by part. Tables A2, A3 and A4, the 2017 GfK figures on page A4, and Figures A1 and A3 reproduce exactly, the figures bar by bar and point by point. The strata arithmetic, the budget rules and the advertisement versions in the first section agree with the advertising file. The coding tables A5 and A6 match the code, and the answer options in the survey text match the data except for one item, in <a class="id" href="#J19-4">J19-4</a>. The supplement reports no breakdown by party.</p>
+<p>Not examined. The supplement says respondents outside the United States were rejected; the posted files cannot show that filter, and 35 respondents name another country or a US territory when asked their state. The example advertisement (Figure A2) and the supplement's section of advice were read, not checked. The fbsample R package was not tested; its code is not among the posted files. Three items could not be settled even from the study's own files. The number of users who clicked is printed as 7,642; the posted advertising file records 7,064, and the study's advertising reports give 7,708 link clicks for the survey's advertisements. The GfK panel's sample, completion and recruitment figures and its fielding dates appear in no field report among the files. The statement that the two surveys shared 25 identical questions was not checked. The statement that the panel cost nearly six times as much per response matches the study's own cost figures, $25 against $4.27 per completed response, a ratio of 5.85. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J19-1">
 <header>
 <span class="id"><a href="#J19-1">J19-1</a></span>
-<h3>The paper's statement that Democrats and Republicans in the Facebook sample answered like their counterparts in the GfK panel cannot be regenerated from the replication files. Computed directly, the two samples' partisans differ on all eight climate questions.</h3>
+<h3>The paper says partisans in the Facebook sample answered like partisans in the GfK panel. Recomputed, Democrats in the Facebook sample gave the more concerned answer about 11 points more often than panel Democrats, and Republicans about 10 points less often, on average across the eight questions.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence in the Results. On a direct computation from the two surveys, Democrats and Republicans in the Facebook sample answered differently from their GfK counterparts on all eight climate questions, by more than the two samples differ overall and in opposite directions; the replication files do not show how the paper's breakdown was computed, so it may differ from this one. The statement about respondents uninterested in politics reproduces, and the paper's conclusion from the passage is consistent with either reading.</p>
+<p>How to read one sentence in the Results, and what the study shows about partisans. The paper's main claim, that the whole Facebook sample tracks the panel on these eight questions, rests on Figure 1, which reproduces exactly, and does not change. What the study does not show is that the method gives the panel's answers within a party: on these data the two samples' Democrats and Republicans differ by about twice as much as the whole samples do, in opposite directions. Independents are close on average. The paper's statement about respondents uninterested in politics reproduces. The files cannot show why the partisans differ.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
 </blockquote>
+<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. It does not say whether the comparison was weighted, which questions it used, or whether those leaning towards a party were counted with it. The replication files contain no code for it, the supplement reports no table, and the study's own scripts contain no code for it either.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The replication files contain no code for this breakdown. I computed it from the two surveys, with the eight climate questions coded exactly as in Figure 1 and party taken from the first party question, unweighted. Democrats in the Facebook survey gave the more concerned answer more often than Democrats in the GfK survey on all eight questions, by 6.8 to 17.7 percentage points. Republicans in the Facebook survey gave it less often on all eight, by 3.2 to 19.5 points. Independents were close: differences of −6.7 to 9.5 points, in both directions. The same pattern appears with or without the survey weights, and whether or not those who lean towards a party are counted with it.</p>
-<p>These partisan differences are larger than the average difference between the two whole samples, 5.1 points. They run in opposite directions for the two parties, so they largely cancel in the whole-sample comparison.</p>
+<p>I computed the breakdown on the eight climate questions of Figure 1, coded as in Figure 1, with party from the first party question and a joint test across the eight questions for each group. Unweighted:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group (respondents, Facebook / GfK)</th>
+<th>Facebook minus GfK, average across eight questions</th>
+<th>Range across the questions</th>
+<th>Questions where Facebook is higher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Democrats (771 / 460)</td>
+<td>+11.0 points (standard error 1.2)</td>
+<td>+6.8 to +17.7</td>
+<td>8 of 8</td>
+</tr>
+<tr>
+<td>Republicans (433 / 376)</td>
+<td>−10.1 points (2.3)</td>
+<td>−19.5 to −3.2</td>
+<td>0 of 8</td>
+</tr>
+<tr>
+<td>Independents (678 / 311)</td>
+<td>+0.5 points (2.3)</td>
+<td>−6.7 to +9.5</td>
+<td>4 of 8</td>
+</tr>
+<tr>
+<td>No party or not interested in politics (321 / 131)</td>
+<td>+20.9 points (3.2)</td>
+<td>+17.0 to +27.3</td>
+<td>8 of 8</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>A positive number means the Facebook group gave the more concerned answer more often. Weighted with the paper's own weights, the averages are +11.3, −9.7, −0.6 and +17.3. Counting those who lean towards a party with it, as Table 1 does, Democrats differ by +10.0 points and Republicans by −10.7. For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. On every version, the statement holds for Independents on average, though not question by question, and does not hold for Democrats or Republicans.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
+<p>None yet.</p>
 </div>
 </article>
 <article class="entry" id="J19-2">
 <header>
 <span class="id"><a href="#J19-2">J19-2</a></span>
-<h3>In Table 1, the mean political ideology of each sample is computed with the answer categories assigned to the wrong numbers.</h3>
+<h3>Table 1's four mean ideology values are computed with the answers numbered in the order they first appear in each data file, not from very liberal to very conservative as the table note says.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. Ideology is not used in the survey weights or in Figure 1, so no other result changes, and the text does not discuss these four numbers.</p>
+<p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. The direction is the same. Ideology is not used in the weights or in Figure 1, and the text does not discuss these four numbers, so no other result changes.</p>
 </div>
 <div class="part"><p class="lab">As printed · Table 1</p>
 <blockquote>
@@ -209,7 +250,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The script assigns the numbers 1 to 5 by the order in which each answer first appears in the data file, not by the order of the scale. In the GfK file this gives &quot;somewhat liberal&quot; 1, &quot;very conservative&quot; 2, &quot;moderate&quot; 3, &quot;very liberal&quot; 4 and &quot;somewhat conservative&quot; 5. In the Facebook file it swaps &quot;somewhat liberal&quot; and &quot;moderate&quot;. Coded as the table note describes, the means are:</p>
+<p>The script numbers the five answers by the order in which each first appears in the data file. In the GfK file this gives &quot;somewhat liberal&quot; 1, &quot;very conservative&quot; 2, &quot;moderate&quot; 3, &quot;very liberal&quot; 4 and &quot;somewhat conservative&quot; 5. In the Facebook file it swaps &quot;somewhat liberal&quot; and &quot;moderate&quot;. Coded as the table note describes, the means are:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -238,6 +279,7 @@
 </tbody>
 </table></div>
 <p></p>
+<p>The script also counts the 33 GfK respondents who refused the question, and one who did not answer, as moderate. Leaving them out moves the GfK unweighted mean to 3.090.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -246,21 +288,44 @@
 <article class="entry" id="J19-3">
 <header>
 <span class="id"><a href="#J19-3">J19-3</a></span>
-<h3>The counts of filled, partly filled and unfilled demographic groups in the Facebook recruitment add to 436, not to the 544 groups the paper says were targeted.</h3>
+<h3>The paper's counts of filled, partly filled and empty strata come from a check made partway through recruitment, and the middle count does not match it: 169 strata were partly filled then, not 61.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Three printed counts, which add to 436 rather than the 544 groups the paper says were targeted; the replication files cannot show which printed number is off. No estimate changes: the comparisons with the GfK panel and the American Community Survey use the respondents recruited, not these counts.</p>
+<p>One printed count, and when the three counts were taken. The 544 targeted strata, and the counts of 218 filled and 157 empty, are right for a check made on 7 July 2016, when 2,172 of the eventual 2,432 responses were in. The same check gives 169 partly filled, not 61, and the three then add to 544. At the end of recruitment the counts were 231, 170 and 143. No estimate changes: the comparisons with the GfK panel and the American Community Survey use the respondents recruited, not these counts.</p>
 </div>
-<div class="part"><p class="lab">As printed · Methods</p>
+<div class="part"><p class="lab">As printed · Study design</p>
 <blockquote>
 <p>For our quota sampling, we generated 544 strata according to demographic characteristics […] At the end of the recruitment period, we filled or overfilled 218 strata, partially filled 61 strata, and failed to recruit anyone for 157 strata.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The three counts add to 436, which leaves 108 of the 544 groups unaccounted for. The replication files do not record which group each advertisement targeted, so I cannot tell which of the printed numbers is wrong.</p>
+<p>The three printed counts add to 436, not 544. The study's own quota sheet lists 544 strata with a quota above zero, out of 576 possible. The study's quota-check script, run on the survey file of 7 July 2016, gives 218 strata filled or overfilled, 169 partly filled and 157 with no respondent, which add to 544. The printed 218 and 157 match that check; the printed 61 does not. On the final file of 2,432 responses the same check gives 231, 170 and 143.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>At the end of the recruitment period, we filled or overfilled 231 strata, partially filled 170 strata, and failed to recruit anyone for 143 strata.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J19-4">
+<header>
+<span class="id"><a href="#J19-4">J19-4</a></span>
+<h3>Two small slips, in the fielding dates and in the survey text, change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The text says respondents were recruited &quot;over a period of two weeks in July 2016&quot;. The survey file records completions from 27 June to 3 August 2016: 149 in June, 2,023 in July and 260 in August.</li>
+<li>The supplement's survey text lists three answers to the question on whether global warming is caused mostly by human activities. The data hold a fourth, &quot;None of the above because global warming isn't happening&quot;, chosen by 189 Facebook respondents. They are counted as not agreeing, as the supplement's coding table implies.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -270,9 +335,11 @@
 <tbody>
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only in its working folder and three unused package calls</td><td></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a>, <a class="id" href="#J19-2">J19-2</a>, <a class="id" href="#J19-3">J19-3</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-3">J19-3</a>, <a class="id" href="#J19-4">J19-4</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement and the published Figure 1 compared point by point, the supplement's text read against the data, and the party comparison with formal tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a>, <a class="id" href="#J19-2">J19-2</a>, <a class="id" href="#J19-4">J19-4</a></td></tr>
+<tr><td><code>06_study_files.R</code></td><td>The strata counts, the click and panel figures and the cost comparison, checked against the study's own files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a>, <a class="id" href="#J19-3">J19-3</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>

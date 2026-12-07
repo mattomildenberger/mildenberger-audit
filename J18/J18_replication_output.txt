@@ -1,0 +1,374 @@
+Output of J18_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J18_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+Package start-up messages are omitted. The output holds summaries only (counts, means, tests, estimates); no line of the posted script prints rows of household data, so nothing is left out for that reason.
+
+===== Rscript J18_replication.R =====
+Table 1 descriptives, all solar households (hhdata)
+
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Statistic & \multicolumn{1}{c}{N} & \multicolumn{1}{c}{Mean} & \multicolumn{1}{c}{St. Dev.} & \multicolumn{1}{c}{Min} & \multicolumn{1}{c}{Max} \\ 
+\hline \\[-1.8ex] 
+tsmart\_partisan\_score\_hhmean & 3,666 & 60.625 & 35.689 & 0.200 & 100.000 \\ 
+dem.prop & 3,427 & 0.339 & 0.414 & 0.000 & 1.000 \\ 
+rep.prop & 3,427 & 0.200 & 0.351 & 0.000 & 1.000 \\ 
+reg.prop & 3,666 & 0.813 & 0.293 & 0.000 & 1.000 \\ 
+voteg.prop & 3,666 & 0.766 & 0.320 & 0.000 & 1.000 \\ 
+votep.prop & 3,666 & 0.467 & 0.409 & 0.000 & 1.000 \\ 
+votem.prop & 3,666 & 0.198 & 0.345 & 0.000 & 1.000 \\ 
+income\_log\_hhmean & 3,539 & 4.364 & 0.744 & 2.197 & 7.601 \\ 
+fem.prop & 3,616 & 0.517 & 0.283 & 0.000 & 1.000 \\ 
+white.prop & 3,590 & 0.782 & 0.387 & 0.000 & 1.000 \\ 
+black.prop & 3,590 & 0.048 & 0.202 & 0.000 & 1.000 \\ 
+asian.prop & 3,590 & 0.044 & 0.193 & 0.000 & 1.000 \\ 
+hispanic.prop & 3,590 & 0.121 & 0.305 & 0.000 & 1.000 \\ 
+homeown.prop & 3,164 & 0.937 & 0.243 & 0 & 1 \\ 
+bach.prop & 3,350 & 0.429 & 0.426 & 0.000 & 1.000 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Table 1 descriptives, all control households (hhdata)
+
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Statistic & \multicolumn{1}{c}{N} & \multicolumn{1}{c}{Mean} & \multicolumn{1}{c}{St. Dev.} & \multicolumn{1}{c}{Min} & \multicolumn{1}{c}{Max} \\ 
+\hline \\[-1.8ex] 
+tsmart\_partisan\_score\_hhmean & 2,951 & 58.928 & 35.637 & 0.300 & 100.000 \\ 
+dem.prop & 2,648 & 0.306 & 0.409 & 0.000 & 1.000 \\ 
+rep.prop & 2,648 & 0.218 & 0.368 & 0.000 & 1.000 \\ 
+reg.prop & 2,951 & 0.768 & 0.332 & 0.000 & 1.000 \\ 
+voteg.prop & 2,968 & 0.700 & 0.370 & 0.000 & 1.000 \\ 
+votep.prop & 2,968 & 0.383 & 0.408 & 0.000 & 1.000 \\ 
+votem.prop & 2,968 & 0.141 & 0.306 & 0.000 & 1.000 \\ 
+income\_log\_hhmean & 2,785 & 4.259 & 0.749 & 2.079 & 7.518 \\ 
+fem.prop & 2,897 & 0.525 & 0.309 & 0.000 & 1.000 \\ 
+white.prop & 2,882 & 0.734 & 0.418 & 0.000 & 1.000 \\ 
+black.prop & 2,882 & 0.059 & 0.225 & 0.000 & 1.000 \\ 
+asian.prop & 2,882 & 0.050 & 0.206 & 0.000 & 1.000 \\ 
+hispanic.prop & 2,882 & 0.152 & 0.338 & 0.000 & 1.000 \\ 
+homeown.prop & 2,410 & 0.884 & 0.321 & 0 & 1 \\ 
+bach.prop & 2,604 & 0.394 & 0.429 & 0.000 & 1.000 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Descriptives by solar density quintile and household type
+
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & Solar density quintile & Type & N & Partisan score mean & Prop. Dem. & Prop. Rep. & Vote general & Vote primary \\ 
+\hline \\[-1.8ex] 
+1 & 1 & control & $411$ & $60.739$ & $0.227$ & $0.123$ & $0.664$ & $0.390$ \\ 
+2 & 1 & solar & $411$ & $61.873$ & $0.199$ & $0.104$ & $0.742$ & $0.459$ \\ 
+3 & 2 & control & $407$ & $62.063$ & $0.245$ & $0.125$ & $0.699$ & $0.361$ \\ 
+4 & 2 & solar & $407$ & $63.841$ & $0.259$ & $0.129$ & $0.796$ & $0.446$ \\ 
+5 & 3 & control & $1,059$ & $60.099$ & $0.273$ & $0.197$ & $0.694$ & $0.374$ \\ 
+6 & 3 & solar & $1,059$ & $62.929$ & $0.340$ & $0.161$ & $0.759$ & $0.448$ \\ 
+7 & 4 & control & $1,129$ & $60.974$ & $0.344$ & $0.213$ & $0.717$ & $0.355$ \\ 
+8 & 4 & solar & $1,129$ & $64.173$ & $0.378$ & $0.182$ & $0.759$ & $0.467$ \\ 
+9 & 5 & control & $1,123$ & $53.951$ & $0.345$ & $0.305$ & $0.704$ & $0.426$ \\ 
+10 & 5 & solar & $1,123$ & $53.551$ & $0.359$ & $0.301$ & $0.776$ & $0.494$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Number of individuals, solar and control households (hhdata.matches)
+[1] 7293
+[1] 6630
+
+Table 1 descriptives, matched solar households (hhdata.matches)
+
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Statistic & \multicolumn{1}{c}{N} & \multicolumn{1}{c}{Mean} & \multicolumn{1}{c}{St. Dev.} & \multicolumn{1}{c}{Min} & \multicolumn{1}{c}{Max} \\ 
+\hline \\[-1.8ex] 
+tsmart\_partisan\_score\_hhmean & 2,639 & 59.796 & 35.640 & 0.200 & 100.000 \\ 
+dem.prop & 2,468 & 0.331 & 0.408 & 0.000 & 1.000 \\ 
+rep.prop & 2,468 & 0.206 & 0.354 & 0.000 & 1.000 \\ 
+reg.prop & 2,639 & 0.811 & 0.293 & 0.000 & 1.000 \\ 
+voteg.prop & 2,639 & 0.765 & 0.318 & 0.000 & 1.000 \\ 
+votep.prop & 2,639 & 0.468 & 0.406 & 0.000 & 1.000 \\ 
+votem.prop & 2,639 & 0.193 & 0.342 & 0.000 & 1.000 \\ 
+income\_log\_hhmean & 2,564 & 4.372 & 0.739 & 2.197 & 7.601 \\ 
+fem.prop & 2,604 & 0.515 & 0.280 & 0.000 & 1.000 \\ 
+white.prop & 2,589 & 0.787 & 0.384 & 0.000 & 1.000 \\ 
+black.prop & 2,589 & 0.045 & 0.196 & 0.000 & 1.000 \\ 
+asian.prop & 2,589 & 0.044 & 0.193 & 0.000 & 1.000 \\ 
+hispanic.prop & 2,589 & 0.120 & 0.305 & 0.000 & 1.000 \\ 
+homeown.prop & 2,302 & 0.934 & 0.248 & 0 & 1 \\ 
+bach.prop & 2,418 & 0.442 & 0.426 & 0.000 & 1.000 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Table 1 descriptives, matched control households (hhdata.matches)
+
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lccccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Statistic & \multicolumn{1}{c}{N} & \multicolumn{1}{c}{Mean} & \multicolumn{1}{c}{St. Dev.} & \multicolumn{1}{c}{Min} & \multicolumn{1}{c}{Max} \\ 
+\hline \\[-1.8ex] 
+tsmart\_partisan\_score\_hhmean & 2,639 & 58.607 & 35.556 & 0.300 & 100.000 \\ 
+dem.prop & 2,364 & 0.308 & 0.410 & 0.000 & 1.000 \\ 
+rep.prop & 2,364 & 0.223 & 0.370 & 0.000 & 1.000 \\ 
+reg.prop & 2,639 & 0.769 & 0.333 & 0.000 & 1.000 \\ 
+voteg.prop & 2,639 & 0.704 & 0.368 & 0.000 & 1.000 \\ 
+votep.prop & 2,639 & 0.387 & 0.409 & 0.000 & 1.000 \\ 
+votem.prop & 2,639 & 0.142 & 0.307 & 0.000 & 1.000 \\ 
+income\_log\_hhmean & 2,494 & 4.266 & 0.750 & 2.079 & 7.518 \\ 
+fem.prop & 2,588 & 0.524 & 0.306 & 0.000 & 1.000 \\ 
+white.prop & 2,576 & 0.737 & 0.416 & 0.000 & 1.000 \\ 
+black.prop & 2,576 & 0.055 & 0.220 & 0.000 & 1.000 \\ 
+asian.prop & 2,576 & 0.049 & 0.203 & 0.000 & 1.000 \\ 
+hispanic.prop & 2,576 & 0.154 & 0.340 & 0.000 & 1.000 \\ 
+homeown.prop & 2,164 & 0.887 & 0.316 & 0 & 1 \\ 
+bach.prop & 2,329 & 0.394 & 0.428 & 0.000 & 1.000 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+Figure2a.pdf written
+Warning message:
+In ks.test.default(hhdata.matches$tsmart_partisan_score_hhmean[hhdata.matches$type ==  :
+  p-value will be approximate in the presence of ties
+
+Figure 2a: KS test and paired t-test, partisan score
+
+	Asymptotic two-sample Kolmogorov-Smirnov test
+
+data:  hhdata.matches$tsmart_partisan_score_hhmean[hhdata.matches$type == "solar"] and hhdata.matches$tsmart_partisan_score_hhmean[hhdata.matches$type == "control"]
+D = 0.026525, p-value = 0.3112
+alternative hypothesis: two-sided
+
+	Paired t-test
+
+data:  tsmart_partisan_score_hhmean: control minus solar, paired by row order
+t = -1.477, df = 2638, p-value = 0.1398
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -2.767930  0.389537
+sample estimates:
+mean difference 
+      -1.189196 
+
+Figure 2b estimates: mean, SE and mean +/- 2 SE by household type
+      type      mean          se     lower     upper                   party
+    <fctr>     <num>       <num>     <num>     <num>                  <char>
+1: control 0.2252117 0.007880349 0.2094510 0.2409724              Republican
+2:   solar 0.2065476 0.007519460 0.1915087 0.2215865              Republican
+3: control 0.3052733 0.008682633 0.2879081 0.3226386              Democratic
+4:   solar 0.3265601 0.008619649 0.3093208 0.3437994              Democratic
+5: control 0.4369864 0.009467131 0.4180522 0.4559207 Unaffiliated/\nno party
+6:   solar 0.4323953 0.009292408 0.4138105 0.4509802 Unaffiliated/\nno party
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+Figure2b.pdf written
+
+Figure 5 estimates: mean, SE and mean +/- 2 SE by household type and quintile
+       type  strat      mean         se      lower     upper
+     <fctr> <fctr>     <num>      <num>      <num>     <num>
+ 1: control      1 0.1084559 0.02412409 0.06020771 0.1567041
+ 2:   solar      1 0.1142157 0.02327538 0.06766493 0.1607664
+ 3: control      2 0.1251220 0.02009549 0.08493097 0.1653129
+ 4:   solar      2 0.1334379 0.02180085 0.08983616 0.1770396
+ 5: control      3 0.2026751 0.01496928 0.17273651 0.2326136
+ 6:   solar      3 0.1710444 0.01382123 0.14340197 0.1986869
+ 7: control      4 0.2181089 0.01426914 0.18957066 0.2466472
+ 8:   solar      4 0.1836592 0.01287645 0.15790629 0.2094121
+ 9: control      5 0.3105704 0.01610733 0.27835572 0.3427850
+10:   solar      5 0.3060552 0.01587531 0.27430455 0.3378058
+11: control      1 0.2101716 0.03271678 0.14473801 0.2756051
+12:   solar      1 0.1852941 0.03041265 0.12446882 0.2461194
+13: control      2 0.2357724 0.02792789 0.17991657 0.2916281
+14:   solar      2 0.2191986 0.02575929 0.16768003 0.2707172
+15: control      3 0.2570868 0.01581239 0.22546205 0.2887116
+16:   solar      3 0.3033974 0.01629014 0.27081708 0.3359776
+17: control      4 0.3539436 0.01648865 0.32096627 0.3869209
+18:   solar      4 0.3784677 0.01635577 0.34575621 0.4111793
+19: control      5 0.3438252 0.01655958 0.31070606 0.3769444
+20:   solar      5 0.3605106 0.01631787 0.32787483 0.3931463
+21: control      1 0.6666667 0.03825938 0.59014791 0.7431854
+22:   solar      1 0.6745098 0.03761127 0.59928727 0.7497323
+23: control      2 0.6228455 0.03098857 0.56086838 0.6848227
+24:   solar      2 0.6128107 0.03109859 0.55061350 0.6750079
+25: control      3 0.5071289 0.01882602 0.46947681 0.5447809
+26:   solar      3 0.5074910 0.01842084 0.47064931 0.5443327
+27: control      4 0.3896116 0.01697740 0.35565677 0.4235664
+28:   solar      4 0.3928349 0.01664814 0.35953865 0.4261312
+29: control      5 0.3104396 0.01569667 0.27904622 0.3418329
+30:   solar      5 0.2924310 0.01503605 0.26235894 0.3225031
+       type  strat      mean         se      lower     upper
+                      party
+                     <char>
+ 1:              Republican
+ 2:              Republican
+ 3:              Republican
+ 4:              Republican
+ 5:              Republican
+ 6:              Republican
+ 7:              Republican
+ 8:              Republican
+ 9:              Republican
+10:              Republican
+11:              Democratic
+12:              Democratic
+13:              Democratic
+14:              Democratic
+15:              Democratic
+16:              Democratic
+17:              Democratic
+18:              Democratic
+19:              Democratic
+20:              Democratic
+21: Unaffiliated/\nno party
+22: Unaffiliated/\nno party
+23: Unaffiliated/\nno party
+24: Unaffiliated/\nno party
+25: Unaffiliated/\nno party
+26: Unaffiliated/\nno party
+27: Unaffiliated/\nno party
+28: Unaffiliated/\nno party
+29: Unaffiliated/\nno party
+30: Unaffiliated/\nno party
+                      party
+Figure5.pdf written
+
+Figure 4 estimates: mean, SE and mean +/- 2 SE by household type
+      type      mean          se     lower     upper  election
+    <fctr>     <num>       <num>     <num>     <num>    <char>
+1: control 0.7035995 0.007167381 0.6892648 0.7179343   General
+2:   solar 0.7651082 0.006187234 0.7527338 0.7774827   General
+3: control 0.3867433 0.007955246 0.3708328 0.4026538   Primary
+4:   solar 0.4683507 0.007912823 0.4525250 0.4841763   Primary
+5: control 0.1423925 0.005966988 0.1304585 0.1543265 Municipal
+6:   solar 0.1934463 0.006664585 0.1801171 0.2067755 Municipal
+Figure4.pdf written
+
+Figure 4: paired t-tests, voting in general, primary and municipal elections
+
+	Paired t-test
+
+data:  voteg.prop: control minus solar, paired by row order
+t = -6.7631, df = 2638, p-value = 1.657e-11
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -0.07934231 -0.04367507
+sample estimates:
+mean difference 
+    -0.06150869 
+
+	Paired t-test
+
+data:  votep.prop: control minus solar, paired by row order
+t = -7.6615, df = 2638, p-value = 2.563e-14
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -0.10249370 -0.06072108
+sample estimates:
+mean difference 
+    -0.08160739 
+
+	Paired t-test
+
+data:  votem.prop: control minus solar, paired by row order
+t = -6.8741, df = 2638, p-value = 7.757e-12
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -0.06561709 -0.03649049
+sample estimates:
+mean difference 
+    -0.05105379 
+
+Figure 6 estimates: mean, SE and mean +/- 2 SE by household type and quintile
+       type  strat       mean          se      lower     upper  election
+     <fctr> <fctr>      <num>       <num>      <num>     <num>    <char>
+ 1: control      1 0.64282946 0.031742753 0.57934395 0.7063150   General
+ 2:   solar      1 0.74080842 0.025708067 0.68939228 0.7922246   General
+ 3: control      2 0.70082615 0.024625211 0.65157573 0.7500766   General
+ 4:   solar      2 0.81323892 0.017488744 0.77826143 0.8482164   General
+ 5: control      3 0.69056493 0.013965420 0.66263409 0.7184958   General
+ 6:   solar      3 0.76293338 0.011919194 0.73909499 0.7867718   General
+ 7: control      4 0.72153303 0.012928462 0.69567610 0.7473899   General
+ 8:   solar      4 0.75501536 0.011687597 0.73164017 0.7783906   General
+ 9: control      5 0.71223112 0.013070868 0.68608939 0.7383729   General
+10:   solar      5 0.76828788 0.011669293 0.74494929 0.7916265   General
+11: control      1 0.38711240 0.031925208 0.32326199 0.4509628   Primary
+12:   solar      1 0.46139258 0.030777946 0.39983669 0.5229485   Primary
+13: control      2 0.36774425 0.026014204 0.31571584 0.4197727   Primary
+14:   solar      2 0.44631055 0.025981533 0.39434748 0.4982736   Primary
+15: control      3 0.37433862 0.014992046 0.34435453 0.4043227   Primary
+16:   solar      3 0.45665003 0.015279904 0.42609023 0.4872098   Primary
+17: control      4 0.35458065 0.014528180 0.32552429 0.3836370   Primary
+18:   solar      4 0.45808244 0.014528136 0.42902616 0.4871387   Primary
+19: control      5 0.43759775 0.015310453 0.40697684 0.4682187   Primary
+20:   solar      5 0.49850700 0.015020504 0.46846600 0.5285480   Primary
+21: control      1 0.14970930 0.023514654 0.10267999 0.1967386 Municipal
+22:   solar      1 0.19786822 0.027415905 0.14303641 0.2527000 Municipal
+23: control      2 0.15402299 0.021066760 0.11188947 0.1961565 Municipal
+24:   solar      2 0.19546388 0.021738881 0.15198611 0.2389416 Municipal
+25: control      3 0.16047820 0.011973247 0.13653170 0.1844247 Municipal
+26:   solar      3 0.23100931 0.013511735 0.20398584 0.2580328 Municipal
+27: control      4 0.17671582 0.011929950 0.15285592 0.2005757 Municipal
+28:   solar      4 0.24120789 0.013303809 0.21460027 0.2678155 Municipal
+29: control      5 0.08442685 0.009098396 0.06623006 0.1026236 Municipal
+30:   solar      5 0.10672908 0.009912024 0.08690503 0.1265531 Municipal
+       type  strat       mean          se      lower     upper  election
+Figure6.pdf written
+
+Linear probability model as posted (state fixed effects, hhdata.matches); not Table 2, which uses county fixed effects
+
+-----------------------------------------------------
+                              Household type: solar  
+-----------------------------------------------------
+Prop. White, non-Hispanic            0.083***        
+                                     (0.024)         
+Prop. female                          -0.045         
+                                     (0.030)         
+Prop. bachelors or higher             0.022          
+                                     (0.020)         
+Own home                             0.115***        
+                                     (0.030)         
+Mean HH income (log)                  0.026*         
+                                     (0.012)         
+Prop. registered to vote              0.008          
+                                     (0.041)         
+Mean partisan model score            0.001**         
+                                     (0.0002)        
+Prop. voted general election          -0.004         
+                                     (0.040)         
+Prop. voted primary election         0.080***        
+                                     (0.024)         
+N                                     3,943          
+R2                                    0.023          
+Adjusted R2                           0.010          
+Residual Std. Error             0.497 (df = 3892)    
+F Statistic                  1.812*** (df = 50; 3892)
+-----------------------------------------------------
+*p < .05; **p < .01; ***p < .001                     
+
+===== Files written =====
+figures/Figure2a.pdf  (10074 bytes)
+figures/Figure2b.pdf  (5587 bytes)
+figures/Figure4.pdf  (5547 bytes)
+figures/Figure5.pdf  (8077 bytes)
+figures/Figure6.pdf  (8022 bytes)

@@ -148,7 +148,7 @@
 <p class="cite">Baobao Zhang and Matto Mildenberger (2020). <em>PLoS ONE</em> 15(5): e0230961.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1371/journal.pone.0230961">10.1371/journal.pone.0230961</a></dd>
-<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its online supplement (S1 Data); 10 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>a735743fee1177b7b8b05812db94aa9d2b314c5367ba6a08065fe1dd5a73d4af</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and script</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
@@ -160,18 +160,20 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (4)</li>
+<li><a href="#notes">Notes</a> (6)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship. Among applicants rated similarly, whether a person won the fellowship or an honourable mention is treated as close to random. The paper compares 1,033 winners with 1,086 non-winners on their political donations, and 204 winners with 204 non-winners who answered a 2017 survey on the March for Science, science funding and political identity. It finds that winning the fellowship made no difference to any of these. The Discussion also reports two short experiments embedded in the survey.</p>
-<p>This page has four notes, in order of how much each changes what a reader takes from the paper. None of them changes the paper's main finding. It rests on a first reproduction pass.</p>
+<p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship. Among applicants who had received an honourable mention the year before, whether a person then won the fellowship or another honourable mention is treated as close to random within each year and field. The paper compares 1,033 winners with 1,086 non-winners on their political donations, and 204 winners with 204 non-winners who answered a 2017 survey on the March for Science, science funding and political identity. It finds that winning the fellowship made no difference to any of these. The supplement also reports two short experiments embedded in the survey.</p>
+<p>Every table and figure that the replication files allow reproduces, in the main text and the supplement. The survey can rule out large differences and not small ones. The 95 percent intervals for the effect of winning run from −0.35 to 0.03 points for support for the March for Science, on a five-point scale; from −11 to 8 percentage points for taking part in the March; and from −4 to 10 points for identifying as a Democrat.</p>
+<p>The donation analysis says less. Only 114 of the 2,119 applicants could be matched to any donation. All six donation estimates point toward winners giving more, with P values from 0.09 to 0.23, but they are six views of the same few donors, not six pieces of evidence. The dollar estimates rest on one or two very large donors: with the two largest set to $0, the estimate for the total amount falls from $224 to $41 (standard error 30), against a non-winner average of $29, as the supplement's Figure 1 shows. The rank-based test the paper uses as a check, which a few large donors cannot drive, finds no difference (two-sided P 0.957 to 0.998, as printed). For the number of donations, the interval runs from 0.07 fewer to 0.33 more per applicant, against 0.22 among non-winners. The data are consistent with no effect on donations and do not rule out an effect as large as the non-winner average.</p>
+<p>This page has six notes, in order of how much each changes what a reader takes from the paper. None of them changes the paper's main finding.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's replication script and compared its output with every number in the main text that the replication files can produce: the sample sizes, the balance tests, the survey results in Figure 3, the donation results in Figure 4, the randomization tests, and the two survey experiments described in the Discussion. I checked the completeness of each variable by award status. Where a sentence makes a comparison, I computed it for the group the sentence names.</p>
-<p>The replication files hold the 2,119 applicants in the donation analysis and the 408 survey respondents in the survey analysis. The counts from earlier stages of recruitment cannot be checked from them: 6,428 eligible applicants, 2,210 sampled, 2,090 contacted by e-mail, 4 through web forms and 25 by post, and 499 complete responses (23 percent). The 27 applicants with no contact information, whom the paper describes as dropped, are included in the donation analysis of 2,119; they could not have been surveyed.</p>
-<p>Not examined. The plotted estimates were written out and not compared point by point with the published figures. The supplementary material was not obtained, so its tables and figures, the survey instrument and the procedure for matching applicants to donation records were not checked. Two analyses cannot be run from the replication files and are switched off in the script: the comparison of survey respondents with non-respondents, which the main text summarises, and the analyses by application year. The share registered to vote, which the Discussion reports, has no variable in the files. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I ran the paper's replication script, after changing it so that it runs, and compared its output with every number in the main text that the replication files can produce: the sample sizes, the balance tests, the survey results in Figure 3, the donation results in Figure 4, the randomization tests, and the two survey experiments. I checked the completeness of each variable by award status. Where a sentence makes a comparison, I computed it for the group the sentence names. The labels printed on Figures 1 and 2 reproduce, 20 of 20 and 28 of 28; Figures 3 and 4 have no labels and match the reproduced estimates by eye.</p>
+<p>The supplement has nineteen pages, and all are covered. I read the procedure for matching applicants to donation records and the definitions of the six donation outcomes against the files. Tables 1 to 4, 7 to 9, 11, 13 and 14 reproduce exactly, as do the printed labels of Figures 1 and 2. Table 10's P values reproduce and its test statistics do not (<a class="id" href="#J20-6">J20-6</a>). I read the survey instrument against the paper's description and the files. Findings from the supplement are in <a class="id" href="#J20-1">J20-1</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-4">J20-4</a> and <a class="id" href="#J20-6">J20-6</a>.</p>
+<p>Not examined. Three supplementary tables cannot be produced from the replication files: the comparison of survey respondents with non-respondents (Tables 5 and 6), and the donation analysis by application year (Table 12). <a class="id" href="#J20-2">J20-2</a> compares the main text with Tables 5 and 6 as printed. The counts from earlier stages of recruitment cannot be checked from the files: 6,428 eligible applicants, 2,210 sampled, 2,090 contacted by e-mail, 4 through web forms and 25 by post, and 499 complete responses. The matching of applicants to donation records cannot be redone from the files; the 114 matches are taken as given. The share registered to vote, which the Discussion reports, has no variable in the files. The works the paper cites were not read; the reference list was compared with the sentences that cite it (<a class="id" href="#J20-6">J20-6</a>).</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
@@ -181,7 +183,7 @@
 <h3>In the second survey experiment, comfort with a colleague's advocacy varies with what is advocated when the colleague is described as an economist, and not when the colleague is described as an atmospheric chemist.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence of the Discussion. It fits the atmospheric chemist version of the experiment; in the economist version comfort does vary with content, and is lowest for the colleague who spoke only about science, which may reflect an economist speaking outside their field. In neither version were respondents clearly less comfortable with a colleague who advocated a policy, which is the point the paper draws, and the paper's main finding does not rest on this experiment.</p>
+<p>How to read one sentence of the Discussion. It fits the atmospheric chemist version of the experiment. In the economist version comfort does vary with content: it is lowest for the colleague who spoke only about atmospheric chemistry and climate models. The files cannot show why. The supplement's own text notes this as the one exception, seen from the other side. In neither version were respondents clearly less comfortable with a colleague who advocated a policy, which is the point the paper draws. The paper's main finding does not rest on this experiment.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Discussion</p>
 <blockquote>
@@ -189,7 +191,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Each respondent read about a colleague who studies climate change, described as either an atmospheric chemist or an economist. The colleague had either spoken publicly only about atmospheric chemistry and climate models, or endorsed a carbon tax, or endorsed a carbon tax and political candidates who support one. The table gives average comfort with this, on a scale from 1 (very uncomfortable) to 5 (very comfortable).</p>
+<p>Each respondent read about a colleague who studies climate change, described as either an atmospheric chemist or an economist. The colleague had either spoken publicly only about atmospheric chemistry and climate models, or endorsed a carbon tax, or endorsed a carbon tax and political candidates who support one. The table gives average comfort with this, from 1 (very uncomfortable) to 5 (very comfortable), as in the supplement's Figure 2, which reproduces.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -214,7 +216,8 @@
 </tr>
 </tbody>
 </table></div>
-<p>For the atmospheric chemist, comfort is about 0.2 points lower for each kind of policy advocacy than for science only (P 0.15 and 0.11). For the economist, respondents were least comfortable with the colleague who spoke only about atmospheric chemistry and climate models, by 0.86 and 0.63 points (P 0.0001 for any difference among the three).</p>
+<p>For the atmospheric chemist, comfort is about 0.2 points lower for either kind of policy advocacy than for science only (−0.21, P 0.15; −0.22, P 0.11; P 0.19 for any difference among the three). &quot;As comfortable&quot; is a fair reading, with a lean toward slightly less comfort. For the economist, respondents were least comfortable with the colleague who spoke only about science, by 0.86 and 0.63 points (P 0.0001 for any difference among the three). The difference between the two versions is 1.07 points for the carbon tax and 0.85 for the carbon tax and candidates (P 0.00003 for both together). Pooled over the two versions, respondents were 0.26 points more comfortable with the carbon tax than with science only (P 0.038).</p>
+<p>The supplement says that respondents are &quot;equally comfortable&quot; with scientists and economists, the only exception being economists speaking about climate science. That matches: economists and atmospheric chemists differ by 0.96 points for science only (P 0.000001), and by 0.11 or less for the two kinds of policy advocacy. The supplement describes the exception by discipline; the Discussion sentence, which is about content, does not mention it.</p>
 <p>Two cautions about the economist version. Its science-only text describes an economist speaking about atmospheric chemistry, which is outside an economist's field. And its three versions were shown to 52, 61 and 93 respondents, a less even split than random assignment usually gives (P 0.001); the replication files do not show why.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -224,10 +227,36 @@
 <article class="entry" id="J20-2">
 <header>
 <span class="id"><a href="#J20-2">J20-2</a></span>
+<h3>The main text says survey respondents were more likely than non-respondents to be male. The supplement's own Tables 5 and 6 show they were less likely.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>What a reader knows about who answered the survey. Among the 2,119 applicants, those who took the survey were less often predicted to be male than those who did not, by about 8 points in the paper's own tables. No estimate changes: every survey analysis adjusts for predicted gender. The other difference the sentence names, that respondents applied in later years, is as the tables show.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Data</p>
+<blockquote>
+<p>In particular, we find no significant differences between survey respondents and nonrespondents’ background characteristics besides that respondents are more likely to be male and have applied for the fellowship in later years.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The replication files cannot produce Tables 5 and 6, so this note compares the sentence with the tables as printed. Table 5 gives the share predicted male as 0.560 among applicants who did not take the survey and 0.481 among those who did, a difference of 0.080 (standard error 0.026). Table 6, which predicts taking the survey from all the characteristics together, gives a coefficient of −0.045 for being male (P 0.021). Both say respondents were less often male. Table 5's award and gender rows are consistent with its column headings and with the 2,119 applicants in the files. In the replication files, the share predicted male is 0.461 among the 408 respondents analysed and 0.561 among the other 1,711 applicants, the same direction.</p>
+<p>Table 6 also has one field of study, mathematics, with P 0.048, among sixteen coefficients; the sentence does not mention it.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>In particular, we find no significant differences between survey respondents and nonrespondents’ background characteristics besides that respondents are less likely to be male and have applied for the fellowship in later years.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J20-3">
+<header>
+<span class="id"><a href="#J20-3">J20-3</a></span>
 <h3>In the survey results of Figure 3, 96 of the 408 respondents have at least one missing answer filled in. Leaving those answers out does not change any result in Figure 3.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>What a reader knows about Figure 3: 96 of the 408 respondents have at least one missing answer filled in, which the main text does not say. Leaving those answers out moves no estimate by more than 0.02 points and does not change any result the paper reports.</p>
+<p>What a reader knows about Figure 3: 96 of the 408 respondents have at least one missing answer filled in, which the paper does not say. Leaving those answers out moves no estimate by more than 0.012 points and does not change any result the paper reports.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Figure 3 caption</p>
 <blockquote>
@@ -235,20 +264,20 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Nine of the ten survey outcomes in Figure 3 contain values that are not possible answers. For eight of them, every such value equals the average answer of the other respondents, so missing answers appear to have been filled in with the average. The question on funding the fellowship programme has 79 such values, of two kinds. The other outcomes have between 6 and 32. Only participation in the March for Science has none. The main text does not mention this.</p>
-<p>I refit each Figure 3 estimate using only the answers respondents actually gave. No estimate moves by more than 0.02 points. The largest change in uncertainty is for funding the fellowship programme: −0.075 (P 0.11) with the filled-in answers, −0.072 (P 0.21) without. Support for the March for Science goes from −0.158 to −0.170, and ideology from −0.186 to −0.196. The comfort rating in the second survey experiment has eight filled-in values.</p>
+<p>Nine of the ten survey outcomes in Figure 3 contain values that are not possible answers. In each, the filled-in value equals the average of the answers the 408 respondents gave, so missing answers were filled in with that average. The question on funding the fellowship programme has 79 such values, and some of them take a second value that matches no average I tested. The other outcomes have between 6 and 32. Only participation in the March for Science has none.</p>
+<p>I refit each Figure 3 estimate using only the answers respondents gave, between 329 and 402 respondents per outcome. No estimate moves by more than 0.012 points and none changes sign. The largest change in uncertainty is for funding the fellowship programme: −0.075 (P 0.11) with the filled-in answers, −0.072 (P 0.21) without. Support for the March for Science goes from −0.158 to −0.170, and ideology from −0.186 (P 0.034) to −0.196 (P 0.028), which remains the only estimate below P 0.05. The comfort rating in the second experiment has eight filled-in values, and one survey covariate, being born in the United States, has nine. Without the filled-in comfort values, no mean in the supplement's Figure 2 moves by more than 0.03.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J20-3">
+<article class="entry" id="J20-4">
 <header>
-<span class="id"><a href="#J20-3">J20-3</a></span>
+<span class="id"><a href="#J20-4">J20-4</a></span>
 <h3>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants in the analysis, they are 156 and 0.49.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Two printed numbers in the balance tests section. The 2,119 applicants fall in 156 blocks, not 56, and their mean probability of winning is 0.49, not 0.45. No estimate changes; the analysis weights use the 156 blocks.</p>
+<p>Two printed numbers in the balance tests section. The 2,119 applicants fall in 156 blocks, not 56, and their mean probability of winning is 0.49, not 0.45. No estimate changes; the analysis weights use the 156 blocks, for the survey sample as well as for the donation analysis.</p>
 </div>
 <div class="part"><p class="lab">As printed · Balance tests</p>
 <blockquote>
@@ -259,7 +288,8 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block, and this holds for all 2,119. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.49, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449), a group the sentence does not name.</p>
+<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block, and this holds for all 2,119. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.4875, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449), a group the sentence does not name. No count of blocks I tested gives 56.</p>
+<p>The 408 survey respondents fall in 72 of those blocks. Their weights are the probabilities from the 156 blocks of all 2,119 applicants, not probabilities recomputed within the survey sample: the supplement's survey balance tables, Tables 7 and 8, reproduce exactly that way (32 of 32 cells, and 27 of 27) and not with weights recomputed in the 72 blocks (4 of 32). The balance conclusion is the same either way (joint test P 0.83 and 0.82).</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
@@ -273,19 +303,42 @@
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J20-4">
+<article class="entry" id="J20-5">
 <header>
-<span class="id"><a href="#J20-4">J20-4</a></span>
+<span class="id"><a href="#J20-5">J20-5</a></span>
 <h3>The replication script posted with the paper does not run as posted.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. With these points fixed, the script runs to the end, and its main-text results match the paper apart from the two numbers in <a class="id" href="#J20-3">J20-3</a>.</p>
+<p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the numbers in <a class="id" href="#J20-4">J20-4</a> and <a class="id" href="#J20-6">J20-6</a>.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files.</p>
+<p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files. The axis label the posted script draws for the supplement's Figure 2 has the scale reversed; the published figure's label is correct.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
+<p>A corrected script is posted here: <a href="J20/J20_replication.R">J20_replication.R</a>, with <a href="J20/J20_replication_output.txt">the output it prints</a>. It is the posted script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. It reads the posted replication files, which are not posted here. The analyses that the posted files cannot run remain switched off in it.</p>
+</div>
+</article>
+<article class="entry" id="J20-6">
+<header>
+<span class="id"><a href="#J20-6">J20-6</a></span>
+<h3>Small slips in the text, the supplement and the reference list change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The Discussion and the supplement describe the second group of the first experiment as reading about the Republican Party and the third about the Trump administration. The instrument and the code have it the other way round. The labels in the supplement's Table 14 are correct.</li>
+<li>The Data section says the 27 applicants with no contact information were dropped from the study. They could not be surveyed, but they are among the 2,119 in the donation analysis, and the printed contact counts (2,090, 4 and 25) also sum to 2,119.</li>
+<li>&quot;3.5% lower&quot; support for the March for Science is 3.55 percent of the non-winner average.</li>
+<li>The caption of Figure 2 does not say that its estimates adjust for background characteristics; they do.</li>
+<li>In the supplement's Table 10, the three P values reproduce and the three test statistics do not. The printed statistics differ from the reproduced ones by 70 to 368 on statistics of about 530,000, and none of six ways of computing the statistic that I tested gives the printed values.</li>
+<li>In the survey instrument printed in the supplement, the second experiment's vignette shows the bracket for the colleague's field in the place of the text describing the colleague's advocacy, and gives the field as &quot;climate science&quot; where the texts shown to respondents say &quot;atmospheric chemistry&quot;.</li>
+<li>Entries 9 to 17 of the reference list do not match the sentences that cite them. For example, the sentence on an earlier study of fellowship applicants cites [15], a textbook on rank statistics, and the sentence on the rank statistic cites [17], the study of fellowship applicants.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -293,11 +346,12 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J20-4">J20-4</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-3">J20-3</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-1">J20-1</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-3">J20-3</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J20-5">J20-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-5">J20-5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a>, <a class="id" href="#J20-6">J20-6</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a>, <a class="id" href="#J20-5">J20-5</a>, <a class="id" href="#J20-6">J20-6</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-1">J20-1</a>, <a class="id" href="#J20-4">J20-4</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement that the replication files allow, the four main-text figures value by value, and formal tests for the first three notes</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-1">J20-1</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-3">J20-3</a>, <a class="id" href="#J20-4">J20-4</a>, <a class="id" href="#J20-5">J20-5</a>, <a class="id" href="#J20-6">J20-6</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>

@@ -1,0 +1,1262 @@
+Output of J20_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J20_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output apart from stargazer's date stamps.
+Package start-up messages are omitted. The posted script prints no rows of data; everything below is estimates, test statistics, means and counts.
+
+===== Rscript J20_replication.R =====
+-----------------------------------------------------
+       &nbsp;            Coef        SE        p     
+--------------------- ----------- -------- ----------
+ **Effect of Award**   -0.000892   0.0156    0.954   
+
+    **Intercept**        0.132     0.0107   4.45e-34 
+-----------------------------------------------------
+
+Table: Undergraduate Institute is an Ivy League
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0138   0.0204    0.498   
+
+    **Intercept**      0.264    0.0139   1.01e-73 
+--------------------------------------------------
+
+Table: Undergraduate Institute is an Ivy League Plus
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   0.00671   0.0166    0.686   
+
+    **Intercept**       0.158    0.0112   9.55e-43 
+---------------------------------------------------
+
+Table: Graduate Institute is an Ivy League
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   0.0289   0.0225     0.199   
+
+    **Intercept**       0.4     0.0155   2.73e-128 
+---------------------------------------------------
+
+Table: Graduate Institute is an Ivy League Plus
+
+
+----------------------------------------------------
+       &nbsp;           Coef       SE         p     
+--------------------- --------- -------- -----------
+ **Effect of Award**   -0.0573   0.0227    0.0118   
+
+    **Intercept**       0.568    0.0157   6.88e-223 
+----------------------------------------------------
+
+Table: Applicant is Predicted Male
+
+
+Fig 1 estimates: differences between winners and non-winners (IPW, no covariates)
+                                       caption           est         SE
+      Undergraduate Institute is an Ivy League -0.0008924198 0.01556824
+ Undergraduate Institute is an Ivy League Plus  0.0138200133 0.02036794
+           Graduate Institute is an Ivy League  0.0067121320 0.01660825
+      Graduate Institute is an Ivy League Plus  0.0288832615 0.02250028
+                   Applicant is Predicted Male -0.0572942983 0.02273620
+    p_value  baseline    N
+ 0.95429322 0.1323043 2119
+ 0.49751740 0.2635709 2119
+ 0.68614735 0.1575459 2119
+ 0.19939276 0.4004905 2119
+ 0.01180987 0.5682892 2119
+Fig1.pdf written
+
+-----------------------------------------------------
+       &nbsp;            Coef       SE         p     
+--------------------- ---------- --------- ----------
+ **Effect of Award**   0.000946   0.00901    0.916   
+
+    **Intercept**       0.0318     0.006    1.36e-07 
+-----------------------------------------------------
+
+Table: Missing Email Address
+
+
+----------------------------------------------------
+       &nbsp;           Coef       SE         p     
+--------------------- --------- --------- ----------
+ **Effect of Award**   0.00372   0.00582    0.523   
+
+    **Intercept**      0.0119    0.00331   0.000347 
+----------------------------------------------------
+
+Table: Missing All Contact Information
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   0.0416   0.0225    0.0647   
+
+    **Intercept**      0.569    0.0157   2.14e-223 
+---------------------------------------------------
+
+Table: Has .edu Email Address
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- --------- ----------
+ **Effect of Award**   -0.017   0.00906    0.0599  
+
+    **Intercept**      0.0549   0.00685   1.68e-15 
+---------------------------------------------------
+
+Table: Has .org Email Address
+
+
+----------------------------------------------------
+       &nbsp;           Coef       SE         p     
+--------------------- --------- --------- ----------
+ **Effect of Award**   0.00515   0.00893    0.565   
+
+    **Intercept**      0.0372    0.00606   1.04e-09 
+----------------------------------------------------
+
+Table: Has .gov Email Address
+
+
+----------------------------------------------------
+       &nbsp;            Coef       SE        p     
+--------------------- ---------- -------- ----------
+ **Effect of Award**   -0.00987   0.0156    0.527   
+
+    **Intercept**       0.142     0.0108   3.04e-38 
+----------------------------------------------------
+
+Table: Has .com Email Address (Excluding Personal Emails)
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0182   0.0149    0.222   
+
+    **Intercept**       0.129    0.0107   3.42e-32 
+---------------------------------------------------
+
+Table: Has Personal Email Address Only
+
+
+Fig 2 estimates: differences in contact information (IPW, with covariates)
+                                            caption           est          SE
+                              Missing Email Address  0.0009455567 0.009006518
+                    Missing All Contact Information  0.0037179031 0.005817695
+                             Has .edu Email Address  0.0415993959 0.022509337
+                             Has .org Email Address -0.0170462577 0.009056094
+                             Has .gov Email Address  0.0051470106 0.008933175
+ Has .com Email Address (Excluding Personal Emails) -0.0098651853 0.015607018
+                    Has Personal Email Address Only -0.0181740796 0.014872817
+    p_value   baseline    N
+ 0.91639705 0.03175432 2119
+ 0.52284812 0.01185033 2119
+ 0.06472864 0.56927805 2119
+ 0.05993341 0.05494425 2119
+ 0.56456310 0.03717139 2119
+ 0.52739056 0.14233834 2119
+ 0.22185711 0.12896866 2119
+Fig2.pdf written
+
+S1 Table 9: naive balance test
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:40
+\begin{table}[!htbp] \centering 
+  \caption{Naive Balance Test: Simple Difference-in-Means Between Winners and Non-winners} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Outcome & Estimate (SE) & Baseline & p-value \\ 
+\hline \\[-1.8ex] 
+Undergraduate Institute is an Ivy League & -0.009 (0.015) & $0.135$ & $0.560$ \\ 
+Undergraduate Institute is an Ivy League Plus & 0.001 (0.019) & $0.270$ & $0.948$ \\ 
+Graduate Institute is an Ivy League & -0.002 (0.016) & $0.167$ & $0.897$ \\ 
+Graduate Institute is an Ivy League Plus & 0.015 (0.021) & $0.412$ & $0.476$ \\ 
+Applicant is Predicted Male & -0.071 (0.022) & $0.576$ & $0.001$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+-------------------------------------------------
+       &nbsp;          Coef      SE        p     
+--------------------- ------- -------- ----------
+ **Effect of Award**   0.134   0.101     0.186   
+
+    **Intercept**      0.22    0.0419   1.64e-07 
+-------------------------------------------------
+
+Table: Number of Donations
+
+
+-------------------------------------------------
+       &nbsp;          Coef      SE        p     
+--------------------- ------- -------- ----------
+ **Effect of Award**   0.12    0.099     0.226   
+
+    **Intercept**      0.206   0.0403   3.56e-07 
+-------------------------------------------------
+
+Table: Number of Donations to Democrats
+
+
+-------------------------------------------------
+       &nbsp;           Coef      SE        p    
+--------------------- -------- --------- --------
+ **Effect of Award**   0.0287    0.021    0.172  
+
+    **Intercept**      0.0117   0.00512   0.0221 
+-------------------------------------------------
+
+Table: Number of Donations to Republicans
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   224    132     0.0909  
+
+    **Intercept**      29.3   6.31   3.67e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   217    132     0.101   
+
+    **Intercept**      24.6   5.71   1.79e-05 
+----------------------------------------------
+
+Table: Amount Donated to Democrats
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**   11.2   8.8    0.202  
+
+    **Intercept**      4.53   2.43   0.0621 
+--------------------------------------------
+
+Table: Donations to Republicans (in USD)
+
+
+Fig 4 estimates: effects on political donations (IPW, with covariates)
+                            caption          est           SE    p_value
+                Number of Donations   0.13406121   0.10137282 0.18615951
+   Number of Donations to Democrats   0.11988223   0.09899395 0.22602904
+ Number of Donations to Republicans   0.02868239   0.02099697 0.17207678
+                     Amount Donated 223.63473521 132.21814126 0.09090691
+        Amount Donated to Democrats 216.76391808 132.03073624 0.10078720
+      Amount Donated to Republicans  11.21930109   8.79602306 0.20227399
+    baseline    N
+  0.21989787 2119
+  0.20581736 2119
+  0.01172154 2119
+ 29.30991364 2119
+ 24.56285289 2119
+  4.53315125 2119
+Fig4.pdf written
+
+S1 Table 3: effects on political donations, with covariates
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:40
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+caption & est & base & pval \\ 
+\hline \\[-1.8ex] 
+Amount Donated & 223.63 (132.22) & $29.31$ & $0.091$ \\ 
+Amount Donated to Democrats & 216.76 (132.03) & $24.56$ & $0.101$ \\ 
+Amount Donated to Republicans & 11.22 (8.8) & $4.53$ & $0.202$ \\ 
+Number of Donations & 0.13 (0.1) & $0.22$ & $0.186$ \\ 
+Number of Donations to Democrats & 0.12 (0.1) & $0.21$ & $0.226$ \\ 
+Number of Donations to Republicans & 0.03 (0.02) & $0.01$ & $0.172$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+-------------------------------------------------
+       &nbsp;          Coef      SE        p     
+--------------------- ------- -------- ----------
+ **Effect of Award**   0.136   0.102     0.181   
+
+    **Intercept**      0.218   0.0416   1.78e-07 
+-------------------------------------------------
+
+Table: Number of Donations
+
+
+-------------------------------------------------
+       &nbsp;          Coef      SE        p     
+--------------------- ------- -------- ----------
+ **Effect of Award**   0.122   0.0993    0.218   
+
+    **Intercept**      0.203    0.04    4.14e-07 
+-------------------------------------------------
+
+Table: Number of Donations to Democrats
+
+
+----------------------------------------------
+       &nbsp;          Coef      SE       p   
+--------------------- ------- -------- -------
+ **Effect of Award**   0.028   0.0205   0.173 
+
+    **Intercept**      0.012   0.0053   0.024 
+----------------------------------------------
+
+Table: Number of Donations to Republicans
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   230    137     0.0945  
+
+    **Intercept**      29.2   6.28   3.68e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   223    137     0.104   
+
+    **Intercept**      24.2   5.63   1.77e-05 
+----------------------------------------------
+
+Table: Amount Donated to Democrats
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**    11    8.75   0.207  
+
+    **Intercept**      4.69   2.53   0.0639 
+--------------------------------------------
+
+Table: Donations to Republicans (in USD)
+
+
+Donation effects controlling for predicted gender only
+stargazer stopped ( the condition has length > 1 ); the same columns:
+                            caption             est  base  pval
+                     Amount Donated 229.59 (137.23) 29.15 0.094
+        Amount Donated to Democrats  223.04 (137.1) 24.24 0.104
+      Amount Donated to Republicans    11.04 (8.75)  4.69 0.207
+                Number of Donations      0.14 (0.1)  0.22 0.181
+   Number of Donations to Democrats      0.12 (0.1)  0.20 0.218
+ Number of Donations to Republicans     0.03 (0.02)  0.01 0.173
+
+------------------------------------------------
+       &nbsp;          Coef      SE        p    
+--------------------- ------- -------- ---------
+ **Effect of Award**   0.127   0.0987    0.199  
+
+    **Intercept**      0.218   0.0414   1.5e-07 
+------------------------------------------------
+
+Table: Number of Donations
+
+
+-------------------------------------------------
+       &nbsp;          Coef      SE        p     
+--------------------- ------- -------- ----------
+ **Effect of Award**   0.115   0.0966    0.235   
+
+    **Intercept**      0.204    0.04    3.62e-07 
+-------------------------------------------------
+
+Table: Number of Donations to Democrats
+
+
+-------------------------------------------------
+       &nbsp;           Coef      SE        p    
+--------------------- -------- --------- --------
+ **Effect of Award**   0.0254   0.0196    0.193  
+
+    **Intercept**      0.0125   0.00555   0.0248 
+-------------------------------------------------
+
+Table: Number of Donations to Republicans
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   216    130     0.0969  
+
+    **Intercept**      29.5   6.37   3.96e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+---------------------------------------------
+       &nbsp;          Coef   SE       p     
+--------------------- ------ ----- ----------
+ **Effect of Award**   210    130    0.106   
+
+    **Intercept**      24.5   5.7   1.87e-05 
+---------------------------------------------
+
+Table: Amount Donated to Democrats
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**   9.93   8.35   0.235  
+
+    **Intercept**      4.91   2.65   0.0641 
+--------------------------------------------
+
+Table: Donations to Republicans (in USD)
+
+
+S1 Table 4: effects on political donations, without covariates
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:40
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+caption & est & base & pval \\ 
+\hline \\[-1.8ex] 
+Amount Donated & 215.64 (129.85) & $29.45$ & $0.097$ \\ 
+Amount Donated to Democrats & 209.81 (129.68) & $24.46$ & $0.106$ \\ 
+Amount Donated to Republicans & 9.93 (8.35) & $4.91$ & $0.235$ \\ 
+Number of Donations & 0.13 (0.1) & $0.22$ & $0.199$ \\ 
+Number of Donations to Democrats & 0.11 (0.1) & $0.2$ & $0.235$ \\ 
+Number of Donations to Republicans & 0.03 (0.02) & $0.01$ & $0.193$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+ri_function_wilcox_raw() is not defined; the result from ri_function_wilcox() above stands
+
+S1 Table 10: randomization inference (Wilcoxon rank statistic, two-sided p-value)
+                       outcome estimate p_value
+                Amount Donated 526513.5   0.989
+   Amount Donated to Democrats 534439.0   0.957
+ Amount Donated to Republicans 511791.5   0.998
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:49
+\begin{table}[!htbp] \centering 
+  \caption{Effect of Being Awarded the NSF Graduate Research Fellowship on Political Donation Amounts: Randomization Inference Results} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+Outcome & Wilcoxon rank statistic & Two-sided p-value \\ 
+\hline \\[-1.8ex] 
+Amount Donated & $526,513.500$ & $0.989$ \\ 
+Amount Donated to Democrats & $534,439$ & $0.957$ \\ 
+Amount Donated to Republicans & $511,791.500$ & $0.998$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   143    106     0.176   
+
+    **Intercept**      29.3   6.31   3.67e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   41.3   30.4    0.174   
+
+    **Intercept**      29.3   6.31   3.67e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   13.7   13.2    0.297   
+
+    **Intercept**      29.3   6.31   3.67e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   7.92   11.8    0.503   
+
+    **Intercept**      29.3   6.31   3.67e-06 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   136    106     0.197   
+
+    **Intercept**      24.6   5.71   1.79e-05 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   34.4   29.4    0.242   
+
+    **Intercept**      24.6   5.71   1.79e-05 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   6.87   10.6    0.519   
+
+    **Intercept**      24.6   5.71   1.79e-05 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   1.05   8.94    0.906   
+
+    **Intercept**      24.6   5.71   1.79e-05 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**   4.41   5.61   0.432  
+
+    **Intercept**      4.53   2.43   0.0621 
+--------------------------------------------
+
+Table: Donations (in USD)
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**   6.42   5.24   0.221  
+
+    **Intercept**      2.53   1.37   0.0659 
+--------------------------------------------
+
+Table: Donations (in USD)
+
+
+--------------------------------------------
+       &nbsp;          Coef    SE      p    
+--------------------- ------ ------ --------
+ **Effect of Award**   4.23   4.77   0.376  
+
+    **Intercept**      2.53   1.37   0.0659 
+--------------------------------------------
+
+Table: Donations (in USD)
+
+
+----------------------------------------------
+       &nbsp;           Coef     SE      p    
+--------------------- -------- ------ --------
+ **Effect of Award**   -0.224   1.79    0.9   
+
+    **Intercept**       2.53    1.37   0.0659 
+----------------------------------------------
+
+Table: Donations (in USD)
+
+
+S1 Fig 1 estimates: top donors set to $0
+                             caption         est         SE   p_value  baseline
+               Top 1 Donor Set to $0 143.3026556 105.986948 0.1764954 29.309914
+            Top 1-2 Donors Set to $0  41.3033286  30.398344 0.1743756 29.309914
+            Top 1-3 Donors Set to $0  13.7404462  13.169836 0.2969165 29.309914
+            Top 1-4 Donors Set to $0   7.9213091  11.835093 0.5033731 29.309914
+    Top 1 Democratic Donor Set to $0 136.4318384 105.746254 0.1971293 24.562853
+ Top 1-2 Democratic Donors Set to $0  34.4325114  29.427984 0.2421091 24.562853
+ Top 1-3 Democratic Donors Set to $0   6.8696291  10.647439 0.5188738 24.562853
+ Top 1-4 Democratic Donors Set to $0   1.0504920   8.937540 0.9064457 24.562853
+    Top 1 Republican Donor Set to $0   4.4130082   5.613327 0.4318585  4.533151
+ Top 1-2 Republican Donors Set to $0   6.4192202   5.243735 0.2210252  2.526939
+ Top 1-3 Republican Donors Set to $0   4.2254564   4.770786 0.3758835  2.526939
+ Top 1-4 Republican Donors Set to $0  -0.2243726   1.792227 0.9003835  2.526939
+    N
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+ 2119
+S1_Fig1.pdf written
+
+S1 Table 7: survey sample by award (IPW)
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:50
+\begin{table}[!htbp] \centering 
+  \caption{Summary Statistics of Survey Respondents} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & No Award & Award & Difference \\ 
+\hline \\[-1.8ex] 
+Undergraduate Institute Is an Ivy League & 0.123 & 0.135 & 0.013 (0.036) \\ 
+Undergraduate Institute Is an Ivy League Plus & 0.245 & 0.244 & \textless -0.001 (0.045) \\ 
+Graduate Institute Is an Ivy League & 0.172 & 0.187 & 0.015 (0.040) \\ 
+Graduate Institute Is an Ivy League Plus & 0.387 & 0.415 & 0.028 (0.051) \\ 
+Applicant is Male & 0.509 & 0.418 & -0.092 (0.052) \\ 
+Self-reported Under-represented Minority (Black, Hispanic, and/or Native American) & 0.063 & 0.074 & 0.011 (0.026) \\ 
+Self-reported Asian & 0.098 & 0.095 & -0.003 (0.029) \\ 
+Self-reported Born in the US & 0.891 & 0.888 & -0.003 (0.034) \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+S1 Table 8: predicting award in the survey sample
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:50
+\begin{table}[!htbp] \centering 
+  \caption{Predicting Award Using Respondents' Characteristics} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & Estimates & p\_value \\ 
+\hline \\[-1.8ex] 
+Undergraduate Institute Is an Ivy League & 0.072 (0.111)  & 0.520 \\ 
+Undergraduate Institute Is an Ivy League Plus & -0.037 (0.086)  & 0.668 \\ 
+Graduate Institute Is an Ivy League & 0.015 (0.084)  & 0.858 \\ 
+Graduate Institute Is an Ivy League Plus & 0.032 (0.068)  & 0.633 \\ 
+Applicant is Male & -0.101 (0.053)  & 0.058 \\ 
+Self-reported Under-represented Minority (Black, Hispanic, and/or Native American) & 0.023 (0.106)  & 0.826 \\ 
+Self-reported Asian & -0.025 (0.089)  & 0.776 \\ 
+Self-reported Born in the US & 0.002 (0.099)  & 0.984 \\ 
+Intercept & 0.532 (0.103)  & \textless  0.001 \\ 
+N & 408 &  \\ 
+F-statistic & F(8, 399)  = 0.539 & p-value = 0.827 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   0.0286   0.0353     0.42    
+
+    **Intercept**      0.857    0.0264   4.64e-113 
+---------------------------------------------------
+
+Table: Democrat (Includes Lean)
+
+
+----------------------------------------------------
+       &nbsp;            Coef       SE        p     
+--------------------- ---------- -------- ----------
+ **Effect of Award**   -0.00394   0.0261     0.88   
+
+    **Intercept**       0.0643    0.0184   0.000543 
+----------------------------------------------------
+
+Table: Republican (Includes Lean)
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   -0.186   0.0871    0.0335   
+
+    **Intercept**       4.1     0.061    8.26e-217 
+---------------------------------------------------
+
+Table: Political Ideology (1=Very Con., 5= Very Lib.)
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   0.00834   0.0459    0.856   
+
+    **Intercept**       0.732    0.0325   1.25e-72 
+---------------------------------------------------
+
+Table: In a Scientific Organization
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0442   0.0221    0.0464  
+
+    **Intercept**      0.0783    0.0188   3.86e-05 
+---------------------------------------------------
+
+Table: In the Union of Concerned Scientists
+
+
+------------------------------------------------
+       &nbsp;           Coef      SE       p    
+--------------------- -------- -------- --------
+ **Effect of Award**   -0.158   0.095    0.0963 
+
+    **Intercept**       4.46    0.0644   3e-221 
+------------------------------------------------
+
+Table: Support for March for Science
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0177   0.0494    0.721   
+
+    **Intercept**       0.358    0.0353   1.42e-21 
+---------------------------------------------------
+
+Table: Participated in March for Science
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0481   0.0874    0.583   
+
+    **Intercept**       1.62    0.0597   1.19e-91 
+--------------------------------------------------
+
+Table: Communicate with Policy Makers (1 = Never; 4 = Often)
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0514   0.089     0.564   
+
+    **Intercept**       1.69    0.0611   5.12e-94 
+--------------------------------------------------
+
+Table: Communicate with Reporters (1 = Never; 4 = Often)
+
+
+-----------------------------------------------------
+       &nbsp;            Coef       SE         p     
+--------------------- ---------- -------- -----------
+ **Effect of Award**   -0.00724   0.0342     0.832   
+
+    **Intercept**        2.92     0.023    1.68e-319 
+-----------------------------------------------------
+
+Table: Federal Funding for Science
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0412   0.0356    0.248   
+
+    **Intercept**       2.88    0.027    1.1e-290 
+--------------------------------------------------
+
+Table: Funding for NSF (1 = Decrease; 3 = Increase)
+
+
+----------------------------------------------------
+       &nbsp;           Coef       SE         p     
+--------------------- --------- -------- -----------
+ **Effect of Award**   -0.0754   0.0473     0.112   
+
+    **Intercept**       2.76     0.0311   8.21e-261 
+----------------------------------------------------
+
+Table: Funding for NSF GRFP (1 = Decrease; 3 = Increase)
+
+
+-------------------------------------------------
+       &nbsp;           Coef      SE       p     
+--------------------- --------- ------ ----------
+ **Effect of Award**   -0.0167   4.47    0.997   
+
+    **Intercept**       38.9     3.12   2.83e-30 
+-------------------------------------------------
+
+Table: Donation Dollar Amount (in USD)
+
+
+---------------------------------------------
+       &nbsp;          Coef    SE       p    
+--------------------- ------ ------ ---------
+ **Effect of Award**   1.65   3.38    0.625  
+
+    **Intercept**      13.2   2.26   1.1e-08 
+---------------------------------------------
+
+Table: Amount Donated to Organizations with Political Agenda (in USD)
+
+
+Fig 3 estimates: effects on survey outcomes (IPW, with covariates)
+                                                                   caption
+ Support for March for Science (1 = Strongly Oppose, 5 = Strongly Support)
+                                         Participated in March for Science
+                  Federal Funding for Science (1 = Decrease; 3 = Increase)
+                              Funding for NSF (1 = Decrease; 3 = Increase)
+                         Funding for NSF GRFP (1 = Decrease; 3 = Increase)
+                     Communicate with Policy Makers (1 = Never; 4 = Often)
+                         Communicate with Reporters (1 = Never; 4 = Often)
+                                                    Donation Dollar Amount
+            Amount Donated to Organizations with Political Agenda (in USD)
+                                                  Democrat (Includes Lean)
+                                                Republican (Includes Lean)
+                            Political Ideology (1=Very Con., 5= Very Lib.)
+          est         SE    p_value    baseline   N
+ -0.158401817 0.09500836 0.09626930  4.46009743 408
+ -0.017652713 0.04937982 0.72091958  0.35817115 408
+ -0.007244344 0.03418850 0.83230027  2.92142485 408
+  0.041160739 0.03559503 0.24824103  2.87756056 408
+ -0.075367689 0.04734572 0.11222666  2.75841565 408
+  0.048052054 0.08735442 0.58257833  1.61662110 408
+  0.051364973 0.08900634 0.56420933  1.68917388 408
+ -0.016722026 4.46942134 0.99701669 38.85171119 408
+  1.653999847 3.37652477 0.62451355 13.17993167 408
+  0.028554451 0.03534815 0.41969469  0.85719588 408
+ -0.003941711 0.02613060 0.88017475  0.06432139 408
+ -0.185906180 0.08712719 0.03348802  4.10448826 408
+Fig3.pdf written
+
+S1 Table: effects on political attitudes and behavior, with covariates
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:50
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+caption & est\_c & base & pval \\ 
+\hline \\[-1.8ex] 
+Support for March for Science (1 = Strongly Oppose, 5 = Strongly Support) & -0.158 (0.095) & $4.46$ & $0.096$ \\ 
+Participated in March for Science & -0.018 (0.049) & $0.358$ & $0.721$ \\ 
+Federal Funding for Science (1 = Decrease; 3 = Increase) & -0.007 (0.034) & $2.921$ & $0.832$ \\ 
+Funding for NSF (1 = Decrease; 3 = Increase) & 0.041 (0.036) & $2.878$ & $0.248$ \\ 
+Funding for NSF GRFP (1 = Decrease; 3 = Increase) & -0.075 (0.047) & $2.758$ & $0.112$ \\ 
+Communicate with Policy Makers (1 = Never; 4 = Often) & 0.048 (0.087) & $1.617$ & $0.583$ \\ 
+Communicate with Reporters (1 = Never; 4 = Often) & 0.051 (0.089) & $1.689$ & $0.564$ \\ 
+Donation Dollar Amount & -0.017 (4.469) & $38.852$ & $0.997$ \\ 
+Amount Donated to Organizations with Political Agenda (in USD) & 1.654 (3.377) & $13.18$ & $0.625$ \\ 
+Democrat (Includes Lean) & 0.029 (0.035) & $0.857$ & $0.42$ \\ 
+Republican (Includes Lean) & -0.004 (0.026) & $0.064$ & $0.88$ \\ 
+Political Ideology (1=Very Con., 5= Very Lib.) & -0.186 (0.087) & $4.104$ & $0.033$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   0.0398   0.0362     0.272   
+
+    **Intercept**      0.851    0.0278   1.78e-107 
+---------------------------------------------------
+
+Table: Democrat (Includes Lean)
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0131   0.0273    0.632   
+
+    **Intercept**       0.07     0.0208   0.000843 
+---------------------------------------------------
+
+Table: Republican (Includes Lean)
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   -0.144   0.092      0.118   
+
+    **Intercept**       4.08    0.0681   1.88e-203 
+---------------------------------------------------
+
+Table: Political Ideology (1=Very Con., 5= Very Lib.)
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0018   0.0461    0.969   
+
+    **Intercept**      0.736    0.0319   9.18e-76 
+--------------------------------------------------
+
+Table: In a Scientific Organization
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0357   0.0218    0.102   
+
+    **Intercept**      0.0741    0.0177   3.43e-05 
+---------------------------------------------------
+
+Table: In the Union of Concerned Scientists
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   -0.125   0.0998     0.212   
+
+    **Intercept**       4.44    0.0713   9.01e-210 
+---------------------------------------------------
+
+Table: Support for March for Science
+
+
+---------------------------------------------------
+       &nbsp;           Coef       SE        p     
+--------------------- --------- -------- ----------
+ **Effect of Award**   -0.0023   0.0491    0.963   
+
+    **Intercept**       0.351    0.0349   2.15e-21 
+---------------------------------------------------
+
+Table: Participated in March for Science
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0561   0.0877    0.523   
+
+    **Intercept**       1.61     0.06    4.59e-92 
+--------------------------------------------------
+
+Table: Communicate with Policy Makers (1 = Never; 4 = Often)
+
+
+--------------------------------------------------
+       &nbsp;           Coef      SE        p     
+--------------------- -------- -------- ----------
+ **Effect of Award**   0.0467   0.0897    0.603   
+
+    **Intercept**       1.69    0.0629   3.46e-92 
+--------------------------------------------------
+
+Table: Communicate with Reporters (1 = Never; 4 = Often)
+
+
+----------------------------------------------------
+       &nbsp;           Coef       SE         p     
+--------------------- --------- -------- -----------
+ **Effect of Award**   0.00384   0.0346     0.912   
+
+    **Intercept**       2.92     0.0258   3.25e-309 
+----------------------------------------------------
+
+Table: Federal Funding for Science
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   0.0437   0.0349     0.212   
+
+    **Intercept**       2.88    0.0275   1.04e-295 
+---------------------------------------------------
+
+Table: Funding for NSF (1 = Decrease; 3 = Increase)
+
+
+---------------------------------------------------
+       &nbsp;           Coef      SE         p     
+--------------------- -------- -------- -----------
+ **Effect of Award**   -0.071   0.0464     0.127   
+
+    **Intercept**       2.76    0.0311   1.28e-267 
+---------------------------------------------------
+
+Table: Funding for NSF GRFP (1 = Decrease; 3 = Increase)
+
+
+------------------------------------------------
+       &nbsp;           Coef     SE       p     
+--------------------- -------- ------ ----------
+ **Effect of Award**   0.0429   4.46    0.992   
+
+    **Intercept**       38.7    3.18   2.85e-29 
+------------------------------------------------
+
+Table: Donation Dollar Amount (in USD)
+
+
+----------------------------------------------
+       &nbsp;          Coef    SE       p     
+--------------------- ------ ------ ----------
+ **Effect of Award**   1.66   3.34    0.619   
+
+    **Intercept**      13.1   2.23   9.29e-09 
+----------------------------------------------
+
+Table: Amount Donated to Organizations with Political Agenda (in USD)
+
+
+S1 Table 2: effects on political attitudes and behavior, without covariates
+                                                                   caption
+ Support for March for Science (1 = Strongly Oppose, 5 = Strongly Support)
+                                         Participated in March for Science
+                  Federal Funding for Science (1 = Decrease; 3 = Increase)
+                              Funding for NSF (1 = Decrease; 3 = Increase)
+                         Funding for NSF GRFP (1 = Decrease; 3 = Increase)
+                     Communicate with Policy Makers (1 = Never; 4 = Often)
+                         Communicate with Reporters (1 = Never; 4 = Often)
+                                                    Donation Dollar Amount
+            Amount Donated to Organizations with Political Agenda (in USD)
+                                                  Democrat (Includes Lean)
+                                                Republican (Includes Lean)
+                            Political Ideology (1=Very Con., 5= Very Lib.)
+          est         SE   p_value    baseline   N
+ -0.124836713 0.09975891 0.2115149  4.44003887 408
+ -0.002300784 0.04913351 0.9626740  0.35069578 408
+  0.003841699 0.03456652 0.9115608  2.91624059 408
+  0.043670053 0.03491417 0.2117339  2.87719813 408
+ -0.070963176 0.04642151 0.1271250  2.75769364 408
+  0.056055552 0.08774296 0.5232736  1.61157720 408
+  0.046720337 0.08972894 0.6028714  1.69012794 408
+  0.042866452 4.45782268 0.9923324 38.71407424 408
+  1.660526492 3.33964144 0.6193052 13.05818732 408
+  0.039786339 0.03617269 0.2720274  0.85132232 408
+ -0.013076641 0.02729469 0.6321317  0.06997848 408
+ -0.144240975 0.09198156 0.1176249  4.07667010 408
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:50
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+caption & est\_c & base & pval \\ 
+\hline \\[-1.8ex] 
+Support for March for Science (1 = Strongly Oppose, 5 = Strongly Support) & -0.125 (0.1) & $4.44$ & $0.212$ \\ 
+Participated in March for Science & -0.002 (0.049) & $0.351$ & $0.963$ \\ 
+Federal Funding for Science (1 = Decrease; 3 = Increase) & 0.004 (0.035) & $2.916$ & $0.912$ \\ 
+Funding for NSF (1 = Decrease; 3 = Increase) & 0.044 (0.035) & $2.877$ & $0.212$ \\ 
+Funding for NSF GRFP (1 = Decrease; 3 = Increase) & -0.071 (0.046) & $2.758$ & $0.127$ \\ 
+Communicate with Policy Makers (1 = Never; 4 = Often) & 0.056 (0.088) & $1.612$ & $0.523$ \\ 
+Communicate with Reporters (1 = Never; 4 = Often) & 0.047 (0.09) & $1.69$ & $0.603$ \\ 
+Donation Dollar Amount & 0.043 (4.458) & $38.714$ & $0.992$ \\ 
+Amount Donated to Organizations with Political Agenda (in USD) & 1.661 (3.34) & $13.058$ & $0.619$ \\ 
+Democrat (Includes Lean) & 0.04 (0.036) & $0.851$ & $0.272$ \\ 
+Republican (Includes Lean) & -0.013 (0.027) & $0.07$ & $0.632$ \\ 
+Political Ideology (1=Very Con., 5= Very Lib.) & -0.144 (0.092) & $4.077$ & $0.118$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Experiment 1: March for Science support by partisan cue condition
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 12:37:50
+\begin{table}[!htbp] \centering 
+  \caption{Experiment 1 Results: March for Science Support as a Function of Exposure to Partisan Cue Conditions} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}} ccc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & Estimates & p\_value \\ 
+\hline \\[-1.8ex] 
+Trump Cue Treatment & 0.120 (0.108)  & 0.268 \\ 
+Republican Cue Treatment & 0.113 (0.108)  & 0.293 \\ 
+(Intercept: Mean Outcome for Neutral Condition) & 4.327 (0.086)  & \textless  0.001 \\ 
+N & 408 &  \\ 
+F-statistic & F(2, 405)  = 0.717 & p-value = 0.489 \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+
+Experiment 1: cue by award interactions (Trump cue, then Republican cue)
+
+Call:
+lm_robust(formula = march1 ~ condition_trump + award + award:condition_trump, 
+    data = qs[qs$condition %in% c("1", "2"), ])
+
+Standard error type:  HC2 
+
+Coefficients:
+                      Estimate Std. Error t value  Pr(>|t|) CI Lower CI Upper
+(Intercept)             4.2957     0.1290 33.2894 1.988e-94  4.04158   4.5498
+condition_trump         0.2414     0.1547  1.5609 1.198e-01 -0.06319   0.5460
+award                   0.0625     0.1721  0.3631 7.169e-01 -0.27652   0.4015
+condition_trump:award  -0.2339     0.2156 -1.0851 2.789e-01 -0.65851   0.1906
+                       DF
+(Intercept)           253
+condition_trump       253
+award                 253
+condition_trump:award 253
+
+Multiple R-squared:  0.009735 ,	Adjusted R-squared:  -0.002007 
+F-statistic: 1.136 on 3 and 253 DF,  p-value: 0.335
+
+Call:
+lm_robust(formula = march1 ~ condition_rep + award + award:condition_rep, 
+    data = qs[qs$condition %in% c("1", "3"), ])
+
+Standard error type:  HC2 
+
+Coefficients:
+                    Estimate Std. Error t value   Pr(>|t|) CI Lower CI Upper
+(Intercept)           4.2957     0.1290 33.2894 7.302e-100  4.04171   4.5497
+condition_rep         0.2583     0.1508  1.7129  8.782e-02 -0.03852   0.5551
+award                 0.0625     0.1721  0.3631  7.168e-01 -0.27634   0.4013
+condition_rep:award  -0.2985     0.2158 -1.3831  1.677e-01 -0.72337   0.1263
+                     DF
+(Intercept)         283
+condition_rep       283
+award               283
+condition_rep:award 283
+
+Multiple R-squared:  0.01357 ,	Adjusted R-squared:  0.003116 
+F-statistic:  1.71 on 3 and 283 DF,  p-value: 0.1651
+
+S1 Fig 2 estimates: Experiment 2 group means
+                                                pd_group     mean         se
+                     Atmospheric Chemistry -\nCarbon Tax 4.498881 0.11589230
+ Atmospheric Chemistry -\nCarbon Tax + Support Candidate 4.491544 0.09984479
+                   Atmospheric Chemistry -\nScience Only 4.707836 0.09041724
+                                 Economics -\nCarbon Tax 4.604098 0.10814114
+             Economics -\nCarbon Tax + Support Candidate 4.380914 0.09073760
+                               Economics -\nScience Only 3.747115 0.16526029
+S1_Fig2.pdf written
+
+Experiment 2: discipline by policy regression, then the award interaction model
+
+Call:
+lm_robust(formula = comfort_clean ~ discipline_t + policy_t + 
+    discipline_t:policy_t, data = qs)
+
+Standard error type:  HC2 
+
+Coefficients:
+                                                             Estimate
+(Intercept)                                                    4.7078
+discipline_tEconomics                                         -0.9607
+policy_tCarbon Tax                                            -0.2090
+policy_tCarbon Tax + Support Candidate                        -0.2163
+discipline_tEconomics:policy_tCarbon Tax                       1.0659
+discipline_tEconomics:policy_tCarbon Tax + Support Candidate   0.8501
+                                                             Std. Error t value
+(Intercept)                                                     0.08974  52.461
+discipline_tEconomics                                           0.18665  -5.147
+policy_tCarbon Tax                                              0.14589  -1.432
+policy_tCarbon Tax + Support Candidate                          0.13370  -1.618
+discipline_tEconomics:policy_tCarbon Tax                        0.24407   4.367
+discipline_tEconomics:policy_tCarbon Tax + Support Candidate    0.22980   3.699
+                                                               Pr(>|t|)
+(Intercept)                                                  6.358e-182
+discipline_tEconomics                                         4.147e-07
+policy_tCarbon Tax                                            1.528e-01
+policy_tCarbon Tax + Support Candidate                        1.065e-01
+discipline_tEconomics:policy_tCarbon Tax                      1.603e-05
+discipline_tEconomics:policy_tCarbon Tax + Support Candidate  2.462e-04
+                                                             CI Lower CI Upper
+(Intercept)                                                    4.5314  4.88425
+discipline_tEconomics                                         -1.3277 -0.59378
+policy_tCarbon Tax                                            -0.4958  0.07785
+policy_tCarbon Tax + Support Candidate                        -0.4791  0.04655
+discipline_tEconomics:policy_tCarbon Tax                       0.5861  1.54576
+discipline_tEconomics:policy_tCarbon Tax + Support Candidate   0.3983  1.30184
+                                                              DF
+(Intercept)                                                  402
+discipline_tEconomics                                        402
+policy_tCarbon Tax                                           402
+policy_tCarbon Tax + Support Candidate                       402
+discipline_tEconomics:policy_tCarbon Tax                     402
+discipline_tEconomics:policy_tCarbon Tax + Support Candidate 402
+
+Multiple R-squared:  0.09063 ,	Adjusted R-squared:  0.07932 
+F-statistic: 5.815 on 5 and 402 DF,  p-value: 3.364e-05
+
+Call:
+lm_robust(formula = comfort ~ discipline + award + award:condition_rep, 
+    data = qs)
+
+Standard error type:  HC2 
+
+Coefficients:
+                    Estimate Std. Error t value  Pr(>|t|) CI Lower CI Upper  DF
+(Intercept)          1.44880    0.07956 18.2093 1.585e-54   1.2924   1.6052 404
+disciplineeconomics  0.28164    0.09090  3.0982 2.083e-03   0.1029   0.4603 404
+award               -0.07034    0.10246 -0.6865 4.928e-01  -0.2718   0.1311 404
+award:condition_rep  0.10712    0.12508  0.8564 3.923e-01  -0.1388   0.3530 404
+
+Multiple R-squared:  0.02421 ,	Adjusted R-squared:  0.01696 
+F-statistic: 3.441 on 3 and 404 DF,  p-value: 0.0169
+
+===== Files written =====
+Figures/Fig1.pdf  (1 pages, 5589 bytes)
+Figures/Fig2.pdf  (1 pages, 5833 bytes)
+Figures/Fig3.pdf  (1 pages, 6921 bytes)
+Figures/Fig4.pdf  (1 pages, 5717 bytes)
+Figures/S1_Fig1.pdf  (1 pages, 6953 bytes)
+Figures/S1_Fig2.pdf  (1 pages, 5406 bytes)

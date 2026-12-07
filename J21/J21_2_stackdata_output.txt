@@ -1,0 +1,210 @@
+Output of J21_2_stackdata.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the three scripts and the posted files,
+after the scripts before it in the order J21_1_raking.R, J21_2_stackdata.R, J21_3_analysis.R.
+Run as: Rscript J21_2_stackdata.R  (exit status 0). Run again, all three in order, from a different working folder with the scripts' full paths: exit status 0, same output and identical files written.
+Package start-up messages are omitted. Lines printing the first six rows of the two state reference tables (head(states), head(st)) are removed: the file holds summaries only.
+The output holds summaries only: no rows of survey responses, no zip codes, no counties.
+
+===== Rscript J21_2_stackdata.R =====
+Warning message:
+There was 1 warning in `dplyr::mutate()`.
+ℹ In argument: `date = as.numeric(gsub("-", "", date))`.
+Caused by warning:
+! NAs introduced by coercion 
+[1] 1
+[1] NA NA NA NA NA NA
+[1] 828
+ [1] "42" "36" "13" "51" "30" "08" "17" "24" "39" "37" "40" "41" NA   "55" "48"
+[16] "28" "22" "49" "45" "05" "26" "12" "06" "21" "18" "29" "27" "38" "35" "32"
+[31] "47" "15" "10" "53" "04" "01" "02" "31" "46" "54" "20" "19" "16" "11" "56"
+
+  Midwest Region Northeast Region     South Region      West Region 
+             576              273              913              517 
+
+  Midwest Region Northeast Region     South Region      West Region 
+             568              267              890              509 
+
+  No 
+2476 
+[1] TRUE
+
+                                                                      
+                                                                 3806 
+Create millions of high-quality union jobs in the clean energy sector 
+                                                                 3767 
+                        Guaranteed job for any American who wants one 
+                                                                 3644 
+                               Retraining for all fossil fuel workers 
+                                                                 3639 
+
+                       none retrain fossil fuel workers 
+                       3806                        3639 
+unionized clean energy jobs               job guarantee 
+                       3767                        3644 
+
+                   $15 an hour minimum wage 
+                                       2924 
+Environmentally-friendly affordable housing 
+                                       2946 
+                       Free college tuition 
+                                       3003 
+  National, government-run health insurance 
+                                       3008 
+                                       none 
+                                       2975 
+
+  $15 minimum wage affordable housing       free college   health insurance 
+              2924               2946               3003               3008 
+              none 
+              2975 
+
+Carbon tax, with revenues distributed as monthly payments to all Americans 
+                                                                      3636 
+         Carbon tax, with revenues invested in clean energy infrastructure 
+                                                                      3736 
+   Carbon tax, with revenues used to reduce income taxes for all Americans 
+                                                                      3764 
+                                                                      none 
+                                                                      3720 
+
+               none    tax and dividend revenue neutral tax      tax and invest 
+               3720                3636                3764                3736 
+
+$10 per month $35 per month $55 per month 
+         5010          4854          4992 
+[1] "$100 billion per year" "$250 billion per year" "$500 billion per year"
+
+                     Democrats Democrats and some Republicans 
+                          7391                           7465 
+[1] "Democrats"  "bipartisan"
+[1] ". Supporters argue this bill will also reduce air pollution and prevent premature deaths for Americans."                                                        
+[2] ". Supporters argue this bill will also promote justice by providing resources to people of color and low-income communities who are most impacted by pollution."
+[3] ". Supporters argue this bill will also create millions of well-paid green jobs."                                                                                
+[4] "."                                                                                                                                                              
+[5] ". Supporters argue this bill will also prevent billions of dollars in damages to the U.S. economy."                                                             
+[6] ". Supporters argue this bill will also protect American communities from extreme weather events, like forest fires and hurricanes."                             
+[1] TRUE
+ [1] "id"                    "weight"                "race_Q"               
+ [4] "age_Q"                 "gender_Q"              "PID"                  
+ [7] "income"                "region_name"           "Duration..in.seconds."
+[10] "Carbon"                "Legacy"                "Energy"               
+[13] "Investments"           "Cost"                  "Size"                 
+[16] "Transportation"        "choice"                "benefits"             
+[19] "selected"              "vignette_id"          
+
+Carbon tax, with revenues distributed as monthly payments to all Americans 
+                                                                      3509 
+         Carbon tax, with revenues invested in clean energy infrastructure 
+                                                                      3653 
+   Carbon tax, with revenues used to reduce income taxes for all Americans 
+                                                                      3734 
+                                                             No carbon tax 
+                                                                      3666 
+[1] revenue neutral tax tax and dividend    no carbon tax      
+[4] tax and invest     
+4 Levels: no carbon tax tax and dividend ... tax and invest
+
+      no carbon tax    tax and dividend revenue neutral tax      tax and invest 
+               3666                3509                3734                3653 
+
+                                                                                     
+                                                                                3717 
+                                     Eliminate government subsidies for fossil fuels 
+                                                                                3599 
+                                              Pay companies to shut down coal plants 
+                                                                                3639 
+Prosecute fossil fuel companies for promoting false information about climate change 
+                                                                                3607 
+
+no fossil infrastructure policy             eliminate subsidies 
+                           3717                            3599 
+      coal plant securitization                       prosecute 
+                           3639                            3607 
+
+                                                                                        
+                                                                                   2975 
+                                          All coal-fired power plants shut down by 2030 
+                                                                                   2904 
+All electricity comes from clean coal, natural gas, solar, wind and hydro power by 2040 
+                                                                                   2770 
+               All electricity comes from nuclear, solar, wind, and hydro power by 2040 
+                                                                                   2966 
+                        All electricity comes from solar, wind, and hydro power by 2040 
+                                                                                   2947 
+[1] ""                                                                                         
+[2] "Invest in technologies that remove carbon pollution from the air and store it underground"
+[3] "Pay farmers to store carbon in their soils and forests"                                   
+[4] "Fund a program to make buildings more energy-efficient"                                   
+[1] "$10 per month" "$35 per month" "$55 per month"
+
+                                                             
+                                                        4862 
+                  Invest billions per year in public transit 
+                                                        4871 
+Require that only electric cars can be sold starting in 2030 
+                                                        4829 
+output/gnd_stack2.csv written
+output/gnd_stack1.csv written
+[1] "Asian"                            "Black/African American"          
+[3] "Hispanic/Latino"                  "Native American/Pacific Islander"
+[5] "Other"                            "White/Caucasian"                 
+Joining with `by = join_by(Var1)`
+[1] "18-24" "25-34" "35-44" "45-54" "55-64" "65+"  
+Joining with `by = join_by(Var1)`
+[1] "Female" "Male"  
+Joining with `by = join_by(Var1)`
+[1] "Democrat"    "Independent" "Other Party" "Republican" 
+Joining with `by = join_by(Var1)`
+[1] "<$50K"      "$100K+"     "$50K-$100K"
+Joining with `by = join_by(Var1)`
+[1] "Northeast Region" "South Region"     "West Region"      "Midwest Region"  
+[5] NA                
+Joining with `by = join_by(Var1)`
+
+Demographic table of the analysed respondents, unweighted and weighted (LaTeX)
+% latex table generated in R 4.5.1 by xtable 1.8-4 package
+% Mon Dec  7 12:53:48 2026
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}
+  \hline
+Variable & \% (unweighted) & \% (weighted) & N (unweighted) \\ 
+  \hline
+Total Sample & 100 & 100 & 2476 \\ 
+   \hline
+White/Caucasian & 69 & 64 & 1708 \\ 
+  Black/African American & 10 & 12 & 245 \\ 
+  Hispanic/Latino & 14 & 12 & 348 \\ 
+  Asian & 4 & 5 & 101 \\ 
+  Native American/Pacific Islander & 1 & 1 & 21 \\ 
+  Other & 2 & 5 & 53 \\ 
+   \hline
+Female & 59 & 53 & 1452 \\ 
+  Male & 41 & 47 & 1024 \\ 
+   \hline
+18-24 & 10 & 11 & 237 \\ 
+  25-34 & 15 & 17 & 376 \\ 
+  35-44 & 15 & 17 & 362 \\ 
+  45-54 & 14 & 18 & 338 \\ 
+  55-64 & 21 & 17 & 531 \\ 
+  65+ & 26 & 20 & 632 \\ 
+   \hline
+$<$\$50K & 59 & 60 & 1242 \\ 
+  \$50K-\$100K & 23 & 23 & 487 \\ 
+  \$100K+ & 18 & 16 & 369 \\ 
+   \hline
+Democrat & 42 & 42 & 1043 \\ 
+  Republican & 26 & 25 & 656 \\ 
+  Independent & 29 & 30 & 706 \\ 
+  Other Party & 3 & 3 & 71 \\ 
+   \hline
+Midwest & 25 & 24 & 576 \\ 
+  Northeast & 12 & 12 & 273 \\ 
+  South & 40 & 40 & 913 \\ 
+  West & 23 & 24 & 517 \\ 
+   \hline
+\end{tabular}
+\end{table}
+
+===== files written =====
+output/gnd_stack1.csv  (5686657 bytes)
+output/gnd_stack2.csv  (6174712 bytes)

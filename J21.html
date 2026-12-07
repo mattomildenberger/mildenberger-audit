@@ -148,8 +148,8 @@
 <p class="cite">Parrish Bergquist, Matto Mildenberger and Leah C Stokes (2020). <em>Environmental Research Letters</em> 15(5): 054019.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/ab81c1">10.1088/1748-9326/ab81c1</a></dd>
-<dt>Audited edition</dt><dd>Uncorrected proof of the article; 9 pages in the audited file</dd>
-<dt>SHA-256 of the audited file</dt><dd><code>24ca9617b623406e193093834852461b40391c5c6399b8d9cea54bfbc46eb0b8</code></dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>8be3f982ed629af2920d4155240df4789865360267954da765b1848efc87122b</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
 </dl>
@@ -160,19 +160,21 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (5)</li>
+<li><a href="#notes">Notes</a> (7)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports two choice experiments embedded in an online survey of 2,476 Americans in June and July 2019. Respondents chose between pairs of climate policy packages. In the first experiment the packages differed in the social and economic policies bundled with climate action, such as affordable housing, a $15 minimum wage or a job guarantee. In the second they differed in the details of the climate policy itself, such as which technologies a clean electricity standard allows. The paper estimates how each feature changes support for a package, overall, by party, by race and by income.</p>
-<p>This page has five notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. The paper's estimates reproduce. The main notes concern the test statistics printed in the text and how one income group was coded, and none changes a conclusion the paper draws.</p>
-<p>The text checked is an uncorrected proof of the article, not the published version. Slips in the printed statistics (<a class="id" href="#J21-3">J21-3</a>) may have been fixed before publication, and that entry is provisional until the two are compared.</p>
+<p>The paper's estimates and its four figures reproduce from the posted files. Every conclusion the main text draws points the same way on them; one, Democrats' response to an electric car mandate, is less certain than printed. The notes concern how strong the printed test statistics are, how one income group was coded, the supplement's tables by subgroup, which the posted files do not produce, and a set of printed statistics and labels that do not match the analysis.</p>
+<p>With three choices from each of 2,476 respondents, the sample carries the overall effects and the differences between Democrats and Republicans firmly. Groups of a few hundred carry only large differences: the clustered standard errors are about 1.1 to 1.9 points for white respondents and 2.7 to 4.4 points for the 245 Black respondents.</p>
+<p>This page has seven notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the paper's three replication scripts in the order they are meant to run and confirmed that they rebuild the analysis data exactly. I checked the sample sizes and the degrees of freedom printed with each statistic against the data, and the completeness of every variable the models use by party, race and income group. I recomputed every percentage-point estimate, test statistic and P value printed in the main text, for the experiment and group each sentence names, both as the replication script computes them and with errors clustered by respondent as the Methods describe.</p>
-<p>Two printed statements could not be checked against the replication files. The abstract's count of &quot;40 different climate, social, and economic policies&quot; does not match any count of the policy options in the two experiments that I tried (47 options in all, 37 without the ones the experiments share, 34 without the &quot;none&quot; options). The carbon prices per tonne in the Results come from a cited source, and no file computes them.</p>
-<p>Not examined. The Supplementary Information was not obtained, so its tables and figures were not compared with anything. The published figures were not compared point by point with the reproduced estimates. The weighting targets were not checked against census figures. The version of record was not compared with the proof examined here. The works the paper cites were not read against the sentences that cite them.</p>
+<p>The text audited is the published article. I compared it with the uncorrected proof examined in the first pass: no number changed, apart from a comma typed for a decimal point. Some sentences were reworded and sentences on COVID-19 were added. I compared each published figure with the reproduced estimates, by eye; all four match.</p>
+<p>The Supplementary Information is covered, part by part. The section on the sample and weights was read against the survey export and the weighting script, and the weighting targets were rebuilt from the census tables in the deposit (<a class="id" href="#J21-5">J21-5</a>). Tables A-1 and A-2 and the survey instrument match the design in the data. Table A-3 matches except its region rows (<a class="id" href="#J21-7">J21-7</a>). Every number in Tables A-4 to A-30 was compared with the paper's model fitted on the posted data: the pooled Tables A-4 and A-5 match in full, and the subgroup tables do not (<a class="id" href="#J21-3">J21-3</a>). The supplement's two robustness statements hold: a joint test finds no difference by response time, and including respondents who failed the attention checks moves no estimate by more than 1.2 points.</p>
+<p>Not examined or not producible. The abstract's count of &quot;40 different climate, social, and economic policies&quot; matches no count of the policy options that I tried (47 in all, 37 without the ones the experiments share, 34 without the &quot;none&quot; options), and the carbon prices per tonne in the Results come from a cited source that no file computes. The supplement's 9,412 Americans surveyed and its 946 and 457 respondents exited at the attention checks are not producible from the export in the deposit (<a class="id" href="#J21-7">J21-7</a>). Supplement Tables A-6 to A-30 are not producible from the posted files; checking them would need the files and code that produced them (<a class="id" href="#J21-3">J21-3</a>). Figures A-3 to A-8 were not compared as images, since the tables they plot do not reproduce. Figures A-1 and A-2 are screenshots of the survey and were read against Tables A-1 and A-2. Instrument items the paper does not analyse were not checked. The statement that income groups do not differ in their response to costs was not tested formally. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
@@ -182,7 +184,7 @@
 <h3>The test statistics printed in the text are computed without the clustering by respondent that the Methods describe. With clustering they are 14 to 20 percent smaller.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How strong the test statistics printed in the text are. With errors clustered by respondent, as the Methods describe and the figures already do, they are 14 to 20 percent smaller. The estimates, the figures and every conclusion the text draws are unchanged.</p>
+<p>How strong the test statistics printed in the text are. With errors clustered by respondent, as the Methods describe and as the figures and the supplement's pooled tables already do, they are 14 to 20 percent smaller. One result, Democrats' response to an electric car mandate, becomes suggestive, not established. The estimates, the figures and every other conclusion the text draws are unchanged.</p>
 </div>
 <div class="part"><p class="lab">As printed · Methods</p>
 <blockquote>
@@ -190,11 +192,11 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Each respondent made three choices, so their answers are not independent. The Methods say the standard errors account for this, and the confidence intervals in the figures do. The t statistics and P values printed in the text do not: every one that reproduces is the unclustered statistic.</p>
+<p>Each respondent made three choices in each experiment, so their answers are not independent. The Methods say the standard errors account for this, and the confidence intervals in the figures and in Supplement Tables A-4 and A-5 do. The t statistics and P values printed in the text do not: every one that reproduces is the unclustered statistic.</p>
 <p>The clustered statistics are smaller, by 14 to 20 percent across the main results. For example, the t statistic for adding affordable housing to a package is 7.36 rather than 8.61; for a $15 minimum wage, 6.35 rather than 7.46; for a job guarantee, 8.68 rather than 10.43; and for a $55 monthly household cost, −18.02 rather than −22.02.</p>
 <p>The text reports 42 results as &quot;p &lt; 0.01&quot;. With clustered errors, 40 still are. The other two are Hispanic respondents' response to a $15 minimum wage, at P 0.027, and Democrats' response to an electric car mandate in the second experiment:</p>
 <blockquote>
-<p>An electric car mandate reduces support among both Democrats (t(6, 110) = −2.26, p &lt; 0.01) and Republicans (t(3, 836) = −8.11, p &lt; 0.01).</p>
+<p>By contrast, the requirements to eliminate gas-powered cars reduce public support for climate policy (t(14, 540) = −8.89, p &lt; 0.01). This is true among both Democrats (t(6, 110) = −2.26, p &lt; 0.01) and Republicans (t(3, 836) = −8.11, p &lt; 0.01).</p>
 </blockquote>
 <p>For Democrats the mandate lowers support by 3.5 percentage points. The P value is 0.024 unclustered, not below 0.01 as printed, and 0.054 with clustered errors. For Republicans the decline is large and certain under either method.</p>
 </div>
@@ -211,8 +213,8 @@
 <p>The middle-income results in both experiments, which leave out the 275 respondents with incomes of $75,000 to $99,999. With them restored, the middle group's estimates shift modestly, for example affordable housing from 4.8 to 5.9 points. The paper's reading of the income results stands: middle-income respondents remain indifferent or marginally supportive, support is strongest among low-income respondents, and the low- and high-income groups are unchanged.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The weighting script assigns each respondent to one of three income groups. The line that builds the middle group, labelled $50K to $100K in the script and its figures, writes one income category without its dollar sign, so it never matches the survey's answer &quot;$75,000 to $99,999&quot;. The 275 respondents who gave that answer have no income group, along with 103 who preferred not to say. The middle group therefore holds 487 respondents instead of 762.</p>
-<p>The weights do not use income, and every analysis that does not split by income includes these respondents. Only the income analyses are affected: the income panels of Figures 3 and 4 and the sentences on income groups.</p>
+<p>The weighting script assigns each respondent to one of three income groups. The line that builds the middle group, labelled $50K to $100K in the script, its figures and the supplement, writes one income category without its dollar sign, so it never matches the survey's answer &quot;$75,000 to $99,999&quot;. The 275 respondents who gave that answer have no income group, along with 103 who preferred not to say. The middle group therefore holds 487 respondents instead of 762. Supplement Table A-3 prints 487 for this group, all of them from the $50,000 to $74,999 category, so the supplement uses the same grouping.</p>
+<p>The weights do not use income, and every analysis that does not split by income includes these respondents. Only the income analyses are affected: the income panels of Figures 3 and 4, Supplement Tables A-11 to A-13, and the sentences on income groups.</p>
 <p>With the missing category restored, the middle-income results for the three policies the text reports are t 1.01, 0.41 and 1.49 for the minimum wage, health insurance and free college, against the printed 1.28, −0.41 and 0.72. The affordable housing estimate for this group rises from 4.8 to 5.9 percentage points. In the second experiment the middle group's response to a $55 monthly cost moves from −18.8 to −18.0 points.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -222,13 +224,31 @@
 <article class="entry" id="J21-3">
 <header>
 <span class="id"><a href="#J21-3">J21-3</a></span>
-<h3>In eleven places the Results text of the proof prints a test statistic or P value that does not match the analysis. None changes the conclusion its sentence draws.</h3>
+<h3>The supplement's tables of results by subgroup, Tables A-6 to A-30, cannot be produced from the posted files. The main text's results by party, race and income, and its figures, can.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Eleven printed test statistics or P values in the Results. These are as they appear in the uncorrected proof examined here; some may have been fixed in the published article, which has not yet been compared. No sentence's conclusion changes, and the one effect weaker than printed, the white respondents' response to health insurance, sharpens the paper's contrast with Black and Hispanic respondents.</p>
+<p>How far to rely on the numbers in Supplement Tables A-6 to A-30, which give the estimates by party, race, income, age, gender, region and response time, and with respondents who failed the attention checks. Their estimates differ from those the posted files give by about a point in most tables, more in small groups, and their standard errors are about 1.2 times larger. Why is not established. No conclusion the paper draws changes: the main text's statistics and Figures 1 to 4 come from the posted data and reproduce.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>I compared every estimate, standard error and interval bound in Tables A-4 to A-30 with the paper's model, fitted on the posted data with errors clustered by respondent. Of 4,224 printed numbers, 292 match. All 72 in Table A-4 and all 88 in Table A-5, the pooled results of the two experiments, match. In the subgroup tables, the median gap between a printed and a recomputed estimate is 0.004 to 0.027 by table, about 0.01 in most, and the median ratio of printed to recomputed standard errors is 0.95 to 1.52, about 1.2 in most. The gaps are larger in small groups: for the 245 Black respondents, Table A-8 prints 0.301 for a $15 minimum wage, against 0.209 recomputed.</p>
+<p>I tested five explanations on Table A-6, the first experiment by party: the estimates without weights; only respondents who started by 15 June, or by 21 June; the earlier export of the survey in the deposit, run through the paper's own weighting and stacking scripts; and the sample including respondents who failed the attention check. None reproduces more than 4 of the table's 72 numbers. The cause is not established, and the result is not producible from the posted files.</p>
+<p>The main text does not draw on these tables. Its statistics for parties, races and income groups are computed from the posted data and reproduce, apart from those in <a class="id" href="#J21-4">J21-4</a>; its one subgroup estimate in points, Democrats' 9-point response to a coal phase-out, is 8.8 recomputed against 10.0 in Table A-7. The right panel of Figure 1 matches the recomputed estimates, not Table A-6. For Republicans and a revenue-neutral carbon tax, the figure reads about −0.013, the recomputed estimate is −0.015, and Table A-6 prints −0.046.</p>
+<p>Read against each other, the tables and the recomputed estimates agree in direction on every subgroup conclusion the paper draws. The Discussion's statement that a revenue-neutral tax does not win more Republican support holds on either: both intervals include zero. Two intervals change sides of zero, in opposite directions. For Democrats and an electric car mandate, Table A-7 prints −0.051 with an interval from −0.095 to −0.007; recomputed it is −0.0345, from −0.0696 to 0.0006, as in <a class="id" href="#J21-1">J21-1</a>. For Hispanic respondents and a $15 minimum wage, Table A-8 prints 0.091, from −0.003 to 0.185; recomputed it is 0.098, from 0.011 to 0.185.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J21-4">
+<header>
+<span class="id"><a href="#J21-4">J21-4</a></span>
+<h3>In eleven places the Results text prints a test statistic or P value that does not match the analysis. None changes the conclusion its sentence draws.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Eleven printed test statistics or P values in the Results, each printed the same way in the uncorrected proof and the published article. No sentence's conclusion changes, and the one effect weaker than printed, the white respondents' response to health insurance, sharpens the paper's contrast with Black and Hispanic respondents.</p>
 </div>
 <div class="part"><p class="lab">As printed · Sections 3 to 5</p>
-<p>These are as they appear in the uncorrected proof; the published article has not yet been compared, and some may have been fixed there. The table quotes each printed statistic and gives the value for the experiment, group and policy the sentence names, computed as the paper's text computes it (without clustering; see <a class="id" href="#J21-1">J21-1</a>).</p>
+<p>The table quotes each printed statistic from the published article and gives the value for the experiment, group and policy the sentence names, computed as the paper's text computes it (without clustering; see <a class="id" href="#J21-1">J21-1</a>).</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -301,43 +321,67 @@
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J21-4">
-<header>
-<span class="id"><a href="#J21-4">J21-4</a></span>
-<h3>The second experiment's results rest on 2,427 respondents, not the 2,476 the Methods give for the study.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>Which sample one printed number describes. The 2,476 respondents took part in both experiments; the second experiment's results are estimated on 2,427 of them, and the degrees of freedom printed for it already match that sample. No result the paper reports changes.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Methods</p>
-<blockquote>
-<p>A representative sample of 2,476 Americans participated in our experiments</p>
-</blockquote>
-<blockquote>
-<p>Since each respondent chose between three pairs of policy packages, our effective sample size is 14,856.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>Both figures are correct for the first experiment. The weighting script drops 49 respondents from the second experiment: those whose choices in that experiment included a sponsor option for the transportation feature. The second experiment's analyses use 2,427 respondents and 14,562 package ratings. The degrees of freedom the paper prints for the second experiment are correct for that smaller sample.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
 <article class="entry" id="J21-5">
 <header>
 <span class="id"><a href="#J21-5">J21-5</a></span>
-<h3>The replication scripts do not run as posted, and one block cannot regenerate the comparison of rural and urban respondents.</h3>
+<h3>The weighting targets count Hispanic Americans of races other than white twice. How much this moves the weights was not measured.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. No result in the main text depends on the steps that still fail; the rural and urban comparison they fit is not reported in the main text, and whether it appears in the Supplementary Information was not checked.</p>
+<p>The population targets the weights are built to match. The size of the overlap, and so whether it moves any estimate, could not be measured from the files in the deposit. No result is shown to change.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Supplementary Information, Sample and Sample Weights</p>
+<blockquote>
+<p>We used iterative proportional fitting, also known as raking, to reweight our sample to match the joint distribution of race, age, and gender within the US population.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The scripts point to folders that exist only on the computer they were written on, load three software packages that they never use, open a graphics window that exists only on a Mac, and depend on a default that changed in current versions of R. With those points fixed, they rebuild the analysis data exactly and run to the end.</p>
-<p>Ten steps still fail. They fit and draw the models comparing rural and urban respondents, and they need a variable that the scripts never carry into the analysis data. Two further steps that print tables in LaTeX format also fail.</p>
+<p>The procedure is as described. I rebuilt the 72 targets, by race, age and gender, from the census tables in the deposit, and they equal the paper's exactly. The weights fall between 0.43 and 3, within the stated limits, with 101 respondents at the upper limit.</p>
+<p>The targets are built by adding together census tables that overlap. The tables for each race other than white include Hispanics of that race; the table for white Americans excludes Hispanics; and the table for Hispanics includes Hispanics of every race. A Hispanic American of any race other than white is therefore counted in two categories. The targets add up to 260,432,922 adults, and give Hispanics 14.7 percent, white Americans 61.3 percent, Black Americans 11.6 percent and the other category 6.3 percent. Measuring the overlap needs a census table that divides each race by Hispanic origin, which is not in the deposit.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J21-6">
+<header>
+<span class="id"><a href="#J21-6">J21-6</a></span>
+<h3>The replication scripts do not run as posted, and one block cannot regenerate a comparison of rural and urban respondents that the paper does not report.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. No result in the paper or the supplement depends on the steps that fail. The comparison of rural and urban respondents they fit is reported in neither; run, it finds no clear difference.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The scripts point to folders that exist only on the computer they were written on, load three software packages that they never use, open a graphics window that exists only on a Mac, and depend on a default that changed in current versions of R. With those points fixed, they rebuild the analysis data exactly and run to the end.</p>
+<p>Ten steps still fail. They fit and draw the models comparing rural and urban respondents, and they need a variable that the stacking script never carries into the analysis data. Two further steps that print tables in LaTeX format also fail. With the variable carried through, the block runs. Tested jointly, the effects of the policy features do not differ between rural and urban respondents in either experiment (P 0.63 and 0.17).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>Corrected scripts are posted here, to be run in this order: <a href="J21/J21_1_raking.R">J21_1_raking.R</a>, <a href="J21/J21_2_stackdata.R">J21_2_stackdata.R</a> and <a href="J21/J21_3_analysis.R">J21_3_analysis.R</a>, each with the output it prints (<a href="J21/J21_1_raking_output.txt">1</a>, <a href="J21/J21_2_stackdata_output.txt">2</a>, <a href="J21/J21_3_analysis_output.txt">3</a>). They are the posted scripts with the changes needed for them to run on any computer, each marked in the file, and instructions at the top. No analysis is changed: the income groups, the test statistics and the weighting targets are as posted. The comparison of rural and urban respondents stays switched off. They read the posted replication files, which are not posted here.</p>
+</div>
+</article>
+<article class="entry" id="J21-7">
+<header>
+<span class="id"><a href="#J21-7">J21-7</a></span>
+<h3>Small slips in the text, the figures and the supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The Methods give 2,476 respondents and 14,856 package ratings for the study. Both are right for the first experiment; the second is estimated on 2,427 respondents and 14,562 ratings, after the weighting script drops 49 who were shown a sponsor option in the transportation feature. The degrees of freedom printed for the second experiment match that sample. Neither the text nor the supplement gives 2,427.</li>
+<li>The Democrats' health insurance and free college statistics are printed &quot;10,88, 10.11&quot;; the first is 10.885.</li>
+<li>Footnote 7 says 72 percent of the sample was collected in the first two weeks. Of the 2,476 analysed respondents, 89.7 percent started by 21 June; of every response in the export, 71.7 percent. The analysed respondents started between 6 June and 13 July; the text gives 7 June to 15 July.</li>
+<li>The supplement says the survey was delivered to 9,412 Americans and that 946 and 457 failed the two attention checks. The export in the deposit holds 10,161 responses, and the numbers answering each check wrongly are 960 and 461.</li>
+<li>In Supplement Tables A-4 to A-30 the column headed &quot;95 CI (H)&quot; holds the lower bound of each interval and &quot;95 CI (L)&quot; the upper; the function that builds the tables names them that way round.</li>
+<li>Supplement Tables A-17 and A-18 are headed &quot;Experiment 1, region groups&quot; but repeat Tables A-23 and A-24, for Experiment 2, number for number. The first experiment's results by region are not in the supplement, and Figure A-7 carries the Experiment 1 heading.</li>
+<li>In Supplement Tables A-25 and A-26 and Figures A-9 and A-10, the respondents labelled &quot;Above&quot; the median response time of 828 seconds are those below it, and the reverse.</li>
+<li>In Supplement Table A-3 the region rows do not match the data: Northeast is printed as 444 respondents and is 273, and the printed regions add to 2,450. The income percentages are of the 2,098 respondents with an income group.</li>
+<li>The caption of Supplement Figure A-12 says it includes respondents who failed the first and second attention checks; its heading says the second only.</li>
+<li>Figures 3 and 4 show white, Black and Hispanic respondents. The 175 respondents in the Asian, Native American and Pacific Islander, and other categories are in the models but not drawn, and the captions do not say so. The highest income group's legend is cut short in the published images.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -347,11 +391,12 @@
 <tbody>
 <tr><td><code>00a_raking_patched.R</code></td><td>The paper's weighting script, changed only so that it runs</td><td></td></tr>
 <tr><td><code>00b_stackdata_patched.R</code></td><td>The paper's script that arranges the survey answers for analysis, changed only so that it runs</td><td></td></tr>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's analysis script, changed only so that it runs</td><td><a class="id" href="#J21-5">J21-5</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs the three scripts in order and logs every step that fails</td><td><a class="id" href="#J21-5">J21-5</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, race and income group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-2">J21-2</a>, <a class="id" href="#J21-4">J21-4</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the rebuilt data</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-1">J21-1</a>, <a class="id" href="#J21-3">J21-3</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The printed statistics that did not reproduce, each computed for the group its sentence names; clustered against unclustered statistics; the income groups</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-1">J21-1</a>, <a class="id" href="#J21-2">J21-2</a>, <a class="id" href="#J21-3">J21-3</a>, <a class="id" href="#J21-4">J21-4</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's analysis script, changed only so that it runs</td><td><a class="id" href="#J21-6">J21-6</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the three scripts in order and logs every step that fails</td><td><a class="id" href="#J21-6">J21-6</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, race and income group</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-2">J21-2</a>, <a class="id" href="#J21-7">J21-7</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the rebuilt data</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-1">J21-1</a>, <a class="id" href="#J21-3">J21-3</a>, <a class="id" href="#J21-4">J21-4</a>, <a class="id" href="#J21-7">J21-7</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The printed statistics that did not reproduce, each computed for the group its sentence names; clustered against unclustered statistics; the income groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-1">J21-1</a>, <a class="id" href="#J21-2">J21-2</a>, <a class="id" href="#J21-4">J21-4</a>, <a class="id" href="#J21-7">J21-7</a></td></tr>
+<tr><td><code>10_standard.R</code></td><td>The published article against the proof; every part of the Supplementary Information, its tables cell by cell, against the posted data; the weighting targets rebuilt from the census tables; the published figures against the reproduced estimates; formal tests of the supplement's statements</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-1">J21-1</a>, <a class="id" href="#J21-2">J21-2</a>, <a class="id" href="#J21-3">J21-3</a>, <a class="id" href="#J21-4">J21-4</a>, <a class="id" href="#J21-5">J21-5</a>, <a class="id" href="#J21-6">J21-6</a>, <a class="id" href="#J21-7">J21-7</a></td></tr>
 <tr><td><code>helpers.R</code></td><td>Shared code that loads the rebuilt data and fits the paper's models</td><td></td></tr>
 </tbody>
 </table></div>

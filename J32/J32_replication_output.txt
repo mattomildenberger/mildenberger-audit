@@ -1,0 +1,65 @@
+Output of J32_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files outage_survey.csv and reasons_for_outages.csv.
+Run as: Rscript J32_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output except the KS bootstrap P values in Table 1, which the posted script draws without a seed.
+Package start-up messages are omitted. The script prints summaries only; no rows of data are printed.
+
+===== Rscript J32_replication.R =====
+Shares of the 426 open-ended reasons coded fire/weather, PG&E negligence, PG&E safety, government negligence, climate change:
+[1] 0.5328638
+[1] 0.2816901
+[1] 0.08685446
+[1] 0.01408451
+[1] 0.002347418
+
+Table 1, unmatched columns (Northern California sample, self-reported planned outage): means, (standard errors), t-test P, variance ratio, KS P, QQ median difference
+      Var                   MeanT     MeanC     Pval ttest Var ratio Pval KS
+ [1,] "pid5"                "2.249"   "2.346"   "0.377"    "0.956"   "0.34" 
+ [2,] NA                    "(0.08)"  "(0.076)" NA         NA        NA     
+ [3,] "ideo"                "3.419"   "3.481"   "0.577"    "0.914"   "0.815"
+ [4,] NA                    "(0.078)" "(0.077)" NA         NA        NA     
+ [5,] "ed"                  "4.562"   "4.444"   "0.092"    "0.754"   "0.247"
+ [6,] NA                    "(0.048)" "(0.052)" NA         NA        NA     
+ [7,] "age"                 "56.343"  "51.925"  "0"        "0.922"   "0.005"
+ [8,] NA                    "(0.817)" "(0.798)" NA         NA        NA     
+ [9,] "income"              "2.629"   "2.69"    "0.371"    "0.966"   "0.706"
+[10,] NA                    "(0.045)" "(0.043)" NA         NA        NA     
+[11,] "female"              "0.493"   "0.463"   "0.417"    "1.006"   "0.422"
+[12,] NA                    "(0.027)" "(0.025)" NA         NA        NA     
+[13,] "married"             "0.682"   "0.626"   "0.109"    "0.926"   "0.114"
+[14,] NA                    "(0.025)" "(0.024)" NA         NA        NA     
+[15,] "employed"            "0.549"   "0.618"   "0.057"    "1.049"   "0.066"
+[16,] NA                    "(0.027)" "(0.025)" NA         NA        NA     
+[17,] "non_english"         "0.217"   "0.288"   "0.027"    "0.829"   "0.022"
+[18,] NA                    "(0.022)" "(0.023)" NA         NA        NA     
+[19,] "smoke"               "2.442"   "2.542"   "0.163"    "1.204"   "0.009"
+[20,] NA                    "(0.054)" "(0.046)" NA         NA        NA     
+[21,] "Sample size (T,C)"   "346"     "393"     NA         NA        NA     
+[22,] "Global Balance Test" NA        NA        NA         NA        NA     
+      QQ med diff
+ [1,] "0.017"    
+ [2,] NA         
+ [3,] "0.016"    
+ [4,] NA         
+ [5,] "0.034"    
+ [6,] NA         
+ [7,] "0.063"    
+ [8,] NA         
+ [9,] "0.016"    
+[10,] NA         
+[11,] "0.015"    
+[12,] NA         
+[13,] "0.028"    
+[14,] NA         
+[15,] "0.035"    
+[16,] NA         
+[17,] "0.035"    
+[18,] NA         
+[19,] "0.007"    
+[20,] NA         
+[21,] NA         
+[22,] NA         
+figs/Table1_unmatched_balance.csv written
+
+Willingness-to-pay models not run: package DCchoice (which needs the Bioconductor package Icens) is not installed
+
+===== Files written =====
+figs/Table1_unmatched_balance.csv (1065 bytes)
