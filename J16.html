@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -157,54 +161,28 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (1)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (3)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey experiment on residents of the San Francisco Bay Area in June 2017. Respondents in the treatment groups were shown a map of their own zip code with one metre of sea-level rise projected onto it, with or without a hundred-year storm. Respondents in the control group saw no map. All were then asked how much harm they expected from sea-level rise, to themselves and to others.</p>
-<p>This page lists one correction to the paper and two clarifications of its results.</p>
+<p>This page has three notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the analysis from the study's analysis file and compared the output with every estimate in Figures 3 to 6 and with the willingness-to-pay result. I checked the sizes of the three experimental groups and whether random assignment produced comparable groups. I reconciled the analysed sample against a complete download of the survey's responses. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
 <p>Not examined. The supplementary information. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J16-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J16-1">
 <header>
-<span class="id"><a href="#J16-C1">J16-C1</a></span>
-<h3>One sentence in the Methods gives the wrong number of responses and the wrong closing month for the survey.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Methods</p>
-<blockquote>
-<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and July 27, 2017, generating 2201 complete survey responses.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The analysis uses 2,098 respondents: the three experimental groups hold 678, 692 and 728. No count in the survey's records equals 2,201. The survey platform's own count of good completes is 2,102, four of which arrived minutes after the data were exported and were never analysed, so the printed figure is probably that number with two digits exchanged. Every one of those responses was completed between 5 and 27 June 2017; none is dated July.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and June 27, 2017, generating 2,098 complete survey responses.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Every estimate in the paper. All were computed on the 2,098 respondents. Adding the four late responses moves the main estimate from −0.471 to −0.469.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None. No estimate or conclusion depends on either figure.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper or from later evidence. Nothing printed in the paper is wrong in either case.</p>
-<article class="entry" id="J16-R1">
-<header>
-<span class="id"><a href="#J16-R1">J16-R1</a></span>
+<span class="id"><a href="#J16-1">J16-1</a></span>
 <h3>Seven in ten respondents in the Bay Area sample lived in zip codes where the map showed no flooding. The decline in expected personal harm is larger among them than among respondents whose map showed flooding.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the overall estimate. The decline of a little under half a point is an average weighted toward the seven in ten respondents whose map showed no flooding in their own zip code; among respondents whose map did show flooding, expected personal harm still fell, by about a quarter of a point, which is the finding the paper draws attention to. In the most-flooded zip codes the sample is too small to say whether the effect differs, and no result the paper reports changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>In all but the small subset of zipcodes where more than 40% of the area is projected to flood, receiving the map either leaves a respondent's personal risk perceptions unchanged or reduces these perceptions.</p>
@@ -261,18 +239,18 @@
 </table></div>
 <p>The difference between the first two rows is 0.32 points (P 0.001). In the last row the 95 percent interval runs from −0.25 to +0.66.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The paper's overall estimate, a decline of a little under half a point, is an average weighted toward respondents whose map showed their own zip code unaffected. Among respondents whose map did show flooding, expected personal harm still fell, by about a quarter of a point, which is the finding the paper draws attention to. In the most-flooded zip codes the sample is too small to say whether the effect differs. This does not change any result the paper reports.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J16-R2">
+<article class="entry" id="J16-2">
 <header>
-<span class="id"><a href="#J16-R2">J16-R2</a></span>
+<span class="id"><a href="#J16-2">J16-2</a></span>
 <h3>The slight increase in expected harm to the United States, found in the 2017 Bay Area sample, did not appear when the same question was asked in the 2024 study.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the Results. It describes the 2017 data accurately, but taken together with the 2024 study, the slight increase in expected harm to the United States is not an established effect of showing a map. The paper's main result, the decline in expected personal harm, was found again in 2024.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>However, map exposure did slightly increase respondent perceptions of harm by sea-level rise to people in the United States overall.</p>
@@ -281,11 +259,33 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>In the 2017 data the two versions of the map raise this item at P 0.02 and P 0.03. The paper did not predict the effect. The follow-up study (<a href="J36.html">J36</a>) put the same question to households in four states. Its estimates of the map's effect on this item are +0.01 (P 0.91) for households inside the projected flood zone and −0.07 (P 0.29) for households outside it.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The sentence describes the 2017 data accurately. Taken together with the later study, the increase is not an established effect of showing a map. The paper's main result, the decline in expected personal harm, was found again in 2024.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J16-3">
+<header>
+<span class="id"><a href="#J16-3">J16-3</a></span>
+<h3>One sentence in the Methods gives the wrong number of responses and the wrong closing month for the survey.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Two printed facts about the survey: it produced 2,098 complete responses, not 2,201, and it closed in June, not July. Every estimate in the paper was computed on the 2,098 respondents and stands; adding the four late responses moves the main estimate from −0.471 to −0.469.</p>
+</div>
+<div class="part"><p class="lab">As printed · Methods</p>
+<blockquote>
+<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and July 27, 2017, generating 2201 complete survey responses.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The analysis uses 2,098 respondents: the three experimental groups hold 678, 692 and 728. No count in the survey's records equals 2,201. The survey platform's own count of good completes is 2,102, four of which arrived minutes after the data were exported and were never analysed, so the printed figure is probably that number with two digits exchanged. Every one of those responses was completed between 5 and 27 June 2017; none is dated July.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and June 27, 2017, generating 2,098 complete survey responses.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None. No estimate or conclusion depends on either figure.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -295,13 +295,13 @@
 <tbody>
 <tr><td><code>01_reproduce_figures.R</code></td><td>The estimates behind Figures 3 to 6</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>02_wtp_and_dk.R</code></td><td>Willingness to pay, and the pattern of &quot;don't know&quot; answers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_floor_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a>, <a class="id" href="#J16-R1">J16-R1</a>, <a class="id" href="#J16-R2">J16-R2</a></td></tr>
-<tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a></td></tr>
-<tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-R1">J16-R1</a></td></tr>
-<tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a></td></tr>
+<tr><td><code>03_floor_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a>, <a class="id" href="#J16-2">J16-2</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
+<tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
+<tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a></td></tr>
+<tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J17.html"><span class="dir">Previous</span>J17. How will climate change shape climate opinion?</a><a class="next" href="J15.html"><span class="dir">Next</span>J15. Legislative staff and representation in Congress</a></nav>
 </main>
 </body>

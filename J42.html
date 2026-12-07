@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,88 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (3)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports an online survey of 14,710 adults in 55 small-island states, territories and subnational regions in the Caribbean, the Indian Ocean and the Pacific, recruited through Facebook advertising in June and July 2022. It describes how respondents see climate risk, which countries they hold responsible for causing and for solving climate change, and, in an experiment, whether telling them a country's share of global emissions changes how much they think that country should pay into an international climate fund.</p>
-<p>This page rests on a first reproduction pass. It lists three corrections and one clarification. Two of the corrections concern code that drew a figure: in each case the printed figure is wrong, and the sentences in the text that describe it still hold.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. The first two notes concern code that drew a figure: in each case the printed figure differs from what the data give, and the paper's conclusion from it still holds. One count in the text beside the first could not be reproduced.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the paper's replication script on the survey data and compared its output with every number in the main text, with the means printed for Figure 3 and with the estimates behind Figure 4. I checked the sample sizes against the Methods, and the completeness of each variable the figures use, country by country. Where a printed number did not reproduce, I computed it for the group and survey item its sentence names before deciding whether it was wrong.</p>
-<p>Not examined. The plotted estimates were compared with the published figures only through the numbers the text prints, not point by point. The supplementary tables and figures were not compared with the published supplement, except where the main text quotes them. Figure 1 and the map of belief in climate change in the supplement could not be regenerated (see <a class="id" href="#J42-C3">J42-C3</a>). The construction of the survey weights was not rerun. The keyword coding of the open-ended answers was not tested. One printed figure was matched only approximately and is not listed below: the lowest acceptance of human-caused climate change, printed as 89 percent in Anguilla, is 87 percent in the data, from 49 respondents; the claim of near-universal acceptance does not change. The works the paper cites were not read against the sentences that cite them.</p>
+<p>Not examined. The plotted estimates were compared with the published figures only through the numbers the text prints, not point by point. The supplementary tables and figures were not compared with the published supplement, except where the main text quotes them. Figure 1 and the map of belief in climate change in the supplement could not be regenerated (see <a class="id" href="#J42-4">J42-4</a>). The construction of the survey weights was not rerun. The keyword coding of the open-ended answers was not tested. One printed figure was matched only approximately and has no note of its own: the lowest acceptance of human-caused climate change, printed as 89 percent in Anguilla, is 87 percent in the data, from 49 respondents; the claim of near-universal acceptance does not change. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J42-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J42-1">
 <header>
-<span class="id"><a href="#J42-C1">J42-C1</a></span>
+<span class="id"><a href="#J42-1">J42-1</a></span>
+<h3>In Figure 3's panel on responsibility for solving climate change, respondents in territories are counted with their answers about responsibility for causing it.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The averages in Figure 3's panel on responsibility for solving climate change, and one sentence of the Results that rests on it. With the territory respondents' solving answers used, the colonial power is still held almost exactly as responsible as the United States and more than China, so the paper's conclusion from the panel stands; the gap between the colonial power and the United States shrinks from 0.12 to 0.04 points. The count of 17 of 26 former British colonies in the next sentence could not be reproduced under any rule tried, and the panel on responsibility for causing climate change is unaffected.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>We also find that respondents in climate-vulnerable countries hold their colonial powers almost as responsible as the United States for solving the climate crisis (μcolonial powers = 3.2, μUS and μChina=3.3) […]</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Respondents in territories answered differently worded versions of the two responsibility questions, one about causing climate change and one about solving it. When the script builds the solving panel, it fills in each territory respondent's answers from the causing questions instead of the solving ones. This affects 3,976 respondents in 22 of the panel's 53 places. Their answers to the two questions differ often: they agree on 56 percent of items.</p>
+<p>On the four-point scale, with the solving answers used, the panel averages become:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country held responsible</th>
+<th>As printed</th>
+<th>Script as posted</th>
+<th>Corrected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colonial power</td>
+<td>3.2</td>
+<td>3.24</td>
+<td>3.26</td>
+</tr>
+<tr>
+<td>United States</td>
+<td>3.3</td>
+<td>3.41</td>
+<td>3.30</td>
+</tr>
+<tr>
+<td>China</td>
+<td>3.3</td>
+<td>3.32</td>
+<td>3.14</td>
+</tr>
+<tr>
+<td>Home country</td>
+<td>2.9</td>
+<td>2.89</td>
+<td>2.98</td>
+</tr>
+</tbody>
+</table></div>
+<p>The printed 3.3 for the United States matches neither the script as posted nor the corrected panel.</p>
+<p>The sentence that follows in the text, that &quot;publics in 17 of the 26 former British colonies view the United Kingdom as just as, if not more, responsible for solving climate change as the United States&quot;, could not be reproduced under any rule I tried. The United Kingdom's average is at least the United States' in 5 of the 26 places, or 7 with the correct solving answers. It is not significantly below the United States' in 15 of the 26, or 18 with the correct solving answers.</p>
+<p>This entry assumes that the territory questions stored under the solving label are the ones respondents were asked about solving climate change. The replication files include no list of question wordings to confirm it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J42-2">
+<header>
+<span class="id"><a href="#J42-2">J42-2</a></span>
 <h3>In Figure 4, the United States and United Kingdom panels of the finance experiment mix up the two countries: 1,428 respondents who were asked about the United States are counted as asked about the United Kingdom.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The United States and United Kingdom panels of Figure 4. Information about current United States emissions still lowers the desired United States contribution, by about 4.5 billion dollars instead of 7.5, and the United Kingdom estimates for historical and combined information become larger declines; every statement the text makes about these results stands. The Switzerland, Bangladesh, China and India panels are unaffected.</p>
+</div>
 <div class="part"><p class="lab">As printed · Figure 4, United States and United Kingdom panels</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
@@ -230,98 +296,20 @@
 </tbody>
 </table></div>
 <p>The same two lines affect the supplementary figure of contributions in the group given no information (SI Appendix, Fig. S9). There the average for the United States falls by 1.5 billion dollars with survey weights (54.3 to 52.8) and by 2.3 without (56.1 to 53.8), and the average for the United Kingdom by 1.6 and 1.8.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Every statement the text makes about these results. Information about the high emitters (the United States, China, India) shows no clear increase in desired contributions in any condition, before or after the correction. Information about current United States emissions still lowers the desired United States contribution, by about 4.5 billion dollars instead of 7.5. In the group given no information, the United States, China and the United Kingdom are still the three countries respondents expect to pay most, with China and the United States about level. The Switzerland, Bangladesh, China and India panels are unaffected.</p>
+<p>Information about the high emitters (the United States, China, India) shows no clear increase in desired contributions in any condition, before or after the correction. In the group given no information, the United States, China and the United Kingdom are still the three countries respondents expect to pay most, with China and the United States about level.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J42-C2">
+<article class="entry" id="J42-3">
 <header>
-<span class="id"><a href="#J42-C2">J42-C2</a></span>
-<h3>In Figure 3's panel on responsibility for solving climate change, respondents in territories are counted with their answers about responsibility for causing it.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Results</p>
-<blockquote>
-<p>We also find that respondents in climate-vulnerable countries hold their colonial powers almost as responsible as the United States for solving the climate crisis (μcolonial powers = 3.2, μUS and μChina=3.3) […]</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>Respondents in territories answered differently worded versions of the two responsibility questions, one about causing climate change and one about solving it. When the script builds the solving panel, it fills in each territory respondent's answers from the causing questions instead of the solving ones. This affects 3,976 respondents in 22 of the panel's 53 places. Their answers to the two questions differ often: they agree on 56 percent of items.</p>
-<p>On the four-point scale, with the solving answers used, the panel averages become:</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Country held responsible</th>
-<th>As printed</th>
-<th>Script as posted</th>
-<th>Corrected</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Colonial power</td>
-<td>3.2</td>
-<td>3.24</td>
-<td>3.26</td>
-</tr>
-<tr>
-<td>United States</td>
-<td>3.3</td>
-<td>3.41</td>
-<td>3.30</td>
-</tr>
-<tr>
-<td>China</td>
-<td>3.3</td>
-<td>3.32</td>
-<td>3.14</td>
-</tr>
-<tr>
-<td>Home country</td>
-<td>2.9</td>
-<td>2.89</td>
-<td>2.98</td>
-</tr>
-</tbody>
-</table></div>
-<p>The printed 3.3 for the United States matches neither the script as posted nor the corrected panel.</p>
-<p>The sentence that follows in the text, that &quot;publics in 17 of the 26 former British colonies view the United Kingdom as just as, if not more, responsible for solving climate change as the United States&quot;, could not be reproduced under any rule I tried. The United Kingdom's average is at least the United States' in 5 of the 26 places, or 7 with the correct solving answers. It is not significantly below the United States' in 15 of the 26, or 18 with the correct solving answers.</p>
-<p>This entry assumes that the territory questions stored under the solving label are the ones respondents were asked about solving climate change. The replication files include no list of question wordings to confirm it.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The paper's conclusion from this panel. With the correct answers, respondents hold their former colonial power almost exactly as responsible for solving climate change as the United States, and more responsible than China. The gap between the colonial power and the United States shrinks, from 0.12 to 0.04 points on the four-point scale in the respondent-level comparison. The panel on responsibility for causing climate change used the correct questions and is unaffected.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J42-C3">
-<header>
-<span class="id"><a href="#J42-C3">J42-C3</a></span>
-<h3>The main replication script does not run as posted, and the replication files cannot regenerate Figure 1.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The main script stops at line 193, where it refers to a data object that is never created. Later it calls a function, <code>writefig</code>, that is defined nowhere in the files. With those two points fixed, it runs from start to finish and reproduces the numbers the text prints, apart from those discussed on this page.</p>
-<p>Figure 1, the map of how much respondents expect extreme weather to harm their community, and the supplementary map of belief in climate change cannot be regenerated. For both, the main script refers to a separate map script. The map script posted reads only the coordinates of each place and positions the labels; it does not read the survey, and the map panels it inserts are image files that are not among the replication files.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>No number in the text depends on the two faults in the main script. The survey item behind Figure 1 is in the data.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong in this case.</p>
-<article class="entry" id="J42-R1">
-<header>
-<span class="id"><a href="#J42-R1">J42-R1</a></span>
+<span class="id"><a href="#J42-3">J42-3</a></span>
 <h3>The intervals drawn in Figure 4 are 90 percent intervals; the caption does not say so.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the Bangladesh result in Figure 4. The intervals drawn are 90 percent intervals, so the result, which points the same way in all three conditions, is less precisely estimated than a reader assuming 95 percent intervals would take from the figure. The Switzerland result is clear, and no result the paper reports changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>As expected, revealing the relatively low emissions contributions of both Switzerland and Bangladesh reduces the desired contributions from both countries.</p>
@@ -330,11 +318,24 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>The script draws each interval as the estimate plus or minus 1.64 standard errors, which is a 90 percent interval. The caption gives the model and the clustering, not the interval. For Switzerland, all three estimates are below zero and all three intervals exclude zero at either level. For Bangladesh, all three estimates are below zero (−2.8, −4.1 and −3.8 billion dollars); two of the three 90 percent intervals exclude zero, and none of the 95 percent intervals does.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The Switzerland result is clear. The Bangladesh result points the same way in all three conditions and is less precisely estimated than a reader assuming 95 percent intervals would take from the figure. No result the paper reports changes.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J42-4">
+<header>
+<span class="id"><a href="#J42-4">J42-4</a></span>
+<h3>The main replication script does not run as posted, and the replication files cannot regenerate Figure 1.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. No number in the text depends on the two faults in the main script, which runs once they are fixed. Figure 1 and the supplementary map of belief cannot be regenerated from the files, though the survey item behind Figure 1 is in the data.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The main script stops at line 193, where it refers to a data object that is never created. Later it calls a function, <code>writefig</code>, that is defined nowhere in the files. With those two points fixed, it runs from start to finish and reproduces the numbers the text prints, apart from those discussed on this page.</p>
+<p>Figure 1, the map of how much respondents expect extreme weather to harm their community, and the supplementary map of belief in climate change cannot be regenerated. For both, the main script refers to a separate map script. The map script posted reads only the coordinates of each place and positions the labels; it does not read the survey, and the map panels it inserts are image files that are not among the replication files.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -342,16 +343,16 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00a_original_patched.R</code></td><td>The paper's main replication script, changed only so that it runs</td><td><a class="id" href="#J42-C3">J42-C3</a></td></tr>
-<tr><td><code>00b_map_original_patched.R</code></td><td>The paper's map script, changed only so that it runs without a screen</td><td><a class="id" href="#J42-C3">J42-C3</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs both scripts step by step and logs every step that fails</td><td><a class="id" href="#J42-C3">J42-C3</a></td></tr>
+<tr><td><code>00a_original_patched.R</code></td><td>The paper's main replication script, changed only so that it runs</td><td><a class="id" href="#J42-4">J42-4</a></td></tr>
+<tr><td><code>00b_map_original_patched.R</code></td><td>The paper's map script, changed only so that it runs without a screen</td><td><a class="id" href="#J42-4">J42-4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs both scripts step by step and logs every step that fails</td><td><a class="id" href="#J42-4">J42-4</a></td></tr>
 <tr><td><code>lib_load_env.R</code></td><td>A helper that runs the main script quietly so later scripts can use what it builds</td><td></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country or territory</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The country labels in the finance experiment, the territory answers in Figure 3, and the other leads from the first pass, each checked against the sentence it concerns</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J42-C1">J42-C1</a>, <a class="id" href="#J42-C2">J42-C2</a>, <a class="id" href="#J42-R1">J42-R1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The country labels in the finance experiment, the territory answers in Figure 3, and the other leads from the first pass, each checked against the sentence it concerns</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J42-1">J42-1</a>, <a class="id" href="#J42-2">J42-2</a>, <a class="id" href="#J42-3">J42-3</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J43.html"><span class="dir">Previous</span>J43. The effect of policy traceability on legislative incentives</a><a class="next" href="J39.html"><span class="dir">Next</span>J39. Public opinion foundations of the clean energy transition</a></nav>
 </main>
 </body>

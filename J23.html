@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,34 +160,34 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (1)</li>
+<li><a href="#notes">Notes</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The article argues that climate politics is shaped mainly by conflict within countries over who bears the costs and gains the benefits of climate policy, and not by countries' fear that others will free-ride. It sets out the collective action view, states what that view predicts, and examines evidence from public opinion, from national policy adoption, and from episodes in the United States, Australia and Canada. Its argument rests on the works it cites and on archival and interview material.</p>
 <p>The check here is of its citations: whether each source says what the article says it says, and whether each reference entry leads to the work it names. It is not a check of whether the article's argument is right. The readings were done by AI readers under my review, and the page rests on a first citation check.</p>
-<p>This page lists one correction, a misprinted volume number in the reference list, and no clarifications. No cited source that could be read was found to be cited for something it does not say, and no reference entry leads to the wrong work. Thirty-seven of the 84 citations could not be checked, because the text of the source could not be reached.</p>
+<p>This page has one note. It concerns a misprinted volume number in the reference list. No cited source that could be read was found to be cited for something it does not say, and no reference entry leads to the wrong work. Thirty-seven of the 84 citations could not be checked, because the text of the source could not be reached.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Every sentence, footnote and figure caption in the article that cites a source was matched to its reference entry: 62 citing passages and 84 citations, all of which resolve to an entry or to a primary source named in a footnote. The 60 reference entries were compared with the registered record for each work.</p>
 <p>Each citation was then read against the cited work, with a quoted line from the source kept for each reading. The reading used the full text where it could be reached without a login, and the abstract where it could not. Of the 84 citations, 21 support their sentence as stated and 15 support it with some qualification. I re-read each of the 15 against the article's sentence. Each is the ordinary compression of a synthesis: a work cited with others for a general point, an outcome described in the source's own broader terms, or two works cited for the two halves of one sentence. None changes what a reader would take from the source. None of the 84 was found not to support its sentence.</p>
-<p>Apart from one volume number (<a class="id" href="#J23-C1">J23-C1</a>), the reference list matches the public record. Nine entries print a year that differs from the registered record. Each is the year of a working paper, of first publication online, or of a book's first edition, and none leads to a different work.</p>
+<p>Apart from one volume number (<a class="id" href="#J23-1">J23-1</a>), the reference list matches the public record. Nine entries print a year that differs from the registered record. Each is the year of a working paper, of first publication online, or of a book's first edition, and none leads to a different work.</p>
 <p>Not examined. Eleven citations are of well-known books cited for their central argument, such as Keohane on international institutions and free-riding, Ostrom on trust in repeated interaction, and Tuck on free-riding as a constructed idea. These were marked as consistent with the work's known argument and were not re-read. Thirty-seven citations could not be checked: 16 because only an abstract could be reached and it does not address the point; 18 because no text of the source could be reached, many of them books, working papers or articles behind publishers' access controls; and 3 because they cite primary sources that could not be reached, an archival memorandum, an interview and a data page. Three of these are citations of Tingley and Tomz 2013 for specific findings of its survey experiments, whose full text could not be reached. Quotations from Barrett and from Hoffmann, and the page-specific citation of Victor 2001, were not checked against the books. Statements in the article that cite no source, the counts of search results in footnote 2, the data behind Figure 2, and the online appendix were not examined.</p>
 <p>One of the citations that could not be checked is worth reading first if its source can be obtained. The article says a study by Tingley and Tomz found more support for climate agreements when other countries' actions were emphasised. That study's abstract reports little public enthusiasm for reciprocity of that kind. The abstract alone cannot settle whether the two agree.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Reference entries that lead to the wrong work or misstate where it was published, and citations of a work for something it does not say.</p>
-<article class="entry" id="J23-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J23-1">
 <header>
-<span class="id"><a href="#J23-C1">J23-C1</a></span>
+<span class="id"><a href="#J23-1">J23-1</a></span>
 <h3>One reference entry prints the wrong volume number for a journal article.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. The entry's title, page numbers and DOI lead to the right article.</p>
+</div>
 <div class="part"><p class="lab">The problem</p>
 <p>The entry for Bayer and Aklin's 2020 article in the <em>Proceedings of the National Academy of Sciences</em> gives the volume as 177. It is volume 117.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The entry's title, page numbers and DOI lead to the right article.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -195,14 +199,14 @@
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
 <tr><td><code>01_references.py</code></td><td>The printed reference list, one row per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J23-C1">J23-C1</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J23-1">J23-1</a></td></tr>
 <tr><td><code>03_pairs.py</code></td><td>Every sentence, footnote and figure caption in the article that cites a source, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>06_review.py</code></td><td>The second reading of every citation marked as qualified, the well-known books marked as not re-read, and the final tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J26.html"><span class="dir">Previous</span>J26. Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress</a><a class="next" href="J22.html"><span class="dir">Next</span>J22. Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</a></nav>
 </main>
 </body>

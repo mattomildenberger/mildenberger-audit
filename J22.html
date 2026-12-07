@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,49 +160,28 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (1)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (3)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports an analysis of California census block groups across the 2006, 2008 and 2010 elections. Each election included a costly, climate-related ballot measure. The paper asks whether a wildfire of at least 5,000 acres in the two years before an election changed how nearby block groups voted on that measure.</p>
-<p>This page lists one correction to the paper and two reinterpretations of its results.</p>
+<p>This page has three notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the paper's replication code and compared its output with every number in the text: the panel's size, the main effect and its interval, the effect by distance, the placebo test and the number of fires in each year. I then re-estimated the main effect election by election, with standard errors grouped by county, and under comparisons that let areas of different density or partisanship change differently between elections. I tested the difference between Democratic and Republican areas directly.</p>
 <p>Not examined. How the panel was assembled from election and fire records, which the replication files do not cover. Standard errors that account for distance between block groups. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J22-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J22-1">
 <header>
-<span class="id"><a href="#J22-C1">J22-C1</a></span>
-<h3>The main text says wildfires within 15 kilometres reduce turnout by about one point. The appendix it cites, and the replication code, show turnout rising.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Discussion</p>
-<blockquote>
-<p>Appendix A.9 shows the estimated effect of wildfire on voter turnout at varying distances. Wildfires within 15 kilometers appear to reduce turnout, but only by approximately 1 percentage point.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The model in Appendix A.9, which is the one in the replication code, estimates that turnout is about 3 points higher near a fire. A different model, comparing each block group with itself over time, gives a decrease of 1.5 points. That may be where the sentence's figure comes from, but that model is not the one the sentence cites and is not in the replication code. Neither estimate is precise.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The conclusion the sentence supports. Under either estimate, a change in turnout is too small to account for the effect on the vote.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
-<article class="entry" id="J22-R1">
-<header>
-<span class="id"><a href="#J22-R1">J22-R1</a></span>
+<span class="id"><a href="#J22-1">J22-1</a></span>
 <h3>The pooled estimate of 5 to 6 points comes almost entirely from the 2008 election. It is 1 to 3 points when block groups near a fire are compared with block groups of similar density or partisanship.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How large the general effect of a nearby fire on the vote should be read to be. The pooled 5 to 6 points comes almost entirely from the 2008 election, and when block groups near a fire are compared with block groups of similar density or partisanship the effect is about 1 to 3 points; the published estimate is correct for the model the paper specifies. The finding in the paper's title does not depend on that choice: within the most Democratic block groups the effect near a fire is about 5 points under every comparison tried, and within the most Republican block groups it is indistinguishable from zero.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
 <p>We show that wildfires increased support for costly, climate-related ballot measures by 5 to 6 percentage points for those living within 5 kilometers of a recent wildfire, decaying to near zero beyond a distance of 15 kilometers.</p>
@@ -207,22 +190,21 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>Estimated separately by election, the effect of a fire is +10.6 points in 2008, −1.6 in 2006 and −2.8 in 2010.</p>
 <p>Block groups near large fires are mostly rural: 339 of the 418 fire-affected observations are in the least dense fifth of block groups. Between 2006 and 2008, support for the ballot measures fell sharply in dense, Democratic block groups and barely moved in sparse, Republican ones. The same pattern appears among the 4,889 block groups that were never within 40 kilometres of a large fire. The paper's model compares the change in fire-affected block groups with the average change across the state, so it counts some of that rural pattern as an effect of fire.</p>
-<p>Compared with block groups of similar density that were never near a fire, fire-affected block groups are 1.8 points higher. When areas of different density or partisanship are allowed their own changes between elections, the estimate is between 1 and 3 points. Within the least dense fifth alone it is 2.5 points.</p>
+<p>Compared with block groups of similar density that were never near a fire, fire-affected block groups are 1.8 points higher. When areas of different density or partisanship are allowed their own changes between elections, the estimate is between 1 and 3 points. Within the least dense fifth alone it is 2.5 points. The alternative comparisons are a judgment about which block groups fire-affected ones should be compared with; they are not corrections, and they use less of the data.</p>
 <p>The paper's sensitivity analysis asks how strong a confounder would have to be, relative to precipitation and Democratic vote share. The model already accounts for the levels of both, which makes them weak benchmarks. Differences between elections by density and partisanship are a stronger benchmark, and against it the estimate is not robust.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The published estimate is correct for the model the paper specifies. The alternative comparisons are a judgment about which block groups fire-affected ones should be compared with; they are not corrections, and they use less of the data. Under them, the general effect of a nearby fire on the vote is about 1 to 3 points.</p>
-<p>The finding in the paper's title does not depend on that choice. Within the most Democratic block groups the effect near a fire is about 5 points under every comparison tried, and within the most Republican block groups it is indistinguishable from zero.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J22-R2">
+<article class="entry" id="J22-2">
 <header>
-<span class="id"><a href="#J22-R2">J22-R2</a></span>
+<span class="id"><a href="#J22-2">J22-2</a></span>
 <h3>The two 2008 ballot measures that the paper codes as pro-environment were opposed by major environmental organisations.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the 2008 vote, from which the pooled effect comes. A yes vote on Propositions 7 and 10 was a vote for costly spending on alternative energy, as the paper codes it, and also a vote against the position major environmental organisations took that year; the data cannot say which of these the 2008 vote reflects in fire-affected areas. A third measure on the same ballot, which environmental organisations supported, could help separate the two, and that analysis has not been run.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Data</p>
 <blockquote>
 <p>We create a single measure of pro-environment voting behavior for 2008 by averaging support for Proposition 10 and Proposition 7.</p>
@@ -230,13 +212,30 @@
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>In a joint statement of 16 October 2008, the Natural Resources Defense Council, the California League of Conservation Voters, the Union of Concerned Scientists and the Sierra Club urged voters to vote no on Propositions 7 and 10. The paper does not mention this.</p>
-<p>As <a class="id" href="#J22-R1">J22-R1</a> shows, the pooled effect comes from the 2008 election.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>A yes vote on these measures was a vote for costly spending on alternative energy, which is how the paper codes it. It was also a vote against the position the environmental movement took that year. The data cannot say which of these the 2008 vote reflects in fire-affected areas. A third measure on the same ballot, which environmental organisations supported, is in the replication data and could help separate the two; that analysis has not been run.</p>
+<p>As <a class="id" href="#J22-1">J22-1</a> shows, the pooled effect comes from the 2008 election.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J22-3">
+<header>
+<span class="id"><a href="#J22-3">J22-3</a></span>
+<h3>The main text says wildfires within 15 kilometres reduce turnout by about one point. The appendix it cites, and the replication code, show turnout rising.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One sentence of the Discussion, on turnout. The model the sentence cites, which is the one in the replication code, estimates turnout about 3 points higher near a fire, not about one point lower, and neither estimate is precise. The conclusion the sentence supports stands: under either estimate, a change in turnout is too small to account for the effect on the vote.</p>
+</div>
+<div class="part"><p class="lab">As printed · Discussion</p>
+<blockquote>
+<p>Appendix A.9 shows the estimated effect of wildfire on voter turnout at varying distances. Wildfires within 15 kilometers appear to reduce turnout, but only by approximately 1 percentage point.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The model in Appendix A.9, which is the one in the replication code, estimates that turnout is about 3 points higher near a fire. A different model, comparing each block group with itself over time, gives a decrease of 1.5 points. That may be where the sentence's figure comes from, but that model is not the one the sentence cites and is not in the replication code. Neither estimate is precise.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -249,20 +248,20 @@
 <tr><td><code>02_compare_key_numbers.R</code></td><td>The paper's headline numbers, recomputed</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_inference.R</code></td><td>Standard errors with observations grouped at larger geographic units</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_pretrends.R</code></td><td>Whether a fire in the next election cycle predicts the vote in this one</td><td></td></tr>
-<tr><td><code>05_outcomes.R</code></td><td>The effect election by election, and under other codings of the 2008 outcome</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>06_turnout.R</code></td><td>The effect on turnout under each model</td><td><a class="id" href="#J22-C1">J22-C1</a></td></tr>
+<tr><td><code>05_outcomes.R</code></td><td>The effect election by election, and under other codings of the 2008 outcome</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>06_turnout.R</code></td><td>The effect on turnout under each model</td><td><a class="id" href="#J22-3">J22-3</a></td></tr>
 <tr><td><code>07_heterogeneity.R</code></td><td>The difference between Democratic and Republican areas, tested directly</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>08_heterogeneity_fix.R</code></td><td>The same test with the groups defined as in the paper</td><td></td></tr>
-<tr><td><code>09_trends.R</code></td><td>The pooled effect when areas of different density or partisanship have their own changes between elections</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>10_trends_nonparam.R</code></td><td>The same, without assuming those changes are linear</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>11_sensitivity.R</code></td><td>The paper's sensitivity analysis with other benchmarks</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>12_swing_far_from_fire.R</code></td><td>Changes between elections in block groups never near a large fire</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>13_group_effects_trend_adjusted.R</code></td><td>The effect within Democratic, mixed and Republican areas under the adjusted comparisons</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
-<tr><td><code>15_public_record_2008_measures.py</code></td><td>The 2008 statement by four environmental organisations against Propositions 7 and 10</td><td><a class="id" href="#J22-R2">J22-R2</a></td></tr>
+<tr><td><code>09_trends.R</code></td><td>The pooled effect when areas of different density or partisanship have their own changes between elections</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>10_trends_nonparam.R</code></td><td>The same, without assuming those changes are linear</td><td><a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>11_sensitivity.R</code></td><td>The paper's sensitivity analysis with other benchmarks</td><td><a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>12_swing_far_from_fire.R</code></td><td>Changes between elections in block groups never near a large fire</td><td><a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>13_group_effects_trend_adjusted.R</code></td><td>The effect within Democratic, mixed and Republican areas under the adjusted comparisons</td><td><a class="id" href="#J22-1">J22-1</a></td></tr>
+<tr><td><code>15_public_record_2008_measures.py</code></td><td>The 2008 statement by four environmental organisations against Propositions 7 and 10</td><td><a class="id" href="#J22-2">J22-2</a></td></tr>
 <tr><td><code>prep.R</code></td><td>Builds the panel the other scripts use</td><td></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J23.html"><span class="dir">Previous</span>J23. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a><a class="next" href="J21.html"><span class="dir">Next</span>J21. Combining climate, economic, and social policy builds public support for climate action in the US</a></nav>
 </main>
 </body>

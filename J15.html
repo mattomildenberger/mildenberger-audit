@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,29 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#notes">Notes</a> (2)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of senior staff in US House and Senate offices, fielded in August 2016: 101 chiefs of staff and legislative directors. Staffers estimated public support in their Member's district or state for five policies (limits on carbon dioxide, repealing the Affordable Care Act, background checks on gun sales, a $12 minimum wage, and infrastructure spending). The paper compares those estimates with public opinion in each district or state, and asks what predicts the size of the gap. It also reports two survey experiments with the same staffers.</p>
-<p>This page lists two corrections to the paper and no clarifications. None changes a result the paper reports. It rests on a first reproduction pass.</p>
+<p>This page has two notes, in order of how much each changes what a reader takes from the paper. Neither changes a result the paper reports. It rests on a first reproduction pass.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's R replication script and recomputed, from the replication data, each number in the main text: sample sizes, the shares in Figures 2 and 5, the differences in Figure 6, the slopes in Figure 7, and the two survey experiments, which I rewrote in R from the posted Stata code. I checked the completeness of each variable by party. Where a printed number did not reproduce at first, I computed it again for the group and measure the sentence names.</p>
-<p>Some variables in the replication data are not identical to those used for the paper. They are the staffers' estimates of district opinion, the district opinion figures themselves, union density, the campaign contribution shares, the staffers' years of experience, and a few other background measures. Results that rest on them can be reproduced only approximately, and differences in those results are not listed below. The gaps between staffers' estimates and district opinion, the staffers' own policy views, their reported influences, their predicted election margins and both experiments are unaffected.</p>
-<p>Not examined. Figure 1 and Appendix Table 1 could not be regenerated from the replication files. The Stata code for the other appendix tables and figures was not run. The plotted estimates were not compared point by point with the published figures. The supplementary appendix was not obtained, and the district opinion estimates were not rebuilt from the underlying surveys. The interviews the paper draws on were not examined. One printed figure could not be reconciled and is not listed below: the paper says its 101 respondents came from 91 offices, and the replication data distinguish 88. The works the paper cites were not read against the sentences that cite them.</p>
+<p>Some variables in the replication data are not identical to those used for the paper. They are the staffers' estimates of district opinion, the district opinion figures themselves, union density, the campaign contribution shares, the staffers' years of experience, and a few other background measures. Results that rest on them can be reproduced only approximately, and differences in those results are not among the notes. The gaps between staffers' estimates and district opinion, the staffers' own policy views, their reported influences, their predicted election margins and both experiments are unaffected.</p>
+<p>Not examined. Figure 1 and Appendix Table 1 could not be regenerated from the replication files. The Stata code for the other appendix tables and figures was not run. The plotted estimates were not compared point by point with the published figures. The supplementary appendix was not obtained, and the district opinion estimates were not rebuilt from the underlying surveys. The interviews the paper draws on were not examined. One printed figure could not be reconciled and is not among the notes: the paper says its 101 respondents came from 91 offices, and the replication data distinguish 88. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J15-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J15-1">
 <header>
-<span class="id"><a href="#J15-C1">J15-C1</a></span>
+<span class="id"><a href="#J15-1">J15-1</a></span>
 <h3>The text names infrastructure as the issue where staffers' own views make the smallest difference to their estimates of public opinion. It is the minimum wage.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One word in one sentence. The issue where staffers' own views make the smallest difference is the minimum wage, not infrastructure. The range of 17 to 36 points, the significance of the difference on every issue, and Figure 6 are unchanged.</p>
+</div>
 <div class="part"><p class="lab">As printed · Results, discussion of Figure 6</p>
 <blockquote>
 <p>Divergence in staffer misperceptions among individuals who agree and those who disagree with each policy statement are statistically significant in all five policy domains; substantively, the differences range from 17-percentage points (infrastructure) to 36-percentage points (gun regulations).</p>
@@ -189,23 +196,20 @@
 <p>substantively, the differences range from 17-percentage points (the minimum wage) to 36-percentage points (gun regulations).</p>
 </blockquote>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The range, the significance of the difference on every issue, and Figure 6.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J15-C2">
+<article class="entry" id="J15-2">
 <header>
-<span class="id"><a href="#J15-C2">J15-C2</a></span>
+<span class="id"><a href="#J15-2">J15-2</a></span>
 <h3>The R replication script posted with the paper does not run as posted.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With two loading lines changed and the graphics commands that work only on a Mac replaced, the script runs to the end except for one appendix figure block, and no number in the main text depends on that block.</p>
+</div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain. It stops at that point, before producing any result. Later, one block that draws an appendix figure fails, because it asks for the legend of a main-text plot after that plot's legend was removed.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>With the two loading lines changed, and the graphics commands that work only on a Mac replaced, the script runs to the end except for that one appendix block. No number in the main text depends on it.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -216,14 +220,14 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-C2">J15-C2</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C2">J15-C2</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-2">J15-2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-2">J15-2</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the replication data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C1">J15-C1</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The variables that reproduce only approximately, the number of offices, the Figure 6 differences, and the other printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C1">J15-C1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the replication data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The variables that reproduce only approximately, the number of offices, the Figure 6 differences, and the other printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J16.html"><span class="dir">Previous</span>J16. Personalized risk messaging can reduce climate concerns</a><a class="next" href="J14.html"><span class="dir">Next</span>J14. Beliefs about climate beliefs: The importance of second-order opinions for climate politics</a></nav>
 </main>
 </body>

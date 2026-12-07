@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,97 +160,29 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (2)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship. Among applicants rated similarly, whether a person won the fellowship or an honourable mention is treated as close to random. The paper compares 1,033 winners with 1,086 non-winners on their political donations, and 204 winners with 204 non-winners who answered a 2017 survey on the March for Science, science funding and political identity. It finds that winning the fellowship made no difference to any of these. The Discussion also reports two short experiments embedded in the survey.</p>
-<p>This page lists two corrections to the paper and two clarifications. None of them changes the paper's main finding. It rests on a first reproduction pass.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper. None of them changes the paper's main finding. It rests on a first reproduction pass.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's replication script and compared its output with every number in the main text that the replication files can produce: the sample sizes, the balance tests, the survey results in Figure 3, the donation results in Figure 4, the randomization tests, and the two survey experiments described in the Discussion. I checked the completeness of each variable by award status. Where a sentence makes a comparison, I computed it for the group the sentence names.</p>
 <p>The replication files hold the 2,119 applicants in the donation analysis and the 408 survey respondents in the survey analysis. The counts from earlier stages of recruitment cannot be checked from them: 6,428 eligible applicants, 2,210 sampled, 2,090 contacted by e-mail, 4 through web forms and 25 by post, and 499 complete responses (23 percent). The 27 applicants with no contact information, whom the paper describes as dropped, are included in the donation analysis of 2,119; they could not have been surveyed.</p>
 <p>Not examined. The plotted estimates were written out and not compared point by point with the published figures. The supplementary material was not obtained, so its tables and figures, the survey instrument and the procedure for matching applicants to donation records were not checked. Two analyses cannot be run from the replication files and are switched off in the script: the comparison of survey respondents with non-respondents, which the main text summarises, and the analyses by application year. The share registered to vote, which the Discussion reports, has no variable in the files. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J20-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J20-1">
 <header>
-<span class="id"><a href="#J20-C1">J20-C1</a></span>
-<h3>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants in the analysis, they are 156 and 0.49.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Balance tests</p>
-<blockquote>
-<p>There are a total of 56 year/field-of-study blocks.</p>
-</blockquote>
-<blockquote>
-<p>These probabilities range from 0.17 to 0.83, with a mean of 0.45 and a median of 0.50.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block, and this holds for all 2,119. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.49, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449), a group the sentence does not name.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>There are a total of 156 year/field-of-study blocks.</p>
-</blockquote>
-<blockquote>
-<p>These probabilities range from 0.17 to 0.83, with a mean of 0.49 and a median of 0.50.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Any estimate. The analysis weights use the 156 blocks.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J20-C2">
-<header>
-<span class="id"><a href="#J20-C2">J20-C2</a></span>
-<h3>The replication script posted with the paper does not run as posted.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>With these points fixed, the script runs to the end. Its main-text results match the paper, apart from the points in <a class="id" href="#J20-C1">J20-C1</a>.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result.</p>
-<article class="entry" id="J20-R1">
-<header>
-<span class="id"><a href="#J20-R1">J20-R1</a></span>
-<h3>In the survey results of Figure 3, 96 of the 408 respondents have at least one missing answer filled in. Leaving those answers out does not change any result in Figure 3.</h3>
-</header>
-<div class="part"><p class="lab">The paper says · Figure 3 caption</p>
-<blockquote>
-<p>Effect of being awarded the NSF graduate research fellowship on political attitudes and behavior. N = 408.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>Nine of the ten survey outcomes in Figure 3 contain values that are not possible answers. For eight of them, every such value equals the average answer of the other respondents, so missing answers appear to have been filled in with the average. The question on funding the fellowship programme has 79 such values, of two kinds. The other outcomes have between 6 and 32. Only participation in the March for Science has none. The main text does not mention this.</p>
-<p>I refit each Figure 3 estimate using only the answers respondents actually gave. No estimate moves by more than 0.02 points. The largest change in uncertainty is for funding the fellowship programme: −0.075 (P 0.11) with the filled-in answers, −0.072 (P 0.21) without. Support for the March for Science goes from −0.158 to −0.170, and ideology from −0.186 to −0.196.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>Figure 3 includes some filled-in answers, which a reader would not know from the main text. Leaving them out does not change any result the paper reports. The comfort rating in the second survey experiment has eight filled-in values.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="J20-R2">
-<header>
-<span class="id"><a href="#J20-R2">J20-R2</a></span>
+<span class="id"><a href="#J20-1">J20-1</a></span>
 <h3>In the second survey experiment, comfort with a colleague's advocacy varies with what is advocated when the colleague is described as an economist, and not when the colleague is described as an atmospheric chemist.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the Discussion. It fits the atmospheric chemist version of the experiment; in the economist version comfort does vary with content, and is lowest for the colleague who spoke only about science, which may reflect an economist speaking outside their field. In neither version were respondents clearly less comfortable with a colleague who advocated a policy, which is the point the paper draws, and the paper's main finding does not rest on this experiment.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Discussion</p>
 <blockquote>
 <p>We find that scientists’ comfort with political advocacy does not shift as a function of advocacy content. Scientists are as comfortable with a peer advocating for a carbon tax and endorsing candidates who support climate policies, as they are with a peer who limits their advocacy to climate science narrowly.</p>
@@ -281,11 +217,75 @@
 <p>For the atmospheric chemist, comfort is about 0.2 points lower for each kind of policy advocacy than for science only (P 0.15 and 0.11). For the economist, respondents were least comfortable with the colleague who spoke only about atmospheric chemistry and climate models, by 0.86 and 0.63 points (P 0.0001 for any difference among the three).</p>
 <p>Two cautions about the economist version. Its science-only text describes an economist speaking about atmospheric chemistry, which is outside an economist's field. And its three versions were shown to 52, 61 and 93 respondents, a less even split than random assignment usually gives (P 0.001); the replication files do not show why.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The paper's sentence fits the atmospheric chemist version. In the economist version, the lower comfort with the science-only colleague may reflect an economist speaking outside their field, not the absence of policy advocacy. In neither version were respondents clearly less comfortable with a colleague who advocated a policy than with one who spoke only about science, which is the point the paper draws from the experiment. The paper's main finding, on the effect of winning the fellowship, does not rest on it.</p>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J20-2">
+<header>
+<span class="id"><a href="#J20-2">J20-2</a></span>
+<h3>In the survey results of Figure 3, 96 of the 408 respondents have at least one missing answer filled in. Leaving those answers out does not change any result in Figure 3.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>What a reader knows about Figure 3: 96 of the 408 respondents have at least one missing answer filled in, which the main text does not say. Leaving those answers out moves no estimate by more than 0.02 points and does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Figure 3 caption</p>
+<blockquote>
+<p>Effect of being awarded the NSF graduate research fellowship on political attitudes and behavior. N = 408.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Nine of the ten survey outcomes in Figure 3 contain values that are not possible answers. For eight of them, every such value equals the average answer of the other respondents, so missing answers appear to have been filled in with the average. The question on funding the fellowship programme has 79 such values, of two kinds. The other outcomes have between 6 and 32. Only participation in the March for Science has none. The main text does not mention this.</p>
+<p>I refit each Figure 3 estimate using only the answers respondents actually gave. No estimate moves by more than 0.02 points. The largest change in uncertainty is for funding the fellowship programme: −0.075 (P 0.11) with the filled-in answers, −0.072 (P 0.21) without. Support for the March for Science goes from −0.158 to −0.170, and ideology from −0.186 to −0.196. The comfort rating in the second survey experiment has eight filled-in values.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J20-3">
+<header>
+<span class="id"><a href="#J20-3">J20-3</a></span>
+<h3>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants in the analysis, they are 156 and 0.49.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Two printed numbers in the balance tests section. The 2,119 applicants fall in 156 blocks, not 56, and their mean probability of winning is 0.49, not 0.45. No estimate changes; the analysis weights use the 156 blocks.</p>
+</div>
+<div class="part"><p class="lab">As printed · Balance tests</p>
+<blockquote>
+<p>There are a total of 56 year/field-of-study blocks.</p>
+</blockquote>
+<blockquote>
+<p>These probabilities range from 0.17 to 0.83, with a mean of 0.45 and a median of 0.50.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block, and this holds for all 2,119. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.49, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449), a group the sentence does not name.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>There are a total of 156 year/field-of-study blocks.</p>
+</blockquote>
+<blockquote>
+<p>These probabilities range from 0.17 to 0.83, with a mean of 0.49 and a median of 0.50.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J20-4">
+<header>
+<span class="id"><a href="#J20-4">J20-4</a></span>
+<h3>The replication script posted with the paper does not run as posted.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With these points fixed, the script runs to the end, and its main-text results match the paper apart from the two numbers in <a class="id" href="#J20-3">J20-3</a>.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -293,14 +293,14 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J20-C2">J20-C2</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C2">J20-C2</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C1">J20-C1</a>, <a class="id" href="#J20-R1">J20-R1</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C2">J20-C2</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C1">J20-C1</a>, <a class="id" href="#J20-R1">J20-R1</a>, <a class="id" href="#J20-R2">J20-R2</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J20-4">J20-4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-3">J20-3</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-4">J20-4</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-1">J20-1</a>, <a class="id" href="#J20-2">J20-2</a>, <a class="id" href="#J20-3">J20-3</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J21.html"><span class="dir">Previous</span>J21. Combining climate, economic, and social policy builds public support for climate action in the US</a><a class="next" href="J19.html"><span class="dir">Next</span>J19. Quota sampling using Facebook advertisements</a></nav>
 </main>
 </body>

@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,72 +160,29 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (2)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of Canadians in five provinces, fielded in seven waves between February 2019 and July 2022 and analysed mainly in its July 2022 wave (1,008 respondents). It asks whether opposition to carbon pricing follows what the policy actually costs a household, or what people believe it costs and which party they support. It finds that Conservative voters are about 31 percentage points more likely to oppose carbon pricing than other voters, and that perceived costs predict opposition better than measures of actual cost exposure.</p>
 <p>On the numbers, this is a clean reproduction. The posted scripts ran without changes. Every coefficient, standard error and significance mark in Table 1, 128 cells in all, matches the regenerated table, and the regenerated output files match those posted with the paper. No reported result is overturned.</p>
-<p>This page lists two corrections, both about how the analysis is described, and two clarifications. It rests on a first reproduction pass.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper. Two of them are about how the analysis is described. It rests on a first reproduction pass.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the posted scripts on the posted data and compared the output with every number in the main text, with Table 1, and with the accuracy figures in the Figure 2 caption. I checked each model's sample against the sample the text describes, by survey wave and by province. Where a sentence compares models or summarises a result, I recomputed it for the variables and models the sentence names.</p>
 <p>Not examined. The supplementary tables were not obtained, so they were not compared with the files that generate them. The plotted results in Figures 1 and 3 were not compared point by point with the published figures. Five figures in the text come from outside sources (provincial carbon costs, the share of fossil-fuelled vehicles, the share of revenue returned) and cannot be produced from the replication files. The construction of the survey file from the original survey exports is not in the replication files and was not checked. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J47-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J47-1">
 <header>
-<span class="id"><a href="#J47-C1">J47-C1</a></span>
-<h3>The first two models in Table 1, and the Figure 2 tree, include answers that respondents gave in earlier survey waves, though the paper describes the analysis as cross-sectional and based on the July 2022 wave.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Section 2</p>
-<blockquote>
-<p>While collected as part of a larger longitudinal polling effort, most questions analyzed in this paper were only collected as part of one wave; as a result, the study’s analysis is cross-sectional unless otherwise indicated. Specifically, our analysis uses the pool of respondents who completed the seventh survey wave (July 2022).</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The respondents are the 1,008 who completed the July 2022 wave. But the first two models in Table 1 use every wave in which those respondents answered the questions in the model. The baseline model's 1,666 observations come from 893 people: 831 answers from July 2022, 137 from January 2022 and 698 from the first wave of 2019. Of those 893 people, 659 appear more than once. The perceived-costs model's 732 observations come from 607 people, with 137 answers from January 2022. The tree in Figure 2 is grown on 628 answers from July 2022 and 254 from January 2022. The paper does not say this, and a baseline model with 1,666 observations cannot be read against a sample of 1,008 people.</p>
-<p>Separately, no model in Table 1 uses all 1,008 respondents. Once people with missing answers drop out, the four models rest on 893, 607, 240 and 193 respondents. The full model, the source of the 31-point Conservative estimate, rests on 193.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The cost-exposure model and the full model use July 2022 answers only and are unaffected. Refitted on July 2022 answers alone, the baseline model gives a Conservative difference of 38.6 points (35.3 printed), a rural difference of 12.6 points (9.2 printed) and a similar left-right coefficient. The perceived-costs model gives the same Conservative difference (36.8 points against 36.4) and the same coefficient on the perceived rise in gasoline prices. Allowing for the same person appearing more than once barely changes the standard errors.</p>
-<p>One description in Section 4.3 does rest partly on the earlier answers. In July 2022 answers alone, the perceived increases in household gasoline spending still point toward more opposition, slightly smaller (8 to 13 points, against 10 to 14) and less precisely estimated. The perceived increases in heating costs, negative in the printed model (−10 to −13 points), are close to zero (−4 to +3). The paper does not interpret the heating coefficients. Its main results stand.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J47-C2">
-<header>
-<span class="id"><a href="#J47-C2">J47-C2</a></span>
-<h3>The Figure 2 caption says the decision tree's size was chosen by cross-validation. In the replication code the tree is set to 10 leaves.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Figure 2 caption</p>
-<blockquote>
-<p>The tree was grown using a “greedy” approach where a large tree was grown, and then pruned using cross-validation to return the tree of size 10 that minimizes the out-of-bag error rate.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The script grows a large tree on a random four-fifths of the sample and cuts it back to 10 leaves, a size set in the code. No cross-validation is run, and &quot;out-of-bag error&quot; is a random-forest quantity that a single tree does not have. When I let ten-fold cross-validation choose the size on the same training data, it chooses two leaves: one split, on Conservative support. That small tree classifies the held-out fifth of the sample correctly 65.9 percent of the time, against 64.2 percent for the 10-leaf tree in the figure. The choice is the same under five different random seeds.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The printed accuracy, 64.2 percent, is correct for the plotted tree. Conservative support is the first split either way, which is the use the paper makes of the tree. What the caption overstates is the support for the tree's lower splits, on perceived overall costs, rurality and perceived gasoline costs, which the text reads as the next most important variables: by cross-validation they do not improve out-of-sample accuracy. The paper's regression results, not the tree, carry those claims. The notes in the replication files say the caption quotes an accuracy of 69.48 percent; that figure belongs to a different tree, grown with two more variables, and the caption's 64.2 percent is the right one.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
-<article class="entry" id="J47-R1">
-<header>
-<span class="id"><a href="#J47-R1">J47-R1</a></span>
+<span class="id"><a href="#J47-1">J47-1</a></span>
 <h3>In Table 1, the perceived-cost coefficients are larger in the full model than in the perceived-costs model because the full model rests on a smaller group of respondents, not because of the cost measures it adds.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one claim in Section 4.3. The perceived-cost coefficients are larger in the full model because it rests on the 193 respondents who answered every cost question; holding those respondents fixed, accounting for actual cost exposure leaves the coefficients about where they were, so the check does not support the reading that conditioning on actual costs strengthens the link. The paper's finding that perceptions predict opposition better than actual costs does not change.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Section 4.3</p>
 <blockquote>
 <p>All the (significant) parameter estimates in the perceived costs model (ℳ2 ) also remain statistically significant in the full model, and all significant coefficients increase in substantive magnitude. In other words, when we condition on tangible material factors that would increase households’ costs as a result of a carbon tax, the impact of perceptions and subjective understandings of costs on the general public’s opposition towards carbon taxes increases.</p>
@@ -262,18 +223,18 @@
 <p>Coefficients are percentage points. The perceived heating-cost coefficients and the perceived rise in gasoline prices behave the same way: nearly all the change appears as soon as the sample changes, and adding the cost measures moves them little.</p>
 <p>Read alone, the first sentence also covers the Conservative and left-right coefficients. The Conservative difference falls from 36.4 to 31.1 points, and the left-right coefficient falls from 0.29 to 0.22 and is no longer distinguishable from zero. The sentence that follows shows the claim is about the perceived-cost variables, and for those it holds.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>Perceived costs are more strongly related to opposition among the 193 respondents who answered every cost question than in the larger sample. Holding those respondents fixed, accounting for actual cost exposure leaves the perceived-cost coefficients about where they were. The paper's finding that perceptions predict opposition better than actual costs does not change. What the check does not support is the reading that conditioning on actual costs strengthens the link.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J47-R2">
+<article class="entry" id="J47-2">
 <header>
-<span class="id"><a href="#J47-R2">J47-R2</a></span>
+<span class="id"><a href="#J47-2">J47-2</a></span>
 <h3>The abstract's link between spending on transportation fuel and opposition to carbon pricing is a raw difference that disappears once other factors are held constant. The link with driving to work holds.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the abstract. Its link between fuel spending and opposition is a raw difference that disappears once other factors are held constant, while the link with driving to work holds at about 13 points; the paper's Results already state the careful version. The abstract's next sentence, that partisanship and ideology predict opposition better than these cost measures, holds, and no reported result changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
 <p>Using representative survey data from five Canadian provinces (n = 1008), we find stronger opposition to carbon pricing among Canadians who drive to work and spend more on transportation fuels. However, partisanship and ideology predict opposition better than these objective cost measures.</p>
@@ -283,11 +244,52 @@
 <p>Without other factors, both links are there in the July 2022 answers. 57 percent of those who drive to work oppose carbon pricing, against 44 percent of those who do not. Each additional $100 a month spent on gasoline or diesel goes with 1.6 points more opposition.</p>
 <p>With income, education, partisanship and the other cost measures held constant, driving to work still goes with about 13 points more opposition, in both the cost-exposure model and the full model. This is easy to miss in Table 1: the model includes driving to work together with distance driven, so the printed driving coefficient describes someone who drives zero kilometres a year. Evaluated at the average distance, the difference is 12.8 and 13.1 points. Fuel spending does not survive: its coefficient is slightly negative in both models (−0.9 and −1.2 points per $100 a month).</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The abstract summarises raw differences. The Results already state the careful version: among the transportation measures, only the number of vehicles and the combination of driving to work and distance driven are related to opposition once other factors are held constant. Read with that, the abstract's next sentence, that partisanship and ideology predict opposition better than these cost measures, holds. No reported result changes.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J47-3">
+<header>
+<span class="id"><a href="#J47-3">J47-3</a></span>
+<h3>The first two models in Table 1, and the Figure 2 tree, include answers that respondents gave in earlier survey waves, though the paper describes the analysis as cross-sectional and based on the July 2022 wave.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How the analysis is described, and some coefficients in the first two models of Table 1. Refitted on July 2022 answers alone, the Conservative difference is 38.6 points in the baseline model (35.3 printed) and 36.8 in the perceived-costs model (36.4 printed), and the perceived increases in heating costs, which the paper does not interpret, are close to zero. The cost-exposure and full models use July 2022 answers only, and the paper's main results stand.</p>
+</div>
+<div class="part"><p class="lab">As printed · Section 2</p>
+<blockquote>
+<p>While collected as part of a larger longitudinal polling effort, most questions analyzed in this paper were only collected as part of one wave; as a result, the study’s analysis is cross-sectional unless otherwise indicated. Specifically, our analysis uses the pool of respondents who completed the seventh survey wave (July 2022).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The respondents are the 1,008 who completed the July 2022 wave. But the first two models in Table 1 use every wave in which those respondents answered the questions in the model. The baseline model's 1,666 observations come from 893 people: 831 answers from July 2022, 137 from January 2022 and 698 from the first wave of 2019. Of those 893 people, 659 appear more than once. The perceived-costs model's 732 observations come from 607 people, with 137 answers from January 2022. The tree in Figure 2 is grown on 628 answers from July 2022 and 254 from January 2022. The paper does not say this, and a baseline model with 1,666 observations cannot be read against a sample of 1,008 people.</p>
+<p>Separately, no model in Table 1 uses all 1,008 respondents. Once people with missing answers drop out, the four models rest on 893, 607, 240 and 193 respondents. The full model, the source of the 31-point Conservative estimate, rests on 193.</p>
+<p>Refitted on July 2022 answers alone, the baseline model gives a Conservative difference of 38.6 points (35.3 printed), a rural difference of 12.6 points (9.2 printed) and a similar left-right coefficient. The perceived-costs model gives the same Conservative difference (36.8 points against 36.4) and the same coefficient on the perceived rise in gasoline prices. Allowing for the same person appearing more than once barely changes the standard errors.</p>
+<p>One description in Section 4.3 does rest partly on the earlier answers. In July 2022 answers alone, the perceived increases in household gasoline spending still point toward more opposition, slightly smaller (8 to 13 points, against 10 to 14) and less precisely estimated. The perceived increases in heating costs, negative in the printed model (−10 to −13 points), are close to zero (−4 to +3). The paper does not interpret the heating coefficients.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J47-4">
+<header>
+<span class="id"><a href="#J47-4">J47-4</a></span>
+<h3>The Figure 2 caption says the decision tree's size was chosen by cross-validation. In the replication code the tree is set to 10 leaves.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How much the tree's lower splits can bear. Its size was set in the code, not chosen by cross-validation, and cross-validation keeps only the first split, on Conservative support, which is the use the paper makes of the tree; the printed accuracy of 64.2 percent is correct for the plotted tree. The paper's regression results, not the tree, carry the claims about the next most important variables.</p>
+</div>
+<div class="part"><p class="lab">As printed · Figure 2 caption</p>
+<blockquote>
+<p>The tree was grown using a “greedy” approach where a large tree was grown, and then pruned using cross-validation to return the tree of size 10 that minimizes the out-of-bag error rate.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script grows a large tree on a random four-fifths of the sample and cuts it back to 10 leaves, a size set in the code. No cross-validation is run, and &quot;out-of-bag error&quot; is a random-forest quantity that a single tree does not have. When I let ten-fold cross-validation choose the size on the same training data, it chooses two leaves: one split, on Conservative support. That small tree classifies the held-out fifth of the sample correctly 65.9 percent of the time, against 64.2 percent for the 10-leaf tree in the figure. The choice is the same under five different random seeds.</p>
+<p>What the caption overstates is the support for the tree's lower splits, on perceived overall costs, rurality and perceived gasoline costs, which the text reads as the next most important variables: by cross-validation they do not improve out-of-sample accuracy. The notes in the replication files say the caption quotes an accuracy of 69.48 percent; that figure belongs to a different tree, grown with two more variables, and the caption's 64.2 percent is the right one.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -303,11 +305,11 @@
 <tr><td><code>00f_05_robustness_original_patched.R</code></td><td>The posted robustness script, unchanged apart from a header line</td><td></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs the posted scripts step by step and logs every step that fails</td><td><a href="#summary">Summary</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by province and survey wave</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the paper against the regenerated output, including every cell of Table 1</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C2">J47-C2</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>Which survey waves each model draws on, the models refitted on July 2022 answers alone, the change from the perceived-costs model to the full model on a common sample, the driving and fuel-spending results, and the size of tree that cross-validation would choose</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C1">J47-C1</a>, <a class="id" href="#J47-C2">J47-C2</a>, <a class="id" href="#J47-R1">J47-R1</a>, <a class="id" href="#J47-R2">J47-R2</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the paper against the regenerated output, including every cell of Table 1</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-4">J47-4</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>Which survey waves each model draws on, the models refitted on July 2022 answers alone, the change from the perceived-costs model to the full model on a common sample, the driving and fuel-spending results, and the size of tree that cross-validation would choose</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-1">J47-1</a>, <a class="id" href="#J47-2">J47-2</a>, <a class="id" href="#J47-3">J47-3</a>, <a class="id" href="#J47-4">J47-4</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><span class="prev"></span><a class="next" href="J43.html"><span class="dir">Next</span>J43. The effect of policy traceability on legislative incentives</a></nav>
 </main>
 </body>

@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,28 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (1)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (3)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports two survey experiments. One was run on 688 state legislators and legislative staff, the other on a public sample of 1,250. Respondents read short descriptions of policy proposals whose features were varied at random, including whether the problem and its solution could be traced to legislators' actions, how simple the solution was, and how long it would take to work. They then rated each proposal.</p>
-<p>This page lists one correction to the paper and two clarifications of its results.</p>
+<p>This page has three notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the paper's models from its replication data and compared the output with the numbers in the text and figures. I reconciled every sample size the paper prints, and tabulated every level of every randomised feature in each vignette. I ran the analysis as it was registered before the study. Where the paper compares the two samples, or two subgroups, by setting their results side by side, I ran the formal test of the difference.</p>
 <p>Not examined. The other experiments carried in the same surveys. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J43-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J43-1">
 <header>
-<span class="id"><a href="#J43-C1">J43-C1</a></span>
+<span class="id"><a href="#J43-1">J43-1</a></span>
 <h3>A coding error left 67 of the 688 elite respondents out of every model. With them included, a longer time to solve the problem modestly lowers elite support for a policy, where the paper reports no effect.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One result for elites. With all 688 elite respondents included, a longer time to see results modestly lowers elite support for a policy, as it does in the public, where the paper reports no effect; three sentences change with it. The estimates for traceability and the other features move by no more than a few thousandths and every stated result for them stands, and the public-sample results are unaffected.</p>
+</div>
 <div class="part"><p class="lab">As printed · Results</p>
 <blockquote>
 <p>However, the time that a policy solution takes to see results has no effects on elites' evaluations of the policy, perhaps reflecting the long timescale of policy enactment, implementation, and solving the problem.</p>
@@ -183,33 +189,30 @@
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>Two of the four vignettes describe the longest time horizon as &quot;fifteen years or more&quot;. The other two write it as &quot;15 years or more&quot;. The analysis code for the elite sample recognised only the second spelling. The 67 elite respondents who were assigned the longest horizon in the healthcare and tax vignettes were therefore treated as missing and dropped from every model, which ran on 621 respondents. The code for the public sample recognised both spellings.</p>
-<p>With all 688 included, moving from six months to fifteen years lowers elite support by 0.036 on the paper's index of policy support (s.e. 0.017, P 0.03). The published estimate is −0.009 (P 0.65). The estimate is negative on each of the four separate outcomes.</p>
+<p>With all 688 included, moving from six months to fifteen years lowers elite support by 0.036 on the paper's index of policy support (s.e. 0.017, P 0.03). The published estimate is −0.009 (P 0.65). The estimate is negative on each of the four separate outcomes. The tax vignette remains the one with a clear effect of time on its own.</p>
 </div>
 <div class="part"><p class="lab">Corrected statement</p>
 <p>Longer time horizons modestly reduce support among elites, as they do in the public sample (−0.030, P 0.02). The two groups do not differ on this feature (P 0.56). Three sentences change with it: the one quoted above; the statement in the introduction that the time horizon did not affect support in either group; and the sentence in the Results that begins &quot;Unlike elites, the public appears more sensitive to the timeframe&quot;. The corrected result matches the hypothesis registered before the study.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The paper's findings on traceability. The estimates for problem traceability, solution traceability, simplicity, probability of success and side effects move by no more than a few thousandths, and every stated result for them stands. The public-sample results are unaffected. The tax vignette remains the one with a clear effect of time on its own.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
-<article class="entry" id="J43-R1">
+<article class="entry" id="J43-2">
 <header>
-<span class="id"><a href="#J43-R1">J43-R1</a></span>
+<span class="id"><a href="#J43-2">J43-2</a></span>
 <h3>The paper compares elites with the public by setting the two samples' results side by side. Tested directly, the two groups differ on solution traceability and on simplicity. The difference on problem traceability is not conclusive.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the abstract's comparison of elites and the public. Tested directly, the gap between them is clear for solution traceability, and elites favour simple solutions more strongly than the public; for problem traceability the public estimate is smaller than the elite one, but the gap could be chance. Each statement in the abstract describes its own sample accurately, and no result the paper reports changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
 <p>We find that elites are responsive to both policy traceability and problem traceability—whether a policy problem itself can be linked to elite actions. By contrast, prospective voters are indifferent to both forms of traceability. With respect to other policy attributes, elites and mass publics share similar preferences.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The table gives, for each feature, how much its effect on the support index differs between the two samples, with the test of that difference. The elite estimates use the corrected coding from <a class="id" href="#J43-C1">J43-C1</a>.</p>
+<p>The table gives, for each feature, how much its effect on the support index differs between the two samples, with the test of that difference. The elite estimates use the corrected coding from <a class="id" href="#J43-1">J43-1</a>.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -253,18 +256,18 @@
 </table></div>
 <p></p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>Each statement in the abstract describes its own sample accurately. The direct comparison adds two things. For solution traceability the gap between elites and the public is clear. For problem traceability the public estimate is smaller than the elite one, +0.012 against +0.035, but the gap between them could be chance. And while both groups favour simple solutions, as the Results say, elites favour them more strongly. This does not change any result the paper reports.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J43-R2">
+<article class="entry" id="J43-3">
 <header>
-<span class="id"><a href="#J43-R2">J43-R2</a></span>
+<span class="id"><a href="#J43-3">J43-3</a></span>
 <h3>The public sample of 1,250 counts everyone assigned a vignette. The public-sample models rest on the 1,094 who answered at least one.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one printed sample size. The public-sample estimates rest on the 1,094 respondents who rated at least one vignette; the printed 1,250 is correct as the number recruited.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Research design</p>
 <blockquote>
 <p>The public sample (n = 1250) was recruited in November 2021 using Lucid Theorem.</p>
@@ -272,9 +275,6 @@
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>Of the 1,250 respondents, 1,094 rated at least one vignette and 1,069 rated both. The public-sample models use those 2,163 ratings.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The number of people behind the public-sample estimates is 1,094. The printed figure is correct as the number recruited.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -285,12 +285,12 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>01_floor_checks.R</code></td><td>Every sample size the paper prints, the completeness of each variable, and the main estimates against the text</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-R2">J43-R2</a></td></tr>
-<tr><td><code>02_time_level_defect.R</code></td><td>The time-to-solve coding error and every model rerun with it repaired</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-C1">J43-C1</a></td></tr>
-<tr><td><code>03_claims_checks.R</code></td><td>Direct tests of the comparisons the paper makes between samples and subgroups, and the analysis as registered</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-C1">J43-C1</a>, <a class="id" href="#J43-R1">J43-R1</a></td></tr>
+<tr><td><code>01_floor_checks.R</code></td><td>Every sample size the paper prints, the completeness of each variable, and the main estimates against the text</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-3">J43-3</a></td></tr>
+<tr><td><code>02_time_level_defect.R</code></td><td>The time-to-solve coding error and every model rerun with it repaired</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-1">J43-1</a></td></tr>
+<tr><td><code>03_claims_checks.R</code></td><td>Direct tests of the comparisons the paper makes between samples and subgroups, and the analysis as registered</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-1">J43-1</a>, <a class="id" href="#J43-2">J43-2</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J47.html"><span class="dir">Previous</span>J47. Partisanship and perceived costs predict carbon pricing opposition better than objective costs</a><a class="next" href="J42.html"><span class="dir">Next</span>J42. How publics in small-island states view climate change and international responses to it</a></nav>
 </main>
 </body>

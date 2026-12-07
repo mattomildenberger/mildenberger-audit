@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,48 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (3)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter files and compares the two groups on partisanship, voting and demographics. It finds that solar households are only slightly more Democratic than their neighbours and that they vote more often, especially in primary elections.</p>
-<p>This page lists three corrections to the paper and one clarification. It rests on a first reproduction pass. The regression in Table 2 could not be regenerated from the replication files; the rest of the main-text results that the files cover reproduce.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. The regression in Table 2 could not be regenerated from the replication files; the rest of the main-text results that the files cover reproduce.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's replication script and recomputed, from the replication files, the descriptive statistics in Table 1, the sample sizes in the text and figure captions, the comparisons of partisanship, party registration and voting between solar and neighbouring households, the demographic comparisons in the text, and the estimates plotted in Figures 2, 4, 5 and 6. I checked the completeness of each variable by household type, by solar-density group and by state. I fitted the Table 2 regression as the script specifies it and under the other specifications the files allow.</p>
 <p>Not examined. The plotted estimates were not compared point by point with the published figures. The supplementary tables were not obtained. Several results cannot be regenerated because the replication files do not contain the data or code for them: Figures 1 and 3, the Project Sunroof comparisons, the political donation figures, the comparisons by state renewable energy and net metering policy, and the statement about the metropolitan location of the sample. The construction of the sample before the replication files (the satellite coding, the choice of neighbours and the voter-file match) was not checked. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J18-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J18-1">
 <header>
-<span class="id"><a href="#J18-C1">J18-C1</a></span>
+<span class="id"><a href="#J18-1">J18-1</a></span>
+<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients predicting solar, not differences between solar and neighbouring households. Those differences are about 5 points each.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read three figures in the Discussion. Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say; the Discussion's 13 and 10 points answer a different question, how much each characteristic raises the chance that a household has solar. For primary voting the two readings give similar numbers, and no result the paper reports changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>All things being equal, when comparing a house having solar panels with its neighbours, our analysis suggests that the people living in the house with solar panels are more likely to own their home (by 13 percentage points), identify as White, non-Hispanic (by 10 percentage points) and participate in elections (by 9 percentage points).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The three numbers are the Table 2 coefficients for homeownership, White residents and primary voting. Table 2 predicts whether a household has solar from its characteristics. Its homeownership coefficient says that, with the other characteristics held constant, a household of homeowners is 13 points more likely to be a solar household than a household of renters. It does not say that solar households own their homes 13 points more often than their neighbours. That comparison is in Table 1 and the Results: 93.7 percent of solar households own their home against 88.4 percent of neighbouring households, a gap of 5 points, and 78.2 percent against 73.4 percent are White, non-Hispanic, also about 5 points. The Results describe both gaps as about five points.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J18-2">
+<header>
+<span class="id"><a href="#J18-2">J18-2</a></span>
 <h3>Table 2, the regression predicting which households have solar, cannot be regenerated from the replication files, and the posted script fits a different model from the one the table describes.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Whether Table 2 can be checked: the model its note describes cannot be fitted from the replication files, and the posted script fits a different one. In the two closest fits the files allow, every coefficient keeps its printed sign and the three the paper discusses stay close to the printed values; the income coefficient is about a third smaller. Whether the printed estimates are exactly right cannot be established without the county variable.</p>
+</div>
 <div class="part"><p class="lab">As printed · Table 2, note</p>
 <blockquote>
 <p>Model includes county fixed effects.</p>
@@ -258,34 +284,20 @@
 </table></div>
 <p></p>
 <p>The Discussion's figures of 13, 10 and 9 percentage points are the printed Table 2 coefficients for homeownership, White residents and primary voting. On the two fits above they would be 11, 8 and 8, or 14, 8 and 8.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Every coefficient has the same sign in both fits as in the printed table, and the three the paper discusses are close to the printed values. The coefficient on primary voting, which supports the paper's statement that the difference in primary participation persists after accounting for demographics, is 0.080 and 0.083 against the printed 0.086, with standard errors of about 0.02. The coefficient on income is about a third smaller than printed in both fits. Whether the printed estimates are exactly right cannot be established without the county variable.</p>
+<p>The coefficient on primary voting, which supports the paper's statement that the difference in primary participation persists after accounting for demographics, is 0.080 and 0.083 against the printed 0.086, with standard errors of about 0.02.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J18-C2">
+<article class="entry" id="J18-3">
 <header>
-<span class="id"><a href="#J18-C2">J18-C2</a></span>
-<h3>The replication script posted with the paper does not run as posted.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The script fits the Table 2 regression on the file of paired households, using a variable it creates a line earlier on the other data file. That step fails under any version of R. The script also does not load its data files, opens a graphics window that exists only on a Mac, and loads a package it never uses. Under current versions of R and its packages, the four calls that print the descriptive tables and the four paired t-tests also fail. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>With those changes, the descriptive statistics in Table 1 and the paired comparisons of partisanship, party registration and voting reported in the text reproduce. No analysis line was altered. Table 2 is discussed in <a class="id" href="#J18-C1">J18-C1</a>.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J18-C3">
-<header>
-<span class="id"><a href="#J18-C3">J18-C3</a></span>
+<span class="id"><a href="#J18-3">J18-3</a></span>
 <h3>The test statistic for the income difference between solar and neighbouring households is misprinted.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One printed test statistic. The t statistic for the income difference is −3.77, not −1.47. The income difference, its P value and its effect size are as printed.</p>
+</div>
 <div class="part"><p class="lab">As printed · Results, demographic attributes</p>
 <blockquote>
 <p>Solar households have incomes on average US$12,000 higher than neighbouring households (t(6,309) = −1.47, P = 0.0002, Cohen's d = 0.09)</p>
@@ -299,34 +311,23 @@
 <p>(t(6,309) = −3.77, P = 0.0002, Cohen's d = 0.09)</p>
 </blockquote>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The income difference, its P value and its effect size are as printed.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
-<article class="entry" id="J18-R1">
+<article class="entry" id="J18-4">
 <header>
-<span class="id"><a href="#J18-R1">J18-R1</a></span>
-<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients predicting solar, not differences between solar and neighbouring households. Those differences are about 5 points each.</h3>
+<span class="id"><a href="#J18-4">J18-4</a></span>
+<h3>The replication script posted with the paper does not run as posted.</h3>
 </header>
-<div class="part"><p class="lab">The paper says · Discussion</p>
-<blockquote>
-<p>All things being equal, when comparing a house having solar panels with its neighbours, our analysis suggests that the people living in the house with solar panels are more likely to own their home (by 13 percentage points), identify as White, non-Hispanic (by 10 percentage points) and participate in elections (by 9 percentage points).</p>
-</blockquote>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With six changes to the script and no analysis line altered, the descriptive statistics in Table 1 and the paired comparisons of partisanship, party registration and voting reproduce. Table 2 is discussed in <a class="id" href="#J18-2">J18-2</a>.</p>
 </div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>The three numbers are the Table 2 coefficients for homeownership, White residents and primary voting. Table 2 predicts whether a household has solar from its characteristics. Its homeownership coefficient says that, with the other characteristics held constant, a household of homeowners is 13 points more likely to be a solar household than a household of renters. It does not say that solar households own their homes 13 points more often than their neighbours. That comparison is in Table 1 and the Results: 93.7 percent of solar households own their home against 88.4 percent of neighbouring households, a gap of 5 points, and 78.2 percent against 73.4 percent are White, non-Hispanic, also about 5 points. The Results describe both gaps as about five points.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say. The Discussion's larger figures answer a different question: how much each characteristic raises the chance that a household has solar. For primary voting the two readings happen to give similar numbers. This does not change any result the paper reports.</p>
+<div class="part"><p class="lab">The problem</p>
+<p>The script fits the Table 2 regression on the file of paired households, using a variable it creates a line earlier on the other data file. That step fails under any version of R. The script also does not load its data files, opens a graphics window that exists only on a Mac, and loads a package it never uses. Under current versions of R and its packages, the four calls that print the descriptive tables and the four paired t-tests also fail. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -334,13 +335,13 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J18-C2">J18-C2</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C2">J18-C2</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C1">J18-C1</a>, <a class="id" href="#J18-C3">J18-C3</a>, <a class="id" href="#J18-R1">J18-R1</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C1">J18-C1</a>, <a class="id" href="#J18-C3">J18-C3</a>, <a class="id" href="#J18-R1">J18-R1</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J18-4">J18-4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-4">J18-4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-1">J18-1</a>, <a class="id" href="#J18-2">J18-2</a>, <a class="id" href="#J18-3">J18-3</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-1">J18-1</a>, <a class="id" href="#J18-2">J18-2</a>, <a class="id" href="#J18-3">J18-3</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J19.html"><span class="dir">Previous</span>J19. Quota sampling using Facebook advertisements</a><a class="next" href="J17.html"><span class="dir">Next</span>J17. How will climate change shape climate opinion?</a></nav>
 </main>
 </body>

@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,44 +160,28 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (1)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#notes">Notes</a> (2)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper combines interviews with eighteen senior congressional staffers and a 2016 survey of 101 senior staffers. It asks how congressional offices learn what their constituents think. The survey included an experiment: staffers read about a hypothetical batch of letters on a bill, with the number of letters, their position, their wording and the identity of the writers varied at random, and said how they would treat them.</p>
-<p>This page lists one correction and one clarification. It rests on a first reproduction pass. Every survey result in the main text that the replication files cover was reproduced, and no reported result changes.</p>
+<p>This page has two notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. Every survey result in the main text that the replication files cover was reproduced, and no reported result changes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's replication script on its survey file and recomputed every number in the main text that comes from the survey: the sample size, the shares of staffers by party who rated each consideration important, every mean and standard deviation in Table 2, and every difference, standard error and P value reported for the experiment. I checked the experimental group sizes in note 18 and counted how many respondents answered each question.</p>
-<p>Not examined. The interviews, which carry most of the paper's argument, and Table 1, which summarises them. The number of offices (91), the response rate (9.6 percent) and the statement that respondents' offices are representative of Congress in ideology: the replication files do not contain what would be needed to check them. The bar heights in Figures 1 and 2 were computed but not compared point by point with the published figures. Two printed shares were matched only approximately and are not listed below: Democratic staff as a share of the sample (printed 54 percent; 54 of 101, or 53.5 percent) and Democratic staffers who rated opinion in their constituency important (printed 76 percent; 40 of 52, or 76.9 percent). The works the paper cites were not read against the sentences that cite them.</p>
+<p>Not examined. The interviews, which carry most of the paper's argument, and Table 1, which summarises them. The number of offices (91), the response rate (9.6 percent) and the statement that respondents' offices are representative of Congress in ideology: the replication files do not contain what would be needed to check them. The bar heights in Figures 1 and 2 were computed but not compared point by point with the published figures. Two printed shares were matched only approximately and are not among the notes: Democratic staff as a share of the sample (printed 54 percent; 54 of 101, or 53.5 percent) and Democratic staffers who rated opinion in their constituency important (printed 76 percent; 40 of 52, or 76.9 percent). The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J26-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J26-1">
 <header>
-<span class="id"><a href="#J26-C1">J26-C1</a></span>
-<h3>The replication script posted with the paper stops at its first step, because it loads a data file under a different name from the one posted.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The script loads a file named <code>replication.rda</code>. The data file posted with it is named <code>replication_POP.Rda</code>. Run as posted, in a folder holding the posted files, the script stops at that line. Two further points stop it on most computers: it opens its graphics windows with a command that exists only on a Mac, and it saves the figures into a folder it does not create.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Any result. With the file name corrected and the figure-saving lines adapted, the script runs from start to finish. It reproduces every mean and standard deviation in Table 2 and every difference and P value reported for the experiment. Seven of the nine standard errors in the text match its output; the other two match the equal-variance version of the same test.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
-<article class="entry" id="J26-R1">
-<header>
-<span class="id"><a href="#J26-R1">J26-R1</a></span>
+<span class="id"><a href="#J26-1">J26-1</a></span>
 <h3>In the survey experiment on letters to congressional offices, the results rest on the 82 staffers who answered the questions (81 for representativeness), not the 101 counted in note 18.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The number of staffers the experiment rests on: 82 who answered the questions (81 for representativeness), not the 101 counted in note 18, which are the numbers assigned. The printed standard errors and P values were already computed on those 82, so no reported result changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Note 18</p>
 <blockquote>
 <p>Sample sizes for each treatment condition as follows. Number of letters: 2 (n = 29), 20 (n = 35), 200 (n = 37).</p>
@@ -202,11 +190,23 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>Note 18 gives the number of staffers assigned to each condition, and those numbers are right. Of the 101 assigned, 19 answered none of the three questions about the letters. Table 2 and every test in the text therefore rest on 82 respondents, and on 81 for how representative the letters were. In the smallest condition, letters from members of a citizens group, 17 of the 21 assigned answered. Skipping was somewhat more common in two of the conditions: 26 percent of staffers shown opposing letters skipped the questions against 10 percent of those shown supporting letters, and 26 percent against 12 for similar against different wording. Differences of that size could be chance (P 0.07 and 0.12). The paper does not state these numbers. The shares in the text are shares of those who answered: &quot;nearly two-thirds&quot; likely to mention the letters is 62 percent of 82.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>Read the experiment as resting on 82 staffers. The printed standard errors and P values were already computed on those 82, so no reported result changes.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J26-2">
+<header>
+<span class="id"><a href="#J26-2">J26-2</a></span>
+<h3>The replication script posted with the paper stops at its first step, because it loads a data file under a different name from the one posted.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With the file name corrected and the figure-saving lines adapted, the script runs from start to finish. It reproduces every mean and standard deviation in Table 2 and every difference and P value reported for the experiment; seven of the nine standard errors in the text match its output, and the other two match the equal-variance version of the same test.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script loads a file named <code>replication.rda</code>. The data file posted with it is named <code>replication_POP.Rda</code>. Run as posted, in a folder holding the posted files, the script stops at that line. Two further points stop it on most computers: it opens its graphics windows with a command that exists only on a Mac, and it saves the figures into a folder it does not create.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -214,14 +214,14 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs, each change listed at the top</td><td><a class="id" href="#J26-C1">J26-C1</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-C1">J26-C1</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and how many respondents answered each question, by party and by experimental condition</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-R1">J26-R1</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and Table 2, recomputed from the survey file</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-C1">J26-C1</a>, <a class="id" href="#J26-R1">J26-R1</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The posted script run unchanged; respondents assigned against respondents answering in the experiment; the printed standard errors under two versions of the same test</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-C1">J26-C1</a>, <a class="id" href="#J26-R1">J26-R1</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs, each change listed at the top</td><td><a class="id" href="#J26-2">J26-2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-2">J26-2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and how many respondents answered each question, by party and by experimental condition</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-1">J26-1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and Table 2, recomputed from the survey file</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-1">J26-1</a>, <a class="id" href="#J26-2">J26-2</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The posted script run unchanged; respondents assigned against respondents answering in the experiment; the printed standard errors under two versions of the same test</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J26-1">J26-1</a>, <a class="id" href="#J26-2">J26-2</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J27.html"><span class="dir">Previous</span>J27. The development of climate institutions in the United States</a><a class="next" href="J23.html"><span class="dir">Next</span>J23. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
 </main>
 </body>

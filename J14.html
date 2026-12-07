@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,28 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#notes">Notes</a> (5)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports six surveys, of the American and Chinese publics, of international relations scholars and of congressional staff, run between 2014 and 2016. Each asked respondents what they believe about climate change and what share of other people they think hold the same beliefs. The March 2015 survey of Americans included an experiment that told some respondents how many Chinese people believe global warming is happening.</p>
-<p>This page lists four corrections to the paper and one clarification.</p>
+<p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model. Where the paper compares two groups by eye, I ran the formal test of the difference.</p>
 <p>Not examined. The statement in footnote 92 that results are similar with other numbers of topics. The second topic model, in the online appendix, whose texts are not among the replication files. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J14-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J14-1">
 <header>
-<span class="id"><a href="#J14-C1">J14-C1</a></span>
+<span class="id"><a href="#J14-1">J14-1</a></span>
 <h3>Footnote 91 and the legend of the two lower panels of Figure 8 state the one significant difference in the topic model the wrong way round.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the one significant difference in Figure 8. Respondents who do not think climate change is happening, not those who do, are more likely to give a science-based reason for why other people think it is. The paper's conclusion from Figure 8 stands: the two groups attribute similar reasons to others, the differences are small, and all but this one are not statistically significant.</p>
+</div>
 <div class="part"><p class="lab">As printed · Footnote 91</p>
 <blockquote>
 <p>The one significant effect is that those thinking climate change is happening are more likely to talk about a science-based justification for why climate change is happening.</p>
@@ -187,33 +193,18 @@
 <div class="part"><p class="lab">Corrected statement</p>
 <p>The one significant effect is that respondents who do not think climate change is happening are more likely to give a science-based reason when explaining why other people think it is.</p>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The paper's conclusion from Figure 8: people who do and do not accept climate change attribute similar reasons to others, the differences between them are small, and all but one are not statistically significant.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J14-C2">
+<article class="entry" id="J14-2">
 <header>
-<span class="id"><a href="#J14-C2">J14-C2</a></span>
-<h3>The paper gives two different sample sizes for the survey of congressional staff, and the replication data hold a third.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. Which printed figures are right cannot be settled from the replication files.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Figure 7 and Figure 6 reproduce from the replication data as published.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J14-C3">
-<header>
-<span class="id"><a href="#J14-C3">J14-C3</a></span>
+<span class="id"><a href="#J14-2">J14-2</a></span>
 <h3>The outcome of the survey experiment is described as a compliance scale. It is a measure of support for the agreement.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The name of the experiment's outcome. It is support for the agreement on a 0 to 10 scale, not a compliance scale. The estimate is unchanged, reproducing as 0.349, and the sentence itself already describes it as an increase in support.</p>
+</div>
 <div class="part"><p class="lab">As printed · Results</p>
 <blockquote>
 <p>On average, exposing individuals to this information increased support for the treaty by 0.35 on our 0–10 compliance scale which, while relatively small, was significantly different from zero.</p>
@@ -227,36 +218,33 @@
 <p>On average, exposing individuals to this information increased support for the treaty by 0.35 on our 0–10 support scale which, while relatively small, was significantly different from zero.</p>
 </blockquote>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The estimate, which reproduces as 0.349 (s.e. 0.112, P 0.002), and the sentence's own description of it as an increase in support.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J14-C4">
+<article class="entry" id="J14-3">
 <header>
-<span class="id"><a href="#J14-C4">J14-C4</a></span>
-<h3>The replication script does not run as posted, and the replication files do not cover Figure 5 or the survey experiment.</h3>
+<span class="id"><a href="#J14-3">J14-3</a></span>
+<h3>The paper gives two different sample sizes for the survey of congressional staff, and the replication data hold a third.</h3>
 </header>
-<div class="part"><p class="lab">The problem</p>
-<p>The script loads four data files by names that differ from the names of the files posted with it, so it stops at the first one. It also points to a folder that exists only on the computer it was written on, and opens a graphics window that exists only on a Mac. The data and code for the March 2015 survey of Americans are not among the replication files. That survey is the source of Figure 5, the experiment and the mediation analysis. The topic model behind Figure 8 reproduces from the fitted model that was posted; fitted again from the texts with current software, it produces different topics.</p>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Two printed sample sizes. The staff survey is printed as 108 and as 106 and the replication data hold 101; the scholars' poll is printed as 1,054 and the data hold 1,042. Which printed figures are right cannot be settled from the replication files, and Figures 6 and 7 reproduce from the replication data as published.</p>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>With the file names matched, every figure the script covers reproduces. From the study's own files, Figure 5, the experiment's effect and the mediation estimate reproduce as printed.</p>
+<div class="part"><p class="lab">The problem</p>
+<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. Which printed figures are right cannot be settled from the replication files.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong here.</p>
-<article class="entry" id="J14-R1">
+<article class="entry" id="J14-4">
 <header>
-<span class="id"><a href="#J14-R1">J14-R1</a></span>
+<span class="id"><a href="#J14-4">J14-4</a></span>
 <h3>For the March 2015 survey of Americans, the sample size in Table 1 is the number of respondents in the mediation analysis. The experiment's main estimate uses a slightly larger group.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Which analysis one printed number describes. The 2,073 in Table 1 is correct for the mediation analysis; the experiment's effect of 0.35 rests on 2,109 respondents. No result the paper reports changes.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Table 1</p>
 <blockquote>
 <p>2073</p>
@@ -265,11 +253,23 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>The survey recorded 2,203 responses. The analysis drops respondents who finished in less than about half the median time, leaving 2,109, and the experiment's effect on support is estimated on those. The mediation analysis needs complete answers on several further questions, which leaves 2,073.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The figure in Table 1 is correct for the mediation analysis. The experiment's effect of 0.35 rests on 2,109 respondents. This does not change any result the paper reports.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
+</div>
+</article>
+<article class="entry" id="J14-5">
+<header>
+<span class="id"><a href="#J14-5">J14-5</a></span>
+<h3>The replication script does not run as posted, and the replication files do not cover Figure 5 or the survey experiment.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With the file names matched, every figure the script covers reproduces, and from the study's own files Figure 5, the experiment's effect and the mediation estimate reproduce as printed.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script loads four data files by names that differ from the names of the files posted with it, so it stops at the first one. It also points to a folder that exists only on the computer it was written on, and opens a graphics window that exists only on a Mac. The data and code for the March 2015 survey of Americans are not among the replication files. That survey is the source of Figure 5, the experiment and the mediation analysis. The topic model behind Figure 8 reproduces from the fitted model that was posted; fitted again from the texts with current software, it produces different topics.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -277,17 +277,17 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J14-C4">J14-C4</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it and prints every summary table it builds</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C4">J14-C4</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against Table 1, the completeness of each variable, and the poll of international relations scholars</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C2">J14-C2</a></td></tr>
-<tr><td><code>03_stm.R</code></td><td>Figure 8 from the fitted topic model, and the model fitted again from the texts</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C1">J14-C1</a>, <a class="id" href="#J14-C4">J14-C4</a></td></tr>
-<tr><td><code>04_stm_sign.R</code></td><td>Which group the significant contrast in Figure 8 favours</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C1">J14-C1</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and prints every summary table it builds</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against Table 1, the completeness of each variable, and the poll of international relations scholars</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
+<tr><td><code>03_stm.R</code></td><td>Figure 8 from the fitted topic model, and the model fitted again from the texts</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>04_stm_sign.R</code></td><td>Which group the significant contrast in Figure 8 favours</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
 <tr><td><code>05_checks.R</code></td><td>Formal tests of the comparisons the paper makes between groups</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C3">J14-C3</a>, <a class="id" href="#J14-C4">J14-C4</a>, <a class="id" href="#J14-R1">J14-R1</a></td></tr>
+<tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-2">J14-2</a>, <a class="id" href="#J14-4">J14-4</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
 <tr><td><code>07_fig5_forty.R</code></td><td>The estimate described in the text as 40 per cent</td><td></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J15.html"><span class="dir">Previous</span>J15. Legislative staff and representation in Congress</a><a class="next" href="J13.html"><span class="dir">Next</span>J13. The political logics of clean energy transitions</a></nav>
 </main>
 </body>

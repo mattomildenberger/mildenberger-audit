@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -157,26 +161,69 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#notes">Notes</a> (6)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a five-wave panel survey of Canadians, run from February 2019 to May 2020 as the federal carbon tax and rebate took effect. The fourth wave included an experiment that showed respondents in Ontario and Saskatchewan their true rebate amount. The paper also reports a December 2019 survey of about a thousand Swiss residents, with an encouragement to look up their own rebate.</p>
-<p>This page lists four corrections to the paper and two clarifications of its results.</p>
+<p>This page has six notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the deposited scripts for both countries, after changing them so that they run, and compared their output with the numbers in the paper's text, with Table 1, and with Supplementary Tables A1 and A4. I checked the panel's size and attrition in each wave, separately for provinces with and without the federal rebate. I calculated what size of effect the Canadian experiment could have detected.</p>
 <p>Not examined. The balance table in Supplementary Section 13 could not be regenerated from the deposit. Each respondent's true rebate amount was taken as given. The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
-<article class="entry" id="J30-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J30-1">
 <header>
-<span class="id"><a href="#J30-C1">J30-C1</a></span>
+<span class="id"><a href="#J30-1">J30-1</a></span>
+<h3>In the Canadian experiment, rebate information changed respondents' belief about whether they came out ahead. It did not change their support for carbon pricing. The abstract describes the result as an effect on support.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the abstract's sentence on Canada. In the Canadian experiment, rebate information made respondents more likely to see themselves as net losers and left their support for carbon pricing unchanged, as the paper's Results state; the experiment could not have detected an effect on support of the size found in Switzerland, so the two countries' results on support are not shown to differ. No result reported in the paper's Results section changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>Experimental provision of individualized information about true rebate amounts had modest impacts on public support in Switzerland but potentially deleterious effects on support in Canada, especially among Conservative voters.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper's Results state the Canadian finding precisely. Support for carbon pricing did not change (−0.034 on a four-point scale, P 0.75). What changed was the belief that the rebate covered the household's carbon tax costs, which fell. The paper reports that shift as concentrated among Conservative supporters. The abstract's single sentence folds the two outcomes together.</p>
+<p>The Canadian experiment compared 208 respondents shown their rebate with 220 who were not. A study of that size can detect a change in support of about a quarter of a standard deviation or more. The effect found in Switzerland was a fifth to a quarter of a standard deviation.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J30-2">
+<header>
+<span class="id"><a href="#J30-2">J30-2</a></span>
+<h3>The printed estimates from the Swiss experiment cannot be reproduced from the deposited data.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Three printed estimates from the Swiss experiment, which the deposited data do not produce: the deposit gives 0.220 for the effect on support for the current scheme, against 0.18885 printed, and 0.135 and 0.117 for the two questions on raising the tax, against 0.062 and 0.112. The direction and statistical significance of the effect on support for the current scheme stand, as do the absence of a significant effect on raising the tax and the pattern across political sides.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>Unlike in Canada, we find personal rebate information increased support for the current scheme on a four-point scale by around one-fifth of a standard deviation (DIM = 0.18885, s.e. = 0.06155, P &lt; 0.01; Fig. 5a).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The deposited Swiss file and script give 0.220 (s.e. 0.065) for this estimate, about a quarter of a standard deviation. For the two questions on raising the tax, the paper prints 0.062 and 0.112; the deposit gives 0.135 and 0.117. No variation on the analysis that I tried brings the first estimate below 0.20. The printed figures may come from a different version of the data file; I have not found it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet. The source of the printed figures is being traced.</p>
+</div>
+</article>
+<article class="entry" id="J30-3">
+<header>
+<span class="id"><a href="#J30-3">J30-3</a></span>
 <h3>Four percentages in the paragraph on Canadians' awareness of the rebate are wrong.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Four printed percentages on awareness of the rebate. The share in Ontario who did not know is 28 percent rather than 17, closer to the provinces with no rebate; the range in those provinces is 33 to 38 percent, and the Alberta and British Columbia shares incorrectly reporting a rebate are the other way round. The paper's point that awareness of the rebate was low stands.</p>
+</div>
 <div class="part"><p class="lab">As printed · Results</p>
 <blockquote>
 <p>Many Canadians did not know, including 17% in rebate provinces and between 33% and 36% in non-rebate provinces. […] By contrast, about 11% and 13% of individuals in the non-rebate provinces of Alberta and British Columbia incorrectly reported rebate receipt.</p>
@@ -191,92 +238,18 @@
 <p>Many Canadians did not know, including 17% in Saskatchewan, 28% in Ontario and between 33% and 38% in non-rebate provinces. […] By contrast, about 13% and 11% of individuals in the non-rebate provinces of Alberta and British Columbia incorrectly reported rebate receipt.</p>
 </blockquote>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The paper's point that awareness of the rebate was low. With the corrected figures, Ontario's uncertainty is closer to that of the provinces with no rebate at all.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None. The corrected figures support the same conclusion.</p>
 </div>
 </article>
-<article class="entry" id="J30-C2">
+<article class="entry" id="J30-4">
 <header>
-<span class="id"><a href="#J30-C2">J30-C2</a></span>
-<h3>The third panel of Supplementary Table A1 has three typesetting slips.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The panel compares wave 5 with wave 1. Its interaction row is labelled &quot;Wave 4&quot;. The constant for the panel respondents is printed as 0.042 and is 0.421. One standard error for all respondents is printed as 0.000 and is 0.019.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The estimates the table is there to report.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="J30-C3">
-<header>
-<span class="id"><a href="#J30-C3">J30-C3</a></span>
-<h3>The printed estimates from the Swiss experiment cannot be reproduced from the deposited data.</h3>
-</header>
-<div class="part"><p class="lab">As printed · Results</p>
-<blockquote>
-<p>Unlike in Canada, we find personal rebate information increased support for the current scheme on a four-point scale by around one-fifth of a standard deviation (DIM = 0.18885, s.e. = 0.06155, P &lt; 0.01; Fig. 5a).</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The deposited Swiss file and script give 0.220 (s.e. 0.065) for this estimate, about a quarter of a standard deviation. For the two questions on raising the tax, the paper prints 0.062 and 0.112; the deposit gives 0.135 and 0.117. No variation on the analysis that I tried brings the first estimate below 0.20. The printed figures may come from a different version of the data file; I have not found it.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The direction and statistical significance of the effect on support for the current scheme, which is somewhat larger in the deposit than in print. The absence of a significant effect on support for raising the tax. The pattern across political sides, with an effect among left-leaning and right-leaning respondents and none among centrists.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet. The source of the printed figures is being traced.</p>
-</div>
-</article>
-<article class="entry" id="J30-C4">
-<header>
-<span class="id"><a href="#J30-C4">J30-C4</a></span>
-<h3>The replication deposit does not run as posted.</h3>
-</header>
-<div class="part"><p class="lab">The problem</p>
-<p>The Canadian script calls for four data files, one per survey wave, that are not in the deposit. Both scripts save figures to folders that the deposit does not contain. The tests of experimental balance fail because the deposit stores age and income as categories where the script expects numbers. The codebook describes the Swiss support variable as a yes-or-no indicator; it is a four-point scale.</p>
-</div>
-<div class="part"><p class="lab">What does not change</p>
-<p>With those points worked around, the Canadian results in the text reproduce exactly, and so do the Swiss descriptive results.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
-<article class="entry" id="J30-R1">
-<header>
-<span class="id"><a href="#J30-R1">J30-R1</a></span>
-<h3>In the Canadian experiment, rebate information changed respondents' belief about whether they came out ahead. It did not change their support for carbon pricing. The abstract describes the result as an effect on support.</h3>
-</header>
-<div class="part"><p class="lab">The paper says · Abstract</p>
-<blockquote>
-<p>Experimental provision of individualized information about true rebate amounts had modest impacts on public support in Switzerland but potentially deleterious effects on support in Canada, especially among Conservative voters.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>The paper's Results state the Canadian finding precisely. Support for carbon pricing did not change (−0.034 on a four-point scale, P 0.75). What changed was the belief that the rebate covered the household's carbon tax costs, which fell. The paper reports that shift as concentrated among Conservative supporters. The abstract's single sentence folds the two outcomes together.</p>
-<p>The Canadian experiment compared 208 respondents shown their rebate with 220 who were not. A study of that size can detect a change in support of about a quarter of a standard deviation or more. The effect found in Switzerland was a fifth to a quarter of a standard deviation.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>In Canada, information about the rebate made respondents more likely to see themselves as net losers and left their support for the policy unchanged. The Canadian experiment could not have detected an effect on support of the size found in Switzerland, so the two countries' results on support are not shown to differ. This does not change any result reported in the paper's Results section.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="J30-R2">
-<header>
-<span class="id"><a href="#J30-R2">J30-R2</a></span>
+<span class="id"><a href="#J30-4">J30-4</a></span>
 <h3>In the Swiss survey, &quot;48% more likely&quot; compares two percentages as a ratio.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one number. The &quot;48% more likely&quot; is a ratio of 86 to 58 percent; the gap between left and right is 28 percentage points. The number itself is correct.</p>
+</div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>Similarly, in Switzerland, left-leaning voters were 48% more likely to support rebates relative to right-leaning voters.</p>
@@ -285,8 +258,35 @@
 <div class="part"><p class="lab">What the check shows</p>
 <p>Among Swiss respondents, 86 percent of those on the left and 58 percent of those on the right chose one of the two most supportive answers about the current scheme. The first figure is 1.48 times the second. The gap is 28 percentage points.</p>
 </div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>As a ratio of 86 to 58 percent, not as a gap of 48 percentage points. The number is correct.</p>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J30-5">
+<header>
+<span class="id"><a href="#J30-5">J30-5</a></span>
+<h3>The replication deposit does not run as posted.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With those points worked around, the Canadian results in the text reproduce exactly, and so do the Swiss descriptive results.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The Canadian script calls for four data files, one per survey wave, that are not in the deposit. Both scripts save figures to folders that the deposit does not contain. The tests of experimental balance fail because the deposit stores age and income as categories where the script expects numbers. The codebook describes the Swiss support variable as a yes-or-no indicator; it is a four-point scale.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J30-6">
+<header>
+<span class="id"><a href="#J30-6">J30-6</a></span>
+<h3>The third panel of Supplementary Table A1 has three typesetting slips.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. The three slips are a row label, a constant and a standard error, and the estimates the table is there to report are unchanged.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The panel compares wave 5 with wave 1. Its interaction row is labelled &quot;Wave 4&quot;. The constant for the panel respondents is printed as 0.042 and is 0.421. One standard error for all respondents is printed as 0.000 and is 0.019.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -297,16 +297,16 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_canada_original_patched.R</code></td><td>The deposited Canadian script, changed only so that it runs</td><td><a class="id" href="#J30-C4">J30-C4</a></td></tr>
-<tr><td><code>00_swiss_original_patched.R</code></td><td>The deposited Swiss script, changed only so that it runs</td><td><a class="id" href="#J30-C3">J30-C3</a>, <a class="id" href="#J30-C4">J30-C4</a></td></tr>
-<tr><td><code>01_key_numbers.R</code></td><td>The numbers in the paper's text, computed from the deposited data</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-C3">J30-C3</a>, <a class="id" href="#J30-C4">J30-C4</a></td></tr>
-<tr><td><code>02_floor_and_checks.R</code></td><td>Panel sizes and attrition by wave and province; what size of effect the Canadian experiment could detect; the Swiss comparison by political side</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-R1">J30-R1</a>, <a class="id" href="#J30-R2">J30-R2</a></td></tr>
-<tr><td><code>03_awareness_forensics.R</code></td><td>Rebate awareness by province, against the text and Supplementary Table A4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-C1">J30-C1</a></td></tr>
-<tr><td><code>04_did_table_A1.R</code></td><td>Supplementary Table A1, recomputed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-C2">J30-C2</a></td></tr>
+<tr><td><code>00_canada_original_patched.R</code></td><td>The deposited Canadian script, changed only so that it runs</td><td><a class="id" href="#J30-5">J30-5</a></td></tr>
+<tr><td><code>00_swiss_original_patched.R</code></td><td>The deposited Swiss script, changed only so that it runs</td><td><a class="id" href="#J30-2">J30-2</a>, <a class="id" href="#J30-5">J30-5</a></td></tr>
+<tr><td><code>01_key_numbers.R</code></td><td>The numbers in the paper's text, computed from the deposited data</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-2">J30-2</a>, <a class="id" href="#J30-5">J30-5</a></td></tr>
+<tr><td><code>02_floor_and_checks.R</code></td><td>Panel sizes and attrition by wave and province; what size of effect the Canadian experiment could detect; the Swiss comparison by political side</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-1">J30-1</a>, <a class="id" href="#J30-4">J30-4</a></td></tr>
+<tr><td><code>03_awareness_forensics.R</code></td><td>Rebate awareness by province, against the text and Supplementary Table A4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-3">J30-3</a></td></tr>
+<tr><td><code>04_did_table_A1.R</code></td><td>Supplementary Table A1, recomputed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J30-6">J30-6</a></td></tr>
 <tr><td><code>05_underestimation.R</code></td><td>Perceived against true rebate amounts</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J31.html"><span class="dir">Previous</span>J31. The politics of intersecting crises: The effect of the COVID-19 pandemic on climate policy preferences</a><a class="next" href="J28.html"><span class="dir">Next</span>J28. National climate institutions complement targets and policies</a></nav>
 </main>
 </body>

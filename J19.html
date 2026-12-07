@@ -131,6 +131,10 @@
 
   /* Group headings in the list of works. */
   tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
 </style>
 </head>
 <body>
@@ -156,26 +160,49 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (2)</li>
-<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#notes">Notes</a> (3)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper describes a method for recruiting survey respondents through Facebook advertisements, with a separate quota for each demographic group. It tests the method with a 2016 survey of 2,432 Americans on climate change. It compares their answers with those of 1,317 respondents to the same questions in a probability-sampled online panel run by GfK, and compares the demographics of both with the American Community Survey.</p>
-<p>This page lists two corrections to the paper and one clarification. It rests on a first reproduction pass. The replication script runs and reproduces the paper's main comparison of the two surveys, Figure 1, exactly.</p>
+<p>This page has three notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass. The replication script runs and reproduces the paper's main comparison of the two surveys, Figure 1, exactly.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's replication script and compared its output with every cell of Table 1, the Figure 1 estimates, the summary of the differences between the two surveys, the sample sizes, and the cost figures. I checked the completeness of each variable by survey and region, read the code that builds each variable in Table 1, and tested the statement about party breakdowns against the survey data.</p>
 <p>Not examined. The plotted estimates in Figure 1 were compared with the script's output, not point by point with the published image. The supplementary analyses were not rerun. The R package the paper describes was not tested. Several figures in the text cannot be produced from the replication files and were not checked: the GfK panel's sample, completion and recruitment figures, the statement that the panel cost nearly six times as much per response, and the number of Facebook users who clicked on the advertisements (printed 7,642; the advertising file records 7,064 link clicks, and does not hold the other click measures Facebook reports). The works the paper cites were not read against the sentences that cite them.</p>
 
-<h2 id="corrections">Corrections</h2>
-<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
-<article class="entry" id="J19-C1">
+<h2 id="notes">Notes</h2>
+<p class="lede">In order of how much each changes what a reader takes from the paper.</p>
+<article class="entry" id="J19-1">
 <header>
-<span class="id"><a href="#J19-C1">J19-C1</a></span>
+<span class="id"><a href="#J19-1">J19-1</a></span>
+<h3>The paper's statement that Democrats and Republicans in the Facebook sample answered like their counterparts in the GfK panel cannot be regenerated from the replication files. Computed directly, the two samples' partisans differ on all eight climate questions.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence in the Results. On a direct computation from the two surveys, Democrats and Republicans in the Facebook sample answered differently from their GfK counterparts on all eight climate questions, by more than the two samples differ overall and in opposite directions; the replication files do not show how the paper's breakdown was computed, so it may differ from this one. The statement about respondents uninterested in politics reproduces, and the paper's conclusion from the passage is consistent with either reading.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The replication files contain no code for this breakdown. I computed it from the two surveys, with the eight climate questions coded exactly as in Figure 1 and party taken from the first party question, unweighted. Democrats in the Facebook survey gave the more concerned answer more often than Democrats in the GfK survey on all eight questions, by 6.8 to 17.7 percentage points. Republicans in the Facebook survey gave it less often on all eight, by 3.2 to 19.5 points. Independents were close: differences of −6.7 to 9.5 points, in both directions. The same pattern appears with or without the survey weights, and whether or not those who lean towards a party are counted with it.</p>
+<p>These partisan differences are larger than the average difference between the two whole samples, 5.1 points. They run in opposite directions for the two parties, so they largely cancel in the whole-sample comparison.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J19-2">
+<header>
+<span class="id"><a href="#J19-2">J19-2</a></span>
 <h3>In Table 1, the mean political ideology of each sample is computed with the answer categories assigned to the wrong numbers.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. Ideology is not used in the survey weights or in Figure 1, so no other result changes, and the text does not discuss these four numbers.</p>
+</div>
 <div class="part"><p class="lab">As printed · Table 1</p>
 <blockquote>
 <p>Political ideology was measured using a 5-point scale such that 1 is very liberal and 5 is very conservative.</p>
@@ -212,18 +239,18 @@
 </table></div>
 <p></p>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>The Facebook sample remains somewhat more liberal than the GfK sample, by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. Ideology is not used in the survey weights or in Figure 1, so no other result is affected. The text does not discuss these four numbers.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J19-C2">
+<article class="entry" id="J19-3">
 <header>
-<span class="id"><a href="#J19-C2">J19-C2</a></span>
+<span class="id"><a href="#J19-3">J19-3</a></span>
 <h3>The counts of filled, partly filled and unfilled demographic groups in the Facebook recruitment add to 436, not to the 544 groups the paper says were targeted.</h3>
 </header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Three printed counts, which add to 436 rather than the 544 groups the paper says were targeted; the replication files cannot show which printed number is off. No estimate changes: the comparisons with the GfK panel and the American Community Survey use the respondents recruited, not these counts.</p>
+</div>
 <div class="part"><p class="lab">As printed · Methods</p>
 <blockquote>
 <p>For our quota sampling, we generated 544 strata according to demographic characteristics […] At the end of the recruitment period, we filled or overfilled 218 strata, partially filled 61 strata, and failed to recruit anyone for 157 strata.</p>
@@ -232,35 +259,8 @@
 <div class="part"><p class="lab">The problem</p>
 <p>The three counts add to 436, which leaves 108 of the 544 groups unaccounted for. The replication files do not record which group each advertisement targeted, so I cannot tell which of the printed numbers is wrong.</p>
 </div>
-<div class="part"><p class="lab">What does not change</p>
-<p>Any estimate. The comparisons with the GfK panel and the American Community Survey use the respondents recruited, not these counts.</p>
-</div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
-</div>
-</article>
-
-<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
-<p class="lede">Context a reader should have for a result.</p>
-<article class="entry" id="J19-R1">
-<header>
-<span class="id"><a href="#J19-R1">J19-R1</a></span>
-<h3>The paper's statement that Democrats and Republicans in the Facebook sample answered like their counterparts in the GfK panel cannot be regenerated from the replication files. Computed directly, the two samples' partisans differ on all eight climate questions.</h3>
-</header>
-<div class="part"><p class="lab">The paper says · Results</p>
-<blockquote>
-<p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>The replication files contain no code for this breakdown. I computed it from the two surveys, with the eight climate questions coded exactly as in Figure 1 and party taken from the first party question, unweighted. Democrats in the Facebook survey gave the more concerned answer more often than Democrats in the GfK survey on all eight questions, by 6.8 to 17.7 percentage points. Republicans in the Facebook survey gave it less often on all eight, by 3.2 to 19.5 points. Independents were close: differences of −6.7 to 9.5 points, in both directions. The same pattern appears with or without the survey weights, and whether or not those who lean towards a party are counted with it.</p>
-<p>These partisan differences are larger than the average difference between the two whole samples, 5.1 points. They run in opposite directions for the two parties, so they largely cancel in the whole-sample comparison.</p>
-</div>
-<div class="part"><p class="lab">How to read it now</p>
-<p>The replication files do not show how the paper's breakdown was computed, so this computation may differ from it in ways I cannot see. On this computation, Democrats and Republicans differ between the two samples by more than the samples differ overall, in opposite directions. The statement about respondents uninterested in politics reproduces: they were more pro-climate in the Facebook survey on all eight questions, by 17.0 to 27.3 points. The paper's conclusion from this passage, that Facebook users may not have sorted into the sample as if at random within each demographic group, is consistent with either reading.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -271,11 +271,11 @@
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only in its working folder and three unused package calls</td><td></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-R1">J19-R1</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-C1">J19-C1</a>, <a class="id" href="#J19-C2">J19-C2</a>, <a class="id" href="#J19-R1">J19-R1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J19-1">J19-1</a>, <a class="id" href="#J19-2">J19-2</a>, <a class="id" href="#J19-3">J19-3</a></td></tr>
 </tbody>
 </table></div>
-<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="J20.html"><span class="dir">Previous</span>J20. Scientists’ political behaviors are not driven by individual-level government benefits</a><a class="next" href="J18.html"><span class="dir">Next</span>J18. Households with solar installations are ideologically diverse and more politically active than their neighbours</a></nav>
 </main>
 </body>
