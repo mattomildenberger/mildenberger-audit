@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J47 · Partisanship and perceived costs predict carbon pricing opposition better than objective costs</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><span class="prev"></span><a href="index.html">All papers</a><a class="next" href="J38.html" title="Survey sampling in the Global South using Facebook advertisements">J38 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J47</p>
+<h1>Partisanship and perceived costs predict carbon pricing opposition better than objective costs</h1>
+<p class="cite">Alice Lépissier, Matto Mildenberger, Kathryn Harrison, Chloé Boutron and Erick Lachapelle (2026). <em>Climatic Change</em> 179: 195.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1007/s10584-026-04280-8">10.1007/s10584-026-04280-8</a></dd>
+<dt>Audited edition</dt><dd>Published article, corrected publication; 19 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>7d04d6f43c66c92e061a75c9896a5de83c253d62041b969a5f326c721f7e7308</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a survey of Canadians in five provinces, fielded in seven waves between February 2019 and July 2022 and analysed mainly in its July 2022 wave (1,008 respondents). It asks whether opposition to carbon pricing follows what the policy actually costs a household, or what people believe it costs and which party they support. It finds that Conservative voters are about 31 percentage points more likely to oppose carbon pricing than other voters, and that perceived costs predict opposition better than measures of actual cost exposure.</p>
+<p>On the numbers, this is a clean reproduction. The authors' scripts ran without changes. Every coefficient, standard error and significance mark in Table 1, 128 cells in all, matches the regenerated table, and the regenerated output files match those posted with the paper. No reported result is overturned.</p>
+<p>This page lists two corrections, both about how the analysis is described, and two clarifications. It rests on a first reproduction pass.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the authors' scripts on their data and compared the output with every number in the main text, with Table 1, and with the accuracy figures in the Figure 2 caption. I checked each model's sample against the sample the text describes, by survey wave and by province. Where a sentence compares models or summarises a result, I recomputed it for the variables and models the sentence names.</p>
+<p>Not examined. The supplementary tables were not obtained, so they were not compared with the files that generate them. The plotted results in Figures 1 and 3 were not compared point by point with the published figures. Five figures in the text come from outside sources (provincial carbon costs, the share of fossil-fuelled vehicles, the share of revenue returned) and cannot be produced from the replication files. The construction of the survey file from the original survey exports is not in the replication files and was not checked. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
+<article class="entry" id="J47-C1">
+<header>
+<span class="id"><a href="#J47-C1">J47-C1</a></span>
+<h3>The first two models in Table 1, and the Figure 2 tree, include answers that respondents gave in earlier survey waves, though the paper describes the analysis as cross-sectional and based on the July 2022 wave.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Section 2</p>
+<blockquote>
+<p>While collected as part of a larger longitudinal polling effort, most questions analyzed in this paper were only collected as part of one wave; as a result, the study’s analysis is cross-sectional unless otherwise indicated. Specifically, our analysis uses the pool of respondents who completed the seventh survey wave (July 2022).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The respondents are the 1,008 who completed the July 2022 wave. But the first two models in Table 1 use every wave in which those respondents answered the questions in the model. The baseline model's 1,666 observations come from 893 people: 831 answers from July 2022, 137 from January 2022 and 698 from the first wave of 2019. Of those 893 people, 659 appear more than once. The perceived-costs model's 732 observations come from 607 people, with 137 answers from January 2022. The tree in Figure 2 is grown on 628 answers from July 2022 and 254 from January 2022. The paper does not say this, and a baseline model with 1,666 observations cannot be read against a sample of 1,008 people.</p>
+<p>Separately, no model in Table 1 uses all 1,008 respondents. Once people with missing answers drop out, the four models rest on 893, 607, 240 and 193 respondents. The full model, the source of the 31-point Conservative estimate, rests on 193.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The cost-exposure model and the full model use July 2022 answers only and are unaffected. Refitted on July 2022 answers alone, the baseline model gives a Conservative difference of 38.6 points (35.3 printed), a rural difference of 12.6 points (9.2 printed) and a similar left-right coefficient. The perceived-costs model gives the same Conservative difference (36.8 points against 36.4) and the same coefficient on the perceived rise in gasoline prices. Allowing for the same person appearing more than once barely changes the standard errors.</p>
+<p>One description in Section 4.3 does rest partly on the earlier answers. In July 2022 answers alone, the perceived increases in household gasoline spending still point toward more opposition, slightly smaller (8 to 13 points, against 10 to 14) and less precisely estimated. The perceived increases in heating costs, negative in the printed model (−10 to −13 points), are close to zero (−4 to +3). The paper does not interpret the heating coefficients. Its main results stand.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J47-C2">
+<header>
+<span class="id"><a href="#J47-C2">J47-C2</a></span>
+<h3>The Figure 2 caption says the decision tree's size was chosen by cross-validation. In the replication code the tree is set to 10 leaves.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Figure 2 caption</p>
+<blockquote>
+<p>The tree was grown using a “greedy” approach where a large tree was grown, and then pruned using cross-validation to return the tree of size 10 that minimizes the out-of-bag error rate.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script grows a large tree on a random four-fifths of the sample and cuts it back to 10 leaves, a size set in the code. No cross-validation is run, and &quot;out-of-bag error&quot; is a random-forest quantity that a single tree does not have. When I let ten-fold cross-validation choose the size on the same training data, it chooses two leaves: one split, on Conservative support. That small tree classifies the held-out fifth of the sample correctly 65.9 percent of the time, against 64.2 percent for the 10-leaf tree in the figure. The choice is the same under five different random seeds.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The printed accuracy, 64.2 percent, is correct for the plotted tree. Conservative support is the first split either way, which is the use the paper makes of the tree. What the caption overstates is the support for the tree's lower splits, on perceived overall costs, rurality and perceived gasoline costs, which the text reads as the next most important variables: by cross-validation they do not improve out-of-sample accuracy. The paper's regression results, not the tree, carry those claims. The notes in the replication files say the caption quotes an accuracy of 69.48 percent; that figure belongs to a different tree, grown with two more variables, and the caption's 64.2 percent is the right one.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
+<article class="entry" id="J47-R1">
+<header>
+<span class="id"><a href="#J47-R1">J47-R1</a></span>
+<h3>In Table 1, the perceived-cost coefficients are larger in the full model than in the perceived-costs model because the full model rests on a smaller group of respondents, not because of the cost measures it adds.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 4.3</p>
+<blockquote>
+<p>All the (significant) parameter estimates in the perceived costs model (ℳ2 ) also remain statistically significant in the full model, and all significant coefficients increase in substantive magnitude. In other words, when we condition on tangible material factors that would increase households’ costs as a result of a carbon tax, the impact of perceptions and subjective understandings of costs on the general public’s opposition towards carbon taxes increases.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The perceived-costs model is fitted on 732 observations; the full model on 193 respondents, those who answered every cost question. The second sentence reads the change between the two as the effect of adding the cost measures. To separate the two, I refitted the perceived-costs model on the full model's 193 respondents, without the cost measures.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Perceived monthly increase in gasoline spending</th>
+<th>Perceived-costs model (732)</th>
+<th>Same model, full model's 193 respondents</th>
+<th>Full model (193)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1 to $50</td>
+<td>+9.9</td>
+<td>+52.6</td>
+<td>+53.3</td>
+</tr>
+<tr>
+<td>$50 to $99</td>
+<td>+11.2</td>
+<td>+49.8</td>
+<td>+47.4</td>
+</tr>
+<tr>
+<td>$100 or more</td>
+<td>+14.2</td>
+<td>+69.3</td>
+<td>+67.2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Coefficients are percentage points. The perceived heating-cost coefficients and the perceived rise in gasoline prices behave the same way: nearly all the change appears as soon as the sample changes, and adding the cost measures moves them little.</p>
+<p>Read alone, the first sentence also covers the Conservative and left-right coefficients. The Conservative difference falls from 36.4 to 31.1 points, and the left-right coefficient falls from 0.29 to 0.22 and is no longer distinguishable from zero. The sentence that follows shows the claim is about the perceived-cost variables, and for those it holds.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Perceived costs are more strongly related to opposition among the 193 respondents who answered every cost question than in the larger sample. Holding those respondents fixed, accounting for actual cost exposure leaves the perceived-cost coefficients about where they were. The paper's finding that perceptions predict opposition better than actual costs does not change. What the check does not support is the reading that conditioning on actual costs strengthens the link.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J47-R2">
+<header>
+<span class="id"><a href="#J47-R2">J47-R2</a></span>
+<h3>The abstract's link between spending on transportation fuel and opposition to carbon pricing is a raw difference that disappears once other factors are held constant. The link with driving to work holds.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>Using representative survey data from five Canadian provinces (n = 1008), we find stronger opposition to carbon pricing among Canadians who drive to work and spend more on transportation fuels. However, partisanship and ideology predict opposition better than these objective cost measures.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Without other factors, both links are there in the July 2022 answers. 57 percent of those who drive to work oppose carbon pricing, against 44 percent of those who do not. Each additional $100 a month spent on gasoline or diesel goes with 1.6 points more opposition.</p>
+<p>With income, education, partisanship and the other cost measures held constant, driving to work still goes with about 13 points more opposition, in both the cost-exposure model and the full model. This is easy to miss in Table 1: the model includes driving to work together with distance driven, so the printed driving coefficient describes someone who drives zero kilometres a year. Evaluated at the average distance, the difference is 12.8 and 13.1 points. Fuel spending does not survive: its coefficient is slightly negative in both models (−0.9 and −1.2 points per $100 a month).</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The abstract summarises raw differences. The Results already state the careful version: among the transportation measures, only the number of vehicles and the combination of driving to work and distance driven are related to opposition once other factors are held constant. Read with that, the abstract's next sentence, that partisanship and ideology predict opposition better than these cost measures, holds. No reported result changes.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00a_00_setup_original_patched.R</code></td><td>The authors' setup script, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00b_01_impute_original_patched.R</code></td><td>The authors' script that fills in answers from earlier survey waves, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00c_02_pca_original_patched.R</code></td><td>The authors' principal components script (Figure 1), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00d_03_regressions_original_patched.R</code></td><td>The authors' regression script (Table 1 and supplementary tables), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00e_04_trees_original_patched.R</code></td><td>The authors' decision tree and random forest script (Figures 2 and 3), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00f_05_robustness_original_patched.R</code></td><td>The authors' robustness script, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the authors' scripts step by step and logs every step that fails</td><td><a href="#summary">Summary</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by province and survey wave</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the paper against the regenerated output, including every cell of Table 1</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C2">J47-C2</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>Which survey waves each model draws on, the models refitted on July 2022 answers alone, the change from the perceived-costs model to the full model on a common sample, the driving and fuel-spending results, and the size of tree that cross-validation would choose</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C1">J47-C1</a>, <a class="id" href="#J47-C2">J47-C2</a>, <a class="id" href="#J47-R1">J47-R1</a>, <a class="id" href="#J47-R2">J47-R2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><span class="prev"></span><a class="next" href="J38.html"><span class="dir">Next</span>J38. Survey sampling in the Global South using Facebook advertisements</a></nav>
+</main>
+</body>
+</html>
+

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J16 · Personalized risk messaging can reduce climate concerns</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J15.html" title="Legislative staff and representation in Congress">&larr; J15</a><a href="index.html">All papers</a><a class="next" href="J17.html" title="How will climate change shape climate opinion?">J17 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J16</p>
+<h1>Personalized risk messaging can reduce climate concerns</h1>
+<p class="cite">Matto Mildenberger, Mark Lubell and Michelle Hummel (2019). <em>Global Environmental Change</em> 55: 15–24.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1016/j.gloenvcha.2019.01.002">10.1016/j.gloenvcha.2019.01.002</a></dd>
+<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>0a98138491c7b3faec5e8d6af179659b7c79e72833c6867f6567667a32ebd490</code></dd>
+<dt>Data and code</dt><dd>The study's analysis file and analysis scripts</dd>
+<dt>Companion</dt><dd><a href="J36.html">J36</a>, the 2024 <em>Nature Sustainability</em> paper, which repeats the experiment at the level of individual addresses in four states</dd>
+<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (1)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a survey experiment on residents of the San Francisco Bay Area in June 2017. Respondents in the treatment groups were shown a map of their own zip code with one metre of sea-level rise projected onto it, with or without a hundred-year storm. Respondents in the control group saw no map. All were then asked how much harm they expected from sea-level rise, to themselves and to others.</p>
+<p>This page lists one correction to the paper and two clarifications of its results.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the analysis from the study's analysis file and compared the output with every estimate in Figures 3 to 6 and with the willingness-to-pay result. I checked the sizes of the three experimental groups and whether random assignment produced comparable groups. I reconciled the analysed sample against a complete download of the survey's responses. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
+<p>Not examined. The supplementary information. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper that are wrong when checked against the paper's own data.</p>
+<article class="entry" id="J16-C1">
+<header>
+<span class="id"><a href="#J16-C1">J16-C1</a></span>
+<h3>One sentence in the Methods gives the wrong number of responses and the wrong closing month for the survey.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Methods</p>
+<blockquote>
+<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and July 27, 2017, generating 2201 complete survey responses.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The analysis uses 2,098 respondents: the three experimental groups hold 678, 692 and 728. No count in the survey's records equals 2,201. The survey platform's own count of good completes is 2,102, four of which arrived minutes after the data were exported and were never analysed, so the printed figure is probably that number with two digits exchanged. Every one of those responses was completed between 5 and 27 June 2017; none is dated July.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>We contracted with Qualtrics to survey households in the San Francisco Bay Area between June 5 and June 27, 2017, generating 2,098 complete survey responses.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Every estimate in the paper. All were computed on the 2,098 respondents. Adding the four late responses moves the main estimate from −0.471 to −0.469.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None. No estimate or conclusion depends on either figure.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result, from checks that were not run for the paper or from later evidence. Nothing printed in the paper is wrong in either case.</p>
+<article class="entry" id="J16-R1">
+<header>
+<span class="id"><a href="#J16-R1">J16-R1</a></span>
+<h3>Seven in ten respondents in the Bay Area sample lived in zip codes where the map showed no flooding. The decline in expected personal harm is larger among them than among respondents whose map showed flooding.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>In all but the small subset of zipcodes where more than 40% of the area is projected to flood, receiving the map either leaves a respondent's personal risk perceptions unchanged or reduces these perceptions.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper groups zip codes by the share of their area projected to flood and reports how many zip codes fall in each group. It does not report how many respondents do. Of the 1,991 respondents in this analysis, 1,392 lived in a zip code with no projected flooding, so the map they were shown had none on it.</p>
+<p>The table gives the map's effect on expected personal harm, in points on the paper's harm scale, with the zip codes divided into separate groups. The paper's Figure 6 uses overlapping groups: any flooding, more than 10 percent, and so on.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Share of the zip code projected to flood</th>
+<th>Respondents</th>
+<th>Effect of the map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>1,392</td>
+<td>−0.57</td>
+</tr>
+<tr>
+<td>Any</td>
+<td>599</td>
+<td>−0.25</td>
+</tr>
+<tr>
+<td>of which: under 10 percent</td>
+<td>245</td>
+<td>−0.39</td>
+</tr>
+<tr>
+<td>10 to 20 percent</td>
+<td>134</td>
+<td>−0.32</td>
+</tr>
+<tr>
+<td>20 to 30 percent</td>
+<td>32</td>
+<td>+0.03</td>
+</tr>
+<tr>
+<td>30 to 40 percent</td>
+<td>96</td>
+<td>−0.39</td>
+</tr>
+<tr>
+<td>over 40 percent</td>
+<td>92</td>
+<td>+0.21</td>
+</tr>
+</tbody>
+</table></div>
+<p>The difference between the first two rows is 0.32 points (P 0.001). In the last row the 95 percent interval runs from −0.25 to +0.66.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The paper's overall estimate, a decline of a little under half a point, is an average weighted toward respondents whose map showed their own zip code unaffected. Among respondents whose map did show flooding, expected personal harm still fell, by about a quarter of a point, which is the finding the paper draws attention to. In the most-flooded zip codes the sample is too small to say whether the effect differs. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J16-R2">
+<header>
+<span class="id"><a href="#J16-R2">J16-R2</a></span>
+<h3>The slight increase in expected harm to the United States, found in the 2017 Bay Area sample, did not appear when the same question was asked in the 2024 study.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>However, map exposure did slightly increase respondent perceptions of harm by sea-level rise to people in the United States overall.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>In the 2017 data the two versions of the map raise this item at P 0.02 and P 0.03. The paper did not predict the effect. The follow-up study (<a href="J36.html">J36</a>) put the same question to households in four states. Its estimates of the map's effect on this item are +0.01 (P 0.91) for households inside the projected flood zone and −0.07 (P 0.29) for households outside it.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The sentence describes the 2017 data accurately. Taken together with the later study, the increase is not an established effect of showing a map. The paper's main result, the decline in expected personal harm, was found again in 2024.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_reproduce_figures.R</code></td><td>The estimates behind Figures 3 to 6</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_wtp_and_dk.R</code></td><td>Willingness to pay, and the pattern of &quot;don't know&quot; answers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_floor_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a>, <a class="id" href="#J16-R1">J16-R1</a>, <a class="id" href="#J16-R2">J16-R2</a></td></tr>
+<tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a></td></tr>
+<tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-R1">J16-R1</a></td></tr>
+<tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-C1">J16-C1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J15.html"><span class="dir">Previous</span>J15. Legislative staff and representation in Congress</a><a class="next" href="J17.html"><span class="dir">Next</span>J17. How will climate change shape climate opinion?</a></nav>
+</main>
+</body>
+</html>
+

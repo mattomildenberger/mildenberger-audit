@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J15 · Legislative staff and representation in Congress</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J14.html" title="Beliefs about climate beliefs: The importance of second-order opinions for climate politics">&larr; J14</a><a href="index.html">All papers</a><a class="next" href="J16.html" title="Personalized risk messaging can reduce climate concerns">J16 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J15</p>
+<h1>Legislative staff and representation in Congress</h1>
+<p class="cite">Alexander Hertel-Fernandez, Matto Mildenberger and Leah C. Stokes (2019). <em>American Political Science Review</em> 113(1): 1–18.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0003055418000606">10.1017/S0003055418000606</a></dd>
+<dt>Audited edition</dt><dd>Published article; 18 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>f399f75c5a06bcb2c989b73e81224a831267d5c103307bec765b961394357d9c</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a survey of senior staff in US House and Senate offices, fielded in August 2016: 101 chiefs of staff and legislative directors. Staffers estimated public support in their Member's district or state for five policies (limits on carbon dioxide, repealing the Affordable Care Act, background checks on gun sales, a $12 minimum wage, and infrastructure spending). The paper compares those estimates with public opinion in each district or state, and asks what predicts the size of the gap. It also reports two survey experiments with the same staffers.</p>
+<p>This page lists two corrections to the paper and no clarifications. None changes a result the paper reports. It rests on a first reproduction pass.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's R replication script and recomputed, from the replication data, each number in the main text: sample sizes, the shares in Figures 2 and 5, the differences in Figure 6, the slopes in Figure 7, and the two survey experiments, which I rewrote in R from the authors' Stata code. I checked the completeness of each variable by party. Where a printed number did not reproduce at first, I computed it again for the group and measure the sentence names.</p>
+<p>Some variables in the replication data are not identical to those used for the paper. They are the staffers' estimates of district opinion, the district opinion figures themselves, union density, the campaign contribution shares, the staffers' years of experience, and a few other background measures. Results that rest on them can be reproduced only approximately, and differences in those results are not listed below. The gaps between staffers' estimates and district opinion, the staffers' own policy views, their reported influences, their predicted election margins and both experiments are unaffected.</p>
+<p>Not examined. Figure 1 and Appendix Table 1 could not be regenerated from the replication files. The Stata code for the other appendix tables and figures was not run. The plotted estimates were not compared point by point with the published figures. The supplementary appendix was not obtained, and the district opinion estimates were not rebuilt from the underlying surveys. The interviews the paper draws on were not examined. One printed figure could not be reconciled and is not listed below: the paper says its 101 respondents came from 91 offices, and the replication data distinguish 88. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J15-C1">
+<header>
+<span class="id"><a href="#J15-C1">J15-C1</a></span>
+<h3>The text names infrastructure as the issue where staffers' own views make the smallest difference to their estimates of public opinion. It is the minimum wage.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Results, discussion of Figure 6</p>
+<blockquote>
+<p>Divergence in staffer misperceptions among individuals who agree and those who disagree with each policy statement are statistically significant in all five policy domains; substantively, the differences range from 17-percentage points (infrastructure) to 36-percentage points (gun regulations).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Figure 6 compares, for each issue, the average gap between staffers' estimates and district opinion among staffers who agree with the policy and among those who disagree. The difference between the two groups is 17.3 points for the minimum wage and 21.0 points for infrastructure. The other issues are 23.6 points for carbon limits, 32.2 for repealing the Affordable Care Act and 35.8 for gun background checks. The gaps drawn in Figure 6 agree with these numbers by eye. Only the label in the sentence is wrong.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>substantively, the differences range from 17-percentage points (the minimum wage) to 36-percentage points (gun regulations).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The range, the significance of the difference on every issue, and Figure 6.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J15-C2">
+<header>
+<span class="id"><a href="#J15-C2">J15-C2</a></span>
+<h3>The R replication script posted with the paper does not run as posted.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain. It stops at that point, before producing any result. Later, one block that draws an appendix figure fails, because it asks for the legend of a main-text plot after that plot's legend was removed.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With the two loading lines changed, and the graphics commands that work only on a Mac replaced, the script runs to the end except for that one appendix block. No number in the main text depends on it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-C2">J15-C2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C2">J15-C2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the replication data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C1">J15-C1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The variables that reproduce only approximately, the number of offices, the Figure 6 differences, and the other printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-C1">J15-C1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J14.html"><span class="dir">Previous</span>J14. Beliefs about climate beliefs: The importance of second-order opinions for climate politics</a><a class="next" href="J16.html"><span class="dir">Next</span>J16. Personalized risk messaging can reduce climate concerns</a></nav>
+</main>
+</body>
+</html>
+

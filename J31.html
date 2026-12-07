@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J31 · The politics of intersecting crises: The effect of the COVID-19 pandemic on climate policy preferences</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J30.html" title="Limited impacts of carbon tax rebate programmes on public support for carbon pricing">&larr; J30</a><a href="index.html">All papers</a><a class="next" href="J32.html" title="The effect of public safety power shut-offs on climate change attitudes and behavioural intentions">J32 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J31</p>
+<h1>The politics of intersecting crises: The effect of the COVID-19 pandemic on climate policy preferences</h1>
+<p class="cite">Parrish Bergquist, Gabriel De Roche, Erick Lachapelle, Matto Mildenberger and Kathryn Harrison (2022). <em>British Journal of Political Science</em> published online 2022.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0007123422000266">10.1017/S0007123422000266</a></dd>
+<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>e7b80869920870d66e76d1436f3796e55c9b797330458b4f35952868a4a5d6a1</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports four studies of whether the COVID-19 pandemic changed how people think about climate policy. A panel of Canadians was surveyed before and during the pandemic. Conjoint experiments in the United States and Canada in 2021 asked whether bundling climate measures into pandemic recovery packages changed support. Survey experiments in both countries compared climate change with the exponential growth of the pandemic.</p>
+<p>This page lists three corrections to the paper and one clarification. It rests on a first reproduction pass and is less complete than the pages for other papers.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with each number printed in the main text: the three sample sizes, the two models in Table 1, the two predicted changes in support from adding climate measures to a recovery package, and the pooled estimate from the four framing experiments. All fifteen reproduce, exactly or to rounding. I checked the completeness of each variable the analyses use, by experimental group and by survey wave.</p>
+<p>Not examined. The estimates plotted in Figures 1 to 3 were regenerated but not compared point by point with the published figures. The online supplementary material was not obtained. The power calculation behind footnote 4 was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J31-C1">
+<header>
+<span class="id"><a href="#J31-C1">J31-C1</a></span>
+<h3>The paper gives two different months for the second survey of Americans.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Methods</p>
+<blockquote>
+<p>Thirdly, in April 2021, we fielded a second national survey of Americans, this time using the Lucid Theorem service (n = 1,695).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The note to Figure 3 describes the same survey as fielded in February 2021, and so does the label in the replication script. The replication data carry no dates, so which month is right cannot be settled from them.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Any estimate.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-C2">
+<header>
+<span class="id"><a href="#J31-C2">J31-C2</a></span>
+<h3>In the replication script, the standardised measure of how important respondents consider education is built from their answer about the economy.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>One line of the script creates the standardised education variable from the economy item. The standardised model for education that follows therefore repeats the model for the economy: both give 0.077 (s.e. 0.197). Built from the education item, the estimate is 0.206 (s.e. 0.186, P 0.27). This model belongs to the supplementary analyses of other issues. I have not compared it with the supplementary material, which I did not obtain.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Every result in the main text. The estimate for education is not statistically significant either way.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J31-C3">
+<header>
+<span class="id"><a href="#J31-C3">J31-C3</a></span>
+<h3>The replication script does not run as posted.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script reads two of its data files under misspelt names, so it stops at the first. It loads one package that it never uses and that is no longer available, and it calls a function from a package it does not load. The file describing the replication materials lists only some of the data files and contains an unfinished line.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With those points fixed, the script runs and every number printed in the main text reproduces.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
+<article class="entry" id="J31-R1">
+<header>
+<span class="id"><a href="#J31-R1">J31-R1</a></span>
+<h3>In Table 1, on the Canadian panel, &quot;Observations&quot; counts respondents. Each model uses two survey waves per respondent.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Table 1</p>
+<blockquote>
+<p>Observations 834 505</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The first model uses 834 respondents and 1,668 responses. The second uses 505 respondents and 1,010 responses. The second is smaller because the carbon pricing question was answered by 61 percent of respondents in the earlier of the two waves.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>As the number of people in each model, each observed twice. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J31-C3">J31-C3</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-C3">J31-C3</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-C1">J31-C1</a>, <a class="id" href="#J31-R1">J31-R1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-C3">J31-C3</a>, <a class="id" href="#J31-R1">J31-R1</a></td></tr>
+<tr><td><code>04_scaled_education_variable.R</code></td><td>The standardised model for the importance of education, as scripted and as intended</td><td><a class="id" href="#J31-C2">J31-C2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J30.html"><span class="dir">Previous</span>J30. Limited impacts of carbon tax rebate programmes on public support for carbon pricing</a><a class="next" href="J32.html"><span class="dir">Next</span>J32. The effect of public safety power shut-offs on climate change attitudes and behavioural intentions</a></nav>
+</main>
+</body>
+</html>
+

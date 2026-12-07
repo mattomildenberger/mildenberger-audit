@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J22 · Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J21.html" title="Combining climate, economic, and social policy builds public support for climate action in the US">&larr; J21</a><a href="index.html">All papers</a><a class="next" href="J23.html" title="Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change">J23 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J22</p>
+<h1>Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</h1>
+<p class="cite">Chad Hazlett and Matto Mildenberger (2020). <em>American Political Science Review</em> 114: 1359–1365.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0003055420000441">10.1017/S0003055420000441</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its online appendix; 7 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>5e5606a1a8dd51b9ef25bc8144cd5bfa2c4d074f0d00a7ab2d360178492c1942</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and code</dd>
+<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (1)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports an analysis of California census block groups across the 2006, 2008 and 2010 elections. Each election included a costly, climate-related ballot measure. The paper asks whether a wildfire of at least 5,000 acres in the two years before an election changed how nearby block groups voted on that measure.</p>
+<p>This page lists one correction to the paper and two reinterpretations of its results.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the paper's replication code and compared its output with every number in the text: the panel's size, the main effect and its interval, the effect by distance, the placebo test and the number of fires in each year. I then re-estimated the main effect election by election, with standard errors grouped by county, and under comparisons that let areas of different density or partisanship change differently between elections. I tested the difference between Democratic and Republican areas directly.</p>
+<p>Not examined. How the panel was assembled from election and fire records, which the replication files do not cover. Standard errors that account for distance between block groups. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper that are wrong when checked against the paper's own data.</p>
+<article class="entry" id="J22-C1">
+<header>
+<span class="id"><a href="#J22-C1">J22-C1</a></span>
+<h3>The main text says wildfires within 15 kilometres reduce turnout by about one point. The appendix it cites, and the replication code, show turnout rising.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Discussion</p>
+<blockquote>
+<p>Appendix A.9 shows the estimated effect of wildfire on voter turnout at varying distances. Wildfires within 15 kilometers appear to reduce turnout, but only by approximately 1 percentage point.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The model in Appendix A.9, which is the one in the replication code, estimates that turnout is about 3 points higher near a fire. A different model, comparing each block group with itself over time, gives a decrease of 1.5 points. That may be where the sentence's figure comes from, but that model is not the one the sentence cites and is not in the replication code. Neither estimate is precise.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The conclusion the sentence supports. Under either estimate, a change in turnout is too small to account for the effect on the vote.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
+<article class="entry" id="J22-R1">
+<header>
+<span class="id"><a href="#J22-R1">J22-R1</a></span>
+<h3>The pooled estimate of 5 to 6 points comes almost entirely from the 2008 election. It is 1 to 3 points when block groups near a fire are compared with block groups of similar density or partisanship.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>We show that wildfires increased support for costly, climate-related ballot measures by 5 to 6 percentage points for those living within 5 kilometers of a recent wildfire, decaying to near zero beyond a distance of 15 kilometers.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Estimated separately by election, the effect of a fire is +10.6 points in 2008, −1.6 in 2006 and −2.8 in 2010.</p>
+<p>Block groups near large fires are mostly rural: 339 of the 418 fire-affected observations are in the least dense fifth of block groups. Between 2006 and 2008, support for the ballot measures fell sharply in dense, Democratic block groups and barely moved in sparse, Republican ones. The same pattern appears among the 4,889 block groups that were never within 40 kilometres of a large fire. The paper's model compares the change in fire-affected block groups with the average change across the state, so it counts some of that rural pattern as an effect of fire.</p>
+<p>Compared with block groups of similar density that were never near a fire, fire-affected block groups are 1.8 points higher. When areas of different density or partisanship are allowed their own changes between elections, the estimate is between 1 and 3 points. Within the least dense fifth alone it is 2.5 points.</p>
+<p>The paper's sensitivity analysis asks how strong a confounder would have to be, relative to precipitation and Democratic vote share. The model already accounts for the levels of both, which makes them weak benchmarks. Differences between elections by density and partisanship are a stronger benchmark, and against it the estimate is not robust.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The published estimate is correct for the model the paper specifies. The alternative comparisons are a judgment about which block groups fire-affected ones should be compared with; they are not corrections, and they use less of the data. Under them, the general effect of a nearby fire on the vote is about 1 to 3 points.</p>
+<p>The finding in the paper's title does not depend on that choice. Within the most Democratic block groups the effect near a fire is about 5 points under every comparison tried, and within the most Republican block groups it is indistinguishable from zero.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J22-R2">
+<header>
+<span class="id"><a href="#J22-R2">J22-R2</a></span>
+<h3>The two 2008 ballot measures that the paper codes as pro-environment were opposed by major environmental organisations.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Data</p>
+<blockquote>
+<p>We create a single measure of pro-environment voting behavior for 2008 by averaging support for Proposition 10 and Proposition 7.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>In a joint statement of 16 October 2008, the Natural Resources Defense Council, the California League of Conservation Voters, the Union of Concerned Scientists and the Sierra Club urged voters to vote no on Propositions 7 and 10. The paper does not mention this.</p>
+<p>As <a class="id" href="#J22-R1">J22-R1</a> shows, the pooled effect comes from the 2008 election.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>A yes vote on these measures was a vote for costly spending on alternative energy, which is how the paper codes it. It was also a vote against the position the environmental movement took that year. The data cannot say which of these the 2008 vote reflects in fire-affected areas. A third measure on the same ballot, which environmental organisations supported, is in the replication data and could help separate the two; that analysis has not been run.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a log or table. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_purled.R</code></td><td>The paper's replication code</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs the output</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_compare_key_numbers.R</code></td><td>The paper's headline numbers, recomputed</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_inference.R</code></td><td>Standard errors with observations grouped at larger geographic units</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_pretrends.R</code></td><td>Whether a fire in the next election cycle predicts the vote in this one</td><td></td></tr>
+<tr><td><code>05_outcomes.R</code></td><td>The effect election by election, and under other codings of the 2008 outcome</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>06_turnout.R</code></td><td>The effect on turnout under each model</td><td><a class="id" href="#J22-C1">J22-C1</a></td></tr>
+<tr><td><code>07_heterogeneity.R</code></td><td>The difference between Democratic and Republican areas, tested directly</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_heterogeneity_fix.R</code></td><td>The same test with the groups defined as in the paper</td><td></td></tr>
+<tr><td><code>09_trends.R</code></td><td>The pooled effect when areas of different density or partisanship have their own changes between elections</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>10_trends_nonparam.R</code></td><td>The same, without assuming those changes are linear</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>11_sensitivity.R</code></td><td>The paper's sensitivity analysis with other benchmarks</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>12_swing_far_from_fire.R</code></td><td>Changes between elections in block groups never near a large fire</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>13_group_effects_trend_adjusted.R</code></td><td>The effect within Democratic, mixed and Republican areas under the adjusted comparisons</td><td><a class="id" href="#J22-R1">J22-R1</a></td></tr>
+<tr><td><code>15_public_record_2008_measures.py</code></td><td>The 2008 statement by four environmental organisations against Propositions 7 and 10</td><td><a class="id" href="#J22-R2">J22-R2</a></td></tr>
+<tr><td><code>prep.R</code></td><td>Builds the panel the other scripts use</td><td></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J21.html"><span class="dir">Previous</span>J21. Combining climate, economic, and social policy builds public support for climate action in the US</a><a class="next" href="J23.html"><span class="dir">Next</span>J23. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
+</main>
+</body>
+</html>
+

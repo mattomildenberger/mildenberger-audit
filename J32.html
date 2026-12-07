@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J32 · The effect of public safety power shut-offs on climate change attitudes and behavioural intentions</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J31.html" title="The politics of intersecting crises: The effect of the COVID-19 pandemic on climate policy preferences">&larr; J31</a><a href="index.html">All papers</a><a class="next" href="J33.html" title="The role of rebates in public support for carbon taxes">J33 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J32</p>
+<h1>The effect of public safety power shut-offs on climate change attitudes and behavioural intentions</h1>
+<p class="cite">Matto Mildenberger, Peter D. Howe, Samuel Trachtman, Leah C. Stokes and Mark Lubell (2022). <em>Nature Energy</em> 7: 736–743.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41560-022-01071-0">10.1038/s41560-022-01071-0</a></dd>
+<dt>Audited edition</dt><dd>Published article; 11 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>60de078b88bc88ab36fd64505806a18cce746548440faeb55de96a5b3936980f</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (5)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a mail-to-web survey of Californians, fielded after the planned power shut-offs of October 2019. Addresses were sampled inside the outage areas, just inside and just outside their boundaries, and further away. The paper compares respondents who reported a planned outage with matched respondents who did not, on their climate attitudes and on what they intended to do in response.</p>
+<p>This page lists five corrections to the paper and one clarification. It rests on a first reproduction pass, and the paper's main results could not be regenerated from the replication files. It is less complete than the pages for other papers.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's replication script as far as it would go and recomputed, from the survey file, each number in the main text that does not depend on the matched sample: sample sizes, response counts, the descriptive shares, and the comparison of the two groups before matching in Table 1. I checked the completeness of each variable by sampling group. Where a printed share did not reproduce at first, I computed it again for the group the sentence names.</p>
+<p>Not examined. Every result that rests on the matched sample: Figures 3 to 7, the matched columns of Table 1, and the supplementary analyses. See <a class="id" href="#J32-C5">J32-C5</a>. The willingness-to-pay estimates were not reproduced. Two printed figures were matched only approximately and are not listed below: the share reporting more than one outage (printed 57 percent; 56 percent in the nearest group) and the sample size in Figure 2. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J32-C1">
+<header>
+<span class="id"><a href="#J32-C1">J32-C1</a></span>
+<h3>The paper gives the number of survey responses as 911. It is 890.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Methods</p>
+<blockquote>
+<p>As a result of our initial letter, we received 565 complete survey responses. […] This generated an additional 325 survey responses. In total, we received 911 complete responses, a 4.94% response rate.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The two figures in the passage add to 890. The survey file holds 890 respondents, the paper's own reporting summary says 890, and the response rate printed corresponds to 890. The introduction also gives 911.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>In total, we received 890 complete responses, a 4.94% response rate.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Any estimate. Every analysis was run on the 890.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J32-C2">
+<header>
+<span class="id"><a href="#J32-C2">J32-C2</a></span>
+<h3>In Table 1, the observation counts for the overall sample belong to different groups from the ones whose averages the table reports.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The averages and P values in the overall columns of Table 1 reproduce for Northern California respondents grouped by whether they reported a planned outage: 346 who did and 393 who did not. The observation counts printed under those columns, 495 and 395, are the numbers of respondents inside and outside the outage areas, a different grouping that also includes the Southern California respondents.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The averages and P values in the table.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J32-C3">
+<header>
+<span class="id"><a href="#J32-C3">J32-C3</a></span>
+<h3>The description of the sample gives the characteristics of one group of respondents, not of the whole sample.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Reporting summary</p>
+<blockquote>
+<p>Overall, our sample was 49% female with an average age of 56. […] 68% married of respondents were married, 55% were employed and 22% spoke a language other than English at home.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>These figures match the Northern California respondents who reported a planned outage: 49 percent female, 68 percent married, 55 percent employed, 22 percent speaking another language at home, average age 56. Across all 890 respondents the figures are 46 percent, 65 percent, 58 percent, 26 percent and 55.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Any estimate.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J32-C4">
+<header>
+<span class="id"><a href="#J32-C4">J32-C4</a></span>
+<h3>The text says four respondents mentioned climate change as a reason for the outages. The coded responses posted with the paper record one.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>Only 4 respondents (less than 1%) mentioned climate change</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The file of coded open-ended responses holds 426 responses, as the text says. One is coded as mentioning climate change. I have not found a version of the coding that gives four.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The paper's point. With one response or four, fewer than 1 percent of respondents connected the outages to climate change.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J32-C5">
+<header>
+<span class="id"><a href="#J32-C5">J32-C5</a></span>
+<h3>The replication files do not include the matched sample on which the paper's main results rest, so those results cannot be regenerated from them.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The replication script reads the matched sample from a file that is not among the replication files. The step that would create it is switched off in the script. As posted, the script stops at that point, and none of the analyses behind Figures 3 to 7 runs.</p>
+<p>Rerunning the matching step with the settings recorded in the script, and with one variable substituted for one the script names but never defines, gives a matched sample of 338 respondents who reported an outage and 197 who did not. The paper reports 338 and 195. On that re-run sample the main estimates are close to the printed ones and not identical: for example, the effect on intending to buy a backup generator is 23 points where the paper prints 24, and on intending to buy an electric vehicle it is −10 points where the paper prints −7.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>On the re-run sample, each main result has the same direction as in the paper. Whether the printed estimates are exactly right cannot be established without the original matched sample.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
+<article class="entry" id="J32-R1">
+<header>
+<span class="id"><a href="#J32-R1">J32-R1</a></span>
+<h3>The statement that 85 percent reported at least one outage describes the respondents sampled from across the outage areas. Among all respondents living inside an outage area, the share is 71 percent.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Methods</p>
+<blockquote>
+<p>Among our sample of respondents located within the outage zones released by PG&amp;E, 85% reported experiencing at least one recent power outage.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The survey drew one sample of addresses from across the outage areas and a second from the strip within one kilometre inside their boundary. Of the 344 respondents in the first sample, 85 percent reported an outage. Counting both samples, 495 respondents lived inside an outage area, and 71 percent of them reported one.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The printed figure is correct for the first sample. A reader who takes &quot;within the outage zones&quot; to mean everyone surveyed inside them should use 71 percent. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs as far as it can</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J32-C5">J32-C5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by sampling group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J32-C1">J32-C1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J32-C2">J32-C2</a>, <a class="id" href="#J32-C5">J32-C5</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The printed shares that did not reproduce at first, each computed for the group its sentence names</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J32-C1">J32-C1</a>, <a class="id" href="#J32-C2">J32-C2</a>, <a class="id" href="#J32-C3">J32-C3</a>, <a class="id" href="#J32-C4">J32-C4</a>, <a class="id" href="#J32-R1">J32-R1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J31.html"><span class="dir">Previous</span>J31. The politics of intersecting crises: The effect of the COVID-19 pandemic on climate policy preferences</a><a class="next" href="J33.html"><span class="dir">Next</span>J33. The role of rebates in public support for carbon taxes</a></nav>
+</main>
+</body>
+</html>
+

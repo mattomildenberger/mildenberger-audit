@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J39 · Public opinion foundations of the clean energy transition</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J38.html" title="Survey sampling in the Global South using Facebook advertisements">&larr; J38</a><a href="index.html">All papers</a><a class="next" href="J42.html" title="How publics in small-island states view climate change and international responses to it">J42 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Review article · J39</p>
+<h1>Public opinion foundations of the clean energy transition</h1>
+<p class="cite">Alexander F. Gazmararian, Matto Mildenberger and Dustin Tingley (2025). <em>Environmental Politics</em> 35(4), published online 2 June 2025.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1080/09644016.2025.2508563">10.1080/09644016.2025.2508563</a></dd>
+<dt>Audited edition</dt><dd>Published open-access article, as text</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>f7dd966b6b3d3fb3553e066196869a1df3d15524a5edc563f947b70a042be8ef</code></dd>
+<dt>Data and code</dt><dd>The article's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (5)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (6)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article is a review. It argues that public opinion shapes the clean energy transition through policymakers' incentives, through elections, and through decisions about adopting technology and siting projects. It then sets out what shapes opinion and proposes priorities for research. It cites 112 works.</p>
+<p>A review has no data of its own, so the check is of its citations: whether each sentence that cites a source says what the source says, and whether each reference entry leads to the work it names. This page lists five corrections to the article and six clarifications.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Every sentence in the article that cites a source was matched to its reference entry: 84 sentences and 134 citations. The 82 reference entries with a DOI were compared with the registered record for that DOI. Each of the 134 citations was then read against the cited work, by AI readers under my review, with a quoted line from the source kept for each reading. The reading used the full text where it could be reached and the abstract where it could not.</p>
+<p>Of the 134 citations, 50 support their sentence as stated and 53 support it with some qualification. Most of those qualifications are the ordinary compression of a review, and only the ones that change what a reader would take from the source are listed below. Five do not support their sentence.</p>
+<p>Not examined. Twenty-three citations are of well-known books cited for their central argument, such as Mayhew on re-election and Arnold on traceability; these were not re-read. Three citations could not be checked because the text could not be obtained: one review article beyond its abstract, one handbook chapter, and one empirical claim attributed to a book.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Reference entries that lead to the wrong work, and citations of a work for something it does not say.</p>
+<article class="entry" id="J39-C1">
+<header>
+<span class="id"><a href="#J39-C1">J39-C1</a></span>
+<h3>One reference entry combines two different papers.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Reference list</p>
+<blockquote>
+<p>Bolet, D., Green, F., and Gonzalez-Eguino, M., 2023. The participatory implications of racialized policy feedback. The American Political Science Review Forthcoming. 21 (3), 932–950. doi:10.1017/s153759272100311x</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The authors are those of the paper the article means to cite. The title, volume, pages and DOI belong to a different article, by García-Ríos, Lajevardi, Oskooii and Walker, in <em>Perspectives on Politics</em>. A reader who follows the DOI or searches the title reaches that unrelated article.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>Bolet, D., Green, F., and González-Eguino, M., 2023. How to get coal country to vote for climate policy: the effect of a &quot;just transition agreement&quot; on Spanish election results. American Political Science Review. doi:10.1017/S0003055423001235</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The two sentences that cite this entry, in sections 2.2 and 4.1. Both describe the Spanish finding of the intended paper correctly.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J39-C2">
+<header>
+<span class="id"><a href="#J39-C2">J39-C2</a></span>
+<h3>One sentence in section 4.2 cites a paper on carbon tax rebates for a claim about clean energy uptake.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Section 4.2</p>
+<blockquote>
+<p>Clean energy uptake to date has often been bipartisan, structured by cost and not ideology (Mildenberger et al. 2022).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The cited paper is the 2022 <em>Nature Climate Change</em> article on rebate programmes in Canada and Switzerland (<a href="J30.html">J30</a>). It does not discuss the uptake of clean energy, and it finds that partisanship shapes how people respond to rebate information. The words uptake, adoption, solar and bipartisan do not occur in it. The sentence needs a different source.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Whether the sentence's claim is true. Only its citation is at issue.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet. The intended source has not been identified.</p>
+</div>
+</article>
+<article class="entry" id="J39-C3">
+<header>
+<span class="id"><a href="#J39-C3">J39-C3</a></span>
+<h3>One sentence in section 2.1 cites a study of congressional staff for a finding it does not contain.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Section 2.1</p>
+<blockquote>
+<p>There is some evidence that when politicians have public opinion data, they adjust their positions to be more in step with constituents (Hertel-Fernandez et al. 2019, Hager and Hilbig 2020).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The first cited paper measures how accurately congressional staff perceive constituent opinion, and tests two sources of misperception with experiments on campaign contributions and on constituent letters. It contains no analysis in which staff or legislators are given opinion data and their positions are observed.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The sentence. The second cited paper, Hager and Hilbig 2020, supports it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-C4">
+<header>
+<span class="id"><a href="#J39-C4">J39-C4</a></span>
+<h3>One sentence in section 3.1 cites, among five sources, a study that does not address policy costs.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Section 3.1</p>
+<blockquote>
+<p>A robust finding is that policies perceived as increasing costs decrease public support (Borick and Rabe 2010, Drews and van den Bergh 2016, Bergquist, Konisky, and Kotcher 2020, Beiser-McGrath and Bernauer 2023, Dechezleprêtre et al. 2025).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Borick and Rabe 2010 is a study of what determines belief in global warming. It does not examine the effect of costs on support for policy.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The sentence. The other four sources support it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-C5">
+<header>
+<span class="id"><a href="#J39-C5">J39-C5</a></span>
+<h3>Six smaller slips in the reference list and in-text citations.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Four entries print the year of online publication where the registered record gives the year of the journal issue: Beiser-McGrath and Bernauer (printed 2023, registered 2024), Bugden (2022, 2024), Gazmararian (2024b, 2022) and Voeten (2024, 2025).</li>
+<li>The in-text citation &quot;(Ansolabehere and Kuriwaki, Canes-Wrone et al. 2002)&quot; is missing a year. The entry is Ansolabehere and Kuriwaki 2022.</li>
+<li>The in-text citation &quot;Gazmararian and Tingley 2025&quot; in section 4.1 omits the middle author. The entry is Gazmararian, Jensen and Tingley 2025.</li>
+<li>The entry for Heddesheimer, Hilbig and Voeten 2024 lacks the period after its year.</li>
+<li>The entry &quot;Citrin, J. and Donald, P.G., 1990&quot; is Citrin and Green. The second author is Donald P. Green.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Each of these works can still be found from its entry.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Sentences where the article states a finding more broadly or more firmly than the cited work does, in a way that changes what a reader would take from the source. In each case the cited work does bear on the sentence.</p>
+<article class="entry" id="J39-R1">
+<header>
+<span class="id"><a href="#J39-R1">J39-R1</a></span>
+<h3>The sentence on rebates and support for carbon pricing, in section 3.1, is firmer than its two sources.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 3.1</p>
+<blockquote>
+<p>Survey experiments show that rebates increase public support for carbon pricing in the United States, Germany, and Canada (Beiser-McGrath and Bernauer 2019, Jagers et al. 2021).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<p>Beiser-McGrath and Bernauer study Germany and the United States, not Canada. They find rebates to be the most favoured use of the revenue. Jagers and co-authors study all three countries and report effects that are modest, present in some ideological groups and not others, and different across countries.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Rebates raise support in these studies, modestly and unevenly. The article's next sentence, on real rebate programmes in Canada and Switzerland, supplies the limits.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-R2">
+<header>
+<span class="id"><a href="#J39-R2">J39-R2</a></span>
+<h3>The clause on Republicans in the sentence on economic-benefit framing, in section 3.2, rests mainly on one of its four sources.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 3.2</p>
+<blockquote>
+<p>Public opinion research shows that framing the clean energy transition in terms of economic benefits increases support, even among voters who are otherwise more opposed to climate policy such as Republicans (Stokes and Warshaw 2017, Bayulgen and Benegal 2019, Gustafson et al. 2022, Gazmararian and Tingley 2023).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<p>Gustafson and co-authors support the sentence in full: a cost-savings frame raises support among both Democrats and Republicans. Stokes and Warshaw find that frames about jobs and air pollution raise support overall, and report the effect among Republicans for the air-pollution frame. The abstract of Bayulgen and Benegal reports that frames about costs move attitudes more than frames about benefits; its full text could not be obtained. The book by Gazmararian and Tingley was not checked for this claim.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The general statement about economic-benefit framing is well supported. The statement about Republicans is supported by Gustafson and co-authors.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-R3">
+<header>
+<span class="id"><a href="#J39-R3">J39-R3</a></span>
+<h3>In section 3.2, &quot;studies across 24 countries&quot; describes one of the two works cited.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 3.2</p>
+<blockquote>
+<p>Studies across 24 countries find that emphasizing climate policy's economic and public health benefits motivate support for actions to combat global warming, even among climate skeptics (Myers et al. 2012, Bain et al. 2016).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<p>Bain and co-authors surveyed 24 countries. Their evidence is a relationship between believing in such benefits and willingness to act, not an experiment on messages. Myers and co-authors ran an experiment on a public-health frame in the United States.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>One 24-country survey and one US experiment point the same way.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-R4">
+<header>
+<span class="id"><a href="#J39-R4">J39-R4</a></span>
+<h3>Four sentences on elections in section 2.2 describe a study's finding more specifically than the study does.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 2.2</p>
+<blockquote>
+<p>Heightened energy prices led Dutch renters to support far-right parties opposed to climate policy (Voeten 2024).</p>
+</blockquote>
+<blockquote>
+<p>The electric vehicle transition has begun to drive American autoworkers who build internal combustion engines to vote for Republicans (Gazmararian and Krashinsky 2023).</p>
+</blockquote>
+<blockquote>
+<p>German voters in occupations harmed by the energy transition became more likely to vote for the AfD (Heddesheimer et al. 2024).</p>
+</blockquote>
+<blockquote>
+<p>Some find that wind turbine construction increased incumbent support because of the economic benefits from these projects (Bayulgen et al. 2021, Urpelainen and Tianbo Zhang 2022).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<ul>
+<li>Voeten studies a tax on household gas, billed to individual households, not energy prices in general.</li>
+<li>Gazmararian and Krashinsky report a shift of about 2.5 points toward Republicans in counties of the auto corridor. Their evidence is at the level of counties, not individual autoworkers.</li>
+<li>Heddesheimer and co-authors report rising support for the AfD in counties with many such occupations and in individuals' stated preferences in a panel, not votes cast.</li>
+<li>Bayulgen and co-authors find that incumbents of both parties gained votes where turbines were built. They offer economic benefits as a possible reason and say that establishing why would need further research. Urpelainen and Zhang find a higher Democratic vote share near wind construction, not higher support for incumbents.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Each study supports the direction of the sentence that cites it. The detail of who was studied, or of the mechanism, is the article's summary and not the study's finding.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-R5">
+<header>
+<span class="id"><a href="#J39-R5">J39-R5</a></span>
+<h3>Three citations on compensation, in sections 2.2 and 4.1, are of studies about something adjacent.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 2.2</p>
+<blockquote>
+<p>When voters experience economic shocks, they can also demand compensation rather than oppose climate policies (Margalit 2011, Brännlund et al. 2024).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<p>Margalit studies compensation for job losses from trade. Brännlund and co-authors study the 2022 surge in Swedish electricity prices, not a climate policy; they read a shift in votes toward the governing party as consistent with a demand for compensation, and do not measure that demand. Kono 2020, cited in both sections for public support and for electoral backlash, is a study of how legislators vote.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>As an argument by analogy from trade, energy prices and legislative voting. None of the three studies is of public demand for compensation in response to climate policy.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J39-R6">
+<header>
+<span class="id"><a href="#J39-R6">J39-R6</a></span>
+<h3>Two citations in section 4.1, on the Inflation Reduction Act, support part of their sentence.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section 4.1</p>
+<blockquote>
+<p>Voters may have also failed to recognize the law's benefits or credit the federal government (Gazmararian and Tingley 2025).</p>
+</blockquote>
+<blockquote>
+<p>These measures aimed to expand the coalition supporting the IRA while attending to justice and equity issues raised by the energy transition (Carley and Konisky 2020).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the cited works say</p>
+<p>Gazmararian, Jensen and Tingley find that people living near new facilities noticed the investments and credited governors more than the federal administration. That supports the second half of the first sentence and not the first half. Carley and Konisky review the justice and equity questions raised by the energy transition. Their article predates the Inflation Reduction Act and does not discuss coalitions.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Voters noticed the benefits and did not credit the federal government for them. The source on justice and equity supports that part of its sentence.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The readings of each citation, with the line of the source each rests on, are in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_extract_claims.py</code></td><td>Every sentence in the article that cites a source, with its citations</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_list_check.py</code></td><td>Each reference entry against the registered record for its DOI</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J39-C1">J39-C1</a>, <a class="id" href="#J39-C5">J39-C5</a></td></tr>
+<tr><td><code>03_fetch_abstracts.py</code></td><td>Abstracts and open-access links for the cited works</td><td></td></tr>
+<tr><td><code>04_make_packets.py</code></td><td>Each citation joined to its reference entry and source text</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_merge_judgements.py</code></td><td>The first reading of each citation, combined into one table</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_review.py</code></td><td>The second reading of every citation marked as unsupported or qualified</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J39-C1">J39-C1</a>, <a class="id" href="#J39-R1">J39-R1</a>, <a class="id" href="#J39-R3">J39-R3</a>, <a class="id" href="#J39-R5">J39-R5</a></td></tr>
+<tr><td><code>07_known_works.py</code></td><td>Well-known books cited for their central argument, marked as not re-read</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_merge_free_web.py</code></td><td>Readings of reports and preprints that are free on the web</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J39-R4">J39-R4</a>, <a class="id" href="#J39-R6">J39-R6</a></td></tr>
+<tr><td><code>09_make_fulltext_packet.py</code></td><td>The list of citations that needed the full text</td><td></td></tr>
+<tr><td><code>10_own_paper_pairs.py</code></td><td>Three citations of one of the authors' own papers, read against its text</td><td><a class="id" href="#J39-C2">J39-C2</a></td></tr>
+<tr><td><code>11_merge_fulltext.py</code></td><td>Readings from the full text of paywalled articles</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J39-C4">J39-C4</a>, <a class="id" href="#J39-R1">J39-R1</a>, <a class="id" href="#J39-R2">J39-R2</a>, <a class="id" href="#J39-R3">J39-R3</a>, <a class="id" href="#J39-R4">J39-R4</a>, <a class="id" href="#J39-R6">J39-R6</a></td></tr>
+<tr><td><code>12_merge_hand_pdfs.py</code></td><td>Readings of six further articles from their PDFs, and the final tally</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J39-C3">J39-C3</a>, <a class="id" href="#J39-R4">J39-R4</a>, <a class="id" href="#J39-R5">J39-R5</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J38.html"><span class="dir">Previous</span>J38. Survey sampling in the Global South using Facebook advertisements</a><a class="next" href="J42.html"><span class="dir">Next</span>J42. How publics in small-island states view climate change and international responses to it</a></nav>
+</main>
+</body>
+</html>
+

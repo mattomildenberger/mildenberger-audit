@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J21 · Combining climate, economic, and social policy builds public support for climate action in the US</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J20.html" title="Scientists’ political behaviors are not driven by individual-level government benefits">&larr; J20</a><a href="index.html">All papers</a><a class="next" href="J22.html" title="Wildfire exposure increases pro-environment voting within Democratic but not Republican areas">J22 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J21</p>
+<h1>Combining climate, economic, and social policy builds public support for climate action in the US</h1>
+<p class="cite">Parrish Bergquist, Matto Mildenberger and Leah C Stokes (2020). <em>Environmental Research Letters</em> 15(5): 054019.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/ab81c1">10.1088/1748-9326/ab81c1</a></dd>
+<dt>Audited edition</dt><dd>Uncorrected proof of the article; 9 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>24ca9617b623406e193093834852461b40391c5c6399b8d9cea54bfbc46eb0b8</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports two choice experiments embedded in an online survey of 2,476 Americans in June and July 2019. Respondents chose between pairs of climate policy packages. In the first experiment the packages differed in the social and economic policies bundled with climate action, such as affordable housing, a $15 minimum wage or a job guarantee. In the second they differed in the details of the climate policy itself, such as which technologies a clean electricity standard allows. The paper estimates how each feature changes support for a package, overall, by party, by race and by income.</p>
+<p>This page lists four corrections and one clarification. It rests on a first reproduction pass. The paper's estimates reproduce. The corrections concern the test statistics printed in the text and how one income group was coded, and none changes a conclusion the paper draws.</p>
+<p>The text checked is an uncorrected proof of the article, not the published version. Slips in the printed statistics (<a class="id" href="#J21-C2">J21-C2</a>) may have been fixed before publication, and that entry is provisional until the two are compared.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the paper's three replication scripts in the order they are meant to run and confirmed that they rebuild the analysis data exactly. I checked the sample sizes and the degrees of freedom printed with each statistic against the data, and the completeness of every variable the models use by party, race and income group. I recomputed every percentage-point estimate, test statistic and P value printed in the main text, for the experiment and group each sentence names, both as the replication script computes them and with errors clustered by respondent as the Methods describe.</p>
+<p>Two printed statements could not be checked against the replication files. The abstract's count of &quot;40 different climate, social, and economic policies&quot; does not match any count of the policy options in the two experiments that I tried (47 options in all, 37 without the ones the experiments share, 34 without the &quot;none&quot; options). The carbon prices per tonne in the Results come from a cited source, and no file computes them.</p>
+<p>Not examined. The Supplementary Information was not obtained, so its tables and figures were not compared with anything. The published figures were not compared point by point with the reproduced estimates. The weighting targets were not checked against census figures. The version of record was not compared with the proof examined here. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J21-C1">
+<header>
+<span class="id"><a href="#J21-C1">J21-C1</a></span>
+<h3>The test statistics printed in the text are computed without the clustering by respondent that the Methods describe. With clustering they are 14 to 20 percent smaller.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Methods</p>
+<blockquote>
+<p>We cluster standard errors at the respondent level.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Each respondent made three choices, so their answers are not independent. The Methods say the standard errors account for this, and the confidence intervals in the figures do. The t statistics and P values printed in the text do not: every one that reproduces is the unclustered statistic.</p>
+<p>The clustered statistics are smaller, by 14 to 20 percent across the main results. For example, the t statistic for adding affordable housing to a package is 7.36 rather than 8.61; for a $15 minimum wage, 6.35 rather than 7.46; for a job guarantee, 8.68 rather than 10.43; and for a $55 monthly household cost, −18.02 rather than −22.02.</p>
+<p>The text reports 42 results as &quot;p &lt; 0.01&quot;. With clustered errors, 40 still are. The other two are Hispanic respondents' response to a $15 minimum wage, at P 0.027, and Democrats' response to an electric car mandate in the second experiment:</p>
+<blockquote>
+<p>An electric car mandate reduces support among both Democrats (t(6, 110) = −2.26, p &lt; 0.01) and Republicans (t(3, 836) = −8.11, p &lt; 0.01).</p>
+</blockquote>
+<p>For Democrats the mandate lowers support by 3.5 percentage points. The P value is 0.024 unclustered, not below 0.01 as printed, and 0.054 with clustered errors. For Republicans the decline is large and certain under either method.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The estimates themselves, and the figures, which already use clustered errors. Every estimate keeps its direction and size, and no conclusion the text draws changes.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J21-C2">
+<header>
+<span class="id"><a href="#J21-C2">J21-C2</a></span>
+<h3>In eleven places the Results text of the proof prints a test statistic or P value that does not match the analysis. None changes the conclusion its sentence draws.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Sections 3 to 5</p>
+<p>These are as they appear in the uncorrected proof; the published article has not yet been compared, and some may have been fixed there. The table quotes each printed statistic and gives the value for the experiment, group and policy the sentence names, computed as the paper's text computes it (without clustering; see <a class="id" href="#J21-C1">J21-C1</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Where in the text</th>
+<th>Printed</th>
+<th>Recomputed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Affordable housing, all respondents: &quot;11 percentage points (pp) (t(14, 838) = 7.46&quot;</td>
+<td>t 7.46</td>
+<td>t 8.61. The printed value is the minimum wage's, given in the same sentence</td>
+</tr>
+<tr>
+<td>$35 monthly household cost, all respondents: &quot;12 pp (t(14, 838) = −437&quot;</td>
+<td>t −437</td>
+<td>t −11.94. The printed digits are those of the $250 billion statistic in the sentence before</td>
+</tr>
+<tr>
+<td>$55 monthly household cost, all respondents: &quot;21 pp (t(14, 838) = −9.90&quot;</td>
+<td>t −9.90</td>
+<td>t −22.02. The printed value is the $500 billion statistic's</td>
+</tr>
+<tr>
+<td>Republicans, housing and minimum wage: &quot;(t(3, 918) = 0.20, −0.98, p = 0.3, 0.8)&quot;</td>
+<td>P 0.3, 0.8</td>
+<td>P 0.84, 0.33. The two P values are in the opposite order</td>
+</tr>
+<tr>
+<td>Republicans, job guarantee, retraining and union jobs: &quot;(t(3, 918) = 1.3, 1.3, 1.4; p = 0.06, 0.07, 0.2)&quot;</td>
+<td>P 0.06, 0.07</td>
+<td>P 0.20, 0.20. The printed t values themselves imply about 0.19</td>
+</tr>
+<tr>
+<td>Democrats, carbon tax with revenue invested: &quot;(t(6, 240) = 10.9, 5.4, 5.1; p &lt; 0.01)&quot;</td>
+<td>t 10.9</td>
+<td>t 7.79. The printed value is the Democrats' health insurance statistic</td>
+</tr>
+<tr>
+<td>Direct air capture, all respondents: &quot;(t(14, 540) = 6.3, p &gt; 0.01)&quot;</td>
+<td>P &gt; 0.01</td>
+<td>P 4 × 10⁻¹⁰, below 0.01</td>
+</tr>
+<tr>
+<td>Ending fossil fuel subsidies, all respondents: &quot;(t(14, 540) = 4.07, p = 0.048)&quot;</td>
+<td>P 0.048</td>
+<td>P 0.00005</td>
+</tr>
+<tr>
+<td>Electric car mandate, Democrats: &quot;(t(6, 110) = −2.26, p &lt; 0.01)&quot;</td>
+<td>P &lt; 0.01</td>
+<td>P 0.024</td>
+</tr>
+<tr>
+<td>Health insurance, white respondents: &quot;(t(10, 230) = 1.12, 1.85; p = 0.026, 0.064)&quot;</td>
+<td>P 0.026</td>
+<td>P 0.26</td>
+</tr>
+<tr>
+<td>Low-income respondents, minimum wage, health insurance and free college: &quot;(t(7, 434) = 5.04, 5.12, 6.24; p &lt; 0.01)&quot;</td>
+<td>t 5.04, 5.12, 6.24</td>
+<td>t 7.85, 6.36, 6.30</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is not producible rather than shown to be wrong. No version of the low-income analysis I tried gives the printed values; the degrees of freedom printed match the group as the script builds it, and the same code reproduces every statistic printed for the middle- and high-income groups.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Each sentence's conclusion. The housing, cost, carbon tax, direct air capture and fossil fuel subsidy effects are all at least as strong as printed. Republicans show no reliable response to housing, the minimum wage or the economic policies, as the text says. The white respondents' response to health insurance is weaker than printed, which sharpens the paper's contrast with Black and Hispanic respondents. The low-income group's support for the three policies is stronger than printed. The Democrats' response to the electric car mandate is discussed under <a class="id" href="#J21-C1">J21-C1</a>.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J21-C3">
+<header>
+<span class="id"><a href="#J21-C3">J21-C3</a></span>
+<h3>In the income analyses of both experiments, respondents with household incomes of $75,000 to $99,999 are left out, so the middle-income group covers only incomes of $50,000 to $74,999.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The weighting script assigns each respondent to one of three income groups. The line that builds the middle group, labelled $50K to $100K in the script and its figures, writes one income category without its dollar sign, so it never matches the survey's answer &quot;$75,000 to $99,999&quot;. The 275 respondents who gave that answer have no income group, along with 103 who preferred not to say. The middle group therefore holds 487 respondents instead of 762.</p>
+<p>The weights do not use income, and every analysis that does not split by income includes these respondents. Only the income analyses are affected: the income panels of Figures 3 and 4 and the sentences on income groups.</p>
+<p>With the missing category restored, the middle-income results for the three policies the text reports are t 1.01, 0.41 and 1.49 for the minimum wage, health insurance and free college, against the printed 1.28, −0.41 and 0.72. The affordable housing estimate for this group rises from 4.8 to 5.9 percentage points. In the second experiment the middle group's response to a $55 monthly cost moves from −18.8 to −18.0 points.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The paper's reading of the income results. Middle-income respondents remain &quot;indifferent or marginally supportive rather than adverse&quot; to the social policies, and support for them remains strongest among low-income respondents. The low- and high-income groups are unchanged.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J21-C4">
+<header>
+<span class="id"><a href="#J21-C4">J21-C4</a></span>
+<h3>The replication scripts do not run as posted, and one block cannot regenerate the comparison of rural and urban respondents.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The scripts point to folders on one author's computer, load three software packages that they never use, open a graphics window that exists only on a Mac, and depend on a default that changed in current versions of R. With those points fixed, they rebuild the analysis data exactly and run to the end.</p>
+<p>Ten steps still fail. They fit and draw the models comparing rural and urban respondents, and they need a variable that the scripts never carry into the analysis data. Two further steps that print tables in LaTeX format also fail.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>No result in the main text depends on the failing steps. The rural and urban comparison is not reported in the main text; whether it appears in the Supplementary Information was not checked.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
+<article class="entry" id="J21-R1">
+<header>
+<span class="id"><a href="#J21-R1">J21-R1</a></span>
+<h3>The second experiment's results rest on 2,427 respondents, not the 2,476 the Methods give for the study.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Methods</p>
+<blockquote>
+<p>A representative sample of 2,476 Americans participated in our experiments</p>
+</blockquote>
+<blockquote>
+<p>Since each respondent chose between three pairs of policy packages, our effective sample size is 14,856.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Both figures are correct for the first experiment. The weighting script drops 49 respondents from the second experiment: those whose choices in that experiment included a sponsor option for the transportation feature. The second experiment's analyses use 2,427 respondents and 14,562 package ratings. The degrees of freedom the paper prints for the second experiment are correct for that smaller sample.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The 2,476 respondents took part in both experiments; the second experiment's results are estimated on 2,427 of them. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00a_raking_patched.R</code></td><td>The paper's weighting script, changed only so that it runs</td><td></td></tr>
+<tr><td><code>00b_stackdata_patched.R</code></td><td>The paper's script that arranges the survey answers for analysis, changed only so that it runs</td><td></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's analysis script, changed only so that it runs</td><td><a class="id" href="#J21-C4">J21-C4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the three scripts in order and logs every step that fails</td><td><a class="id" href="#J21-C4">J21-C4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, race and income group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-C3">J21-C3</a>, <a class="id" href="#J21-R1">J21-R1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the rebuilt data</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-C1">J21-C1</a>, <a class="id" href="#J21-C2">J21-C2</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The printed statistics that did not reproduce, each computed for the group its sentence names; clustered against unclustered statistics; the income groups</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J21-C1">J21-C1</a>, <a class="id" href="#J21-C2">J21-C2</a>, <a class="id" href="#J21-C3">J21-C3</a>, <a class="id" href="#J21-R1">J21-R1</a></td></tr>
+<tr><td><code>helpers.R</code></td><td>Shared code that loads the rebuilt data and fits the paper's models</td><td></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J20.html"><span class="dir">Previous</span>J20. Scientists’ political behaviors are not driven by individual-level government benefits</a><a class="next" href="J22.html"><span class="dir">Next</span>J22. Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</a></nav>
+</main>
+</body>
+</html>
+

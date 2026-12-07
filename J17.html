@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J17 · How will climate change shape climate opinion?</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J16.html" title="Personalized risk messaging can reduce climate concerns">&larr; J16</a><a href="index.html">All papers</a><a class="next" href="J18.html" title="Households with solar installations are ideologically diverse and more politically active than their neighbours">J18 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Review article · J17</p>
+<h1>How will climate change shape climate opinion?</h1>
+<p class="cite">Peter D. Howe, Jennifer R. Marlon, Matto Mildenberger and Brittany S. Shield (2019). <em>Environmental Research Letters</em> 14, 113001, 2019.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/ab466a">10.1088/1748-9326/ab466a</a></dd>
+<dt>Audited edition</dt><dd>Published open-access article, as PDF; 18 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>33d28b68db05d9801920db04ff09de485a6b5909cf97e735906dd853c0e63183</code></dd>
+<dt>Data and code</dt><dd>The work's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first citation check.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article is a review of 73 studies of how personal experience of weather and climate relates to public opinion about climate change. It sets out what those studies find, how they measure experience and opinion, and the methods they use, and it proposes directions for research. Table 3 summarises the finding of each of the 73 studies in one line.</p>
+<p>A review has no data of its own, so the check here is of its citations: whether each sentence and each row of Table 3 says what the cited source says, and whether each reference entry leads to the work it names. It is not a check of whether the article's argument is right. The readings were done by AI readers under my review, and the page rests on a first citation check.</p>
+<p>This page lists two corrections and two clarifications, all small. One row of Table 3 names an outcome its study did not measure, and one study is printed twice in the reference list. Two other rows of Table 3 describe a study's outcome in terms that differ from the study's own. No body sentence was found to cite a source for something it does not say.</p>
+<p>The check is limited. Of the 400 citations, 144 could be checked against text of the source, 122 of them against the abstract alone. Of the other 256, 93 sit in long strings of five or more and were not read, 99 cite works with no text that could be reached, 62 cite works whose abstract does not address the point, and 2 cite well-known books that were not re-read.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Every sentence in the article that cites a source, and every row of Table 3, was matched to its reference entry: 87 sentences and 73 rows, 400 citations in all, every one of which resolves to an entry. The 109 reference entries were compared with the registered record for each work.</p>
+<p>Each citation was then read against the cited work, with a quoted line from the source kept for each reading, except where a bracket holds five or more citations: there the first three were read and the rest were not. The reading used the full text where it could be reached without a login, and the abstract where it could not. Of the 400 citations, 206 were read against text of the source: 22 against the full text and 184 against the abstract alone. Of those, 89 support their sentence or row as stated and 55 support it with some qualification. I re-read each of the 55 against the article's words. Most are the ordinary compression of a review: a study cited with several others for a general point, an outcome described in the review's own broader terms, or a condition the review states elsewhere, for example in the study's own row of Table 3. Three, all rows of Table 3, describe a study's outcome differently from the study and are listed below. No body sentence was found to cite a source for something it does not say.</p>
+<p>Forty-nine of the citations are of works by the article's own authors. Eight of them could be checked against text of the source and support their sentence, four with a qualification that is ordinary compression. The other 41 could not be checked, mostly because neither an abstract nor an open copy could be reached.</p>
+<p>Apart from the duplicated entry in <a class="id" href="#J17-C2">J17-C2</a>, the reference list matches the public record where a record could be found. One entry, Wang and Lin, prints 2017 for an article in the 2018 volume of <em>Weather, Climate, and Society</em>; the volume and pages printed are correct, and the entry leads to the work. Eleven journal articles that the first search did not match were found on a second search. Their authors, years and titles agree with the record, and so do their volumes and pages wherever the record gives them. The other five unmatched entries are two books, two databases and one paper then in review.</p>
+<p>Not examined. Two citations are of well-known books cited for their central argument, Norgaard's ethnography of a mild Norwegian winter and Kahneman on dual-process theory; these were marked as consistent with the work's known argument and were not re-read. Of the 254 citations that could not be checked, 93 sit in long strings and were not read, 99 are of works with no text that could be reached without a login, and 62 are of works whose abstract does not address the point the article cites them for. Tables 1 and 2, which give survey question wordings and a count of studies by country, were not checked against the sources. Whether the 73 studies meet the review's stated search and inclusion rules, and the review's counts of studies, were not checked.</p>
+<p>One citation that could not be checked is worth reading first if the source can be obtained. In section 3.1 the article describes Bergquist and Warshaw's study as having 348,500 respondents. The study's abstract describes its index as drawing on over 400,000 respondents in 170 polls. The figure of 348,500 was not found in any text that could be reached, and the abstract's round number may describe the whole index rather than the sample analysed.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Reference entries that are wrong in print, and citations of a work for something it does not say.</p>
+<article class="entry" id="J17-C1">
+<header>
+<span class="id"><a href="#J17-C1">J17-C1</a></span>
+<h3>The Table 3 row for a UK flooding study lists support for adaptation policies, which the study did not measure.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Table 3</p>
+<blockquote>
+<p>Flooding experience in the UK was associated with greater perceived vulnerability and risk perceptions of climate change, and support for mitigation and adaptation policies. (United Kingdom)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The row describes Demski and co-authors (2017), read here in full. Their study measured support for mitigation policies and, as its adaptation outcome, people's own intentions to prepare for heatwaves. It did not measure support for adaptation policies.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>Flooding experience in the UK was associated with greater perceived vulnerability and risk perceptions of climate change, support for mitigation policies, and intentions to adapt to heatwaves. (United Kingdom)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The study still finds that flooding experience is associated with greater concern and with a willingness to respond, on mitigation and on adaptation. The article's body sentences that cite it are not affected, and nothing in the review's argument rests on this row.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J17-C2">
+<header>
+<span class="id"><a href="#J17-C2">J17-C2</a></span>
+<h3>One study is printed twice in the reference list, as entries 17 and 109.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>Entries 17 and 109 are the same article, Zahran, Brody, Grover and Vedlitz (2006), &quot;Climate change vulnerability and policy support&quot;, printed identically. The body of the article cites it as [17] and Table 3 cites it as [109].</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Both entries lead to the right work. The count of 73 studies in Table 3 is not affected, because the study appears there once.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Sentences where the article states a finding more broadly or more firmly than the cited work does, in a way that changes what a reader would take from the source.</p>
+<article class="entry" id="J17-R1">
+<header>
+<span class="id"><a href="#J17-R1">J17-R1</a></span>
+<h3>The Table 3 row for a study of forest owners in Portugal, Germany and Sweden describes adaptation taken as adaptation opinions.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Table 3</p>
+<blockquote>
+<p>Strength of belief in climate change and perception of local effects were found to predict climate adaptation opinions among private forest owners. (Portugal, Germany, Sweden)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The outcome in Blennow and co-authors (2012) is each owner's answer to whether they had adapted their forest management in response to climate change: a reported action, not an opinion. The review defines climate opinions to include behaviours, so the row stays within the review's own terms.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>This is a study whose outcome is an action people report having taken, not an attitude or an intention. That qualifies the review's statements, in sections 3.2.2 and 4, that it found no study of actual or realized behaviour and that virtually all studies measure opinions or at best intended behaviour. The study's measure is still a survey answer, not an observed change.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J17-R2">
+<header>
+<span class="id"><a href="#J17-R2">J17-R2</a></span>
+<h3>The Table 3 row for a survey in China says personal experience predicted climate change beliefs; the study's title and abstract describe the outcome as perceived risks.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Table 3</p>
+<blockquote>
+<p>Personal experience with climate change impacts positively predicted climate change beliefs. (China)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The row describes Wang (2017), &quot;Understanding climate change risk perceptions in China&quot;. Its abstract reports that personal experience predicted perceived risks to people and to the environment. The full text could not be reached, so I have not checked whether the study also reports an effect on beliefs.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>On the evidence of the abstract, this is a study of risk perceptions. The review treats beliefs and risk perceptions as different outcomes, in section 3.2.2, so a reader counting studies by outcome would place this one with risk perceptions. The study still finds that experience is associated with greater engagement with climate change.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The printed reference list, one row per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence that cites a source, and every row of Table 3, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_merge.py</code></td><td>The first reading of each citation, combined into one table</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_review.py</code></td><td>The second reading of the qualified citations, the well-known books marked as not re-read, a second search for unmatched reference entries, and the final tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J17-C1">J17-C1</a>, <a class="id" href="#J17-C2">J17-C2</a>, <a class="id" href="#J17-R1">J17-R1</a>, <a class="id" href="#J17-R2">J17-R2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J16.html"><span class="dir">Previous</span>J16. Personalized risk messaging can reduce climate concerns</a><a class="next" href="J18.html"><span class="dir">Next</span>J18. Households with solar installations are ideologically diverse and more politically active than their neighbours</a></nav>
+</main>
+</body>
+</html>
+

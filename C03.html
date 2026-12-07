@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C03 · Inhumane environments: Global violence against environmental justice activists as a human rights violation</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J28.html" title="National climate institutions complement targets and policies">&larr; J28</a><a href="index.html">All papers</a><a class="next" href="J19.html" title="Quota sampling using Facebook advertisements">J19 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Book chapter · C03</p>
+<h1>Inhumane environments: Global violence against environmental justice activists as a human rights violation</h1>
+<p class="cite">Jeff Feng, Matto Mildenberger and Leah C. Stokes (2020). <em>A Research Agenda for Human Rights (Edward Elgar)</em> Chapter 10, pages 141-153.</p>
+<dl class="meta">
+<dt>Audited edition</dt><dd>Published chapter, as PDF; 14 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>5e7d9d9217d22a982548347b31785b10220af3bd3c2947271ab7db3cc2d818aa</code></dd>
+<dt>Data and code</dt><dd>The work's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first citation check.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The chapter sets out a research agenda on violence against environmental and land rights activists. It argues that this violence should be studied as a human rights violation, across countries and over time, and with attention to gender and to indigenous peoples. It has no data of its own.</p>
+<p>The check here is of its citations: whether each source says what the chapter says it says, and whether each reference entry leads to the work it names. It is not a check of whether the chapter's argument is right. The readings were done by AI readers under my review, and the page rests on a first citation check.</p>
+<p>This page lists two corrections and one clarification. The chapter's opening paragraph gives the share of indigenous victims for 2016 alongside the count of killings for 2017, and states the weekly rate a little too high (<a class="id" href="#C03-C1">C03-C1</a>). Three reference entries print the wrong year, and three have small printing slips (<a class="id" href="#C03-C2">C03-C2</a>). Thirty of the 77 citations could not be checked, because the text of the source could not be reached.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Every sentence and note in the chapter that cites a source was matched to its reference entry: 39 citing sentences and 77 citations, all of which resolve to an entry in the reference list or to a source named in a note. The 61 reference entries and the three sources named in the notes were compared with the registered record for each work.</p>
+<p>Each citation was then read against the cited work, with a quoted line from the source kept for each reading. The reading used the full text where it could be reached without a login, and the abstract where it could not. The two Global Witness reports and the 2007 United Nations report on which the chapter's figures rest were read in full. Of the 77 citations, 20 support their sentence as stated and 12 support it with some qualification. One of the 12 is listed below (<a class="id" href="#C03-R1">C03-R1</a>). The other 11 are the ordinary compression of a synthesis: a work cited with others for a general point, or a source's argument stated in the chapter's own words. None of the 77 was found to cite a work for something it does not say. One sentence gives a figure that differs from its source (<a class="id" href="#C03-C1">C03-C1</a>).</p>
+<p>Not examined. Fourteen citations are of well-known books cited for their central argument, such as Nixon on slow violence, Peluso and Watts on violent environments, and Kalyvas on the logic of violence in civil war. These were marked as consistent with the work's known argument and were not re-read. Thirty citations could not be checked: 21 because no text of the source could be reached, many of them book chapters, law-review articles, a thesis and journal articles without an open copy; 6 because they cite books whose text could not be reached; and 3 because only an abstract could be reached and it does not address the point. The Guardian page cited in note 1 could not be reached. Statements in the chapter that cite no source, such as those on the killing of Berta Cáceres, on the coalition work described in note 3, and on the 1998 and 2003 United Nations statements, were not examined. Page numbers in the reference list were not checked.</p>
+<p>Two of the citations that could not be checked are worth reading first if the sources can be obtained. The chapter cites Boyd 2012 for a specific fact, that countries such as Ecuador and Bolivia wrote environmental provisions into their constitutions after democratising. It cites Westra 2012 for what ecological rights assert, including intergenerational equity.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Figures that differ from their source, and reference entries whose details are wrong in print.</p>
+<article class="entry" id="C03-C1">
+<header>
+<span class="id"><a href="#C03-C1">C03-C1</a></span>
+<h3>The chapter's opening paragraph gives the 2016 share of indigenous victims as if it were the share for 2017, and gives the 2017 rate as over four killings a week where the source says almost four.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Introduction, first paragraph, with notes 1 and 2</p>
+<blockquote>
+<p>According to the non-governmental organization Global Witness, at least 207 environmental leaders were killed in 2017, a rate of over four per week. Of those killed, almost 40 percent were indigenous. And this violence is spreading to more countries and communities than ever before.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Global Witness's report on 2017, published in 2018, gives 207 killings that year, which matches the chapter. It describes the rate as &quot;almost four&quot; a week; 207 killings in 52 weeks is just under four. The same report gives the share of indigenous victims in 2017 as 25 percent, &quot;from 40% in 2016&quot;. The chapter's &quot;almost 40 percent&quot; is the 2016 figure, from the Global Witness report on 2016 that the chapter cites in note 2. Read in sequence, the paragraph gives that 2016 share as the share of those killed in 2017.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>According to the non-governmental organization Global Witness, at least 207 environmental leaders were killed in 2017, a rate of almost four per week. Of those killed in 2016, almost 40 percent were indigenous; in 2017, a quarter were. And this violence is spreading to more countries and communities than ever before.</p>
+</blockquote>
+<p>The figure for 2017 would need a citation of the Global Witness report on 2017, which the chapter does not cite.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The count of 207 killings in 2017, as Global Witness first reported it. The report's web page now gives a revised count of 201. The claim that the violence is spreading, which the report on 2016 supports: killings in 24 countries in 2016, against 16 in 2015. Note 8, that nine in ten victims in 2016 were men, which the report on 2016 also supports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="C03-C2">
+<header>
+<span class="id"><a href="#C03-C2">C03-C2</a></span>
+<h3>Six smaller slips in the reference list.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Three entries print a year later than the year of publication, with no later edition or reprint of that year: Conklin and Graham, &quot;The Shifting Middle Ground&quot; (printed 2009, published 1995), Christie, &quot;Reducing Direct and Structural Violence&quot; (printed 2006, published 1997), and Davenport, &quot;Multi-Dimensional Threat Perception and State Repression&quot; (printed 2007, published 1995). Each entry prints the right volume and issue, and the Conklin and Graham entry prints the right DOI. The in-text citations carry the same wrong years.</li>
+<li>The title of Boyle 2006 begins with the name of the journal, which the entry then gives again: &quot;Fordham Environmental Law Review Human Rights or Environmental Rights? A Reassessment.&quot;</li>
+<li>The entry for Boyd 2012 ends with a search link of no use, to a Google Scholar query for &quot;No Title&quot;.</li>
+<li>The title of Costanza 2015 misspells Guatemala as &quot;Gautemala&quot;.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Each of these works can still be found from its entry.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Sentences where the chapter states a finding more broadly or more firmly than the cited work does, in a way that changes what a reader would take from the source. In each case the cited work does bear on the sentence.</p>
+<article class="entry" id="C03-R1">
+<header>
+<span class="id"><a href="#C03-R1">C03-R1</a></span>
+<h3>The 2007 United Nations report cited in note 5 ranks defenders of land rights and natural resources second by the cases its author took up, after labour rights defenders; it does not mention sexual and reproductive rights defenders.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Section on ecological rights as human rights, with note 5</p>
+<blockquote>
+<p>By 2007, the United Nations reported that land and environmental defenders had the second highest risk of being killed compared to other groups such as sexual and reproductive rights defenders.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The report, by the Special Representative of the Secretary-General on human rights defenders, says that &quot;according to the statistics of communications sent by the Special Representative, the second most vulnerable group when it comes to the danger of being killed&quot; is defenders working on land rights and natural resources. It names labour rights defenders as the most vulnerable group. The ranking rests on the cases she raised with governments, not on a measure of risk across all defenders. The report does not mention sexual and reproductive rights defenders.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The United Nations report ranked defenders of land rights and natural resources second, after labour rights defenders, among the cases its author raised. The comparison with sexual and reproductive rights defenders is the chapter's own example and is not drawn from the report. The chapter's point, that the United Nations had recognised these defenders as among those most at risk by 2007, does not change.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The printed reference list and the sources named in the notes, one row per entry</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#C03-C2">C03-C2</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#C03-C2">C03-C2</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence and note in the chapter that cites a source, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_merge_judgements.py</code></td><td>The first reading of each citation, combined into one table</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_review.py</code></td><td>The second reading of the qualified citations and of the Global Witness and United Nations reports, the well-known books marked as not re-read, and the final tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#C03-C1">C03-C1</a>, <a class="id" href="#C03-R1">C03-R1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J28.html"><span class="dir">Previous</span>J28. National climate institutions complement targets and policies</a><a class="next" href="J19.html"><span class="dir">Next</span>J19. Quota sampling using Facebook advertisements</a></nav>
+</main>
+</body>
+</html>
+

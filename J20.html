@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J20 · Scientists’ political behaviors are not driven by individual-level government benefits</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J19.html" title="Quota sampling using Facebook advertisements">&larr; J19</a><a href="index.html">All papers</a><a class="next" href="J21.html" title="Combining climate, economic, and social policy builds public support for climate action in the US">J21 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J20</p>
+<h1>Scientists’ political behaviors are not driven by individual-level government benefits</h1>
+<p class="cite">Baobao Zhang and Matto Mildenberger (2020). <em>PLoS ONE</em> 15(5): e0230961.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1371/journal.pone.0230961">10.1371/journal.pone.0230961</a></dd>
+<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>a735743fee1177b7b8b05812db94aa9d2b314c5367ba6a08065fe1dd5a73d4af</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship. Among applicants rated similarly, whether a person won the fellowship or an honourable mention is treated as close to random. The paper compares 1,033 winners with 1,086 non-winners on their political donations, and 204 winners with 204 non-winners who answered a 2017 survey on the March for Science, science funding and political identity. It finds that winning the fellowship made no difference to any of these. The Discussion also reports two short experiments embedded in the survey.</p>
+<p>This page lists two corrections to the paper and two clarifications. None of them changes the paper's main finding. It rests on a first reproduction pass.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's replication script and compared its output with every number in the main text that the replication files can produce: the sample sizes, the balance tests, the survey results in Figure 3, the donation results in Figure 4, the randomization tests, and the two survey experiments described in the Discussion. I checked the completeness of each variable by award status. Where a sentence makes a comparison, I computed it for the group the sentence names.</p>
+<p>The replication files hold the 2,119 applicants in the donation analysis and the 408 survey respondents in the survey analysis. The counts from earlier stages of recruitment cannot be checked from them: 6,428 eligible applicants, 2,210 sampled, 2,090 contacted by e-mail, 4 through web forms and 25 by post, and 499 complete responses (23 percent). The 27 applicants with no contact information, whom the paper describes as dropped, are included in the donation analysis of 2,119; they could not have been surveyed.</p>
+<p>Not examined. The plotted estimates were written out and not compared point by point with the published figures. The supplementary material was not obtained, so its tables and figures, the survey instrument and the procedure for matching applicants to donation records were not checked. Two analyses cannot be run from the replication files and are switched off in the script: the comparison of survey respondents with non-respondents, which the main text summarises, and the analyses by application year. The share registered to vote, which the Discussion reports, has no variable in the files. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J20-C1">
+<header>
+<span class="id"><a href="#J20-C1">J20-C1</a></span>
+<h3>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants in the analysis, they are 156 and 0.49.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Balance tests</p>
+<blockquote>
+<p>There are a total of 56 year/field-of-study blocks.</p>
+</blockquote>
+<blockquote>
+<p>These probabilities range from 0.17 to 0.83, with a mean of 0.45 and a median of 0.50.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block, and this holds for all 2,119. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.49, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449), a group the sentence does not name.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>There are a total of 156 year/field-of-study blocks.</p>
+</blockquote>
+<blockquote>
+<p>These probabilities range from 0.17 to 0.83, with a mean of 0.49 and a median of 0.50.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Any estimate. The analysis weights use the 156 blocks.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J20-C2">
+<header>
+<span class="id"><a href="#J20-C2">J20-C2</a></span>
+<h3>The replication script posted with the paper does not run as posted.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With these points fixed, the script runs to the end. Its main-text results match the paper, apart from the points in <a class="id" href="#J20-C1">J20-C1</a>.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result.</p>
+<article class="entry" id="J20-R1">
+<header>
+<span class="id"><a href="#J20-R1">J20-R1</a></span>
+<h3>In the survey results of Figure 3, 96 of the 408 respondents have at least one missing answer filled in. Leaving those answers out does not change any result in Figure 3.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Figure 3 caption</p>
+<blockquote>
+<p>Effect of being awarded the NSF graduate research fellowship on political attitudes and behavior. N = 408.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Nine of the ten survey outcomes in Figure 3 contain values that are not possible answers. For eight of them, every such value equals the average answer of the other respondents, so missing answers appear to have been filled in with the average. The question on funding the fellowship programme has 79 such values, of two kinds. The other outcomes have between 6 and 32. Only participation in the March for Science has none. The main text does not mention this.</p>
+<p>I refit each Figure 3 estimate using only the answers respondents actually gave. No estimate moves by more than 0.02 points. The largest change in uncertainty is for funding the fellowship programme: −0.075 (P 0.11) with the filled-in answers, −0.072 (P 0.21) without. Support for the March for Science goes from −0.158 to −0.170, and ideology from −0.186 to −0.196.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Figure 3 includes some filled-in answers, which a reader would not know from the main text. Leaving them out does not change any result the paper reports. The comfort rating in the second survey experiment has eight filled-in values.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J20-R2">
+<header>
+<span class="id"><a href="#J20-R2">J20-R2</a></span>
+<h3>In the second survey experiment, comfort with a colleague's advocacy varies with what is advocated when the colleague is described as an economist, and not when the colleague is described as an atmospheric chemist.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>We find that scientists’ comfort with political advocacy does not shift as a function of advocacy content. Scientists are as comfortable with a peer advocating for a carbon tax and endorsing candidates who support climate policies, as they are with a peer who limits their advocacy to climate science narrowly.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Each respondent read about a colleague who studies climate change, described as either an atmospheric chemist or an economist. The colleague had either spoken publicly only about atmospheric chemistry and climate models, or endorsed a carbon tax, or endorsed a carbon tax and political candidates who support one. The table gives average comfort with this, on a scale from 1 (very uncomfortable) to 5 (very comfortable).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Colleague</th>
+<th>Science only</th>
+<th>Carbon tax</th>
+<th>Carbon tax and candidates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Atmospheric chemist</td>
+<td>4.71</td>
+<td>4.50</td>
+<td>4.49</td>
+</tr>
+<tr>
+<td>Economist</td>
+<td>3.75</td>
+<td>4.60</td>
+<td>4.38</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the atmospheric chemist, comfort is about 0.2 points lower for each kind of policy advocacy than for science only (P 0.15 and 0.11). For the economist, respondents were least comfortable with the colleague who spoke only about atmospheric chemistry and climate models, by 0.86 and 0.63 points (P 0.0001 for any difference among the three).</p>
+<p>Two cautions about the economist version. Its science-only text describes an economist speaking about atmospheric chemistry, which is outside an economist's field. And its three versions were shown to 52, 61 and 93 respondents, a less even split than random assignment usually gives (P 0.001); the replication files do not show why.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The paper's sentence fits the atmospheric chemist version. In the economist version, the lower comfort with the science-only colleague may reflect an economist speaking outside their field, not the absence of policy advocacy. In neither version were respondents clearly less comfortable with a colleague who advocated a policy than with one who spoke only about science, which is the point the paper draws from the experiment. The paper's main finding, on the effect of winning the fellowship, does not rest on it.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J20-C2">J20-C2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C2">J20-C2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C1">J20-C1</a>, <a class="id" href="#J20-R1">J20-R1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C2">J20-C2</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J20-C1">J20-C1</a>, <a class="id" href="#J20-R1">J20-R1</a>, <a class="id" href="#J20-R2">J20-R2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J19.html"><span class="dir">Previous</span>J19. Quota sampling using Facebook advertisements</a><a class="next" href="J21.html"><span class="dir">Next</span>J21. Combining climate, economic, and social policy builds public support for climate action in the US</a></nav>
+</main>
+</body>
+</html>
+

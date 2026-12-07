@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J33 · The role of rebates in public support for carbon taxes</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J32.html" title="The effect of public safety power shut-offs on climate change attitudes and behavioural intentions">&larr; J32</a><a href="index.html">All papers</a><a class="next" href="J26.html" title="Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress">J26 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J33</p>
+<h1>The role of rebates in public support for carbon taxes</h1>
+<p class="cite">Anders Fremstad, Matto Mildenberger, Mark Paul and Isabelle Stadelmann-Steffen (2022). <em>Environmental Research Letters</em> 17: 084040.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/ac8607">10.1088/1748-9326/ac8607</a></dd>
+<dt>Audited edition</dt><dd>Published open-access article, with its six-page supplement; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>d5886d65ae2cd8fd54fb42e810f89ef93d648a4926a52c800efef01deaa9779f</code></dd>
+<dt>Data and code</dt><dd>The two survey exports and the authors' replication script</dd>
+<dt>Companion</dt><dd><a href="J30.html">J30</a>, the 2022 <em>Nature Climate Change</em> paper on Canadian and Swiss rebate programmes</dd>
+<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level. Some were also told they would receive a rebate, and some were shown partisan messaging about the policy. Respondents were then asked whether they would support the tax.</p>
+<p>This page lists two corrections to the paper and two clarifications of its results.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the authors' replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
+<p>Not examined. The calculator that produced each respondent's personal cost and rebate figures was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
+<article class="entry" id="J33-C1">
+<header>
+<span class="id"><a href="#J33-C1">J33-C1</a></span>
+<h3>One sentence in the Results reports two wrong numbers.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>In the US case, we find that carbon rebates substantially increase support for a carbon tax for the bottom two quintiles (Q1 treatment effect = 0.239, SE = 0.61; Q2 treatment effect = 0.360, SE = 0.056).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The first standard error has lost a digit: it is 0.061. The second pair of numbers belongs to a different result. It is the rebate's effect, in the lowest income group, on whether respondents thought the policy would benefit their own household. That result sits in the next panel of Figure 3. The number the sentence means to report, the effect on support in the second-lowest income group, is 0.271 with a standard error of 0.086.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>(Q1 treatment effect = 0.239, SE = 0.061; Q2 treatment effect = 0.271, SE = 0.086)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The point of the sentence: the rebate raises support in the two lowest income groups. Figure 3 is correct as published, and so are the supplementary figures.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>A corrigendum in progress for <em>Environmental Research Letters</em>. A reader who relied on the printed 0.360 would take the rebate's effect in the second-lowest income group to be a third larger than it is.</p>
+</div>
+</article>
+<article class="entry" id="J33-C2">
+<header>
+<span class="id"><a href="#J33-C2">J33-C2</a></span>
+<h3>The replication script posted with the paper does not run.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script points to folders on one author's computer. A typo at line 210 stops it before it produces any result. One block that draws a figure fails under current software, and the script opens a graphics window that exists only on a Mac.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With those points fixed, the script runs from start to finish and reproduces the paper's results. No reported number depended on the figure block that failed.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>A corrected script is posted here: <a href="J33/J33_replication.R">J33_replication.R</a>, with <a href="J33/J33_replication_output.txt">the output it prints</a>. It is the original script with the five changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong in either case.</p>
+<article class="entry" id="J33-R1">
+<header>
+<span class="id"><a href="#J33-R1">J33-R1</a></span>
+<h3>In one comparison, the US rebate effect at the lower tax level without messaging, random assignment produced groups that differed in income. Correcting for that makes the estimate for that comparison somewhat smaller.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>When respondents also received information about their household's rebate size, support increased significantly in both the high tax (difference-in-means (DIM) = 0.203, SE = 0.050, p-value &lt; 0.001) and low tax (DIM = 0.115, SE = 0.051, p-value = 0.025) conditions.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The lower-tax comparison is between Americans who were randomly shown a rebate and those who were not, 353 respondents in all. By the luck of the draw, the rebate group contained fewer low-income respondents: 32 percent were in the lowest income group, against 43 percent of the others. A draw this uneven on income comes up about one time in forty. Lower-income respondents were less supportive of the tax whether or not they saw a rebate, so the uneven draw adds a little to the printed difference.</p>
+<p>With income held constant, the effect at the lower tax is 8.8 points (P 0.08), against the printed 11.5 (P 0.025). The result is the same whether income is entered in a regression or the effect is averaged within income groups. The same correction at the higher tax moves the estimate from 20.3 points to 18.7.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The estimate for this one comparison is somewhat smaller than printed because of an unlucky draw. The other comparisons are unaffected. The correction does not materially change any result the paper reports: the rebate raises support at both tax levels, and by more at the higher one.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None. The printed estimate is correct as computed.</p>
+</div>
+</article>
+<article class="entry" id="J33-R2">
+<header>
+<span class="id"><a href="#J33-R2">J33-R2</a></span>
+<h3>Without political messaging, the rebate's effect is concentrated among lower-income households in the United States. In Switzerland it shows no income pattern.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>Our results indicate that, absent political messaging, rebates increase public support for carbon taxes in both countries by building support among lower income groups.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The table gives the rebate's effect on support, in percentage points, for each income group when there is no messaging. The last column tests the trend: how much the effect changes with each step up in income.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Lowest income</th>
+<th>Second</th>
+<th>Middle</th>
+<th>Fourth</th>
+<th>Highest income</th>
+<th>Change per step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>United States</td>
+<td>+23.9</td>
+<td>+27.1</td>
+<td>+6.6</td>
+<td>+0.2</td>
+<td>−1.7</td>
+<td>−7.5 (P 0.0008)</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>+11.4</td>
+<td>+7.0</td>
+<td>+7.0</td>
+<td>+32.8</td>
+<td>−5.6</td>
+<td>+1.2 (P 0.67)</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the United States the effect falls steadily as income rises. In Switzerland there is no trend. The one large Swiss number, in the fourth group, comes from 102 respondents.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The abstract summarises both countries in one sentence. The paper's Results already draw the distinction: clear gains in the two lowest US income groups, and modest, mostly non-significant gains across the Swiss ones. A formal test of the trend agrees with the Results. It does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The authors' script with the folder paths and the typo fixed</td><td><a class="id" href="#J33-C2">J33-C2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a class="id" href="#J33-C2">J33-C2</a></td></tr>
+<tr><td><code>02_key_numbers.R</code></td><td>Every percentage and difference the paper's text reports</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-R2">J33-R2</a></td></tr>
+<tr><td><code>04_quintile_and_balance_forensics.R</code></td><td>The income-group results against the text; the size of each income group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-C1">J33-C1</a>, <a class="id" href="#J33-R2">J33-R2</a></td></tr>
+<tr><td><code>05_rebate_balance_within_tax.R</code></td><td>The rebate's effect after accounting for income and other characteristics</td><td></td></tr>
+<tr><td><code>06_si_figures.R</code></td><td>The two supplementary figures</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>07_messaging_pooled.R</code></td><td>The rebate's effect with and without political messaging, with both tax levels together</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_lower_tax_adjustment_checks.R</code></td><td>Whether the income-adjusted effect at the lower tax depends on how the adjustment is done, and how unusual the random draw was</td><td><a class="id" href="#J33-R1">J33-R1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J32.html"><span class="dir">Previous</span>J32. The effect of public safety power shut-offs on climate change attitudes and behavioural intentions</a><a class="next" href="J26.html"><span class="dir">Next</span>J26. Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress</a></nav>
+</main>
+</body>
+</html>
+

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J14 · Beliefs about climate beliefs: The importance of second-order opinions for climate politics</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="C01.html" title="The energy politics of North America">&larr; C01</a><a href="index.html">All papers</a><a class="next" href="J15.html" title="Legislative staff and representation in Congress">J15 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J14</p>
+<h1>Beliefs about climate beliefs: The importance of second-order opinions for climate politics</h1>
+<p class="cite">Matto Mildenberger and Dustin Tingley (2019). <em>British Journal of Political Science</em> 49(4): 1279–1307.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0007123417000321">10.1017/S0007123417000321</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its online appendix; 29 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>0ce378dc595ad2c87c51788219cd7bf9b468851cd98033d13e369e439fa83f22</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and scripts, and the study's files for the March 2015 survey</dd>
+<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports six surveys, of the American and Chinese publics, of international relations scholars and of congressional staff, run between 2014 and 2016. Each asked respondents what they believe about climate change and what share of other people they think hold the same beliefs. The March 2015 survey of Americans included an experiment that told some respondents how many Chinese people believe global warming is happening.</p>
+<p>This page lists four corrections to the paper and one clarification.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model. Where the paper compares two groups by eye, I ran the formal test of the difference.</p>
+<p>Not examined. The statement in footnote 92 that results are similar with other numbers of topics. The second topic model, in the online appendix, whose texts are not among the replication files. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong when checked against the paper's own data.</p>
+<article class="entry" id="J14-C1">
+<header>
+<span class="id"><a href="#J14-C1">J14-C1</a></span>
+<h3>Footnote 91 and the legend of the two lower panels of Figure 8 state the one significant difference in the topic model the wrong way round.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Footnote 91</p>
+<blockquote>
+<p>The one significant effect is that those thinking climate change is happening are more likely to talk about a science-based justification for why climate change is happening.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Respondents were asked why other people think climate change is happening. In the answers, the science-based topic takes up 26 percent of the text written by respondents who do not themselves think climate change is happening, and 12 percent of the text written by those who do. The plotting code subtracts believers from non-believers, and the legend on the two lower panels reads as if it were the reverse. The upper right panel's legend is correct.</p>
+</div>
+<div class="part"><p class="lab">Corrected statement</p>
+<p>The one significant effect is that respondents who do not think climate change is happening are more likely to give a science-based reason when explaining why other people think it is.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The paper's conclusion from Figure 8: people who do and do not accept climate change attribute similar reasons to others, the differences between them are small, and all but one are not statistically significant.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J14-C2">
+<header>
+<span class="id"><a href="#J14-C2">J14-C2</a></span>
+<h3>The paper gives two different sample sizes for the survey of congressional staff, and the replication data hold a third.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. Which printed figures are right cannot be settled from the replication files.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Figure 7 and Figure 6 reproduce from the replication data as published.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J14-C3">
+<header>
+<span class="id"><a href="#J14-C3">J14-C3</a></span>
+<h3>The outcome of the survey experiment is described as a compliance scale. It is a measure of support for the agreement.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>On average, exposing individuals to this information increased support for the treaty by 0.35 on our 0–10 compliance scale which, while relatively small, was significantly different from zero.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The outcome is the answer, from 0 to 10, to the question &quot;Do you support this agreement?&quot;. Expected compliance was a separate question with four answer options. The Discussion repeats the phrase.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>On average, exposing individuals to this information increased support for the treaty by 0.35 on our 0–10 support scale which, while relatively small, was significantly different from zero.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The estimate, which reproduces as 0.349 (s.e. 0.112, P 0.002), and the sentence's own description of it as an increase in support.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J14-C4">
+<header>
+<span class="id"><a href="#J14-C4">J14-C4</a></span>
+<h3>The replication script does not run as posted, and the replication files do not cover Figure 5 or the survey experiment.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script loads four data files by names that differ from the names of the files posted with it, so it stops at the first one. It also points to a folder on one author's computer and opens a graphics window that exists only on a Mac. The data and code for the March 2015 survey of Americans are not among the replication files. That survey is the source of Figure 5, the experiment and the mediation analysis. The topic model behind Figure 8 reproduces from the fitted model that was posted; fitted again from the texts with current software, it produces different topics.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With the file names matched, every figure the script covers reproduces. From the study's own files, Figure 5, the experiment's effect and the mediation estimate reproduce as printed.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result, from checks that were not run for the paper. Nothing printed in the paper is wrong here.</p>
+<article class="entry" id="J14-R1">
+<header>
+<span class="id"><a href="#J14-R1">J14-R1</a></span>
+<h3>For the March 2015 survey of Americans, the sample size in Table 1 is the number of respondents in the mediation analysis. The experiment's main estimate uses a slightly larger group.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Table 1</p>
+<blockquote>
+<p>2073</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The survey recorded 2,203 responses. The analysis drops respondents who finished in less than about half the median time, leaving 2,109, and the experiment's effect on support is estimated on those. The mediation analysis needs complete answers on several further questions, which leaves 2,073.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>The figure in Table 1 is correct for the mediation analysis. The experiment's effect of 0.35 rests on 2,109 respondents. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J14-C4">J14-C4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and prints every summary table it builds</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C4">J14-C4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against Table 1, the completeness of each variable, and the poll of international relations scholars</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C2">J14-C2</a></td></tr>
+<tr><td><code>03_stm.R</code></td><td>Figure 8 from the fitted topic model, and the model fitted again from the texts</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C1">J14-C1</a>, <a class="id" href="#J14-C4">J14-C4</a></td></tr>
+<tr><td><code>04_stm_sign.R</code></td><td>Which group the significant contrast in Figure 8 favours</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C1">J14-C1</a></td></tr>
+<tr><td><code>05_checks.R</code></td><td>Formal tests of the comparisons the paper makes between groups</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-C3">J14-C3</a>, <a class="id" href="#J14-C4">J14-C4</a>, <a class="id" href="#J14-R1">J14-R1</a></td></tr>
+<tr><td><code>07_fig5_forty.R</code></td><td>The estimate described in the text as 40 per cent</td><td></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="C01.html"><span class="dir">Previous</span>C01. The energy politics of North America</a><a class="next" href="J15.html"><span class="dir">Next</span>J15. Legislative staff and representation in Congress</a></nav>
+</main>
+</body>
+</html>
+

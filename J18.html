@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J18 · Households with solar installations are ideologically diverse and more politically active than their neighbours</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J17.html" title="How will climate change shape climate opinion?">&larr; J17</a><a href="index.html">All papers</a><a class="next" href="J11.html" title="Convergence and Divergence in the Study of Ideology: A Critical Review">J11 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J18</p>
+<h1>Households with solar installations are ideologically diverse and more politically active than their neighbours</h1>
+<p class="cite">Matto Mildenberger, Peter D. Howe and Chris Miljanich (2019). <em>Nature Energy</em> 4: 1033–1039.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41560-019-0498-8">10.1038/s41560-019-0498-8</a></dd>
+<dt>Audited edition</dt><dd>Published article; 7 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>68bbb827a3d212e951a3bfea375081970f74b78955a94125cb8a775805930eef</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In development. A first pass that has not yet been reviewed in full; it comes from a first reproduction pass.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter files and compares the two groups on partisanship, voting and demographics. It finds that solar households are only slightly more Democratic than their neighbours and that they vote more often, especially in primary elections.</p>
+<p>This page lists three corrections to the paper and one clarification. It rests on a first reproduction pass. The regression in Table 2 could not be regenerated from the replication files; the rest of the main-text results that the files cover reproduce.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's replication script and recomputed, from the replication files, the descriptive statistics in Table 1, the sample sizes in the text and figure captions, the comparisons of partisanship, party registration and voting between solar and neighbouring households, the demographic comparisons in the text, and the estimates plotted in Figures 2, 4, 5 and 6. I checked the completeness of each variable by household type, by solar-density group and by state. I fitted the Table 2 regression as the script specifies it and under the other specifications the files allow.</p>
+<p>Not examined. The plotted estimates were not compared point by point with the published figures. The supplementary tables were not obtained. Several results cannot be regenerated because the replication files do not contain the data or code for them: Figures 1 and 3, the Project Sunroof comparisons, the political donation figures, the comparisons by state renewable energy and net metering policy, and the statement about the metropolitan location of the sample. The construction of the sample before the replication files (the satellite coding, the choice of neighbours and the voter-file match) was not checked. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Statements in the paper, or materials posted with it, that are wrong or inconsistent when checked against the paper's own data.</p>
+<article class="entry" id="J18-C1">
+<header>
+<span class="id"><a href="#J18-C1">J18-C1</a></span>
+<h3>Table 2, the regression predicting which households have solar, cannot be regenerated from the replication files, and the posted script fits a different model from the one the table describes.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Table 2, note</p>
+<blockquote>
+<p>Model includes county fixed effects.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The replication files contain no county variable, so the model the note describes cannot be fitted from them. The posted script fits the regression with state fixed effects, as its own comment says, on the file of paired households. That gives 3,943 households with complete data, in 42 states. Table 2 prints 4,916 households. That is the number with complete data on the same nine predictors in the full file of 8,258 households. The printed degrees of freedom imply 348 estimated coefficients, far more than the 51 to 54 that a state fixed-effects model estimates on either file.</p>
+<p>The table gives the printed coefficients against the two closest fits the files allow: the script as posted, and the same model on the full file, which matches the printed number of households.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Predictor</th>
+<th>Printed</th>
+<th>Script as posted (3,943 households)</th>
+<th>Full file, state fixed effects (4,916 households)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Share White, non-Hispanic</td>
+<td>0.098</td>
+<td>0.083</td>
+<td>0.083</td>
+</tr>
+<tr>
+<td>Share female</td>
+<td>−0.032</td>
+<td>−0.045</td>
+<td>−0.026</td>
+</tr>
+<tr>
+<td>Share with a bachelor's degree or higher</td>
+<td>0.011</td>
+<td>0.022</td>
+<td>0.001</td>
+</tr>
+<tr>
+<td>Owns home</td>
+<td>0.132</td>
+<td>0.115</td>
+<td>0.142</td>
+</tr>
+<tr>
+<td>Mean household income (log)</td>
+<td>0.037</td>
+<td>0.026</td>
+<td>0.024</td>
+</tr>
+<tr>
+<td>Share registered to vote</td>
+<td>0.002</td>
+<td>0.008</td>
+<td>0.014</td>
+</tr>
+<tr>
+<td>Mean partisan score</td>
+<td>0.001</td>
+<td>0.0007</td>
+<td>0.0007</td>
+</tr>
+<tr>
+<td>Share voted in a general election</td>
+<td>−0.004</td>
+<td>−0.004</td>
+<td>−0.011</td>
+</tr>
+<tr>
+<td>Share voted in a primary election</td>
+<td>0.086</td>
+<td>0.080</td>
+<td>0.083</td>
+</tr>
+<tr>
+<td>R²</td>
+<td>0.062</td>
+<td>0.023</td>
+<td>0.026</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>The Discussion's figures of 13, 10 and 9 percentage points are the printed Table 2 coefficients for homeownership, White residents and primary voting. On the two fits above they would be 11, 8 and 8, or 14, 8 and 8.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>Every coefficient has the same sign in both fits as in the printed table, and the three the paper discusses are close to the printed values. The coefficient on primary voting, which supports the paper's statement that the difference in primary participation persists after accounting for demographics, is 0.080 and 0.083 against the printed 0.086, with standard errors of about 0.02. The coefficient on income is about a third smaller than printed in both fits. Whether the printed estimates are exactly right cannot be established without the county variable.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J18-C2">
+<header>
+<span class="id"><a href="#J18-C2">J18-C2</a></span>
+<h3>The replication script posted with the paper does not run as posted.</h3>
+</header>
+<div class="part"><p class="lab">The problem</p>
+<p>The script fits the Table 2 regression on the file of paired households, using a variable it creates a line earlier on the other data file. That step fails under any version of R. The script also does not load its data files, opens a graphics window that exists only on a Mac, and loads a package it never uses. Under current versions of R and its packages, the four calls that print the descriptive tables and the four paired t-tests also fail. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>With those changes, the descriptive statistics in Table 1 and the paired comparisons of partisanship, party registration and voting reported in the text reproduce. No analysis line was altered. Table 2 is discussed in <a class="id" href="#J18-C1">J18-C1</a>.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J18-C3">
+<header>
+<span class="id"><a href="#J18-C3">J18-C3</a></span>
+<h3>The test statistic for the income difference between solar and neighbouring households is misprinted.</h3>
+</header>
+<div class="part"><p class="lab">As printed · Results, demographic attributes</p>
+<blockquote>
+<p>Solar households have incomes on average US$12,000 higher than neighbouring households (t(6,309) = −1.47, P = 0.0002, Cohen's d = 0.09)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>A t statistic of −1.47 with 6,309 degrees of freedom has a P value of 0.14, not 0.0002. The test on the replication data, comparing all solar and all neighbouring households, gives t = −3.77 with the printed degrees of freedom, P value and effect size.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>(t(6,309) = −3.77, P = 0.0002, Cohen's d = 0.09)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What does not change</p>
+<p>The income difference, its P value and its effect size are as printed.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+
+<h2 id="clarifications-reinterpretations-or-extensions">Clarifications, reinterpretations or extensions</h2>
+<p class="lede">Context a reader should have for a result. Nothing printed in the paper is wrong here.</p>
+<article class="entry" id="J18-R1">
+<header>
+<span class="id"><a href="#J18-R1">J18-R1</a></span>
+<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients predicting solar, not differences between solar and neighbouring households. Those differences are about 5 points each.</h3>
+</header>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>All things being equal, when comparing a house having solar panels with its neighbours, our analysis suggests that the people living in the house with solar panels are more likely to own their home (by 13 percentage points), identify as White, non-Hispanic (by 10 percentage points) and participate in elections (by 9 percentage points).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The three numbers are the Table 2 coefficients for homeownership, White residents and primary voting. Table 2 predicts whether a household has solar from its characteristics. Its homeownership coefficient says that, with the other characteristics held constant, a household of homeowners is 13 points more likely to be a solar household than a household of renters. It does not say that solar households own their homes 13 points more often than their neighbours. That comparison is in Table 1 and the Results: 93.7 percent of solar households own their home against 88.4 percent of neighbouring households, a gap of 5 points, and 78.2 percent against 73.4 percent are White, non-Hispanic, also about 5 points. The Results describe both gaps as about five points.</p>
+</div>
+<div class="part"><p class="lab">How to read it now</p>
+<p>Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say. The Discussion's larger figures answer a different question: how much each characteristic raises the chance that a household has solar. For primary voting the two readings happen to give similar numbers. This does not change any result the paper reports.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J18-C2">J18-C2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C2">J18-C2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C1">J18-C1</a>, <a class="id" href="#J18-C3">J18-C3</a>, <a class="id" href="#J18-R1">J18-R1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-C1">J18-C1</a>, <a class="id" href="#J18-C3">J18-C3</a>, <a class="id" href="#J18-R1">J18-R1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused: <code>C</code> for a correction, <code>R</code> for a clarification, reinterpretation or extension.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J17.html"><span class="dir">Previous</span>J17. How will climate change shape climate opinion?</a><a class="next" href="J11.html"><span class="dir">Next</span>J11. Convergence and Divergence in the Study of Ideology: A Critical Review</a></nav>
+</main>
+</body>
+</html>
+

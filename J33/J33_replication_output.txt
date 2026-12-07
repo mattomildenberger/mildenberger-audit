@@ -1,0 +1,154 @@
+
+Attaching package: ‘dplyr’
+
+The following object is masked from ‘package:gridExtra’:
+
+    combine
+
+The following objects are masked from ‘package:plyr’:
+
+    arrange, count, desc, failwith, id, mutate, rename, summarise,
+    summarize
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Warning message:
+package ‘ggplot2’ was built under R version 4.5.2 
+[1] 0.2032967
+[1] 0.05033975
+
+	Welch Two Sample t-test
+
+data:  usa$cpsupportbin[which(usa$treatment_ABCD == "hightaxrebate")] and usa$cpsupportbin[which(usa$treatment_ABCD == "hightax")]
+t = 4.0385, df = 359.08, p-value = 6.581e-05
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.1042989 0.3022945
+sample estimates:
+mean of x mean of y 
+0.7032967 0.5000000 
+
+[1] 0.1148827
+[1] 0.05094558
+
+	Welch Two Sample t-test
+
+data:  usa$cpsupportbin[which(usa$treatment_ABCD == "lowtaxrebate")] and usa$cpsupportbin[which(usa$treatment_ABCD == "lowtax")]
+t = 2.255, df = 350.99, p-value = 0.02475
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.01468567 0.21507968
+sample estimates:
+mean of x mean of y 
+0.6941176 0.5792350 
+
+[1] 0.009179056
+[1] 0.04908357
+
+	Welch Two Sample t-test
+
+data:  usa$cpsupportbin[which(usa$treatment_ABCD == "hightaxrebate")] and usa$cpsupportbin[which(usa$treatment_ABCD == "lowtaxrebate")]
+t = 0.18701, df = 347.92, p-value = 0.8518
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.08735879  0.10571691
+sample estimates:
+mean of x mean of y 
+0.7032967 0.6941176 
+
+[1] 0.1179567
+[1] 0.04934683
+
+	Welch Two Sample t-test
+
+data:  swiss$cpsupportbin[which(swiss$treatment_ABCD == "hightaxrebate")] and swiss$cpsupportbin[which(swiss$treatment_ABCD == "hightax")]
+t = 2.3904, df = 391.7, p-value = 0.0173
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.02093887 0.21497444
+sample estimates:
+mean of x mean of y 
+0.4705882 0.3526316 
+
+[1] 0.1179967
+[1] 0.05005006
+
+	Welch Two Sample t-test
+
+data:  swiss$cpsupportbin[which(swiss$treatment_ABCD == "lowtaxrebate")] and swiss$cpsupportbin[which(swiss$treatment_ABCD == "lowtax")]
+t = 2.355, df = 387.88, p-value = 0.01902
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.01948397 0.21650937
+sample estimates:
+mean of x mean of y 
+0.5729730 0.4549763 
+
+[1] -0.1023847
+[1] 0.05056699
+
+	Welch Two Sample t-test
+
+data:  swiss$cpsupportbin[which(swiss$treatment_ABCD == "hightaxrebate")] and swiss$cpsupportbin[which(swiss$treatment_ABCD == "lowtaxrebate")]
+t = -2.0247, df = 383.94, p-value = 0.04359
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.201807637 -0.002961838
+sample estimates:
+mean of x mean of y 
+0.4705882 0.5729730 
+
+pdf 
+  2 
+Warning messages:
+1: `geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+2: In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+pdf 
+  2 
+pdf 
+  2 
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+pdf 
+  2 
+`summarise()` has grouped output by 'treatment_agg'. You can override using the
+`.groups` argument.
+`summarise()` has grouped output by 'treatment_agg'. You can override using the
+`.groups` argument.
+pdf 
+  2 
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+Warning message:
+In geom_errorbar(..., orientation = orientation) :
+  Ignoring unknown aesthetics: height
+pdf 
+  2 
