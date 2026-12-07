@@ -166,24 +166,24 @@
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports four studies of whether the COVID-19 pandemic changed how people think about climate policy. A panel of Canadians was surveyed before and during the pandemic. Conjoint experiments in the United States and Canada in 2021 asked whether bundling climate measures into pandemic recovery packages changed support. Survey experiments in both countries compared climate change with the exponential growth of the pandemic.</p>
-<p>This page has four notes, in order of how much each changes what a reader takes from the paper. It rests on a first reproduction pass and is less complete than the pages for other papers.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with each number printed in the main text: the three sample sizes, the two models in Table 1, the two predicted changes in support from adding climate measures to a recovery package, and the pooled estimate from the four framing experiments. All fifteen reproduce, exactly or to rounding. I checked the completeness of each variable the analyses use, by experimental group and by survey wave.</p>
-<p>Not examined. The estimates plotted in Figures 1 to 3 were regenerated but not compared point by point with the published figures. The online supplementary material was not obtained. The power calculation behind footnote 4 was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with each number printed in the main text: the three sample sizes, the two models in Table 1, the two predicted changes in support from adding climate measures to a recovery package, and the pooled estimate from the four framing experiments. All fifteen reproduce, exactly or to rounding. I checked the completeness of each variable the analyses use, by experimental group and by survey wave. I compared the regenerated Figures 2 and 3 with the published ones: every estimate and interval printed in Figure 3 matches, and the points in Figure 2 match by eye. I read the online supplement for the fielding dates, the table of other issues and the power simulation.</p>
+<p>Not examined. The tables and figures of the online supplement were not compared with the script's output, apart from the education column of its Table 7 (<a class="id" href="#J31-1">J31-1</a>). The follow-up study of November 2021, reported in the supplement, was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J31-1">
 <header>
 <span class="id"><a href="#J31-1">J31-1</a></span>
-<h3>In the replication script, the standardised measure of how important respondents consider education is built from their answer about the economy.</h3>
+<h3>In the supplement's Table 7, the education column repeats the estimate for jobs and the economy.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One estimate in the supplementary analyses of other issues, which the posted script builds from the economy item instead of the education item. Built from the education item it is 0.206 rather than 0.077, and not statistically significant either way. Every result in the main text stands.</p>
+<p>One column of one supplementary table. Table 7 prints .077 for education, which is the jobs-and-economy estimate repeated; from the education item it is .206. Neither can be told apart from zero, so the table's point stands: local COVID-19 prevalence did not change how important Canadians considered these other issues. Every result in the main text stands.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>One line of the script creates the standardised education variable from the economy item. The standardised model for education that follows therefore repeats the model for the economy: both give 0.077 (s.e. 0.197). Built from the education item, the estimate is 0.206 (s.e. 0.186, P 0.27). This model belongs to the supplementary analyses of other issues. I have not compared it with the supplementary material, which I did not obtain.</p>
+<p>One line of the script creates the standardised education variable from the economy item. The standardised model for education that follows therefore repeats the model for the economy: both give 0.077 (s.e. 0.197). Built from the education item, the estimate is 0.206 (s.e. 0.186, P 0.27). The supplement's Table 7 prints .077 (.197) in both the jobs-and-economy column and the education column.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -203,7 +203,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The note to Figure 3 describes the same survey as fielded in February 2021, and so does the label in the replication script. The replication data carry no dates, so which month is right cannot be settled from them.</p>
+<p>The note to Figure 3 describes the same survey as fielded in February 2021, and so does the label in the replication script. The online supplement repeats both: its account of the surveys says April 2021, and its tables and figure notes say February 2021. The replication data carry no dates, so which month is right cannot be settled from them.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -254,6 +254,8 @@
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-2">J31-2</a>, <a class="id" href="#J31-3">J31-3</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-3">J31-3</a>, <a class="id" href="#J31-4">J31-4</a></td></tr>
 <tr><td><code>04_scaled_education_variable.R</code></td><td>The standardised model for the importance of education, as scripted and as intended</td><td><a class="id" href="#J31-1">J31-1</a></td></tr>
+<tr><td><code>05_supplement_text.py</code></td><td>The paper's online supplement, and the passages on fielding dates, the table of other issues and the power simulation</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J31-1">J31-1</a>, <a class="id" href="#J31-2">J31-2</a></td></tr>
+<tr><td><code>06_power_simulation.R</code></td><td>The power simulation behind footnote 4, rerun as scripted</td><td></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>

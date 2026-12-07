@@ -1,0 +1,79 @@
+Output of the two corrected scripts, run on 7 December 2026 with R 4.5.1 in a folder holding only the scripts and the posted data files.
+
+===== Rscript J14_replication.R  (exit status 0) =====
+
+Attaching package: ‘ggplot2’
+
+The following objects are masked from ‘package:psych’:
+
+    %+%, alpha
+
+Warning message:
+package ‘ggplot2’ was built under R version 4.5.2 
+
+Attaching package: ‘Hmisc’
+
+The following objects are masked from ‘package:plyr’:
+
+    is.discrete, summarize
+
+The following object is masked from ‘package:psych’:
+
+    describe
+
+The following objects are masked from ‘package:base’:
+
+    format.pval, units
+
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+
+===== Rscript J14_topic_model.R  (exit status 0) =====
+stm v1.3.8 successfully loaded. See ?stm for help. 
+ Papers, resources, and other materials at structuraltopicmodel.com
+Building corpus... 
+Converting to Lower Case... 
+Removing punctuation... 
+Removing stopwords... 
+Removing numbers... 
+Stemming... 
+Creating Output... 
+Removing 651 of 1241 terms (651 of 5505 tokens) due to frequency 
+Your corpus now has 276 documents, 590 terms and 4854 tokens.null device 
+          1 
+
+
+===== figure files written to figures/ =====
+Figure8_topic_model.pdf  (1 page(s))
+chinaUScontrast_ChinaSurvey.pdf  (1 page(s))
+chinaUScontrast_USSurvey.pdf  (1 page(s))
+chinageographysplits.pdf  (1 page(s))
+educationsplits.pdf  (1 page(s))
+extendedcontrast_USSurvey.pdf  (1 page(s))
+partisansplits.pdf  (2 page(s))
+perceptionsbybeliefSSI2014.pdf  (1 page(s))
+stafferegocentricbias.pdf  (1 page(s))
