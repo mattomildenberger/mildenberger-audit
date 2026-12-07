@@ -1,0 +1,373 @@
+Output of J15_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J15_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+
+===== Rscript J15_replication.R =====
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Figure2.eps written
+Figure2.pdf written
+
+Figure 2: share of staffers rating each consideration important, by party
+      party.f  N groupingvariable                           Source
+1  Republican 42       0.59523810                              CBO
+2    Democrat 51       0.39215686                              CBO
+3  Republican 42       0.23809524                              GAO
+4    Democrat 51       0.33333333                              GAO
+5  Republican 42       0.47619048                              CRS
+6    Democrat 51       0.47058824                              CRS
+7  Republican 42       0.85714286   Public opinion of constituents
+8    Democrat 52       0.76923077   Public opinion of constituents
+9  Republican 42       0.33333333        Public opinion of country
+10   Democrat 51       0.19607843        Public opinion of country
+11 Republican 42       0.21428571                    Party leaders
+12   Democrat 51       0.54901961                    Party leaders
+13 Republican 42       0.59523810                       Businesses
+14   Democrat 51       0.27450980                       Businesses
+15 Republican 42       0.07142857                           Unions
+16   Democrat 51       0.49019608                           Unions
+17 Republican 42       0.33333333                      Think tanks
+18   Democrat 51       0.21568627                      Think tanks
+19 Republican 42       0.21428571 Concerns about primary opponents
+20   Democrat 51       0.07843137 Concerns about primary opponents
+21 Republican 42       0.30952381       Concerns about re-election
+22   Democrat 51       0.37254902       Concerns about re-election
+23 Republican 42       0.80952381  Communication from constituents
+24   Democrat 51       0.68627451  Communication from constituents
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+3: Removed 10 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+There were 15 warnings (use warnings() to see them)
+Figure3.eps written
+Figure3.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+3: Removed 10 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Figure4.eps written
+Figure4.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 31 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 31 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 30 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 30 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 44 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 44 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 32 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 32 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 33 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 33 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Figure5.eps written
+Figure5.pdf written
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Figure6.eps written
+Figure6.pdf written
+
+Figure 6: mean staffer estimate minus true support, by staffer personal belief
+  personal_co2  N co2_mismatch       sd       se       ci
+1     Disagree 36   -31.194444 15.97287 2.662145 5.404441
+2        Agree 55    -7.636364 16.57571 2.235068 4.481042
+  personal_repealaca  N aca_mismatch       sd       se       ci
+1           Disagree 56    -21.01341 14.08706 1.882463 3.772539
+2              Agree 36     11.19445 12.99337 2.165561 4.396322
+  personal_gunreg  N gun_mismatch       sd       se       ci
+1        Disagree 22    -55.18004 19.40657 4.137495 8.604391
+2           Agree 69    -19.33920 20.21464 2.433556 4.856086
+  personal_minwage12  N minwage_mismatch       sd       se       ci
+1           Disagree 37       -23.495345 18.13935 2.982091 6.047962
+2              Agree 55        -6.171658 14.85486 2.003029 4.015831
+  personal_infra  N infra_mismatch       sd       se       ci
+1       Disagree 17      -34.30416 15.58406 3.779689 8.012582
+2          Agree 75      -13.27781 16.72655 1.931416 3.848430
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 116 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 116 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 81 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 81 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Figure7-top.eps written
+Figure7-top.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 82 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 82 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Figure7-bottom.eps written
+Figure7-bottom.pdf written
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+Joining by: party.f, N, groupingvariable, Source
+AppendixFigure1.pdf written
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+Warning message:
+In qt(conf.interval/2 + 0.5, datac$N - 1) : NaNs produced
+AppendixFigure2.pdf written
+Warning messages:
+1: Removed 11 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+2: Removed 9 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 13 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+4: Removed 12 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 10 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure3.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 31 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 31 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 29 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 29 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 41 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 41 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 30 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 30 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 30 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 30 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure4.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 19 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 19 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 16 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 16 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 33 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 33 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 17 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 17 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 19 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 19 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure5.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 14 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 14 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 12 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 12 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 30 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 30 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 13 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 13 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 15 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 15 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure6.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 81 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 81 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 79 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 79 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 86 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 86 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 80 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 80 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 80 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 80 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure9.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 16 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 16 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+3: Removed 17 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+4: Removed 17 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+5: Removed 33 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+6: Removed 33 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+7: Removed 17 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+8: Removed 17 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+9: Removed 17 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+10: Removed 17 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+AppendixFigure10.pdf written
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 10 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+3: Removed 10 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+AppendixFigure11.pdf written
+
+Script finished.
+
+===== figure files written to APSRFigures/ =====
+AppendixFigure1.pdf  (1 page, 5065 bytes)
+AppendixFigure10.pdf  (1 page, 32703 bytes)
+AppendixFigure11.pdf  (1 page, 38841 bytes)
+AppendixFigure2.pdf  (1 page, 6277 bytes)
+AppendixFigure3.pdf  (1 page, 30703 bytes)
+AppendixFigure4.pdf  (1 page, 32237 bytes)
+AppendixFigure5.pdf  (1 page, 35356 bytes)
+AppendixFigure6.pdf  (1 page, 36294 bytes)
+AppendixFigure9.pdf  (1 page, 17566 bytes)
+Figure2.eps  (9692 bytes)
+Figure2.pdf  (1 page, 5191 bytes)
+Figure3.eps  (60426 bytes)
+Figure3.pdf  (1 page, 41058 bytes)
+Figure4.eps  (15403 bytes)
+Figure4.pdf  (1 page, 12168 bytes)
+Figure5.eps  (49635 bytes)
+Figure5.pdf  (1 page, 30757 bytes)
+Figure6.eps  (21656 bytes)
+Figure6.pdf  (1 page, 6453 bytes)
+Figure7-bottom.eps  (17706 bytes)
+Figure7-bottom.pdf  (1 page, 28865 bytes)
+Figure7-top.eps  (31650 bytes)
+Figure7-top.pdf  (1 page, 51856 bytes)

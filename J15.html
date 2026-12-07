@@ -148,9 +148,10 @@
 <p class="cite">Alexander Hertel-Fernandez, Matto Mildenberger and Leah C. Stokes (2019). <em>American Political Science Review</em> 113(1): 1–18.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0003055418000606">10.1017/S0003055418000606</a></dd>
-<dt>Audited edition</dt><dd>Published article; 18 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary appendix; 18 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>f399f75c5a06bcb2c989b73e81224a831267d5c103307bec765b961394357d9c</code></dd>
-<dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
+<dt>Data and code</dt><dd>The paper's replication data and scripts, and the study's own analysis file</dd>
+<dt>Companion</dt><dd><a href="J14.html">J14</a>, the 2019 <em>British Journal of Political Science</em> paper, which used the same staff survey for one figure</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
 </dl>
 <div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
@@ -160,41 +161,88 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (2)</li>
+<li><a href="#notes">Notes</a> (7)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports a survey of senior staff in US House and Senate offices, fielded in August 2016: 101 chiefs of staff and legislative directors. Staffers estimated public support in their Member's district or state for five policies (limits on carbon dioxide, repealing the Affordable Care Act, background checks on gun sales, a $12 minimum wage, and infrastructure spending). The paper compares those estimates with public opinion in each district or state, and asks what predicts the size of the gap. It also reports two survey experiments with the same staffers.</p>
-<p>This page has two notes, in order of how much each changes what a reader takes from the paper. Neither changes a result the paper reports. It rests on a first reproduction pass.</p>
+<p>The paper reports a survey of senior staff in US House and Senate offices, fielded in August 2016: 101 chiefs of staff and legislative directors. Staffers estimated public support in their Member's district or state for five policies (limits on carbon dioxide, repealing the Affordable Care Act, background checks on gun sales, a $12 minimum wage, and infrastructure spending). The paper compares those estimates with public opinion in each district or state, and asks what predicts the size of the gap: electoral competition, staffers' own views, their experience, and their contact with interest groups. It also reports two survey experiments with the same staffers.</p>
+<p>The paper's central findings reproduce on the study's own analysis file: staffers misjudge constituent opinion on all five issues, their errors track their own views, and staffers who rely more on corporate and conservative groups than on mass-based and liberal ones make larger errors. A survey of 101 people supports differences as large as these. It leaves estimates for one party on one issue, which rest on 31 to 51 staffers, and the experiments, whose arms hold 17 to 36, much less certain.</p>
+<p>This page has seven notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's R replication script and recomputed, from the replication data, each number in the main text: sample sizes, the shares in Figures 2 and 5, the differences in Figure 6, the slopes in Figure 7, and the two survey experiments, which I rewrote in R from the posted Stata code. I checked the completeness of each variable by party. Where a printed number did not reproduce at first, I computed it again for the group and measure the sentence names.</p>
-<p>Some variables in the replication data are not identical to those used for the paper. They are the staffers' estimates of district opinion, the district opinion figures themselves, union density, the campaign contribution shares, the staffers' years of experience, and a few other background measures. Results that rest on them can be reproduced only approximately, and differences in those results are not among the notes. The gaps between staffers' estimates and district opinion, the staffers' own policy views, their reported influences, their predicted election margins and both experiments are unaffected.</p>
-<p>Not examined. Figure 1 and Appendix Table 1 could not be regenerated from the replication files. The Stata code for the other appendix tables and figures was not run. The plotted estimates were not compared point by point with the published figures. The supplementary appendix was not obtained, and the district opinion estimates were not rebuilt from the underlying surveys. The interviews the paper draws on were not examined. One printed figure could not be reconciled and is not among the notes: the paper says its 101 respondents came from 91 offices, and the replication data distinguish 88. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I ran the paper's R replication script, after changing it so that it runs, and recomputed the main text's numbers from the posted replication data. Some variables in the posted replication data are not identical to those used for the paper, as the posted ReadMe states, so I then recomputed every number in the main text, Figures 1 to 7 and both experiments on the study's own analysis file. Of 86 numbers printed in the main text, 73 match or round to the printed value; the others are in the notes. I compared each figure with the published one, reconciled every sample size the text reports, and checked the completeness of every variable a figure uses. Where the text compares issues or parties by eye, I ran the formal test of the difference.</p>
+<p>The supplementary appendix has seventeen parts, Appendices A to Q, and all are covered. Every regression table in it, Tables 2 to 6, reproduces exactly. I read the recruitment materials and the survey instrument against the paper's description and the coding of each variable, recomputed the balance table, the figures on persuasion, national opinion, competitiveness, tenure, contributions, ideology and partisan lean, the list experiment's design checks, and the robustness check that drops extreme estimates. Findings from the appendix are in <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-7">J15-7</a>.</p>
+<p>Not examined. The model that produced the district and state opinion estimates (Appendix F) was not rebuilt, and the climate estimates the paper takes from earlier work were taken as given. Appendix F describes state-level estimates for the four issues drawn from the Cooperative Congressional Election Study; the posted opinion files hold district estimates only, so the state values used for Senate staffers on those four issues could not be traced to a file. The national lines in Appendix Figure 2 are entered by hand in the code and their source is not among the files; they lie within about a point of the population-weighted district estimates. The interviews the paper draws on could not be examined. Not checked: footnote 19 on likely voters, footnote 24 on logged contributions, the invited-staffer side of three rows of the balance table, and survey items no variable covers. Appendix Figures 5, 6, 9 and 10 were compared by their slopes, not point by point. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J15-1">
 <header>
 <span class="id"><a href="#J15-1">J15-1</a></span>
-<h3>The text names infrastructure as the issue where staffers' own views make the smallest difference to their estimates of public opinion. It is the minimum wage.</h3>
+<h3>For two of the five issues, the measure of staffers' contact with interest groups was built from the groups used for the minimum wage, which I believe was a slip. Rebuilt, the relationship the paper reports is somewhat stronger.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One word in one sentence. The issue where staffers' own views make the smallest difference is the minimum wage, not infrastructure. The range of 17 to 36 points, the significance of the difference on every issue, and Figure 6 are unchanged.</p>
+<p>Three estimates, and one exception. With the measure rebuilt, the relationship between interest-group contact and staffers' errors in the top left panel of Figure 7 and in Appendix Table 4 is still negative and somewhat larger, so the paper's conclusion about interest-group contact stands. The positive coefficient that Appendix Table 5 reports for the Affordable Care Act is not an estimate for that issue: the survey asked about no health-care group. The files do not show whether the assignment was intended, and I do not recall; I am presuming it was not.</p>
 </div>
-<div class="part"><p class="lab">As printed · Results, discussion of Figure 6</p>
+<div class="part"><p class="lab">The paper says · Results, interest groups</p>
 <blockquote>
-<p>Divergence in staffer misperceptions among individuals who agree and those who disagree with each policy statement are statistically significant in all five policy domains; substantively, the differences range from 17-percentage points (infrastructure) to 36-percentage points (gun regulations).</p>
+<p>We average and sum standardized versions of these measures across multiple interest groups involved in each of the five policy domains.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Figure 6 compares, for each issue, the average gap between staffers' estimates and district opinion among staffers who agree with the policy and among those who disagree. The difference between the two groups is 17.3 points for the minimum wage and 21.0 points for infrastructure. The other issues are 23.6 points for carbon limits, 32.2 for repealing the Affordable Care Act and 35.8 for gun background checks. The gaps drawn in Figure 6 agree with these numbers by eye. Only the label in the sentence is wrong.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>substantively, the differences range from 17-percentage points (the minimum wage) to 36-percentage points (gun regulations).</p>
-</blockquote>
+<p>Footnote 23 lists which groups were coded as mass-based and which as corporate. Neither the text nor the appendix says which groups count for which issue. The survey asked about sixteen groups; none is a health-care group, and none is a mass-based group concerned with infrastructure. The posted code that stacks the five issues gives the Affordable Care Act rows the minimum-wage measure on both sides, which the posted codebook describes as mass-based economic groups and business associations. It gives the infrastructure rows the minimum-wage measure on the mass-based side and their own business-association measure on the corporate side. The study's own stacked file is built the same way.</p>
+<p>Rebuilt so that each issue uses only its own groups, the Affordable Care Act has no measure and the infrastructure measure rests on business associations alone. The affected estimates are below, each slope fitted on all staffer-issue pairs, with standard errors in brackets. The last three rows show each change on its own and both issues left out.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Figure 7, top left (pairs)</th>
+<th>Table 4, Model 1</th>
+<th>Table 5, Affordable Care Act</th>
+<th>Table 5, infrastructure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>As published</td>
+<td>−3.55 (404)</td>
+<td>−4.11 (0.73)</td>
+<td>3.68 (0.76)</td>
+<td>−4.94 (0.75)</td>
+</tr>
+<tr>
+<td>Rebuilt</td>
+<td>−5.69 (323)</td>
+<td>−4.89 (0.74)</td>
+<td>none</td>
+<td>−6.64 (1.07)</td>
+</tr>
+<tr>
+<td>No measure for the Affordable Care Act only</td>
+<td>−5.27 (323)</td>
+<td>−4.26 (0.69)</td>
+<td>none</td>
+<td>−4.94 (0.75)</td>
+</tr>
+<tr>
+<td>Infrastructure on the corporate side only</td>
+<td>−3.57 (404)</td>
+<td>−4.60 (0.78)</td>
+<td>3.68 (0.76)</td>
+<td>−6.64 (1.07)</td>
+</tr>
+<tr>
+<td>Both issues left out</td>
+<td>−5.63 (241)</td>
+<td>−4.37 (0.71)</td>
+<td>none</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>Appendix L says that &quot;across all issues except for the ACA repeal item, we see a negative relationship&quot;. With the measure rebuilt there is no Affordable Care Act item to except, and the relationship is negative on each of the four issues that have a measure, though small and uncertain for the minimum wage (−1.98, standard error 1.40), as it is in the published table.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -203,16 +251,129 @@
 <article class="entry" id="J15-2">
 <header>
 <span class="id"><a href="#J15-2">J15-2</a></span>
-<h3>The R replication script posted with the paper does not run as posted.</h3>
+<h3>The paper says staffers' experience is unrelated to the accuracy of their estimates. Its own appendix tables show a modest relationship in the expected direction in some analyses.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. With two loading lines changed and the graphics commands that work only on a Mac replaced, the script runs to the end except for one appendix figure block, and no number in the main text depends on that block.</p>
+<p>How to read the third of the paper's four explanations. Table 1 and the text say there is no evidence that experience matters. The appendix tables, which reproduce exactly, show that when interest-group contact is held constant, staffers with more years in their Member's office have somewhat smaller errors, by about half a point per year. The relationship is not consistent across issues or parties. It is suggestive, not established. The paper's other conclusions do not change.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results, staffer experience</p>
+<blockquote>
+<p>We find no relationship. In none of the policy domains we examined was staffer experience, either in a Member's office or in Congress in general, related to the accuracy with which staffers could discern their constituents' attitudes.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain. It stops at that point, before producing any result. Later, one block that draws an appendix figure fails, because it asks for the legend of a main-text plot after that plot's legend was removed.</p>
+<p>Appendix Table 3 has twenty bivariate slopes. Two are distinguishable from zero, both for Democratic staffers on the minimum wage: −0.78 for years in the office (P 0.016) and −0.66 for years in Congress (P 0.038). The other eighteen have P values of 0.17 or more, and among Republicans the signs are mixed. Appendix I's summary, that experience is not &quot;consistently&quot; related to accuracy, fits this table. The main text's &quot;in none of the policy domains&quot; does not.</p>
+<p>In the multivariate models of Appendix Table 4, years in the office has coefficients of −0.46 (P 0.030) and −0.52 (P 0.028) in Models 1 and 2, which the table marks as significant, and −0.19 (P 0.37) in Model 3. In Appendix Table 5 the coefficient is negative for all five issues, and largest for gun checks (−1.15, standard error 0.36) and the minimum wage (−0.76, 0.36). A negative coefficient means a smaller error, the direction the paper's hypothesis predicts. The appendix text beside Table 4 says tenure was &quot;not related at statistically significant levels&quot;.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>We find little consistent relationship. In bivariate analyses, staffer experience is related to accuracy only among Democratic staffers on the minimum wage. In the multivariate models of Appendix L, staffers with more years in their Member's office have somewhat smaller mismatches.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J15-3">
+<header>
+<span class="id"><a href="#J15-3">J15-3</a></span>
+<h3>Three summary sentences describe a different statistic, or more issues, than the analysis shows: the order of the five correlations, union density on &quot;all five&quot; issues, and the check that drops extreme estimates.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Three specific readings. The issue on which staffers' estimates track district opinion most closely is the Affordable Care Act, not the minimum wage. Stronger unions go with more accurate estimates on four of the five issues, not on the Affordable Care Act. Dropping every staffer with an extreme estimate on any issue lowers the infrastructure correlation from 0.25 to 0.12. The pooled union result, infrastructure as the weakest relationship, and the robustness of the other four issues are unchanged.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results, Figure 3</p>
+<blockquote>
+<p>the correlation between staffer estimates and constituent preferences was strongest for attitudes about raising the minimum wage, followed by CO2 limits, repealing the ACA, gun sale checks, and then infrastructure spending.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The correlations are 0.657 for the Affordable Care Act, 0.624 for carbon limits, 0.543 for the minimum wage, 0.425 for gun checks and 0.253 for infrastructure. The printed order is the order of a different statistic, the slope of district opinion on staffers' estimates (0.192, 0.173, 0.160, 0.070 and 0.032 in the printed order).</p>
+<p>The text says that staffers in places with stronger unions &quot;were more accurate in their predictions of constituent preferences along all five dimensions&quot;. Issue by issue, the slope of the error on union density is negative for gun checks (−1.07), carbon limits (−0.44), the minimum wage (−0.52) and infrastructure (−0.60), and positive for the Affordable Care Act (0.14, P 0.30). The pooled slope in Figure 7 is −0.50.</p>
+<p>Footnote 20 describes the robustness check as dropping staffers who estimate support over 90 or under 10 percent &quot;of any individual policy&quot;. Appendix Q drops them panel by panel instead, which leaves 77 to 86 staffers per issue; on the footnote's rule 23 staffers are dropped from every panel, leaving 69. Panel by panel, the correlations hardly move. On the footnote's rule, four of them stay within 0.03 of the full sample's and infrastructure falls from 0.25 to 0.12.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J15-4">
+<header>
+<span class="id"><a href="#J15-4">J15-4</a></span>
+<h3>The fitted lines in Figures 5 and 7 are computed only on the points inside each panel's plotted range. The text's statements rest on all respondents and stand.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the lines drawn in two figures. In the panel of Figure 5 for Republican staffers on gun checks, the drawn line is fitted to 16 of 31 staffers and is flatter than the relationship the text describes. In Figure 7 the drawn slopes are somewhat shallower than those fitted on all points. Every sentence that draws on the two figures holds on all respondents.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Figure 5 plots errors between −50 and 50 points, and the plotting software drops points outside that range before it fits each line. For Republican staffers on gun checks, the slope on all 31 is −0.237 (P 0.034 unclustered, 0.002 clustered by office); the line drawn through the 16 inside the range is −0.156 (P 0.46). The text calls this panel the &quot;strongest exception&quot; and says staffers expecting a two-point win &quot;were estimated to be off of their constituents' preferences by about 43-percentage points&quot;. The fit on all 31 gives −43.4 at a two-point margin; the drawn line reaches only about −34 at its left end. The other nine panels drop between none and five staffers, and the text's reading that there is &quot;little consistent relationship&quot; holds either way.</p>
+<p>Figure 7's axis limits drop 15 to 17 points from each panel. Fitted on all points, the three slopes are −3.55, 4.66 and −0.50; as drawn, −3.00, 4.01 and −0.40. The text describes the direction of each relationship, and Appendix Table 4 uses all respondents.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J15-5">
+<header>
+<span class="id"><a href="#J15-5">J15-5</a></span>
+<h3>The list experiment's estimate that 45 percent of senior staffers took a new view of a policy after speaking with a group that gave to their Member points in the stated direction but is uncertain, as the paper's footnote 27 reports.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How firmly to hold the 45 percent. It is the experiment's best single estimate, with a standard error of 27 points. It is suggestive, not established. The communication experiment's finding that staffers judged letters from a company's employees more representative of their constituents is the firmer of the paper's two experimental results. Both reproduce as printed.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Introduction</p>
+<blockquote>
+<p>Using a list experiment, we find that about 45% of senior legislative staffers report having changed their opinion about legislation after a group gave their Member a campaign contribution.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Of the staffers who answered, 38 saw the four-item list and 54 the five-item list. They chose 2.84 and 3.30 items on average. The difference is 0.454 with a standard error of 0.271, P 0.049 on the paper's one-tailed test and 0.098 two-tailed, both as printed. The paper's own Appendix O reports the design test (P 0.951, as printed) and discusses the share of the control group who chose all four items, 34 percent. Footnote 27 gives both P values and says that the direction of the effect matters most for the argument. The Results section words the item exactly: staffers &quot;developed a new perspective about a policy&quot; after speaking with a group that had given to their Member. The introduction's paraphrase, quoted above, says more than the item asked.</p>
+<p>In the communication experiment, the three arms held 36 staffers told the letters came from constituents, 29 from a company's employees and 17 from members of a nonprofit group. Staffers judged the employees' letters more representative of constituent opinion than constituents' letters (0.39 on the four-point scale, P 0.019) and nonprofit members' letters (0.68, P 0.009). On whether they would mention the letters, or weigh them in advice, the differences are smaller and uncertain, which is how the paper describes them. The paper notes the small arms and that the hypotheses were not preregistered.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J15-6">
+<header>
+<span class="id"><a href="#J15-6">J15-6</a></span>
+<h3>The R replication script posted with the paper does not run as posted, and the posted files cannot produce Figure 1 or Appendix Table 1.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except those in <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-7">J15-7</a>.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain. It stops at that point, before producing any result. With those two lines changed and the graphics commands that work only on a Mac replaced, it runs to the end except for one block that draws an appendix figure, which asks for the legend of a main-text plot after that plot's legend was removed. The posted ReadMe says that the posted data will not always reproduce the paper's figures and findings, and that Figure 1 and Appendix Table 1 cannot be produced from them. The two experiments and the appendix tables are estimated in Stata files posted alongside.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>A corrected script is posted here: <a href="J15/J15_replication.R">J15_replication.R</a>, with <a href="J15/J15_replication_output.txt">the output it prints</a>. It is the posted R script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. It reads the posted replication files, which are not posted here. The two experiments and the appendix tables remain in the posted Stata files.</p>
+</div>
+</article>
+<article class="entry" id="J15-7">
+<header>
+<span class="id"><a href="#J15-7">J15-7</a></span>
+<h3>Small slips in the text, the figures and the appendix change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The sentence on Figure 6 names infrastructure as the issue where staffers' own views make the smallest difference, 17 points. That is the minimum wage, 17.3; infrastructure is 21.0. The two differences are not distinguishable from each other (3.7 points, P 0.44).</li>
+<li>54 percent of respondents worked for Democrats: 54 of 101, 53.5 percent. &quot;80%&quot; in the introduction is 80.9. Footnote 17's 72 percent is 72.5.</li>
+<li>&quot;78% of staffers underestimated&quot; support for carbon limits counts one staffer whose estimate equals district opinion; strictly below it is 76.9. &quot;Nearly every&quot; Republican overestimating support for repeal is 78.0 percent; &quot;nearly all&quot; Republicans underestimating on the minimum wage and infrastructure are 87.8 and 95.1. &quot;Around 10%&quot; in the communication experiment is 11.4.</li>
+<li>&quot;Half&quot; of staffers were assigned to each list condition: 43 and 58.</li>
+<li>In Figure 1 the rows labelled Member Seniority and Member in Leadership carry each other's estimates.</li>
+<li>Appendix C gives the Republican share of respondents as 46 percent; it is 46.5. Its column headed &quot;Whole sample&quot; holds the staffers who did not respond; the main text's 43 percent is the share among all invited.</li>
+<li>Appendix E gives the survey's wording on the Affordable Care Act with &quot;of 2010&quot;; the instrument has no &quot;of 2010&quot;.</li>
+<li>The captions of Appendix Tables 2 and 3 call their entries correlation coefficients; they are regression slopes. The paragraph introducing Table 2, on re-election margins, says &quot;staffer experience&quot;.</li>
+<li>Appendix H says there is &quot;virtually no relationship&quot; between past competitiveness and accuracy. Two of its ten slopes are distinguishable from zero, with opposite signs, so the appendix's conclusion that there is no consistent relationship stands.</li>
+<li>Appendix I gives its sample as 50 Democrats; it is 51.</li>
+<li>Appendix N describes the size of the error; its figure plots the signed error. On the size of the error, one of five slopes is distinguishable from zero.</li>
+<li>Appendix O says 6 percent of the control group chose no items; it is 5.3 percent, 2 of 38.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -220,11 +381,13 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-2">J15-2</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-2">J15-2</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the replication data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The variables that reproduce only approximately, the number of offices, the Figure 6 differences, and the other printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-6">J15-6</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-6">J15-6</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, in the posted data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the posted data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The posted variables that reproduce only approximately, and the printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-4">J15-4</a>, <a class="id" href="#J15-5">J15-5</a>, <a class="id" href="#J15-6">J15-6</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
+<tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-5">J15-5</a>, <a class="id" href="#J15-6">J15-6</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
