@@ -161,16 +161,16 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (4)</li>
+<li><a href="#notes">Notes</a> (5)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level. Some were also told they would receive a rebate, and some were shown partisan messaging about the policy. Respondents were then asked whether they would support the tax.</p>
-<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the posted replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
+<p>I reran the posted replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference. The supplement's three parts are covered: its two figures, its table of monthly cost and rebate estimates, which I compared with the amounts each respondent was shown, and its survey instrument, which I read against the coding of the outcomes. Of the table's 60 amounts, 58 are the amounts shown; the other two, and the supplement's labels, are in <a class="id" href="#J33-5">J33-5</a>.</p>
 <p>Not examined. The calculator that produced each respondent's personal cost and rebate figures was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
@@ -290,6 +290,28 @@
 <p>A corrected script is posted here: <a href="J33/J33_replication.R">J33_replication.R</a>, with <a href="J33/J33_replication_output.txt">the output it prints</a>. It is the original script with the five changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed.</p>
 </div>
 </article>
+<article class="entry" id="J33-5">
+<header>
+<span class="id"><a href="#J33-5">J33-5</a></span>
+<h3>One cost shown to 34 US respondents differs from the supplement's table, and four labels or descriptions in the paper and its supplement differ from what they describe.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Setting aside the 34 respondents moves the US rebate effect at the higher tax level by 0.01, and the other items are labels.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The supplement's Table 1 lists the monthly cost and rebate shown to each kind of household. US households of four in the third income group were shown $449 at the higher tax level, where the table gives $499. The amount the same households were shown at the lower tax level, $108, corresponds to $499. Thirty-four respondents saw the $449 figure. Without them, the rebate's effect on support at the higher tax level is 0.193 in place of 0.203 without political messaging, and 0.107 in place of 0.100 with it. Swiss households of three in the fourth income group were shown CHF 146 where the table gives CHF 145.</li>
+<li>The note to Figure 2 labels the two rebate groups as cells PLN and PHN. The sample sizes it gives, and the groups the figure shows, are those of cells BLR and BHR, the rebate groups without political messaging.</li>
+<li>The note under the supplement's Figure 1 names cells BLR, BHR, PLR and PHR. The figure is estimated on the four cells with political messaging: PLN, PHN, PLR and PHR.</li>
+<li>Both notes in the supplement refer to Table M1. It is Table 1 of the paper.</li>
+<li>The Methods say that in the version of the message that named parties, Swiss respondents read &quot;environmental groups&quot; and &quot;economic associations&quot;. The supplement's instrument gives left-green parties and bourgeois parties for that version, and environmental and business groups for the other. The message text is not in the survey files, so the two descriptions cannot be checked against what was shown.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 <h2 id="reproduce">Reproduce this page</h2>
 <p>Each script writes a log of its output. The data are not in the repository.</p>
 <div class="tw"><table>
@@ -304,6 +326,7 @@
 <tr><td><code>06_si_figures.R</code></td><td>The two supplementary figures</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>07_messaging_pooled.R</code></td><td>The rebate's effect with and without political messaging, with both tax levels together</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>08_lower_tax_adjustment_checks.R</code></td><td>Whether the income-adjusted effect at the lower tax depends on how the adjustment is done, and how unusual the random draw was</td><td><a class="id" href="#J33-2">J33-2</a></td></tr>
+<tr><td><code>09_supplement.R</code></td><td>The supplement's table of cost and rebate estimates against the amounts respondents were shown, and its survey instrument and notes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-5">J33-5</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>

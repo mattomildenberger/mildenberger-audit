@@ -148,7 +148,7 @@
 <p class="cite">Matto Mildenberger, Mark Lubell and Michelle Hummel (2019). <em>Global Environmental Change</em> 55: 15–24.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1016/j.gloenvcha.2019.01.002">10.1016/j.gloenvcha.2019.01.002</a></dd>
-<dt>Audited edition</dt><dd>Published article; 10 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary material; 10 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>0a98138491c7b3faec5e8d6af179659b7c79e72833c6867f6567667a32ebd490</code></dd>
 <dt>Data and code</dt><dd>The study's analysis file and analysis scripts</dd>
 <dt>Companion</dt><dd><a href="J36.html">J36</a>, the 2024 <em>Nature Sustainability</em> paper, which repeats the experiment at the level of individual addresses in four states</dd>
@@ -161,17 +161,18 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (3)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey experiment on residents of the San Francisco Bay Area in June 2017. Respondents in the treatment groups were shown a map of their own zip code with one metre of sea-level rise projected onto it, with or without a hundred-year storm. Respondents in the control group saw no map. All were then asked how much harm they expected from sea-level rise, to themselves and to others.</p>
-<p>This page has three notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the analysis from the study's analysis file and compared the output with every estimate in Figures 3 to 6 and with the willingness-to-pay result. I checked the sizes of the three experimental groups and whether random assignment produced comparable groups. I reconciled the analysed sample against a complete download of the survey's responses. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
-<p>Not examined. The supplementary information. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
+<p>The supplementary material is covered. Its Table 2, the marginal effects behind the willingness-to-pay analysis, reproduces in all 84 of its printed numbers. The coding of belief, ideology and the flood-exposure groups matches its description, as does the coding of the five harm questions, and its map of respondents matches the 258 zip codes and the range of 1 to 27 respondents that the Methods give. Its labels and descriptions are in <a class="id" href="#J16-4">J16-4</a>.</p>
+<p>Not examined. How the housing value at risk in each zip code was built from census block groups, which needs inputs that are not on hand. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
@@ -288,6 +289,28 @@
 <p>None. No estimate or conclusion depends on either figure.</p>
 </div>
 </article>
+<article class="entry" id="J16-4">
+<header>
+<span class="id"><a href="#J16-4">J16-4</a></span>
+<h3>Five labels and descriptions in the supplementary material differ from what they describe.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Table 2 reproduces as printed, and each item is a label or a description.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The caption of Figure 7 says it maps the zip codes supplied by the survey company. It maps the zip codes respondents reported, which the Methods say the analysis uses throughout.</li>
+<li>Table 2 labels the housing value variable as measured in units of $100,000. The source column is named as thousands of dollars and is divided by 100, which would make one unit $100 million. Under either unit, neither estimate on this variable (0.0008 and 0.0018) can be distinguished from zero.</li>
+<li>Table 2 does not give its sample sizes. They are 649 respondents in the control group and 1,368 in the treatment groups.</li>
+<li>In the control group all eight Black respondents supported the ballot measure, so the entry for that row (2.74, with a standard error of 81.2) is not an estimate of a change in probability. The education rows are measured against a reference group of 3 control and 8 treated respondents, which is why their standard errors are large.</li>
+<li>The Methods say the supplement gives the full text of all climate-related survey questions. It gives the questions asked before the treatment and the five harm questions. It does not give the wording of the willingness-to-pay question or of five other items that are in the data.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 <h2 id="reproduce">Reproduce this page</h2>
 <p>Each script writes a log of its output. The data are not in the repository.</p>
 <div class="tw"><table>
@@ -299,6 +322,7 @@
 <tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
 <tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a></td></tr>
 <tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
+<tr><td><code>07_supplement.R</code></td><td>The supplementary material, namely the map of respondents, the housing value measure, Table 2 and the survey instrument</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-4">J16-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
