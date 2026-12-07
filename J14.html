@@ -151,7 +151,7 @@
 <dt>Audited edition</dt><dd>Published article, with its online appendix; 29 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>0ce378dc595ad2c87c51788219cd7bf9b468851cd98033d13e369e439fa83f22</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and scripts, and the study's files for the March 2015 survey</dd>
-<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+<dt>Status of this page</dt><dd>Complete, 7 December 2026. Entries may still be added or removed.</dd>
 </dl>
 <div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
 </div>
@@ -169,7 +169,7 @@
 <p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model, and fitted that model again with 5 to 9 topics. I checked the appendix's second topic model against its fitted model from the study's files, the size of the scholars' poll against the poll's own published report, the count of &quot;don't know&quot; answers against the raw 2014 survey, and the size of the staff survey against its original export. Where the paper compares two groups by eye, I ran the formal test of the difference.</p>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model, and fitted that model again with 5 to 9 topics. I checked the appendix's second topic model against its fitted model from the study's files, the size of the scholars' poll against the poll's own published report, the count of &quot;don't know&quot; answers against the raw 2014 survey, and the size of the staff survey against its original export. Where the paper compares two groups by eye, I ran the formal test of the difference. The online appendix has five figures and all five are covered: the replication script regenerates Figures 1 to 4, which match the published ones, and Figure 5 is the second topic model.</p>
 <p>Not examined. The alternative method of choosing the number of topics that footnote 92 mentions. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
@@ -292,6 +292,7 @@
 <tr><td><code>10_topic_numbers.R</code></td><td>The main topic model fitted with 5 to 9 topics</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
 <tr><td><code>11_dont_know_2014.R</code></td><td>The count of &quot;don't know&quot; answers in the raw 2014 survey</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>12_staff_survey_counts.R</code></td><td>Counts of responses in the original export of the congressional staff survey</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
+<tr><td><code>13_appendix_coverage.R</code></td><td>Which survey each figure in the online appendix is computed from, and the numbers behind its Figure 1</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
