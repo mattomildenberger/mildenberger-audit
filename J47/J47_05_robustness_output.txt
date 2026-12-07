@@ -1,0 +1,942 @@
+Output of J47_05_robustness.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the six scripts and the posted
+replication package (its output/ folder left out, so every output is newly written), after the scripts before it in the set.
+Run as: Rscript J47_05_robustness.R  (exit status 0). The set was run again in a second fresh folder from a different working folder
+with each script's full path: exit status 0, the same console output and identical table files.
+Package start-up messages (package build-version warnings) are omitted. The script prints counts, frequency tables and model
+summaries only; no row of survey data is printed.
+
+===== Rscript J47_05_robustness.R =====
+Setup loaded. Plot font: montserrat 
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative, data = sample_noimp)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-0.9163 -0.2915 -0.1134  0.2408  0.9284 
+
+Coefficients:
+                              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                   -0.17755    0.19995  -0.888  0.37499    
+edu_5High school               0.31634    0.18492   1.711  0.08779 .  
+edu_5Some college              0.31561    0.17711   1.782  0.07538 .  
+edu_5College                   0.28739    0.17917   1.604  0.10936    
+edu_5Graduate or prof. degree  0.22179    0.18380   1.207  0.22813    
+income_6$20,000-$40,000        0.07486    0.11499   0.651  0.51538    
+income_6$40,000-$60,000       -0.01191    0.11416  -0.104  0.91692    
+income_6$60,000-$80,000       -0.02876    0.11327  -0.254  0.79964    
+income_6$80,000-$100,000      -0.07500    0.11094  -0.676  0.49932    
+income_6$100,000 and over     -0.01467    0.10738  -0.137  0.89139    
+rural1                         0.12883    0.04546   2.834  0.00479 ** 
+left_right_num                 0.39308    0.09891   3.974 8.15e-05 ***
+conservative1                  0.42820    0.04888   8.760  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.422 on 482 degrees of freedom
+  (513 observations deleted due to missingness)
+Multiple R-squared:  0.303,	Adjusted R-squared:  0.2856 
+F-statistic: 17.46 on 12 and 482 DF,  p-value: < 2.2e-16
+
+[1] 495
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative + inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num, 
+    data = sample_noimp)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86891 -0.27968 -0.03647  0.23837  0.94915 
+
+Coefficients:
+                                             Estimate Std. Error t value
+(Intercept)                                -1.714e-01  2.407e-01  -0.712
+edu_5High school                            4.811e-01  1.994e-01   2.413
+edu_5Some college                           4.303e-01  1.881e-01   2.288
+edu_5College                                4.306e-01  1.909e-01   2.256
+edu_5Graduate or prof. degree               5.291e-01  1.975e-01   2.680
+income_6$20,000-$40,000                    -1.955e-01  1.421e-01  -1.376
+income_6$40,000-$60,000                    -3.360e-01  1.427e-01  -2.355
+income_6$60,000-$80,000                    -4.109e-01  1.425e-01  -2.883
+income_6$80,000-$100,000                   -5.028e-01  1.405e-01  -3.579
+income_6$100,000 and over                  -3.429e-01  1.355e-01  -2.531
+rural1                                      1.781e-01  5.620e-02   3.168
+left_right_num                              3.876e-01  1.268e-01   3.056
+conservative1                               4.154e-01  5.950e-02   6.982
+inc_heat_perceived_4$1-$50 per month        4.628e-02  1.266e-01   0.366
+inc_heat_perceived_4$50-$99 per month       2.023e-02  1.348e-01   0.150
+inc_heat_perceived_4$100 or more per month -2.802e-02  1.242e-01  -0.226
+inc_gas_perceived_4$1-$50 per month         7.835e-02  8.035e-02   0.975
+inc_gas_perceived_4$50-$99 per month        8.233e-02  9.332e-02   0.882
+inc_gas_perceived_4$100 or more per month   2.534e-01  1.176e-01   2.154
+inc_overall_perceived_num                   3.040e-05  2.343e-05   1.297
+gasprice_change_perceived_num               5.384e-03  1.947e-03   2.764
+                                           Pr(>|t|)    
+(Intercept)                                 0.47686    
+edu_5High school                            0.01649 *  
+edu_5Some college                           0.02292 *  
+edu_5College                                0.02487 *  
+edu_5Graduate or prof. degree               0.00783 ** 
+income_6$20,000-$40,000                     0.16982    
+income_6$40,000-$60,000                     0.01926 *  
+income_6$60,000-$80,000                     0.00425 ** 
+income_6$80,000-$100,000                    0.00041 ***
+income_6$100,000 and over                   0.01194 *  
+rural1                                      0.00171 ** 
+left_right_num                              0.00247 ** 
+conservative1                              2.27e-11 ***
+inc_heat_perceived_4$1-$50 per month        0.71499    
+inc_heat_perceived_4$50-$99 per month       0.88082    
+inc_heat_perceived_4$100 or more per month  0.82162    
+inc_gas_perceived_4$1-$50 per month         0.33042    
+inc_gas_perceived_4$50-$99 per month        0.37848    
+inc_gas_perceived_4$100 or more per month   0.03214 *  
+inc_overall_perceived_num                   0.19566    
+gasprice_change_perceived_num               0.00610 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.3968 on 269 degrees of freedom
+  (718 observations deleted due to missingness)
+Multiple R-squared:  0.4157,	Adjusted R-squared:  0.3722 
+F-statistic: 9.568 on 20 and 269 DF,  p-value: < 2.2e-16
+
+[1] 290
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative + owner + home_size_num + fossil_home + 
+    fossil_water + fossil_stove + home_size_num * fossil_home + 
+    bill_elec_num + bill_diesel_num + drive + vehicle_num + km_driven_num + 
+    drive * km_driven_num, data = sample_noimp)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-0.9476 -0.2669  0.0000  0.1974  0.8757 
+
+Coefficients:
+                                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                    2.634e-01  5.025e-01   0.524   0.6011    
+edu_5High school              -4.074e-01  4.615e-01  -0.883   0.3791    
+edu_5Some college             -4.132e-01  4.495e-01  -0.919   0.3598    
+edu_5College                  -3.342e-01  4.530e-01  -0.738   0.4620    
+edu_5Graduate or prof. degree -3.994e-01  4.576e-01  -0.873   0.3845    
+income_6$40,000-$60,000        1.297e-01  2.030e-01   0.639   0.5241    
+income_6$60,000-$80,000       -1.493e-01  2.128e-01  -0.702   0.4841    
+income_6$80,000-$100,000      -1.349e-01  1.846e-01  -0.731   0.4663    
+income_6$100,000 and over     -7.755e-02  1.731e-01  -0.448   0.6549    
+rural1                         9.942e-02  8.076e-02   1.231   0.2207    
+left_right_num                 3.699e-01  1.901e-01   1.946   0.0540 .  
+conservative1                  3.665e-01  9.068e-02   4.042 9.36e-05 ***
+owner1                         9.260e-02  1.340e-01   0.691   0.4907    
+home_size_num                  2.544e-07  1.110e-07   2.292   0.0236 *  
+fossil_home1                   1.957e-01  1.083e-01   1.808   0.0731 .  
+fossil_water1                  8.699e-02  1.021e-01   0.852   0.3959    
+fossil_stove1                  2.092e-01  1.486e-01   1.407   0.1619    
+bill_elec_num                 -2.381e-04  3.954e-04  -0.602   0.5483    
+bill_diesel_num               -3.774e-05  1.030e-04  -0.366   0.7147    
+drive1                        -5.501e-02  1.267e-01  -0.434   0.6649    
+vehicle_num                    9.432e-02  4.901e-02   1.925   0.0566 .  
+km_driven_num                 -5.454e-06  4.363e-06  -1.250   0.2137    
+home_size_num:fossil_home1    -1.138e-05  1.573e-05  -0.723   0.4709    
+drive1:km_driven_num           6.199e-06  5.000e-06   1.240   0.2174    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4109 on 121 degrees of freedom
+  (863 observations deleted due to missingness)
+Multiple R-squared:  0.422,	Adjusted R-squared:  0.3121 
+F-statistic: 3.841 on 23 and 121 DF,  p-value: 6.552e-07
+
+[1] 145
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative + inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num + 
+    owner + home_size_num + fossil_home + fossil_water + fossil_stove + 
+    home_size_num * fossil_home + bill_elec_num + bill_diesel_num + 
+    drive + vehicle_num + km_driven_num + drive * km_driven_num, 
+    data = sample_noimp)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.79352 -0.18067  0.00048  0.22167  0.75351 
+
+Coefficients:
+                                             Estimate Std. Error t value
+(Intercept)                                -7.217e-01  4.543e-01  -1.589
+edu_5Some college                           2.330e-01  1.831e-01   1.273
+edu_5College                                3.767e-01  2.004e-01   1.880
+edu_5Graduate or prof. degree               4.048e-01  2.167e-01   1.868
+income_6$40,000-$60,000                    -4.704e-02  2.533e-01  -0.186
+income_6$60,000-$80,000                    -1.890e-01  2.525e-01  -0.749
+income_6$80,000-$100,000                   -2.508e-01  2.205e-01  -1.137
+income_6$100,000 and over                  -8.588e-02  2.094e-01  -0.410
+rural1                                      1.876e-01  9.863e-02   1.902
+left_right_num                              6.310e-01  2.413e-01   2.615
+conservative1                               3.781e-01  1.148e-01   3.295
+inc_heat_perceived_4$1-$50 per month       -5.545e-01  4.472e-01  -1.240
+inc_heat_perceived_4$50-$99 per month      -4.492e-01  4.622e-01  -0.972
+inc_heat_perceived_4$100 or more per month -5.354e-01  4.300e-01  -1.245
+inc_gas_perceived_4$1-$50 per month         5.508e-01  3.048e-01   1.807
+inc_gas_perceived_4$50-$99 per month        5.026e-01  3.162e-01   1.590
+inc_gas_perceived_4$100 or more per month   8.659e-01  3.494e-01   2.478
+inc_overall_perceived_num                  -2.205e-05  4.564e-05  -0.483
+gasprice_change_perceived_num               8.765e-03  3.554e-03   2.466
+owner1                                      2.756e-02  1.458e-01   0.189
+home_size_num                               2.072e-04  1.020e-04   2.033
+fossil_home1                                5.636e-01  1.964e-01   2.869
+fossil_water1                              -4.567e-02  1.573e-01  -0.290
+fossil_stove1                               2.425e-01  2.036e-01   1.191
+bill_elec_num                              -3.407e-04  5.025e-04  -0.678
+bill_diesel_num                             3.763e-05  1.249e-04   0.301
+drive1                                     -7.839e-02  1.635e-01  -0.480
+vehicle_num                                 3.093e-02  6.251e-02   0.495
+km_driven_num                              -6.889e-06  5.659e-06  -1.217
+home_size_num:fossil_home1                 -2.247e-04  1.049e-04  -2.141
+drive1:km_driven_num                        9.929e-06  6.365e-06   1.560
+                                           Pr(>|t|)   
+(Intercept)                                 0.11678   
+edu_5Some college                           0.20751   
+edu_5College                                0.06441 . 
+edu_5Graduate or prof. degree               0.06609 . 
+income_6$40,000-$60,000                     0.85324   
+income_6$60,000-$80,000                     0.45661   
+income_6$80,000-$100,000                    0.25933   
+income_6$100,000 and over                   0.68303   
+rural1                                      0.06145 . 
+left_right_num                              0.01098 * 
+conservative1                               0.00157 **
+inc_heat_perceived_4$1-$50 per month        0.21922   
+inc_heat_perceived_4$50-$99 per month       0.33457   
+inc_heat_perceived_4$100 or more per month  0.21735   
+inc_gas_perceived_4$1-$50 per month         0.07513 . 
+inc_gas_perceived_4$50-$99 per month        0.11650   
+inc_gas_perceived_4$100 or more per month   0.01569 * 
+inc_overall_perceived_num                   0.63055   
+gasprice_change_perceived_num               0.01619 * 
+owner1                                      0.85068   
+home_size_num                               0.04600 * 
+fossil_home1                                0.00547 **
+fossil_water1                               0.77246   
+fossil_stove1                               0.23779   
+bill_elec_num                               0.50002   
+bill_diesel_num                             0.76407   
+drive1                                      0.63307   
+vehicle_num                                 0.62232   
+km_driven_num                               0.22767   
+home_size_num:fossil_home1                  0.03583 * 
+drive1:km_driven_num                        0.12344   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.3813 on 68 degrees of freedom
+  (909 observations deleted due to missingness)
+Multiple R-squared:  0.5955,	Adjusted R-squared:  0.417 
+F-statistic: 3.337 on 30 and 68 DF,  p-value: 1.993e-05
+
+[1] 99
+
+=============================================================================================================================
+                                                                    Dependent variable:                                      
+                              -----------------------------------------------------------------------------------------------
+                                                                   bin_to_num(cp_oppose)                                     
+                                        (1)                      (2)                     (3)                    (4)          
+-----------------------------------------------------------------------------------------------------------------------------
+edu_5High school                       0.316*                  0.481**                 -0.407                                
+                                      (0.185)                  (0.199)                 (0.461)                               
+edu_5Some college                      0.316*                  0.430**                 -0.413                  0.233         
+                                      (0.177)                  (0.188)                 (0.450)                (0.183)        
+edu_5College                           0.287                   0.431**                 -0.334                  0.377*        
+                                      (0.179)                  (0.191)                 (0.453)                (0.200)        
+edu_5Graduate or prof. degree          0.222                  0.529***                 -0.399                  0.405*        
+                                      (0.184)                  (0.197)                 (0.458)                (0.217)        
+40,000                                 0.075                   -0.196                                                        
+                                      (0.115)                  (0.142)                                                       
+60,000                                 -0.012                 -0.336**                  0.130                  -0.047        
+                                      (0.114)                  (0.143)                 (0.203)                (0.253)        
+80,000                                 -0.029                 -0.411***                -0.149                  -0.189        
+                                      (0.113)                  (0.143)                 (0.213)                (0.252)        
+100,000                                -0.075                 -0.503***                -0.135                  -0.251        
+                                      (0.111)                  (0.141)                 (0.185)                (0.221)        
+100,000 and over                       -0.015                 -0.343**                 -0.078                  -0.086        
+                                      (0.107)                  (0.135)                 (0.173)                (0.209)        
+rural1                                0.129***                0.178***                  0.099                  0.188*        
+                                      (0.045)                  (0.056)                 (0.081)                (0.099)        
+left_right_num                        0.393***                0.388***                 0.370*                 0.631**        
+                                      (0.099)                  (0.127)                 (0.190)                (0.241)        
+conservative1                         0.428***                0.415***                0.367***                0.378***       
+                                      (0.049)                  (0.059)                 (0.091)                (0.115)        
+50 per month                                                    0.046                                          -0.555        
+                                                               (0.127)                                        (0.447)        
+99 per month                                                    0.020                                          -0.449        
+                                                               (0.135)                                        (0.462)        
+100 or more per month                                          -0.028                                          -0.535        
+                                                               (0.124)                                        (0.430)        
+50 per month                                                    0.078                                          0.551*        
+                                                               (0.080)                                        (0.305)        
+99 per month                                                    0.082                                          0.503         
+                                                               (0.093)                                        (0.316)        
+100 or more per month                                          0.253**                                        0.866**        
+                                                               (0.118)                                        (0.349)        
+inc_overall_perceived_num                                      0.00003                                        -0.00002       
+                                                              (0.00002)                                      (0.00005)       
+gasprice_change_perceived_num                                 0.005***                                        0.009**        
+                                                               (0.002)                                        (0.004)        
+owner1                                                                                  0.093                  0.028         
+                                                                                       (0.134)                (0.146)        
+home_size_num                                                                         0.00000**               0.0002**       
+                                                                                      (0.00000)               (0.0001)       
+fossil_home1                                                                           0.196*                 0.564***       
+                                                                                       (0.108)                (0.196)        
+fossil_water1                                                                           0.087                  -0.046        
+                                                                                       (0.102)                (0.157)        
+fossil_stove1                                                                           0.209                  0.243         
+                                                                                       (0.149)                (0.204)        
+bill_elec_num                                                                          -0.0002                -0.0003        
+                                                                                      (0.0004)                (0.001)        
+bill_diesel_num                                                                       -0.00004                0.00004        
+                                                                                      (0.0001)                (0.0001)       
+drive1                                                                                 -0.055                  -0.078        
+                                                                                       (0.127)                (0.163)        
+vehicle_num                                                                            0.094*                  0.031         
+                                                                                       (0.049)                (0.063)        
+km_driven_num                                                                         -0.00001                -0.00001       
+                                                                                      (0.00000)              (0.00001)       
+home_size_num:fossil_home1                                                            -0.00001               -0.0002**       
+                                                                                      (0.00002)               (0.0001)       
+drive1:km_driven_num                                                                   0.00001                0.00001        
+                                                                                      (0.00000)              (0.00001)       
+Constant                               -0.178                  -0.171                   0.263                  -0.722        
+                                      (0.200)                  (0.241)                 (0.503)                (0.454)        
+-----------------------------------------------------------------------------------------------------------------------------
+Observations                            495                      290                     145                     99          
+R2                                     0.303                    0.416                   0.422                  0.595         
+Adjusted R2                            0.286                    0.372                   0.312                  0.417         
+Residual Std. Error               0.422 (df = 482)        0.397 (df = 269)        0.411 (df = 121)        0.381 (df = 68)    
+F Statistic                   17.460*** (df = 12; 482) 9.568*** (df = 20; 269) 3.841*** (df = 23; 121) 3.337*** (df = 30; 68)
+=============================================================================================================================
+Note:                                                                                             *p<0.1; **p<0.05; ***p<0.01
+SI Table S4 (text) written: output/tables/pricing_no_imputation.txt
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 14:17:48
+\begin{table}[!htbp] \centering 
+  \caption{Determinants of opposition to carbon pricing (no imputation)} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lcccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+\\[-1.8ex] & \multicolumn{4}{c}{\textbf{Opposition to carbon pricing}} \\ 
+\\[-1.8ex] & \textbf{Model 1} & \textbf{Model 2} & \textbf{Model 3} & \textbf{Model 4}\\ 
+\hline \\[-1.8ex] 
+ Education: High school & 0.316$^{*}$ (0.185) & 0.481$^{**}$ (0.199) & $-$0.407 (0.461) &  \\ 
+  Education: Some college & 0.316$^{*}$ (0.177) & 0.430$^{**}$ (0.188) & $-$0.413 (0.450) & 0.233 (0.183) \\ 
+  Education: College & 0.287 (0.179) & 0.431$^{**}$ (0.191) & $-$0.334 (0.453) & 0.377$^{*}$ (0.200) \\ 
+  Education: Graduate & 0.222 (0.184) & 0.529$^{***}$ (0.197) & $-$0.399 (0.458) & 0.405$^{*}$ (0.217) \\ 
+  Income: 20,000-40,000 & 0.075 (0.115) & $-$0.196 (0.142) &  &  \\ 
+  Income: 40,000-60,000 & $-$0.012 (0.114) & $-$0.336$^{**}$ (0.143) & 0.130 (0.203) & $-$0.047 (0.253) \\ 
+  Income: 60,000-80,000 & $-$0.029 (0.113) & $-$0.411$^{***}$ (0.143) & $-$0.149 (0.213) & $-$0.189 (0.252) \\ 
+  Income: 80,000-100,000 & $-$0.075 (0.111) & $-$0.503$^{***}$ (0.141) & $-$0.135 (0.185) & $-$0.251 (0.221) \\ 
+  Income: 100,000 and over & $-$0.015 (0.107) & $-$0.343$^{**}$ (0.135) & $-$0.078 (0.173) & $-$0.086 (0.209) \\ 
+  Rural (dummy) & 0.129$^{***}$ (0.045) & 0.178$^{***}$ (0.056) & 0.099 (0.081) & 0.188$^{*}$ (0.099) \\ 
+  Left-right: 0-1 (1 is far right) & 0.393$^{***}$ (0.099) & 0.388$^{***}$ (0.127) & 0.370$^{*}$ (0.190) & 0.631$^{**}$ (0.241) \\ 
+  Conservative (dummy) & 0.428$^{***}$ (0.049) & 0.415$^{***}$ (0.059) & 0.367$^{***}$ (0.091) & 0.378$^{***}$ (0.115) \\ 
+  Perceived inc. heating: 1-50 per month &  & 0.046 (0.127) &  & $-$0.555 (0.447) \\ 
+  Perceived inc. heating: 50-99 per month &  & 0.020 (0.135) &  & $-$0.449 (0.462) \\ 
+  Perceived inc. heating: 100 or more per month &  & $-$0.028 (0.124) &  & $-$0.535 (0.430) \\ 
+  Perceived inc. gas: 1-50 per month &  & 0.078 (0.080) &  & 0.551$^{*}$ (0.305) \\ 
+  Perceived inc. gas: 50-99 per month &  & 0.082 (0.093) &  & 0.503 (0.316) \\ 
+  Perceived inc. gas: 100 or more per month &  & 0.253$^{**}$ (0.118) &  & 0.866$^{**}$ (0.349) \\ 
+  Perceived increase in overall costs (due to CP) &  & 0.00003 (0.00002) &  & $-$0.00002 (0.00005) \\ 
+  Perceived increase in gas prices (cents/liter) &  & 0.005$^{***}$ (0.002) &  & 0.009$^{**}$ (0.004) \\ 
+  Home owner (dummy) &  &  & 0.093 (0.134) & 0.028 (0.146) \\ 
+  Home size (square ft.) &  &  & 0.00000$^{**}$ (0.00000) & 0.0002$^{**}$ (0.0001) \\ 
+  Home heating is fossil fuels (dummy) &  &  & 0.196$^{*}$ (0.108) & 0.564$^{***}$ (0.196) \\ 
+  Water heating is fossil fuels (dummy) &  &  & 0.087 (0.102) & $-$0.046 (0.157) \\ 
+  Fossil fuel stove (dummy) &  &  & 0.209 (0.149) & 0.243 (0.204) \\ 
+  Monthly electricity bill &  &  & $-$0.0002 (0.0004) & $-$0.0003 (0.001) \\ 
+  Monthly gasoline/diesel bill &  &  & $-$0.00004 (0.0001) & 0.00004 (0.0001) \\ 
+  Drives to work (dummy) &  &  & $-$0.055 (0.127) & $-$0.078 (0.163) \\ 
+  Number of vehicles owned &  &  & 0.094$^{*}$ (0.049) & 0.031 (0.063) \\ 
+  Yearly kilometers driven &  &  & $-$0.00001 (0.00000) & $-$0.00001 (0.00001) \\ 
+  Home size * fossil home &  &  & $-$0.00001 (0.00002) & $-$0.0002$^{**}$ (0.0001) \\ 
+  Drives to work * Kilometers driven &  &  & 0.00001 (0.00000) & 0.00001 (0.00001) \\ 
+  Constant & $-$0.178 (0.200) & $-$0.171 (0.241) & 0.263 (0.503) & $-$0.722 (0.454) \\ 
+ N & 495 & 290 & 145 & 99 \\ 
+Adj. R-squared & 0.286 & 0.372 & 0.312 & 0.417 \\ 
+\hline \\[-1.8ex] 
+\multicolumn{5}{l}{$^{***}$p $<$ .01; $^{**}$p $<$ .05; $^{*}$p $<$ .1} \\ 
+\end{tabular} 
+\end{table} 
+SI Table S4 (LaTeX) written: output/tables/SI_no_imputation.tex
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative * (inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num), 
+    data = sample)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.93054 -0.36232 -0.03802  0.40727  0.93036 
+
+Coefficients:
+                                                           Estimate Std. Error
+(Intercept)                                              -2.933e-02  1.695e-01
+edu_5High school                                          2.578e-01  1.220e-01
+edu_5Some college                                         2.225e-01  1.155e-01
+edu_5College                                              1.485e-01  1.191e-01
+edu_5Graduate or prof. degree                             1.072e-01  1.252e-01
+income_6$20,000-$40,000                                  -3.550e-02  9.437e-02
+income_6$40,000-$60,000                                  -5.599e-02  9.404e-02
+income_6$60,000-$80,000                                  -1.126e-01  9.465e-02
+income_6$80,000-$100,000                                 -1.747e-01  9.450e-02
+income_6$100,000 and over                                -8.000e-02  8.961e-02
+rural1                                                    1.370e-01  4.227e-02
+left_right_num                                            2.280e-01  8.845e-02
+conservative1                                             6.643e-01  3.239e-01
+inc_heat_perceived_4$1-$50 per month                      7.975e-02  1.167e-01
+inc_heat_perceived_4$50-$99 per month                     7.571e-02  1.274e-01
+inc_heat_perceived_4$100 or more per month                6.491e-03  1.127e-01
+inc_gas_perceived_4$1-$50 per month                       7.551e-02  7.079e-02
+inc_gas_perceived_4$50-$99 per month                      1.135e-01  8.575e-02
+inc_gas_perceived_4$100 or more per month                 1.398e-01  7.781e-02
+inc_overall_perceived_num                                 5.618e-06  7.122e-06
+gasprice_change_perceived_num                             4.955e-03  1.838e-03
+conservative1:inc_heat_perceived_4$1-$50 per month       -4.333e-01  3.016e-01
+conservative1:inc_heat_perceived_4$50-$99 per month      -2.981e-01  3.063e-01
+conservative1:inc_heat_perceived_4$100 or more per month -2.823e-01  2.977e-01
+conservative1:inc_gas_perceived_4$1-$50 per month        -6.990e-03  2.475e-01
+conservative1:inc_gas_perceived_4$50-$99 per month       -5.436e-02  2.598e-01
+conservative1:inc_gas_perceived_4$100 or more per month  -8.887e-02  2.728e-01
+conservative1:inc_overall_perceived_num                   5.006e-06  3.274e-05
+conservative1:gasprice_change_perceived_num               5.028e-03  3.597e-03
+                                                         t value Pr(>|t|)   
+(Intercept)                                               -0.173  0.86270   
+edu_5High school                                           2.113  0.03506 * 
+edu_5Some college                                          1.926  0.05462 . 
+edu_5College                                               1.247  0.21298   
+edu_5Graduate or prof. degree                              0.856  0.39223   
+income_6$20,000-$40,000                                   -0.376  0.70690   
+income_6$40,000-$60,000                                   -0.595  0.55181   
+income_6$60,000-$80,000                                   -1.190  0.23451   
+income_6$80,000-$100,000                                  -1.849  0.06500 . 
+income_6$100,000 and over                                 -0.893  0.37236   
+rural1                                                     3.242  0.00126 **
+left_right_num                                             2.578  0.01018 * 
+conservative1                                              2.051  0.04071 * 
+inc_heat_perceived_4$1-$50 per month                       0.684  0.49453   
+inc_heat_perceived_4$50-$99 per month                      0.594  0.55243   
+inc_heat_perceived_4$100 or more per month                 0.058  0.95410   
+inc_gas_perceived_4$1-$50 per month                        1.067  0.28655   
+inc_gas_perceived_4$50-$99 per month                       1.323  0.18628   
+inc_gas_perceived_4$100 or more per month                  1.797  0.07283 . 
+inc_overall_perceived_num                                  0.789  0.43048   
+gasprice_change_perceived_num                              2.696  0.00722 **
+conservative1:inc_heat_perceived_4$1-$50 per month        -1.437  0.15137   
+conservative1:inc_heat_perceived_4$50-$99 per month       -0.973  0.33073   
+conservative1:inc_heat_perceived_4$100 or more per month  -0.948  0.34349   
+conservative1:inc_gas_perceived_4$1-$50 per month         -0.028  0.97748   
+conservative1:inc_gas_perceived_4$50-$99 per month        -0.209  0.83432   
+conservative1:inc_gas_perceived_4$100 or more per month   -0.326  0.74471   
+conservative1:inc_overall_perceived_num                    0.153  0.87853   
+conservative1:gasprice_change_perceived_num                1.398  0.16277   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.44 on 566 degrees of freedom
+  (413 observations deleted due to missingness)
+Multiple R-squared:  0.262,	Adjusted R-squared:  0.2255 
+F-statistic: 7.177 on 28 and 566 DF,  p-value: < 2.2e-16
+
+[1] 595
+
+Call:
+lm(formula = bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + 
+    left_right_num + conservative * (inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num) + 
+    owner + home_size_num + fossil_home + fossil_water + fossil_stove + 
+    home_size_num * fossil_home + bill_elec_num + bill_diesel_num + 
+    drive + vehicle_num + km_driven_num + drive * km_driven_num, 
+    data = sample)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.89557 -0.29634  0.00771  0.28906  0.78546 
+
+Coefficients: (2 not defined because of singularities)
+                                                           Estimate Std. Error
+(Intercept)                                              -5.112e-01  5.599e-01
+edu_5High school                                          4.538e-01  4.504e-01
+edu_5Some college                                         3.761e-01  4.471e-01
+edu_5College                                              3.858e-01  4.505e-01
+edu_5Graduate or prof. degree                             2.976e-01  4.516e-01
+income_6$40,000-$60,000                                   1.665e-01  1.825e-01
+income_6$60,000-$80,000                                   1.011e-02  1.746e-01
+income_6$80,000-$100,000                                 -2.467e-02  1.558e-01
+income_6$100,000 and over                                 3.886e-02  1.501e-01
+rural1                                                    1.574e-01  7.209e-02
+left_right_num                                            2.091e-01  1.647e-01
+conservative1                                             2.049e-01  2.156e-01
+inc_heat_perceived_4$1-$50 per month                     -4.211e-01  2.472e-01
+inc_heat_perceived_4$50-$99 per month                    -2.145e-01  2.697e-01
+inc_heat_perceived_4$100 or more per month               -4.463e-01  2.428e-01
+inc_gas_perceived_4$1-$50 per month                       5.289e-01  1.843e-01
+inc_gas_perceived_4$50-$99 per month                      4.229e-01  2.082e-01
+inc_gas_perceived_4$100 or more per month                 6.673e-01  2.036e-01
+inc_overall_perceived_num                                -5.567e-08  8.169e-06
+gasprice_change_perceived_num                             5.111e-03  3.320e-03
+owner1                                                    4.555e-02  1.154e-01
+home_size_num                                             2.295e-06  1.146e-05
+fossil_home1                                              1.943e-01  1.009e-01
+fossil_water1                                            -1.733e-02  9.605e-02
+fossil_stove1                                            -3.926e-03  9.987e-02
+bill_elec_num                                            -3.715e-04  3.579e-04
+bill_diesel_num                                          -1.337e-04  9.895e-05
+drive1                                                    2.309e-02  1.189e-01
+vehicle_num                                               7.731e-02  5.139e-02
+km_driven_num                                            -4.168e-06  4.692e-06
+conservative1:inc_heat_perceived_4$1-$50 per month       -2.396e-02  1.622e-01
+conservative1:inc_heat_perceived_4$50-$99 per month      -9.644e-03  2.209e-01
+conservative1:inc_heat_perceived_4$100 or more per month         NA         NA
+conservative1:inc_gas_perceived_4$1-$50 per month         2.363e-02  2.162e-01
+conservative1:inc_gas_perceived_4$50-$99 per month        9.352e-02  2.566e-01
+conservative1:inc_gas_perceived_4$100 or more per month          NA         NA
+conservative1:inc_overall_perceived_num                  -2.039e-05  5.120e-05
+conservative1:gasprice_change_perceived_num               7.159e-03  6.100e-03
+home_size_num:fossil_home1                               -1.172e-05  1.691e-05
+drive1:km_driven_num                                      5.686e-06  5.176e-06
+                                                         t value Pr(>|t|)   
+(Intercept)                                               -0.913  0.36265   
+edu_5High school                                           1.008  0.31521   
+edu_5Some college                                          0.841  0.40150   
+edu_5College                                               0.856  0.39320   
+edu_5Graduate or prof. degree                              0.659  0.51091   
+income_6$40,000-$60,000                                    0.912  0.36303   
+income_6$60,000-$80,000                                    0.058  0.95391   
+income_6$80,000-$100,000                                  -0.158  0.87441   
+income_6$100,000 and over                                  0.259  0.79601   
+rural1                                                     2.183  0.03052 * 
+left_right_num                                             1.270  0.20612   
+conservative1                                              0.950  0.34336   
+inc_heat_perceived_4$1-$50 per month                      -1.703  0.09054 . 
+inc_heat_perceived_4$50-$99 per month                     -0.795  0.42763   
+inc_heat_perceived_4$100 or more per month                -1.838  0.06796 . 
+inc_gas_perceived_4$1-$50 per month                        2.869  0.00469 **
+inc_gas_perceived_4$50-$99 per month                       2.031  0.04393 * 
+inc_gas_perceived_4$100 or more per month                  3.278  0.00129 **
+inc_overall_perceived_num                                 -0.007  0.99457   
+gasprice_change_perceived_num                              1.540  0.12570   
+owner1                                                     0.395  0.69358   
+home_size_num                                              0.200  0.84157   
+fossil_home1                                               1.925  0.05605 . 
+fossil_water1                                             -0.180  0.85702   
+fossil_stove1                                             -0.039  0.96869   
+bill_elec_num                                             -1.038  0.30097   
+bill_diesel_num                                           -1.351  0.17852   
+drive1                                                     0.194  0.84630   
+vehicle_num                                                1.504  0.13454   
+km_driven_num                                             -0.888  0.37568   
+conservative1:inc_heat_perceived_4$1-$50 per month        -0.148  0.88273   
+conservative1:inc_heat_perceived_4$50-$99 per month       -0.044  0.96524   
+conservative1:inc_heat_perceived_4$100 or more per month      NA       NA   
+conservative1:inc_gas_perceived_4$1-$50 per month          0.109  0.91308   
+conservative1:inc_gas_perceived_4$50-$99 per month         0.364  0.71600   
+conservative1:inc_gas_perceived_4$100 or more per month       NA       NA   
+conservative1:inc_overall_perceived_num                   -0.398  0.69104   
+conservative1:gasprice_change_perceived_num                1.174  0.24230   
+home_size_num:fossil_home1                                -0.693  0.48947   
+drive1:km_driven_num                                       1.098  0.27376   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4133 on 155 degrees of freedom
+  (815 observations deleted due to missingness)
+Multiple R-squared:  0.4305,	Adjusted R-squared:  0.2945 
+F-statistic: 3.166 on 37 and 155 DF,  p-value: 3.352e-07
+
+[1] 193
+Analysis of Variance Table
+
+Model 1: bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + left_right_num + 
+    conservative + inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num
+Model 2: bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + left_right_num + 
+    conservative * (inc_heat_perceived_4 + inc_gas_perceived_4 + 
+        inc_overall_perceived_num + gasprice_change_perceived_num)
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1    574 110.81                           
+2    566 109.58  8    1.2281 0.7929 0.6091
+Analysis of Variance Table
+
+Model 1: bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + left_right_num + 
+    conservative + inc_heat_perceived_4 + inc_gas_perceived_4 + 
+    inc_overall_perceived_num + gasprice_change_perceived_num + 
+    owner + home_size_num + fossil_home + fossil_water + fossil_stove + 
+    home_size_num * fossil_home + bill_elec_num + bill_diesel_num + 
+    drive + vehicle_num + km_driven_num + drive * km_driven_num
+Model 2: bin_to_num(cp_oppose) ~ edu_5 + income_6 + rural + left_right_num + 
+    conservative * (inc_heat_perceived_4 + inc_gas_perceived_4 + 
+        inc_overall_perceived_num + gasprice_change_perceived_num) + 
+    owner + home_size_num + fossil_home + fossil_water + fossil_stove + 
+    home_size_num * fossil_home + bill_elec_num + bill_diesel_num + 
+    drive + vehicle_num + km_driven_num + drive * km_driven_num
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1    161 26.824                           
+2    155 26.471  6   0.35323 0.3447 0.9121
+
+===========================================================================================================================================
+                                                                                  Dependent variable:                                      
+                                            -----------------------------------------------------------------------------------------------
+                                                                                 bin_to_num(cp_oppose)                                     
+                                                      (1)                     (2)                     (3)                     (4)          
+-------------------------------------------------------------------------------------------------------------------------------------------
+edu_5High school                                    0.218*                  0.258**                  0.475                   0.454         
+                                                    (0.120)                 (0.122)                 (0.442)                 (0.450)        
+edu_5Some college                                    0.179                  0.222*                   0.404                   0.376         
+                                                    (0.113)                 (0.116)                 (0.438)                 (0.447)        
+edu_5College                                         0.112                   0.148                   0.414                   0.386         
+                                                    (0.117)                 (0.119)                 (0.441)                 (0.451)        
+edu_5Graduate or prof. degree                        0.059                   0.107                   0.323                   0.298         
+                                                    (0.123)                 (0.125)                 (0.443)                 (0.452)        
+40,000                                              -0.040                  -0.036                                                         
+                                                    (0.094)                 (0.094)                                                        
+60,000                                              -0.061                  -0.056                   0.173                   0.166         
+                                                    (0.094)                 (0.094)                 (0.179)                 (0.182)        
+80,000                                              -0.124                  -0.113                   0.014                   0.010         
+                                                    (0.094)                 (0.095)                 (0.170)                 (0.175)        
+100,000                                             -0.180*                 -0.175*                 -0.028                  -0.025         
+                                                    (0.094)                 (0.094)                 (0.153)                 (0.156)        
+100,000 and over                                    -0.083                  -0.080                   0.034                   0.039         
+                                                    (0.089)                 (0.090)                 (0.147)                 (0.150)        
+rural1                                             0.132***                0.137***                 0.161**                 0.157**        
+                                                    (0.042)                 (0.042)                 (0.069)                 (0.072)        
+left_right_num                                     0.243***                 0.228**                  0.218                   0.209         
+                                                    (0.088)                 (0.088)                 (0.159)                 (0.165)        
+conservative1                                      0.368***                 0.664**                0.311***                  0.205         
+                                                    (0.043)                 (0.324)                 (0.077)                 (0.216)        
+50 per month                                        -0.012                   0.080                  -0.455*                 -0.421*        
+                                                    (0.106)                 (0.117)                 (0.239)                 (0.247)        
+99 per month                                         0.032                   0.076                  -0.253                  -0.215         
+                                                    (0.113)                 (0.127)                 (0.250)                 (0.270)        
+100 or more per month                               -0.037                   0.006                  -0.463*                 -0.446*        
+                                                    (0.104)                 (0.113)                 (0.238)                 (0.243)        
+50 per month                                         0.085                   0.076                 0.533***                0.529***        
+                                                    (0.067)                 (0.071)                 (0.181)                 (0.184)        
+99 per month                                         0.099                   0.113                  0.474**                 0.423**        
+                                                    (0.077)                 (0.086)                 (0.193)                 (0.208)        
+100 or more per month                               0.126*                  0.140*                 0.672***                0.667***        
+                                                    (0.074)                 (0.078)                 (0.195)                 (0.204)        
+inc_overall_perceived_num                           0.00001                 0.00001                -0.00000                -0.00000        
+                                                   (0.00001)               (0.00001)               (0.00001)               (0.00001)       
+gasprice_change_perceived_num                      0.006***                0.005***                 0.007**                  0.005         
+                                                    (0.002)                 (0.002)                 (0.003)                 (0.003)        
+50 per month                                                                -0.433                                          -0.024         
+                                                                            (0.302)                                         (0.162)        
+99 per month                                                                -0.298                                          -0.010         
+                                                                            (0.306)                                         (0.221)        
+100 or more per month                                                       -0.282                                                         
+                                                                            (0.298)                                                        
+50 per month                                                                -0.007                                           0.024         
+                                                                            (0.248)                                         (0.216)        
+99 per month                                                                -0.054                                           0.094         
+                                                                            (0.260)                                         (0.257)        
+100 or more per month                                                       -0.089                                                         
+                                                                            (0.273)                                                        
+conservative1:inc_overall_perceived_num                                     0.00001                                        -0.00002        
+                                                                           (0.00003)                                       (0.0001)        
+conservative1:gasprice_change_perceived_num                                  0.005                                           0.007         
+                                                                            (0.004)                                         (0.006)        
+owner1                                                                                               0.038                   0.046         
+                                                                                                    (0.113)                 (0.115)        
+home_size_num                                                                                       0.00000                 0.00000        
+                                                                                                   (0.00001)               (0.00001)       
+fossil_home1                                                                                        0.200**                 0.194*         
+                                                                                                    (0.099)                 (0.101)        
+fossil_water1                                                                                       -0.029                  -0.017         
+                                                                                                    (0.093)                 (0.096)        
+fossil_stove1                                                                                        0.008                  -0.004         
+                                                                                                    (0.098)                 (0.100)        
+bill_elec_num                                                                                       -0.0004                 -0.0004        
+                                                                                                   (0.0003)                (0.0004)        
+bill_diesel_num                                                                                     -0.0001                 -0.0001        
+                                                                                                   (0.0001)                (0.0001)        
+drive1                                                                                               0.018                   0.023         
+                                                                                                    (0.116)                 (0.119)        
+vehicle_num                                                                                          0.075                   0.077         
+                                                                                                    (0.048)                 (0.051)        
+km_driven_num                                                                                      -0.00000                -0.00000        
+                                                                                                   (0.00000)               (0.00000)       
+home_size_num:fossil_home1                                                                         -0.00001                -0.00001        
+                                                                                                   (0.00002)               (0.00002)       
+drive1:km_driven_num                                                                                0.00001                 0.00001        
+                                                                                                   (0.00000)               (0.00001)       
+Constant                                             0.055                  -0.029                  -0.531                  -0.511         
+                                                    (0.161)                 (0.170)                 (0.547)                 (0.560)        
+-------------------------------------------------------------------------------------------------------------------------------------------
+Observations                                          595                     595                     193                     193          
+R2                                                   0.254                   0.262                   0.423                   0.430         
+Adjusted R2                                          0.228                   0.225                   0.312                   0.294         
+Residual Std. Error                            0.439 (df = 574)        0.440 (df = 566)        0.408 (df = 161)        0.413 (df = 155)    
+F Statistic                                 9.758*** (df = 20; 574) 7.177*** (df = 28; 566) 3.805*** (df = 31; 161) 3.166*** (df = 37; 155)
+===========================================================================================================================================
+Note:                                                                                                           *p<0.1; **p<0.05; ***p<0.01
+Interactions table written: output/tables/pricing_interactions_SI.txt
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 14:17:50
+\begin{table}[!htbp] \centering 
+  \caption{Partisanship--perceived cost interactions (robustness check)} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lcccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+\\[-1.8ex] & \multicolumn{4}{c}{\textbf{Opposition to carbon pricing}} \\ 
+ & \textbf{M2} & \textbf{M2 + Int.} & \textbf{M4} & \textbf{M4 + Int.} \\ 
+\\[-1.8ex] & \textbf{Model 1} & \textbf{Model 2} & \textbf{Model 3} & \textbf{Model 4}\\ 
+\hline \\[-1.8ex] 
+ Education: High school & 0.218$^{*}$ (0.120) & 0.258$^{**}$ (0.122) & 0.475 (0.442) & 0.454 (0.450) \\ 
+  Education: Some college & 0.179 (0.113) & 0.222$^{*}$ (0.116) & 0.404 (0.438) & 0.376 (0.447) \\ 
+  Education: College & 0.112 (0.117) & 0.148 (0.119) & 0.414 (0.441) & 0.386 (0.451) \\ 
+  Education: Graduate & 0.059 (0.123) & 0.107 (0.125) & 0.323 (0.443) & 0.298 (0.452) \\ 
+  Income: 20,000-40,000 & $-$0.040 (0.094) & $-$0.036 (0.094) &  &  \\ 
+  Income: 40,000-60,000 & $-$0.061 (0.094) & $-$0.056 (0.094) & 0.173 (0.179) & 0.166 (0.182) \\ 
+  Income: 60,000-80,000 & $-$0.124 (0.094) & $-$0.113 (0.095) & 0.014 (0.170) & 0.010 (0.175) \\ 
+  Income: 80,000-100,000 & $-$0.180$^{*}$ (0.094) & $-$0.175$^{*}$ (0.094) & $-$0.028 (0.153) & $-$0.025 (0.156) \\ 
+  Income: 100,000 and over & $-$0.083 (0.089) & $-$0.080 (0.090) & 0.034 (0.147) & 0.039 (0.150) \\ 
+  Rural (dummy) & 0.132$^{***}$ (0.042) & 0.137$^{***}$ (0.042) & 0.161$^{**}$ (0.069) & 0.157$^{**}$ (0.072) \\ 
+  Left-right: 0-1 (1 is far right) & 0.243$^{***}$ (0.088) & 0.228$^{**}$ (0.088) & 0.218 (0.159) & 0.209 (0.165) \\ 
+  Conservative (dummy) & 0.368$^{***}$ (0.043) & 0.664$^{**}$ (0.324) & 0.311$^{***}$ (0.077) & 0.205 (0.216) \\ 
+  Perceived inc. heating: 1-50/mo & $-$0.012 (0.106) & 0.080 (0.117) & $-$0.455$^{*}$ (0.239) & $-$0.421$^{*}$ (0.247) \\ 
+  Perceived inc. heating: 50-99/mo & 0.032 (0.113) & 0.076 (0.127) & $-$0.253 (0.250) & $-$0.215 (0.270) \\ 
+  Perceived inc. heating: 100+/mo & $-$0.037 (0.104) & 0.006 (0.113) & $-$0.463$^{*}$ (0.238) & $-$0.446$^{*}$ (0.243) \\ 
+  Perceived inc. gas: 1-50/mo & 0.085 (0.067) & 0.076 (0.071) & 0.533$^{***}$ (0.181) & 0.529$^{***}$ (0.184) \\ 
+  Perceived inc. gas: 50-99/mo & 0.099 (0.077) & 0.113 (0.086) & 0.474$^{**}$ (0.193) & 0.423$^{**}$ (0.208) \\ 
+  Perceived inc. gas: 100+/mo & 0.126$^{*}$ (0.074) & 0.140$^{*}$ (0.078) & 0.672$^{***}$ (0.195) & 0.667$^{***}$ (0.204) \\ 
+  Perceived inc. overall costs & 0.00001 (0.00001) & 0.00001 (0.00001) & $-$0.00000 (0.00001) & $-$0.00000 (0.00001) \\ 
+  Perceived inc. gas price (cents/L) & 0.006$^{***}$ (0.002) & 0.005$^{***}$ (0.002) & 0.007$^{**}$ (0.003) & 0.005 (0.003) \\ 
+  Home owner (dummy) &  & $-$0.433 (0.302) &  & $-$0.024 (0.162) \\ 
+  Home size (sq. ft.) &  & $-$0.298 (0.306) &  & $-$0.010 (0.221) \\ 
+  Home heating: fossil fuels &  & $-$0.282 (0.298) &  &  \\ 
+  Water heating: fossil fuels &  & $-$0.007 (0.248) &  & 0.024 (0.216) \\ 
+  Fossil fuel stove &  & $-$0.054 (0.260) &  & 0.094 (0.257) \\ 
+  Monthly electricity bill &  & $-$0.089 (0.273) &  &  \\ 
+  Monthly gasoline/diesel bill &  & 0.00001 (0.00003) &  & $-$0.00002 (0.0001) \\ 
+  Drives to work (dummy) &  & 0.005 (0.004) &  & 0.007 (0.006) \\ 
+  Number of vehicles &  &  & 0.038 (0.113) & 0.046 (0.115) \\ 
+  Yearly km driven &  &  & 0.00000 (0.00001) & 0.00000 (0.00001) \\ 
+  Home size * fossil home &  &  & 0.200$^{**}$ (0.099) & 0.194$^{*}$ (0.101) \\ 
+  Drives to work * Km driven &  &  & $-$0.029 (0.093) & $-$0.017 (0.096) \\ 
+  Conservative * Heating 1-50/mo &  &  & 0.008 (0.098) & $-$0.004 (0.100) \\ 
+  Conservative * Heating 50-99/mo &  &  & $-$0.0004 (0.0003) & $-$0.0004 (0.0004) \\ 
+  Conservative * Heating 100+/mo &  &  & $-$0.0001 (0.0001) & $-$0.0001 (0.0001) \\ 
+  Conservative * Gas 1-50/mo &  &  & 0.018 (0.116) & 0.023 (0.119) \\ 
+  Conservative * Gas 50-99/mo &  &  & 0.075 (0.048) & 0.077 (0.051) \\ 
+  Conservative * Gas 100+/mo &  &  & $-$0.00000 (0.00000) & $-$0.00000 (0.00000) \\ 
+  Conservative * Overall costs &  &  & $-$0.00001 (0.00002) & $-$0.00001 (0.00002) \\ 
+  Conservative * Gas price &  &  & 0.00001 (0.00000) & 0.00001 (0.00001) \\ 
+  Constant & 0.055 (0.161) & $-$0.029 (0.170) & $-$0.531 (0.547) & $-$0.511 (0.560) \\ 
+ N & 595 & 595 & 193 & 193 \\ 
+Adj. R-squared & 0.228 & 0.225 & 0.312 & 0.294 \\ 
+\hline \\[-1.8ex] 
+\multicolumn{5}{l}{$^{***}$p $<$ .01; $^{**}$p $<$ .05; $^{*}$p $<$ .1} \\ 
+\end{tabular} 
+\end{table} 
+Interactions table (LaTeX) written: output/tables/SI_conservative_x_perceived_interactions.tex
+SI Table S5 written: output/tables/shapley_decomposition.txt
+=== SHAPLEY (LMG) VARIANCE DECOMPOSITION ===
+
+--- Model 1: Baseline ---
+Total R-squared: 0.2205 
+N: 831 
+
+Predictor Group                  R2 Share    % of R2
+---------------------------------------------------- 
+Conservative                       0.1345      61.0%
+Left-Right Ideology                0.0458      20.8%
+Education                          0.0170       7.7%
+Rural                              0.0161       7.3%
+Income                             0.0072       3.2%
+
+
+--- Model 2: Perceived Costs ---
+Total R-squared: 0.2537 
+N: 595 
+
+Predictor Group                       R2 Share    % of R2
+--------------------------------------------------------- 
+Conservative                            0.1284      50.6%
+Left-Right Ideology                     0.0350      13.8%
+Perc. Gas Price Change                  0.0278      10.9%
+Rural                                   0.0194       7.6%
+Education                               0.0144       5.7%
+Perc. Gas Cost Increase                 0.0125       4.9%
+Income                                  0.0086       3.4%
+Perc. Heating Cost Increase             0.0060       2.4%
+Perc. Overall Cost Increase             0.0016       0.6%
+pdf 
+  2 
+Shapley figure M1 written: output/figures/shapley_m1.png
+pdf 
+  2 
+Shapley figure M2 written: output/figures/shapley_m2.png
+
+=====================================================================
+                                        Dependent variable:          
+                              ---------------------------------------
+                                       bin_to_num(cp_oppose)         
+                                 (1)       (2)       (3)       (4)   
+---------------------------------------------------------------------
+rural1                        0.122***  0.129***   0.142**   0.162** 
+                               (0.036)   (0.042)   (0.062)   (0.070) 
+left_right_num                0.321***  0.261***    0.176     0.207  
+                               (0.075)   (0.088)   (0.142)   (0.163) 
+conservative1                 0.334***  0.332***  0.344***  0.288*** 
+                               (0.038)   (0.045)   (0.068)   (0.081) 
+50 per month                             -0.047              -0.469* 
+                                         (0.106)             (0.242) 
+99 per month                              0.007              -0.257  
+                                         (0.113)             (0.253) 
+100 or more per month                    -0.059             -0.475** 
+                                         (0.104)             (0.241) 
+50 per month                              0.076             0.516*** 
+                                         (0.067)             (0.183) 
+99 per month                              0.086              0.466** 
+                                         (0.077)             (0.194) 
+100 or more per month                     0.107             0.660*** 
+                                         (0.074)             (0.197) 
+inc_overall_perceived_num                0.00000            -0.00000 
+                                        (0.00001)           (0.00001)
+gasprice_change_perceived_num           0.005***             0.006** 
+                                         (0.002)             (0.003) 
+fossil_home1                                       0.169**   0.204** 
+                                                   (0.084)   (0.103) 
+vehicle_num                                        0.094**    0.072  
+                                                   (0.041)   (0.049) 
+provAB                         -0.001     0.013    -0.055    -0.010  
+                               (0.049)   (0.057)   (0.091)   (0.109) 
+provON                         -0.088*   -0.028    -0.071    -0.058  
+                               (0.048)   (0.059)   (0.104)   (0.118) 
+provQC                        -0.146***  -0.049    -0.080    -0.051  
+                               (0.048)   (0.061)   (0.108)   (0.131) 
+provSK                        0.134***   0.135**    0.058     0.063  
+                               (0.050)   (0.058)   (0.095)   (0.111) 
+home_size_num:fossil_home1                        -0.00000  -0.00001 
+                                                  (0.00001) (0.00002)
+---------------------------------------------------------------------
+Observations                     831       595       240       193   
+Adjusted R2                     0.239     0.237     0.301     0.302  
+=====================================================================
+Note:                                     *p<0.1; **p<0.05; ***p<0.01
+SI Table S6 (text) written: output/tables/pricing_province_fe.txt
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 14:17:52
+\begin{table}[!htbp] \centering 
+  \caption{Determinants of opposition to carbon pricing (provincial fixed effects)} 
+  \label{table:province_fe} 
+\begin{tabular}{@{\extracolsep{5pt}}lcccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+\\[-1.8ex] & \multicolumn{4}{c}{\textbf{Opposition to carbon pricing}} \\ 
+ & \textbf{M1} & \textbf{M2} & \textbf{M3} & \textbf{M4} \\ 
+\\[-1.8ex] & \textbf{Model 1} & \textbf{Model 2} & \textbf{Model 3} & \textbf{Model 4}\\ 
+\hline \\[-1.8ex] 
+ Education: High school & 0.146 & 0.184 & 0.137 & 0.477 \\ 
+  & (0.099) & (0.120) & (0.318) & (0.452) \\ 
+  Education: Some college & 0.077 & 0.149 & 0.013 & 0.413 \\ 
+  & (0.094) & (0.113) & (0.313) & (0.447) \\ 
+  Education: College & 0.028 & 0.080 & 0.014 & 0.417 \\ 
+  & (0.097) & (0.117) & (0.315) & (0.449) \\ 
+  Education: Graduate & $-$0.088 & 0.019 & $-$0.131 & 0.322 \\ 
+  & (0.103) & (0.123) & (0.319) & (0.451) \\ 
+  Income: 20,000-40,000 & 0.072 & $-$0.038 & 0.538 &  \\ 
+  & (0.073) & (0.093) & (0.436) &  \\ 
+  Income: 40,000-60,000 & 0.073 & $-$0.043 & 0.735$^{*}$ & 0.202 \\ 
+  & (0.074) & (0.093) & (0.435) & (0.185) \\ 
+  Income: 60,000-80,000 & 0.029 & $-$0.113 & 0.490 & 0.047 \\ 
+  & (0.073) & (0.094) & (0.430) & (0.174) \\ 
+  Income: 80,000-100,000 & $-$0.021 & $-$0.162$^{*}$ & 0.497 & 0.001 \\ 
+  & (0.072) & (0.095) & (0.426) & (0.160) \\ 
+  Income: 100,000+ & 0.070 & $-$0.062 & 0.562 & 0.054 \\ 
+  & (0.068) & (0.089) & (0.426) & (0.152) \\ 
+  Rural (dummy) & 0.122$^{***}$ & 0.129$^{***}$ & 0.142$^{**}$ & 0.162$^{**}$ \\ 
+  & (0.036) & (0.042) & (0.062) & (0.070) \\ 
+  Left-right: 0-1 (1 is far right) & 0.321$^{***}$ & 0.261$^{***}$ & 0.176 & 0.207 \\ 
+  & (0.075) & (0.088) & (0.142) & (0.163) \\ 
+  Conservative (dummy) & 0.334$^{***}$ & 0.332$^{***}$ & 0.344$^{***}$ & 0.288$^{***}$ \\ 
+  & (0.038) & (0.045) & (0.068) & (0.081) \\ 
+  Perceived inc. heating: 1-50/mo &  & $-$0.047 &  & $-$0.469$^{*}$ \\ 
+  &  & (0.106) &  & (0.242) \\ 
+  Perceived inc. heating: 50-99/mo &  & 0.007 &  & $-$0.257 \\ 
+  &  & (0.113) &  & (0.253) \\ 
+  Perceived inc. heating: 100+/mo &  & $-$0.059 &  & $-$0.475$^{**}$ \\ 
+  &  & (0.104) &  & (0.241) \\ 
+  Perceived inc. gas: 1-50/mo &  & 0.076 &  & 0.516$^{***}$ \\ 
+  &  & (0.067) &  & (0.183) \\ 
+  Perceived inc. gas: 50-99/mo &  & 0.086 &  & 0.466$^{**}$ \\ 
+  &  & (0.077) &  & (0.194) \\ 
+  Perceived inc. gas: 100+/mo &  & 0.107 &  & 0.660$^{***}$ \\ 
+  &  & (0.074) &  & (0.197) \\ 
+  Perceived inc. overall costs &  & 0.00000 &  & $-$0.00000 \\ 
+  &  & (0.00001) &  & (0.00001) \\ 
+  Perceived inc. gas price (cents/L) &  & 0.005$^{***}$ &  & 0.006$^{**}$ \\ 
+  &  & (0.002) &  & (0.003) \\ 
+  Home owner &  &  & $-$0.042 & 0.031 \\ 
+  &  &  & (0.102) & (0.115) \\ 
+  Home size (sq. ft.) &  &  & 0.00000$^{**}$ & 0.00001 \\ 
+  &  &  & (0.00000) & (0.00001) \\ 
+  Home heating: fossil fuels &  &  & 0.169$^{**}$ & 0.204$^{**}$ \\ 
+  &  &  & (0.084) & (0.103) \\ 
+  Water heating: fossil fuels &  &  & 0.026 & $-$0.043 \\ 
+  &  &  & (0.078) & (0.095) \\ 
+  Fossil fuel stove &  &  & $-$0.012 & 0.005 \\ 
+  &  &  & (0.086) & (0.101) \\ 
+  Monthly electricity bill &  &  & $-$0.0004 & $-$0.0003 \\ 
+  &  &  & (0.0003) & (0.0003) \\ 
+  Monthly gasoline/diesel bill &  &  & $-$0.0001 & $-$0.0001 \\ 
+  &  &  & (0.0001) & (0.0001) \\ 
+  Drives to work &  &  & $-$0.014 & 0.008 \\ 
+  &  &  & (0.095) & (0.117) \\ 
+  Number of vehicles &  &  & 0.094$^{**}$ & 0.072 \\ 
+  &  &  & (0.041) & (0.049) \\ 
+  Yearly km driven &  &  & $-$0.00001 & $-$0.00000 \\ 
+  &  &  & (0.00000) & (0.00000) \\ 
+  Province: AB & $-$0.001 & 0.013 & $-$0.055 & $-$0.010 \\ 
+  & (0.049) & (0.057) & (0.091) & (0.109) \\ 
+  Province: ON & $-$0.088$^{*}$ & $-$0.028 & $-$0.071 & $-$0.058 \\ 
+  & (0.048) & (0.059) & (0.104) & (0.118) \\ 
+  Province: QC & $-$0.146$^{***}$ & $-$0.049 & $-$0.080 & $-$0.051 \\ 
+  & (0.048) & (0.061) & (0.108) & (0.131) \\ 
+  Province: SK & 0.134$^{***}$ & 0.135$^{**}$ & 0.058 & 0.063 \\ 
+  & (0.050) & (0.058) & (0.095) & (0.111) \\ 
+  Home size * fossil home &  &  & $-$0.00000 & $-$0.00001 \\ 
+  &  &  & (0.00001) & (0.00002) \\ 
+  Drives to work * Km driven &  &  & 0.00001$^{*}$ & 0.00001 \\ 
+  &  &  & (0.00000) & (0.00001) \\ 
+  Constant & 0.128 & 0.105 & $-$0.414 & $-$0.487 \\ 
+  & (0.110) & (0.167) & (0.531) & (0.553) \\ 
+ N & 831 & 595 & 240 & 193 \\ 
+Adj. R-squared & 0.239 & 0.237 & 0.301 & 0.302 \\ 
+\hline \\[-1.8ex] 
+\multicolumn{5}{l}{$^{***}$p $<$ .01; $^{**}$p $<$ .05; $^{*}$p $<$ .1} \\ 
+\end{tabular} 
+\end{table} 
+SI Table S6 (LaTeX) written: output/tables/pricing_province_fe_latex.txt
+SI Table S7 written: output/tables/pricing_clustered_se.txt
+Attrition balance table written: output/tables/attrition_balance.txt
+
+===== Files written =====
+output/tables/pricing_no_imputation.txt  (10081 bytes)
+output/tables/SI_no_imputation.tex  (3830 bytes)
+output/tables/pricing_interactions_SI.txt  (13441 bytes)
+output/tables/SI_conservative_x_perceived_interactions.tex  (4557 bytes)
+output/tables/shapley_decomposition.txt  (1186 bytes)
+output/figures/shapley_m1.png  (51566 bytes)
+output/figures/shapley_m2.png  (80545 bytes)
+output/tables/pricing_province_fe.txt  (3291 bytes)
+output/tables/pricing_province_fe_latex.txt  (6298 bytes)
+output/tables/pricing_clustered_se.txt  (10457 bytes)
+output/tables/attrition_balance.txt  (1502 bytes)

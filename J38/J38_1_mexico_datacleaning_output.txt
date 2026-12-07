@@ -1,0 +1,224 @@
+Output of J38_1_mexico_datacleaning.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files
+and the seven scripts of the set.
+Run as: Rscript J38_1_mexico_datacleaning.R  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+The posted script prints some response-level values; they are omitted here and marked where they
+occurred: long printed character vectors (lists of distinct values or names); the rows of readr's parsing-failure table, which show raw entries. Counts, shares and estimates are kept.
+
+===== Rscript J38_1_mexico_datacleaning.R =====
+[1] "es_ES.ISO8859-1"
+ipumsi_00002.dta is not in the folder: the IPUMS name-check lines are skipped
+[247 lines of a printed character vector (distinct values or names) omitted]
+Warning: 12 parsing failures.
+[rows of the parsing-failure table, which show raw entries, omitted]
+See problems(...) for more details.
+
+
+   18    19    20    21    22    23    24    25    26    27    28    29    30 
+  234   181   191   119   103    74    74    96    57    50    52    46   121 
+   31    32    33    34    35    36    37    38    39    40    41    42    43 
+   66    59    72    51    93    77    60    65    61   105    54    51    65 
+   44    45    46    47    48    49    50    51    52    53    54    55    56 
+   73   123    81    60    71    81   244    87   135   145   114   164   166 
+   57    58    59    60    61    62    63    64    65    66    67    68    69 
+  152   146   126   217   110   135   123   127   142    90    80    80    42 
+   70    71    72    73    74    75    76    77    78    79    80    81    82 
+   73    43    29    31    15    17    15     8    12     7     9     4     2 
+   83    84    85    88    89    90    92    98    99   100   200   689 10800 
+    3     1     7     1     2     1     1     1     2     6     1     1     1 
+
+   centro1a.F.18to29    centro1a.F.30to49    centro1a.F.50to59 
+                  39                   31                   45 
+       centro1a.F.60    centro1a.M.18to29    centro1a.M.30to49 
+                   3                   54                   58 
+   centro1a.M.50to59        centro1a.M.60    centro1b.F.18to29 
+                  58                   89                   34 
+   centro1b.F.30to49    centro1b.F.50to59        centro1b.F.60 
+                  25                   26                   27 
+   centro1b.M.18to29    centro1b.M.30to49    centro1b.M.50to59 
+                  45                   30                   40 
+       centro1b.M.60    centro2a.F.18to29    centro2a.F.30to49 
+                  23                   60                   55 
+   centro2a.F.50to59        centro2a.F.60    centro2a.M.18to29 
+                  67                    7                   91 
+   centro2a.M.30to49    centro2a.M.50to59        centro2a.M.60 
+                  82                   71                  148 
+   centro3a.F.18to29    centro3a.F.30to49    centro3a.F.50to59 
+                  81                   63                  102 
+       centro3a.F.60    centro3a.M.18to29    centro3a.M.30to49 
+                  63                   77                   82 
+   centro3a.M.50to59        centro3a.M.60    centro4a.F.18to29 
+                  68                   99                   65 
+   centro4a.F.30to49    centro4a.F.50to59        centro4a.F.60 
+                  61                   73                   91 
+   centro4a.M.18to29    centro4a.M.30to49    centro4a.M.50to59 
+                  89                   81                   74 
+       centro4a.M.60     norte1a.F.18to29     norte1a.F.30to49 
+                  75                   33                   30 
+    norte1a.F.50to59         norte1a.F.60     norte1a.M.18to29 
+                  26                   19                   29 
+    norte1a.M.30to49     norte1a.M.50to59         norte1a.M.60 
+                  24                   28                   39 
+    norte1b.F.18to29     norte1b.F.30to49     norte1b.F.50to59 
+                  55                   45                   54 
+        norte1b.F.60     norte1b.M.18to29     norte1b.M.30to49 
+                  44                   58                   64 
+    norte1b.M.50to59         norte1b.M.60     norte2a.F.18to29 
+                  68                   65                   62 
+    norte2a.F.30to49     norte2a.F.50to59         norte2a.F.60 
+                  68                   93                   80 
+    norte2a.M.18to29     norte2a.M.30to49     norte2a.M.50to59 
+                 137                    8                   67 
+        norte2a.M.60     norte3a.F.18to29     norte3a.F.30to49 
+                  92                  116                   50 
+    norte3a.F.50to59         norte3a.F.60     norte3a.M.18to29 
+                  73                   71                   62 
+    norte3a.M.30to49     norte3a.M.50to59         norte3a.M.60 
+                  73                   80                  101 
+    norte4a.F.18to29     norte4a.F.30to49     norte4a.F.50to59 
+                  94                   64                   98 
+        norte4a.F.60     norte4a.M.18to29     norte4a.M.30to49 
+                   4                   80                   91 
+    norte4a.M.50to59         norte4a.M.60 occidente1a.F.18to29 
+                  89                  142                   49 
+occidente1a.F.30to49     occidente1a.F.60 occidente1a.M.18to29 
+                  48                   37                   51 
+occidente1a.M.30to49     occidente1a.M.60 occidente1b.F.18to29 
+                  79                   41                   44 
+occidente1b.F.30to49 occidente1b.F.50to59     occidente1b.F.60 
+                  46                   55                    5 
+occidente1b.M.18to29 occidente1b.M.30to49 occidente1b.M.50to59 
+                  58                   45                   67 
+    occidente1b.M.60 occidente2a.F.18to29 occidente2a.F.30to49 
+                 107                   42                   70 
+occidente2a.F.50to59     occidente2a.F.60 occidente2a.M.18to29 
+                  77                   71                   79 
+occidente2a.M.30to49 occidente2a.M.50to59     occidente2a.M.60 
+                  61                   63                   65 
+occidente3a.F.18to29 occidente3a.F.30to49 occidente3a.F.50to59 
+                  50                   66                   59 
+    occidente3a.F.60 occidente3a.M.18to29 occidente3a.M.30to49 
+                 101                   59                   55 
+occidente3a.M.50to59     occidente3a.M.60 occidente4a.F.18to29 
+                  55                   76                   69 
+occidente4a.F.30to49 occidente4a.F.50to59     occidente4a.F.60 
+                  49                   61                   69 
+occidente4a.M.18to29 occidente4a.M.30to49 occidente4a.M.50to59 
+                  78                   69                   66 
+    occidente4a.M.60       sur1a.F.18to29       sur1a.F.30to49 
+                  76                    4                    1 
+      sur1a.F.50to59       sur1a.M.18to29       sur1a.M.30to49 
+                   4                    5                    3 
+      sur1a.M.50to59       sur1b.F.18to29       sur1b.F.30to49 
+                   7                   14                    8 
+      sur1b.F.50to59           sur1b.F.60       sur1b.M.18to29 
+                   9                    3                   14 
+      sur1b.M.30to49       sur1b.M.50to59           sur1b.M.60 
+                  17                   12                   15 
+      sur1c.F.18to29       sur1c.F.30to49       sur1c.F.50to59 
+                  11                   16                    7 
+          sur1c.F.60       sur1c.M.18to29       sur1c.M.30to49 
+                  12                   17                   21 
+      sur1c.M.50to59           sur1c.M.60       sur1d.F.18to29 
+                  13                   13                   32 
+      sur1d.F.30to49       sur1d.F.50to59           sur1d.F.60 
+                  25                   21                   31 
+      sur1d.M.18to29       sur1d.M.30to49       sur1d.M.50to59 
+                  34                   38                   49 
+      sur1e.F.18to29       sur1e.F.30to49       sur1e.F.50to59 
+                  31                   34                   34 
+          sur1e.F.60       sur1e.M.18to29       sur1e.M.30to49 
+                  36                   30                   39 
+      sur1e.M.50to59           sur1e.M.60       sur2a.F.18to29 
+                  41                   46                   53 
+      sur2a.F.30to49       sur2a.F.50to59           sur2a.F.60 
+                  86                   63                   66 
+      sur2a.M.18to29       sur2a.M.30to49       sur2a.M.50to59 
+                  85                   61                   65 
+          sur2a.M.60       sur3a.F.18to29       sur3a.F.30to49 
+                  79                   55                   48 
+      sur3a.F.50to59           sur3a.F.60       sur3a.M.18to29 
+                  64                   77                   73 
+      sur3a.M.30to49       sur3a.M.50to59           sur3a.M.60 
+                  68                   66                   59 
+      sur4a.F.18to29       sur4a.F.30to49       sur4a.F.50to59 
+                  61                   61                   55 
+          sur4a.F.60       sur4a.M.18to29       sur4a.M.30to49 
+                  84                   51                   60 
+      sur4a.M.50to59           sur4a.M.60 
+                  63                   65 
+[2331 lines of a printed character vector (distinct values or names) omitted]
+
+  1   2   3   4   5   6   7   8   9  10  11  12  13  14 
+439 344 314 208 147  75  53  35  17   8   5   5   2   4 
+[1] 3
+  0%  25%  50%  75% 100% 
+   1    1    3    4   14 
+Warning message:
+NAs introduced by coercion 
+ [1] "CENTRO 1a"           "CENTRO 1b"           "CENTRO 2a"          
+ [4] "CENTRO 3a"           "CENTRO 4a"           "CENTRO OCCIDENTE 1a"
+ [7] "CENTRO OCCIDENTE 1b" "CENTRO OCCIDENTE 2a" "CENTRO OCCIDENTE 3a"
+[10] "CENTRO OCCIDENTE 4a" "NORTE 1a"            "NORTE 1b"           
+[13] "NORTE 2a"            "NORTE 3a"            "NORTE 4a"           
+[16] "SUR 1a"              "SUR 1b"              "SUR 1c"             
+[19] "SUR 1d"              "SUR 1e"              "SUR 2a"             
+[22] "SUR 3a"              "SUR 4a"             
+[1] 72481931
+ [1] "State"          "Muni"           "Muni._Nonmatch" "POB1"          
+ [5] "cell"           "qb"             "num"            "NOM_MUN"       
+ [9] "F1529"          "F3049"          "F5059"          "F6064"         
+[13] "F65"            "M1529"          "M3049"          "M5059"         
+[17] "M6064"          "M65"            "total"          "propF1529"     
+[21] "propF3049"      "propF5059"      "propF60"        "propM1529"     
+[25] "propM3049"      "propM5059"      "propM60"        "munistate"     
+[29] "F.basic"        "F.media"        "F.superior"     "F.unspecified" 
+[33] "F.none"         "M.basic"        "M.media"        "M.superior"    
+[37] "M.unspecified"  "M.none"        
+`summarise()` has grouped output by 'munistate'. You can override using the
+`.groups` argument.
+`summarise()` has grouped output by 'munistate'. You can override using the
+`.groups` argument.
+# A tibble: 3 x 2
+  edselfreport       Freq
+  <chr>             <dbl>
+1 nosecondary   26519681.
+2 postsecondary  7315538.
+3 secondary      8914265.
+NULL
+[1] "nosecondary"   "postsecondary" "secondary"    
+[1] "M" "F" NA 
+[1] "F" "M"
+character(0)
+[1] NA
+[1] NA
+ [1] "CENTRO 2a"           "CENTRO 1b"           "CENTRO 4a"          
+ [4] "CENTRO 3a"           "CENTRO 1a"           "NORTE 4a"           
+ [7] "SUR 2a"              "CENTRO OCCIDENTE 4a" "NORTE 2a"           
+[10] NA                    "SUR 1c"              "NORTE 3a"           
+[13] "SUR 3a"              "CENTRO OCCIDENTE 2a" "CENTRO OCCIDENTE 3a"
+[16] "SUR 4a"              "SUR 1d"              "SUR 1e"             
+[19] "NORTE 1b"            "CENTRO OCCIDENTE 1a" "NORTE 1a"           
+[22] "CENTRO OCCIDENTE 1b" "SUR 1b"              "SUR 1a"             
+[25] ""                   
+[1] NA
+character(0)
+[1] 39
+[1] 1754
+-> writing replication_output/mexico replication/mexico data/weightingdata_mexico.Rda
+Warning message:
+In svydesign.default(ids = ~0, data = mexico2) :
+  No weights or probabilities supplied, assuming equal probability
+        5%        50%        95% 
+0.04233373 0.23047382 1.69722243 
+-> writing replication_output/mexico replication/mexico data/mexico_facebook_cleaned.csv
+-> writing replication_output/mexico replication/mexico data/mexico_facebook_incompletes.csv
+-> writing replication_output/mexico replication/mexico data/mexico_facebook_cleaned.Rda
+
+
+Files written by J38_1_mexico_datacleaning.R (all inside replication_output/):
+  mexico replication/mexico data/weightingdata_mexico.Rda
+  mexico replication/mexico data/mexico_facebook_cleaned.csv
+  mexico replication/mexico data/mexico_facebook_incompletes.csv
+  mexico replication/mexico data/mexico_facebook_cleaned.Rda

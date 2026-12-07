@@ -1,0 +1,272 @@
+Output of J38_3_indonesia_datacleaning.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files
+and the seven scripts of the set, after scripts 1 to 2 of the set.
+Run as: Rscript J38_3_indonesia_datacleaning.R  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+
+===== Rscript J38_3_indonesia_datacleaning.R =====
+Rows: 7024 Columns: 86
+Delimiter: ","
+chr (79): StartDate, EndDate, Status, RecordedDate, ResponseId, Distribution...
+dbl  (6): Duration (in seconds), demo_age, attn_check1, work_income_1, work_...
+lgl  (1): Finished
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+
+ 18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37 
+231 159 193 281 328 435 306 427 309 327 305 274 392 222 283 246 191 198 124  93 
+ 38  39  40  41  42  43  44  45  46  47  48  49  50  51  52  53  54  55  56  57 
+105  85 119  79  68  87  31  53  42  39  41  28  68  43  41  48  30  28  26  28 
+ 58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  74  75  76  88 105 
+ 23  16  27  17  20  19  10  15   5   8   4   2   1   3   6   3   1   2   1   2 
+
+          Female             Male Non-binary/other 
+            3292             3260               34 
+
+'--sanitized--         female           male 
+             6           1538           3435 
+ [1] "'--sanitized--"            "aceh"                     
+ [3] "bali"                      "bangkabelitungislands"    
+ [5] "banten"                    "bengkulu"                 
+ [7] "centraljava"               "centralkalimantan"        
+ [9] "centralsulawesi"           "eastjava"                 
+[11] "eastkalimantan"            "eastnusatenggara"         
+[13] "gorontalo"                 "jakarta"                  
+[15] "jambi"                     "lampung"                  
+[17] "maluku"                    "northkalimantan"          
+[19] "northmaluku"               "northsulawesi"            
+[21] "northsumatra"              "papua"                    
+[23] "riau"                      "riauislands"              
+[25] "southeastsulawesi"         "southkalimantan"          
+[27] "southsulawesi"             "southsumatra"             
+[29] "specialregionofyogyakarta" "westjava"                 
+[31] "westkalimantan"            "westnusatenggara"         
+[33] "westpapua"                 "westsulawesi"             
+[35] "westsumatra"              
+ [1] "Aceh"                           "Bali"                          
+ [3] "Banten"                         "Bengkulu"                      
+ [5] "Daerah Istimewa Yogyakarta"     "Daerah Khusus Ibu Kota Jakarta"
+ [7] "Gorontalo"                      "Jambi"                         
+ [9] "Jawa Barat"                     "Jawa Tengah"                   
+[11] "Jawa Timur"                     "Kalimantan Barat"              
+[13] "Kalimantan Selatan"             "Kalimantan Tengah"             
+[15] "Kalimantan Timur"               "Kalimantan Utara"              
+[17] "Kepulauan Bangka Belitung"      "Kepulauan Riau"                
+[19] "Lampung"                        "Maluku"                        
+[21] "Maluku Utara"                   "Nusa Tenggara Barat"           
+[23] "Nusa Tenggara Timur"            "Papua"                         
+[25] "Papua Barat"                    "Riau"                          
+[27] "Sulawesi Barat"                 "Sulawesi Selatan"              
+[29] "Sulawesi Tengah"                "Sulawesi Tenggara"             
+[31] "Sulawesi Utara"                 "Sumatera Barat"                
+[33] "Sumatera Selatan"               "Sumatera Utara"                
+Rows: 35 Columns: 2
+Delimiter: ","
+chr (2): geo_regcity_1, geo_regcity1_fbcode
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Warning message:
+There was 1 warning in `dplyr::mutate()`.
+ℹ In argument: `fb_age = as.numeric(fb_age)`.
+Caused by warning:
+! NAs introduced by coercion 
+
+Extremelyimportant  Notatallimportant    Nottooimportant  Somewhatimportant 
+              1006                 69                281               1126 
+     Veryimportant 
+              3642 
+
+       Human      Natural Nothappening 
+        3992         2094           64 
+
+  DK   No  Yes 
+ 211   47 5918 
+
+otherparty       pdip 
+      3061        447 
+`summarise()` has grouped output by 'demo_agegroup', 'demo_region_recode'. You
+can override using the `.groups` argument.
+`summarise()` has grouped output by 'demo_agegroup', 'demo_region_recode'. You
+can override using the `.groups` argument.
+-> writing replication_output/indonesia replication/indonesia data/indonesia_empty_adcells.csv
+-> writing replication_output/indonesia replication/indonesia data/indonesia_facebook_cleaned.Rda
+New names:
+• `` -> `...2`
+• `` -> `...3`
+• `` -> `...4`
+• `` -> `...5`
+• `` -> `...6`
+• `` -> `...7`
+• `` -> `...8`
+• `` -> `...9`
+• `` -> `...10`
+• `` -> `...11`
+• `` -> `...12`
+• `` -> `...13`
+• `` -> `...14`
+• `` -> `...15`
+• `` -> `...16`
+• `` -> `...17`
+• `` -> `...18`
+• `` -> `...19`
+• `` -> `...20`
+• `` -> `...21`
+• `` -> `...22`
+• `` -> `...23`
+• `` -> `...24`
+• `` -> `...25`
+• `` -> `...26`
+• `` -> `...27`
+• `` -> `...28`
+• `` -> `...29`
+• `` -> `...30`
+• `` -> `...31`
+• `` -> `...32`
+• `` -> `...33`
+• `` -> `...34`
+• `` -> `...35`
+• `` -> `...36`
+• `` -> `...37`
+• `` -> `...38`
+• `` -> `...39`
+• `` -> `...40`
+• `` -> `...41`
+• `` -> `...42`
+• `` -> `...43`
+• `` -> `...44`
+• `` -> `...45`
+• `` -> `...46`
+• `` -> `...47`
+• `` -> `...48`
+• `` -> `...49`
+• `` -> `...50`
+• `` -> `...51`
+• `` -> `...52`
+• `` -> `...53`
+• `` -> `...54`
+• `` -> `...55`
+• `` -> `...56`
+• `` -> `...57`
+• `` -> `...58`
+• `` -> `...59`
+• `` -> `...60`
+• `` -> `...61`
+• `` -> `...62`
+• `` -> `...63`
+• `` -> `...64`
+Rows: 34 Columns: 2
+Delimiter: ","
+chr (2): region, region_census
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Joining with `by = join_by(region_census)`
+-> writing replication_output/indonesia replication/indonesia data/indonesia_census_cleaned.csv
+New names:
+• `` -> `...1`
+Rows: 1360 Columns: 5
+Delimiter: ","
+chr (3): region, gender, age
+dbl (2): ...1, Value
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+
+00-04 05-09 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 
+   68    68    68    68    68    68    68    68    68    68    68    68    68 
+65-69 70-74 75-79 80-84 85-89 90-94   95+ 
+   68    68    68    68    68    68    68 
+Rows: 35 Columns: 11
+Delimiter: ","
+chr  (1): Province
+dbl (10): No school, Didn't finish elementary, SD/SDLB/MI/Package A, SMP/SMP...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+-> writing replication_output/indonesia replication/indonesia data/weightingdata_indonesia.Rda
+Warning message:
+In svydesign.default(ids = ~0, data = wave1) :
+  No weights or probabilities supplied, assuming equal probability
+         5%         50%         95% 
+0.009330547 0.090102773 4.505987276 
+Warning message:
+In svydesign.default(ids = ~0, data = wave2) :
+  No weights or probabilities supplied, assuming equal probability
+        5%        50%        95% 
+0.02052801 0.12179808 5.18950704 
+-> writing replication_output/indonesia replication/indonesia data/indonesia_facebook_cleaned_weighted.Rda
+
+  DK   No  Yes 
+ 145 1352   43 
+-> writing replication_output/indonesia replication/indonesia data/asianbarometer_cleaned.csv
+Rows: 1834 Columns: 462
+Delimiter: ","
+chr (262): StartDate, EndDate, Status, RecordedDate, DistributionChannel, Us...
+dbl  (96): Progress, Duration..in.seconds., trump_timer_bahasa_First.Click, ...
+lgl (104): Finished, southafricalanguage, trump_video_US_timer_First.Click, ...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Warning message:
+One or more parsing issues, call `problems()` on your data frame for details,
+e.g.:
+  dat <- vroom(...)
+  problems(dat) 
+
+                     Aceh                      Bali                    Banten 
+                       11                        84                        54 
+                 Bengkulu                 Gorontalo              Jakarta Raya 
+                        7                         4                       244 
+                    Jambi                Jawa Barat               Jawa Tengah 
+                       10                       237                        90 
+               Jawa Timur          Kalimantan Barat        Kalimantan Selatan 
+                      197                        11                         7 
+        Kalimantan Tengah          Kalimantan Timur          Kalimantan Utara 
+                        4                         8                         2 
+Kepulauan Bangka Belitung            Kepulauan Riau                   Lampung 
+                        1                         7                        10 
+             Maluku Utara       Nusa Tenggara Barat       Nusa Tenggara Timur 
+                        1                         5                         3 
+                    Papua               Papua Barat                      Riau 
+                        2                         1                        14 
+           Sulawesi Barat          Sulawesi Selatan           Sulawesi Tengah 
+                        1                        22                         4 
+        Sulawesi Tenggara            Sulawesi Utara            Sumatera Barat 
+                        7                         6                        24 
+         Sumatera Selatan            Sumatera Utara                Yogyakarta 
+                       19                        67                        31 
+[1] "Jakarta Raya" "Yogyakarta"  
+[1] "Daerah Khusus Ibu Kota Jakarta" "Daerah Istimewa Yogyakarta"    
+[3] "Maluku"                        
+New names:
+• `` -> `...1`
+Rows: 1360 Columns: 5
+Delimiter: ","
+chr (3): region, gender, age
+dbl (2): ...1, Value
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+
+00-04 05-09 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 
+   68    68    68    68    68    68    68    68    68    68    68    68    68 
+65-69 70-74 75-79 80-84 85-89 90-94   95+ 
+   68    68    68    68    68    68    68 
+Warning message:
+In svydesign.default(ids = ~0, data = dynata_id) :
+  No weights or probabilities supplied, assuming equal probability
+          5%          50%          95% 
+6.172870e-06 1.271855e-03 2.748247e+00 
+-> writing replication_output/indonesia replication/indonesia data/dynata_cleaned.csv
+
+
+Files written by J38_3_indonesia_datacleaning.R (all inside replication_output/):
+  indonesia replication/indonesia data/indonesia_empty_adcells.csv
+  indonesia replication/indonesia data/indonesia_facebook_cleaned.Rda
+  indonesia replication/indonesia data/indonesia_census_cleaned.csv
+  indonesia replication/indonesia data/weightingdata_indonesia.Rda
+  indonesia replication/indonesia data/indonesia_facebook_cleaned_weighted.Rda
+  indonesia replication/indonesia data/asianbarometer_cleaned.csv
+  indonesia replication/indonesia data/dynata_cleaned.csv

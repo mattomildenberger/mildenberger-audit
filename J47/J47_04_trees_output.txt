@@ -1,0 +1,122 @@
+Output of J47_04_trees.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the six scripts and the posted
+replication package (its output/ folder left out, so every output is newly written), after the scripts before it in the set.
+Run as: Rscript J47_04_trees.R  (exit status 0). The set was run again in a second fresh folder from a different working folder
+with each script's full path: exit status 0, the same console output and identical table files.
+Package start-up messages (package build-version warnings) are omitted. The script prints counts, frequency tables and model
+summaries only; no row of survey data is printed.
+
+===== Rscript J47_04_trees.R =====
+Setup loaded. Plot font: montserrat 
+pdf 
+  2 
+Tree with bill variables written: output/figures/classification_tree_with_bills.pdf
+[1] 69.48
+pdf 
+  2 
+Figure 2 written: output/figures/classification_tree.pdf
+Tree accuracy written: output/tables/tree_accuracy.txt
+Tree with bill variables: N = 768, training = 614, leaves = 14, out-of-sample accuracy = 69.48% (the figure quoted in the Figure 2 caption), majority-class baseline (test set) = 55.8%
+Figure 2 tree (no bill variables): N = 882, training = 706, leaves = 10, out-of-sample accuracy = 64.20%, majority-class baseline (test set) = 50.6%
+pdf 
+  2 
+Best-of-1,000 tree written: output/figures/classification_tree_best_of_1000.pdf
+1,000-split simulation written: output/tables/tree_simulation_1000.csv
+
+Call:
+ randomForest(formula = cp_oppose ~ . - cp_oppose, data = sample_complete,      importance = TRUE, ntree = 1000) 
+               Type of random forest: classification
+                     Number of trees: 1000
+No. of variables tried at each split: 3
+
+        OOB estimate of  error rate: 33.07%
+Confusion matrix:
+        Support Oppose class.error
+Support     254    115   0.3116531
+Oppose      139    260   0.3483709
+
+Call:
+ randomForest(formula = cp_support ~ . - cp_support, data = sample_complete,      importance = TRUE, ntree = 1000) 
+               Type of random forest: classification
+                     Number of trees: 1000
+No. of variables tried at each split: 3
+
+        OOB estimate of  error rate: 30.6%
+Confusion matrix:
+    0   1 class.error
+0 382  78   0.1695652
+1 157 151   0.5097403
+Figure 3 (top) written: output/figures/varimp_oppose.png
+                                 Support     Oppose
+bachelors                      3.9544892  3.9544892
+income_num_mid                -0.1791042 -0.1791042
+rural                          8.0731671  8.0731671
+conservative                  46.2453314 46.2453314
+inc_gas_perceived_num          7.0389230  7.0389230
+inc_overall_perceived_num     16.1566519 16.1566519
+gasprice_change_perceived_num  1.7557404  1.7557404
+owner                          2.9671029  2.9671029
+fossil_home                    6.9047316  6.9047316
+fossil_water                   4.2375365  4.2375365
+fossil_stove                   1.6215217  1.6215217
+drive                          2.5866129  2.5866129
+vehicle_num                    6.5336236  6.5336236
+bill_diesel_num               11.2906230 11.2906230
+bill_elec_num                  4.1721983  4.1721983
+                                                        var
+bachelors                                         bachelors
+income_num_mid                               income_num_mid
+rural                                                 rural
+conservative                                   conservative
+inc_gas_perceived_num                 inc_gas_perceived_num
+inc_overall_perceived_num         inc_overall_perceived_num
+gasprice_change_perceived_num gasprice_change_perceived_num
+owner                                                 owner
+fossil_home                                     fossil_home
+fossil_water                                   fossil_water
+fossil_stove                                   fossil_stove
+drive                                                 drive
+vehicle_num                                     vehicle_num
+bill_diesel_num                             bill_diesel_num
+bill_elec_num                                 bill_elec_num
+Figure 3 (bottom) written: output/figures/varimp_support.png
+                                      0         1                           var
+bachelors                      8.130236  8.130236                     bachelors
+income_num_mid                 1.477913  1.477913                income_num_mid
+rural                          6.580064  6.580064                         rural
+inc_gas_perceived_num          5.907634  5.907634         inc_gas_perceived_num
+inc_overall_perceived_num     10.476697 10.476697     inc_overall_perceived_num
+gasprice_change_perceived_num  4.830409  4.830409 gasprice_change_perceived_num
+owner                          2.000280  2.000280                         owner
+fossil_home                   11.932309 11.932309                   fossil_home
+fossil_water                   4.422968  4.422968                  fossil_water
+fossil_stove                   2.210051  2.210051                  fossil_stove
+drive                          3.178363  3.178363                         drive
+vehicle_num                    6.139341  6.139341                   vehicle_num
+bill_diesel_num                6.915298  6.915298               bill_diesel_num
+bill_elec_num                  5.160291  5.160291                 bill_elec_num
+liberal                       33.141123 33.141123                       liberal
+                                    imp
+bachelors                      8.130236
+income_num_mid                 1.477913
+rural                          6.580064
+inc_gas_perceived_num          5.907634
+inc_overall_perceived_num     10.476697
+gasprice_change_perceived_num  4.830409
+owner                          2.000280
+fossil_home                   11.932309
+fossil_water                   4.422968
+fossil_stove                   2.210051
+drive                          3.178363
+vehicle_num                    6.139341
+bill_diesel_num                6.915298
+bill_elec_num                  5.160291
+liberal                       33.141123
+
+===== Files written =====
+output/figures/classification_tree_with_bills.pdf  (770660 bytes)
+output/figures/classification_tree.pdf  (519497 bytes)
+output/tables/tree_accuracy.txt  (333 bytes)
+output/figures/classification_tree_best_of_1000.pdf  (975176 bytes)
+output/tables/tree_simulation_1000.csv  (64608 bytes)
+output/figures/varimp_oppose.png  (75977 bytes)
+output/figures/varimp_support.png  (72323 bytes)

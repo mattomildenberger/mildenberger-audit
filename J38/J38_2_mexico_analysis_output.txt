@@ -1,0 +1,315 @@
+Output of J38_2_mexico_analysis.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files
+and the seven scripts of the set, after scripts 1 to 1 of the set.
+Run as: Rscript J38_2_mexico_analysis.R  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+The posted script prints some response-level values; they are omitted here and marked where they
+occurred: long printed character vectors (lists of distinct values or names). Counts, shares and estimates are kept.
+
+===== Rscript J38_2_mexico_analysis.R =====
+   0%   25%   50%   75%  100% 
+  133   305   385   501 34407 
+     50% 
+6.416667 
+[1] 518.538
+        
+         1829 3049 5059 6065
+  18to29 1071   97   17   17
+  30to49   70 1105   81   18
+  50to59    7   86 1154   83
+  60       21   85   83 1172
+[1] 0.8712986
+   
+       F    M
+  F 2361   72
+  M   22 2712
+[1] 0.9914012
+
+        0         1 
+0.3017817 0.6982183 
+             
+              centro1 centro2a centro3a centro4a norte1 norte2a norte3a norte4a
+  centro1         215       35       21       18      0       3       5       3
+  centro2a         51      203       19       11      1       2       6       5
+  centro3a         74       59      152       56      2       4       2       5
+  centro4a         54       84       26      185      1       4       4       4
+  norte1            1        0        2        2    219      24      19      33
+  norte2a           0        0        2        0     28     255       8      20
+  norte3a           3        2        0        0     25      30     269      10
+  norte4a           2        0        1        0     31      25      45     262
+  occidente1        1        2        1        4      1       2       4       5
+  occidente2a       2        3        2        3      0       1       3       3
+  occidente3a       0        3        2        3      3       1       5       4
+  occidente4a       0        0        1        1      2       1       4       9
+  sur1              1        4        2        5      0       3       5       2
+  sur2a             1        2        4        2      3       2       2       1
+  sur3a             0        1        1        2      4       1       2       1
+  sur4a             3        3        4        1      1       0       3       3
+             
+              occidente1 occidente2a occidente3a occidente4a sur1 sur2a sur3a
+  centro1              0           4           0           4    4     4     3
+  centro2a             3           4           0           2    2     3     1
+  centro3a             1           6           2           6    4     5     4
+  centro4a             3           4           3           3    9     3     7
+  norte1               2           2           0           6    2     2     3
+  norte2a              1           4           1           6    3     0     1
+  norte3a              0           1           0           3    2     1     0
+  norte4a              0           4           0           1    1     1     1
+  occidente1         249          24           6          33    1     1     2
+  occidente2a         15         194          11          20    3     2     3
+  occidente3a         27          18         174          22    2     0     0
+  occidente4a         23          17          22         234    2     1     1
+  sur1                 4           6           3           5  216    37    30
+  sur2a                0           2           0           1   33   211    24
+  sur3a                1           1           0           1   23    34   220
+  sur4a                2           1           0           1   28    13     5
+             
+              sur4a
+  centro1         1
+  centro2a        1
+  centro3a        2
+  centro4a        1
+  norte1          0
+  norte2a         0
+  norte3a         2
+  norte4a         1
+  occidente1      0
+  occidente2a     0
+  occidente3a     1
+  occidente4a     0
+  sur1           26
+  sur2a           3
+  sur3a           6
+  sur4a         195
+[1] 0.6682795
+           
+            centro norte occidente  sur
+  centro      1263    51        45   54
+  norte         15  1303        31   20
+  occidente     28    48      1089   19
+  sur           36    33        28 1104
+[1] 0.9210374
+
+   0    1 
+2952 2215 
+[1] 0.428682
+# A tibble: 16 × 2
+   cell            n
+   <chr>       <int>
+ 1 centro1       408
+ 2 centro2a      401
+ 3 norte3a       386
+ 4 norte4a       370
+ 5 norte2a       358
+ 6 occidente4a   348
+ 7 sur1          335
+ 8 occidente1    331
+ 9 norte1        321
+10 sur2a         318
+11 sur3a         305
+12 centro4a      293
+13 occidente2a   292
+14 centro3a      240
+15 sur4a         239
+16 occidente3a   222
+   25%    50%    75% 
+292.75 326.00 361.00 
+[1] 222 408
+[1] 0.4629456
+-> writing replication_output/data_exports/fig3_attritionreg_mexico.csv
+Warning message:
+In read.dta13(j38_in("mexico data/Mexico LAPOP AmericasBarometer 2019 v1.0_W.dta"),  :
+  
+   Missing factor labels for variables
+
+   intid
+
+   No labels have been assigned.
+   Set option 'generate.factors=TRUE' to generate labels.
+[75 lines of a printed character vector (distinct values or names) omitted]
+[1] 4.077316
+[1] 0.05224758
+[1] 2.827947
+Warning message:
+In svydesign.default(ids = ~0, data = ab2) :
+  No weights or probabilities supplied, assuming equal probability
+Warning message:
+Expected 2 pieces. Missing pieces filled with `NA` in 1 rows [8]. 
+Warning message:
+In svydesign.default(ids = ~0, data = fb3) :
+  No weights or probabilities supplied, assuming equal probability
+-> writing replication_output/data_exports/fig4_policy_mexico.csv
+Warning message:
+In read.table(file = file, header = header, sep = sep, quote = quote,  :
+  incomplete final line found by readTableHeader on './mexico replication/mexico data/mexico_marriage_national.tab'
+No id variables; using all as measure variables
+Warning message:
+In svydesign.default(ids = ~0, data = marriage_fb) :
+  No weights or probabilities supplied, assuming equal probability
+Warning message:
+In svydesign.default(ids = ~0, data = religion_fb) :
+  No weights or probabilities supplied, assuming equal probability
+Warning message:
+In read.table(file = file, header = header, sep = sep, quote = quote,  :
+  incomplete final line found by readTableHeader on './mexico replication/mexico data/Religion_catholic.csv'
+Warning message:
+In read.table(file = file, header = header, sep = sep, quote = quote,  :
+  incomplete final line found by readTableHeader on './mexico replication/mexico data/Religion_otherthancatholic.csv'
+Warning message:
+In read.table(file = file, header = header, sep = sep, quote = quote,  :
+  incomplete final line found by readTableHeader on './mexico replication/mexico data/Religion_none.csv'
+Warning message:
+In svydesign.default(ids = ~0, data = education_fb) :
+  No weights or probabilities supplied, assuming equal probability
+Warning message:
+In svydesign.default(ids = ~0, data = religion_ab) :
+  No weights or probabilities supplied, assuming equal probability
+                  estimate   std.error  var        term model
+q3cn_Catholic    0.7488555 0.011094165 q3cn    Catholic LAPOP
+q3cn_Noncatholic 0.1451929 0.009012402 q3cn Noncatholic LAPOP
+q3cn_None        0.1059516 0.007873503 q3cn        None LAPOP
+q3cn_NA          0.0000000 0.000000000 q3cn          NA LAPOP
+Warning message:
+In svydesign.default(ids = ~0, data = marriage_ab) :
+  No weights or probabilities supplied, assuming equal probability
+                estimate   std.error  var     term model
+q11n_Divorced 0.03628319 0.005565196 q11n Divorced LAPOP
+q11n_Married  0.57876106 0.014694910 q11n  Married LAPOP
+q11n_Single   0.38495575 0.014481436 q11n   Single LAPOP
+Warning message:
+In svydesign.default(ids = ~0, data = education_ab) :
+  No weights or probabilities supplied, assuming equal probability
+                  estimate   std.error var                              term
+ed_nosecondary   0.2978316 0.011552354  ed Did not complete secondary school
+ed_postsecondary 0.1383929 0.008723202  ed          College degree or higher
+ed_secondary     0.5637755 0.012527735  ed                  Secondary degree
+                 model
+ed_nosecondary   LAPOP
+ed_postsecondary LAPOP
+ed_secondary     LAPOP
+Warning message:
+In svydesign.default(ids = ~0, data = ab_age) :
+  No weights or probabilities supplied, assuming equal probability
+          estimate   std.error var term model
+age_1829 0.3139241 0.011679045 age 1829 LAPOP
+age_3049 0.3405063 0.011925507 age 3049 LAPOP
+age_5059 0.1525316 0.009047960 age 5059 LAPOP
+age_6065 0.1930380 0.009932461 age 6065 LAPOP
+Warning message:
+In svydesign.default(ids = ~0, data = ab_gender) :
+  No weights or probabilities supplied, assuming equal probability
+          estimate  std.error    var term model
+gender_F 0.5094937 0.01258058 gender    F LAPOP
+gender_M 0.4905063 0.01258058 gender    M LAPOP
+Warning message:
+In svydesign.default(ids = ~0, data = fb_gender) :
+  No weights or probabilities supplied, assuming equal probability
+                    estimate   std.error              var term           model
+genderselfreport_F 0.4611961 0.006935551 genderselfreport    F Facebook Sample
+genderselfreport_M 0.5388039 0.006935551 genderselfreport    M Facebook Sample
+Warning message:
+In svydesign.default(ids = ~0, data = fb_age) :
+  No weights or probabilities supplied, assuming equal probability
+                         estimate   std.error                var term
+agegroupselfreport_1829 0.2262435 0.005821206 agegroupselfreport 1829
+agegroupselfreport_3049 0.2657248 0.006145656 agegroupselfreport 3049
+agegroupselfreport_5059 0.2583704 0.006090286 agegroupselfreport 5059
+agegroupselfreport_6065 0.2496613 0.006021811 agegroupselfreport 6065
+                                  model
+agegroupselfreport_1829 Facebook Sample
+agegroupselfreport_3049 Facebook Sample
+agegroupselfreport_5059 Facebook Sample
+agegroupselfreport_6065 Facebook Sample
+Warning message:
+In svydesign.default(ids = ~0, data = adclickers_age) :
+  No weights or probabilities supplied, assuming equal probability
+            estimate   std.error   var term                  model
+ageFB_1829 0.2548592 0.004443056 ageFB 1829 Facebook (ad clickers)
+ageFB_3049 0.2382289 0.004343321 ageFB 3049 Facebook (ad clickers)
+ageFB_5059 0.2444652 0.004381757 ageFB 5059 Facebook (ad clickers)
+ageFB_60   0.2624467 0.004485695 ageFB   60 Facebook (ad clickers)
+Warning message:
+In svydesign.default(ids = ~0, data = adclickers_gender) :
+  No weights or probabilities supplied, assuming equal probability
+            estimate   std.error      var term                  model
+genderFB_F 0.4636732 0.005084324 genderFB    F Facebook (ad clickers)
+genderFB_M 0.5363268 0.005084324 genderFB    M Facebook (ad clickers)
+`summarise()` has grouped output by 'term'. You can override using the
+`.groups` argument.
+-> writing replication_output/data_exports/fig2_demos_mexico_unadjusted.csv
+                    estimate   std.error              var term           model
+genderselfreport_F 0.5029029 0.007372124 genderselfreport    F Facebook Sample
+genderselfreport_M 0.4970971 0.007372124 genderselfreport    M Facebook Sample
+                         estimate   std.error                var term
+agegroupselfreport_1829 0.3175714 0.007379560 agegroupselfreport 1829
+agegroupselfreport_3049 0.2993289 0.006859138 agegroupselfreport 3049
+agegroupselfreport_5059 0.1969099 0.005184806 agegroupselfreport 5059
+agegroupselfreport_6065 0.1861898 0.005102030 agegroupselfreport 6065
+                                  model
+agegroupselfreport_1829 Facebook Sample
+agegroupselfreport_3049 Facebook Sample
+agegroupselfreport_5059 Facebook Sample
+agegroupselfreport_6065 Facebook Sample
+ [1] "18-29"                             "30-49"                            
+ [3] "50-59"                             "60+"                              
+ [5] "College degree or higher"          "Did not complete secondary school"
+ [7] "Secondary degree"                  "Unspecified education"            
+ [9] "Female"                            "Male"                             
+[11] "Catholic"                          "Non-Catholic"                     
+[13] "No religion"                       "Single"                           
+[15] "Married"                           "Civil union"                      
+[17] "Separated"                         "Divorced"                         
+[19] "Widowed"                           "Civilunion"                       
+[21] "NA"                               
+-> writing replication_output/data_exports/fig2_demos_mexico_weighted.csv
+[166 lines of a printed character vector (distinct values or names) omitted]
+[1] 129
+  Impressions  Reach Clicks Survey_results Total_spent Click_through_rate
+1      492564 439056  24314           5167      847.76         0.04936211
+  Completion_rate Cost_per_click Cost_per_complete
+1      0.01049001     0.03486715          0.164072
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  2.158   4.109   5.563   6.192   8.163  13.254 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.2909  0.8489  1.2413  1.5205  2.1378  4.2857 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.01847 0.02832 0.03290 0.03424 0.03770 0.06605 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.06924 0.10718 0.13316 0.16395 0.18530 0.54881 
+[1] 251742
+[1] 273649
+[1] 16265
+[1] 4380
+[1] 354.03
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  2.585   5.071   6.645   7.736   9.859  21.287 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.3969  1.2295  1.9742  2.3677  3.2405  7.5908 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.00938 0.01496 0.01939 0.02090 0.02483 0.04910 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.02360 0.04627 0.06758 0.08291 0.09352 0.30882 
+[1] 187314
+[1] 218915
+[1] 8049
+[1] 933
+[1] 493.73
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.109   2.936   4.379   4.427   5.859  10.114 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.05931 0.22969 0.41523 0.56771 0.83859 2.19966 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.02361 0.05069 0.06585 0.06725 0.07711 0.17765 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+0.08029 0.37000 0.58275 0.77849 1.00354 4.49500 
+[1] 0.1878095
+[1] 0.1437536
+[1] 0.1318061
+[1] 0.1921237
+
+
+Files written by J38_2_mexico_analysis.R (all inside replication_output/):
+  data_exports/fig3_attritionreg_mexico.csv
+  data_exports/fig4_policy_mexico.csv
+  data_exports/fig2_demos_mexico_unadjusted.csv
+  data_exports/fig2_demos_mexico_weighted.csv

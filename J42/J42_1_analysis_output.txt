@@ -1,0 +1,298 @@
+Output of J42_1_analysis.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J42_1_analysis.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output apart from the time stamp stargazer prints.
+Package start-up messages are omitted. The posted script prints no open-ended answer text and no row for a single place.
+One printed block is left out: the SI Figure 9 table printed by the line contribution.df, because one of its rows (a blank
+contributing-country label) is a cell of fewer than three respondents. SIFigure9.pdf is written; that row is not plotted in it.
+
+===== Rscript J42_1_analysis.R =====
+`summarise()` has grouped output by 'country'. You can override using the
+`.groups` argument.
+
+Open-ended answers, file of all who completed the first block: number answering; climate-word counts (good, bad); share
+[1] 19312
+
+    0     1 
+24351   744 
+
+    0     1 
+23611  1484 
+[1] 0.1153687
+
+Open-ended answers, weighted survey file: number answering; climate-word counts (good, bad); share
+[1] 11398
+
+    0     1 
+14245   465 
+
+    0     1 
+13756   954 
+[1] 0.09646499
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+Figure2.pdf written
+`summarise()` has grouped output by 'Alpha.2.code', 'colonialpower'. You can
+override using the `.groups` argument.
+
+Figure 3, causing: mean of country means for colonial power, US, China, home country
+[1] 3.183373
+[1] 3.453197
+[1] 3.450531
+[1] 2.636501
+`summarise()` has grouped output by 'Alpha.2.code', 'colonialpower'. You can
+override using the `.groups` argument.
+
+Figure 3, solving: mean of country means for US, China, colonial power, home country
+[1] 3.405201
+[1] 3.316179
+[1] 3.243678
+[1] 2.88515
+Figure3.pdf written
+The `size` argument of `element_line()` is deprecated as of ggplot2 3.4.0.
+ℹ Please use the `linewidth` argument instead. 
+Figure4.pdf written
+
+Figure 4: plotted estimates and 90% intervals (estimate +/- 1.64 SE), by contributing country
+
+USA
+                      term estimate std.error  ci.low ci.high    df
+1     emissions_versionnow   -7.548     2.662 -11.915  -3.182 18.24
+2 emissions_versionhistory   -2.672     2.556  -6.864   1.520 18.23
+3    emissions_versionboth    1.062     2.862  -3.631   5.756 18.19
+
+China
+                      term estimate std.error  ci.low ci.high    df
+1     emissions_versionnow   -1.048     2.158 -4.5869   2.490 31.01
+2 emissions_versionhistory   -1.300     1.927 -4.4615   1.861 30.50
+3    emissions_versionboth    2.720     1.914 -0.4183   5.859 29.49
+
+India
+                      term estimate std.error  ci.low ci.high    df
+1     emissions_versionnow   0.1744     2.272 -3.5516   3.900 33.95
+2 emissions_versionhistory  -0.4822     2.255 -4.1805   3.216 32.87
+3    emissions_versionboth   1.8405     1.572 -0.7381   4.419 33.10
+
+UK
+                      term estimate std.error ci.low ci.high    df
+1     emissions_versionnow  -1.5424     1.412 -3.858  0.7737 32.07
+2 emissions_versionhistory  -0.9372     1.426 -3.276  1.4019 31.28
+3    emissions_versionboth  -0.8766     1.444 -3.245  1.4920 30.27
+
+Switzerland
+                      term estimate std.error  ci.low ci.high    df
+1     emissions_versionnow   -9.325     1.868 -12.389  -6.261 28.15
+2 emissions_versionhistory   -8.777     1.828 -11.775  -5.779 32.54
+3    emissions_versionboth   -5.381     2.137  -8.886  -1.875 34.34
+
+Bangladesh
+                      term estimate std.error ci.low ci.high    df
+1     emissions_versionnow   -2.817     1.876 -5.894  0.2592 30.43
+2 emissions_versionhistory   -4.123     2.450 -8.141 -0.1048 30.61
+3    emissions_versionboth   -3.819     2.076 -7.223 -0.4148 35.49
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+SIFigure2.pdf written
+
+Main text: weighted share a bit or much worse off in AW, KN, MH, NR, then a bit or much better off in MV, TV, KI
+[1] 0.5757215
+[1] 0.1233708
+[1] 0.5259096
+[1] 0.4931991
+[1] 0.5020084
+[1] 0.5874606
+[1] 0.5484418
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+SIFigure4.pdf written
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+SIFigure5.pdf written
+`summarise()` has grouped output by 'Alpha.2.code'. You can override using the
+`.groups` argument.
+Rows: 739 Columns: 96
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (96): StartDate, EndDate, Status, Progress, Duration (in seconds), Finis...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Rows: 118 Columns: 89
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (89): StartDate, EndDate, Status, Progress, Duration (in seconds), Finis...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Rows: 180 Columns: 89
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (89): StartDate, EndDate, Status, Progress, Duration (in seconds), Finis...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Rows: 214 Columns: 89
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr (89): StartDate, EndDate, Status, Progress, Duration (in seconds), Finis...
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+pdf 
+  2 
+slr_impacts_SI.pdf written
+SIFigure7.pdf written
+SIFigure8.pdf written
+
+SI Table 3, responsibility for causing
+
+Call:
+lm_robust(formula = responsible_cause ~ country, data = responsible_cause_long, 
+    clusters = id)
+
+Standard error type:  CR2 
+
+Coefficients:
+                       Estimate Std. Error  t value   Pr(>|t|) CI Lower
+(Intercept)            3.422793   0.007220 474.0501  0.000e+00  3.40864
+countryChina          -0.000139   0.005992  -0.0232  9.815e-01 -0.01189
+countryColonial Power -0.242518   0.006419 -37.7827 7.461e-297 -0.25510
+countryHome country   -0.715875   0.010318 -69.3793  0.000e+00 -0.73610
+countryRegional Power -0.383887   0.007317 -52.4621  0.000e+00 -0.39823
+countrySaudi Arabia   -0.345248   0.007079 -48.7698  0.000e+00 -0.35912
+                      CI Upper    DF
+(Intercept)            3.43695 13275
+countryChina           0.01161 13339
+countryColonial Power -0.22994 13321
+countryHome country   -0.69565 13412
+countryRegional Power -0.36954 13315
+countrySaudi Arabia   -0.33137 13311
+
+Multiple R-squared:  0.06986 ,	Adjusted R-squared:  0.0698 
+F-statistic:  1290 on 5 and 13603 DF,  p-value: < 2.2e-16
+
+SI Table 3, responsibility for solving
+
+Call:
+lm_robust(formula = responsible_solve ~ country, data = responsible_solve_long, 
+    clusters = id)
+
+Standard error type:  CR2 
+
+Coefficients:
+                      Estimate Std. Error t value  Pr(>|t|) CI Lower CI Upper
+(Intercept)             3.3759   0.007409  455.63 0.000e+00   3.3614  3.39044
+countryChina           -0.1109   0.006231  -17.80 4.276e-70  -0.1231 -0.09872
+countryColonial Power  -0.1207   0.006113  -19.75 1.339e-85  -0.1327 -0.10874
+countryHome country    -0.4426   0.009704  -45.61 0.000e+00  -0.4616 -0.42356
+countryRegional Power  -0.2940   0.007145  -41.14 0.000e+00  -0.3080 -0.27996
+countrySaudi Arabia    -0.2914   0.006962  -41.86 0.000e+00  -0.3051 -0.27777
+                         DF
+(Intercept)           13276
+countryChina          13317
+countryColonial Power 13310
+countryHome country   13375
+countryRegional Power 13315
+countrySaudi Arabia   13307
+
+Multiple R-squared:  0.02494 ,	Adjusted R-squared:  0.02488 
+F-statistic: 622.5 on 5 and 13545 DF,  p-value: < 2.2e-16
+
+SI Table 4
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 14:18:58
+\begin{table}[!htbp] \centering 
+  \caption{} 
+  \label{} 
+\begin{tabular}{@{\extracolsep{5pt}}lc} 
+\\[-1.8ex]\hline 
+\hline \\[-1.8ex] 
+ & \multicolumn{1}{c}{\textit{Dependent variable:}} \\ 
+\cline{2-2} 
+\\[-1.8ex] & futureexperience\_low \\ 
+\hline \\[-1.8ex] 
+ age & $-$0.001$^{***}$ \\ 
+  & (0.0003) \\ 
+  & \\ 
+ gendermale & 0.047$^{***}$ \\ 
+  & (0.007) \\ 
+  & \\ 
+ genderother & 0.141$^{**}$ \\ 
+  & (0.064) \\ 
+  & \\ 
+ indigenousNo & 0.035$^{***}$ \\ 
+  & (0.013) \\ 
+  & \\ 
+ indigenousPrefer not to answer & 0.004 \\ 
+  & (0.014) \\ 
+  & \\ 
+ indigenousYes & 0.005 \\ 
+  & (0.013) \\ 
+  & \\ 
+ childNo & $-$0.041 \\ 
+  & (0.061) \\ 
+  & \\ 
+ childYes & $-$0.048 \\ 
+  & (0.061) \\ 
+  & \\ 
+ ownhomeNo & 0.035 \\ 
+  & (0.033) \\ 
+  & \\ 
+ ownhomeYes & 0.024 \\ 
+  & (0.033) \\ 
+  & \\ 
+ wealthcomp\_1 & 0.013$^{***}$ \\ 
+  & (0.002) \\ 
+  & \\ 
+ ocean\_distA medium distance away from the ocean & $-$0.012 \\ 
+  & (0.055) \\ 
+  & \\ 
+ ocean\_distDirectly on the ocean & 0.015 \\ 
+  & (0.057) \\ 
+  & \\ 
+ ocean\_distI don't think of my home as close to the ocean & 0.010 \\ 
+  & (0.056) \\ 
+  & \\ 
+ ocean\_distWithin a short distance of the ocean & $-$0.014 \\ 
+  & (0.055) \\ 
+  & \\ 
+ ground\_levelHigh ground & $-$0.014 \\ 
+  & (0.023) \\ 
+  & \\ 
+ ground\_levelLow ground & $-$0.025 \\ 
+  & (0.023) \\ 
+  & \\ 
+ Constant & 0.151$^{**}$ \\ 
+  & (0.076) \\ 
+  & \\ 
+\hline \\[-1.8ex] 
+Observations & 13,096 \\ 
+R$^{2}$ & 0.017 \\ 
+Adjusted R$^{2}$ & 0.015 \\ 
+Residual Std. Error & 0.363 (df = 13078) \\ 
+F Statistic & 13.029$^{***}$ (df = 17; 13078) \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{1}{r}{$^{*}$p$<$0.1; $^{**}$p$<$0.05; $^{***}$p$<$0.01} \\ 
+\end{tabular} 
+\end{table} 
+
+SI Figure 9: mean desired contribution in the control group, by contributing country; then the number of rows with a blank label
+[SI Figure 9 table printed by the posted line contribution.df left out here; see the note at the top]
+[1] 713
+SIFigure9.pdf written
+
+===== Files written =====
+J42_figures/Figure2.pdf  (1 page, 9372 bytes)
+J42_figures/Figure3.pdf  (1 page, 12250 bytes)
+J42_figures/Figure4.pdf  (1 page, 6658 bytes)
+J42_figures/SIFigure2.pdf  (1 page, 10445 bytes)
+J42_figures/SIFigure4.pdf  (1 page, 9582 bytes)
+J42_figures/SIFigure5.pdf  (1 page, 10364 bytes)
+J42_figures/SIFigure7.pdf  (1 page, 5798 bytes)
+J42_figures/SIFigure8.pdf  (1 page, 5791 bytes)
+J42_figures/SIFigure9.pdf  (1 page, 4843 bytes)
+J42_figures/slr_impacts_SI.pdf  (1 page, 8330 bytes)

@@ -1,0 +1,26 @@
+Output of J38_7_allcountries_figures.py, run on 7 December 2026 with Python 3.12.11 in a folder holding only the posted files
+and the seven scripts of the set, after scripts 1 to 6 of the set.
+Run as: python3 J38_7_allcountries_figures.py  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+
+===== python3 J38_7_allcountries_figures.py =====
+./J38_7_allcountries_figures.py:676: SyntaxWarning: invalid escape sequence '\l'
+  ax[0].set_ylabel("$\longleftarrow$ Environment $\quad\quad\quad\quad\quad\quad$ Economic Growth $\longrightarrow$", fontsize=17)
+2.1.4
+3.10.8
+1.26.4
+3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:38:53) [Clang 18.1.8 ]
+-> writing replication_output/figures/demos_for_paper_23.pdf
+-> writing replication_output/figures/non_response.pdf
+-> writing replication_output/figures/politics_kenya_indonesia.pdf
+-> writing replication_output/figures/environment_mexico_indonesia.pdf
+-> writing replication_output/figures/sampling_error.pdf
+
+
+Files written by J38_7_allcountries_figures.py (all inside replication_output/):
+  figures/demos_for_paper_23.pdf
+  figures/non_response.pdf
+  figures/politics_kenya_indonesia.pdf
+  figures/environment_mexico_indonesia.pdf
+  figures/sampling_error.pdf

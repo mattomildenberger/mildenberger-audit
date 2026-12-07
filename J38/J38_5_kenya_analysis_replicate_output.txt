@@ -1,0 +1,158 @@
+Output of J38_5_kenya_analysis_replicate.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files
+and the seven scripts of the set, after scripts 1 to 4 of the set.
+Run as: Rscript J38_5_kenya_analysis_replicate.R  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output except the time stamps xtable prints.
+Package start-up messages are omitted.
+The posted script prints some response-level values; they are omitted here and marked where they
+occurred: a table of free-text entries to the attention-check text box. Counts, shares and estimates are kept.
+
+===== Rscript J38_5_kenya_analysis_replicate.R =====
+Census margins (fix 6) read from the posted fig2_demos_kenya.csv:
+ female age1829 age3049 age5059   age60   urban 
+ 0.5141  0.3990  0.4013  0.0949  0.1071  0.3566 
+Female   Male 
+   616    914 
+
+             -99 Completely rural Completely urban     Mostly rural 
+             593              111              180              301 
+    Mostly urban 
+             345 
+
+             -99 Completely rural Completely urban     Mostly rural 
+              69               21               12               51 
+    Mostly urban 
+              29 
+
+                                                                      -99 
+                                   1                                    2 
+                       10-20 minutes                        20-30 minutes 
+                                 354                                  182 
+                       30-60 minutes                         5-10 minutes 
+                                 106                                  556 
+Less than 5 minutes (I live in town)                 more than 60 minutes 
+                                 247                                   82 
+
+rural urban 
+  370  1158 
+Warning message:
+In svydesign.default(ids = ~0, data = fb) :
+  No weights or probabilities supplied, assuming equal probability
+-> writing replication_output/kenya replication/kenya_weights_density.pdf
+        5%        50%        95% 
+0.04049323 0.21412203 2.27578098 
+[1] 71
+-> writing replication_output/kenya replication/data sets/kenya_facebook_cleaned.csv
+-> writing replication_output/data_exports/fig2_demos_kenya.csv
+[1] 0.90625
+
+   0    1 
+0.56 0.44 
+
+        0         1 
+0.8823529 0.1176471 
+Reading layer `County' from data source 
+  `./replication_output/kenya replication/gis/kenya_counties/County.shp' 
+  using driver `ESRI Shapefile'
+Simple feature collection with 47 features and 8 fields
+Geometry type: MULTIPOLYGON
+Dimension:     XY
+Bounding box:  xmin: 33.91182 ymin: -4.702271 xmax: 41.90626 ymax: 5.430648
+Geodetic CRS:  WGS 84
+Reading layer `kenya_region_shapefile' from data source 
+  `./replication_output/kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.shp' 
+  using driver `ESRI Shapefile'
+Simple feature collection with 8 features and 6 fields
+Geometry type: MULTIPOLYGON
+Dimension:     XY
+Bounding box:  xmin: 33.90959 ymin: -4.720417 xmax: 41.88752 ymax: 4.633819
+Geodetic CRS:  WGS 84
+Warning message:
+attribute variables are assumed to be spatially constant throughout all geometries 
+Warning message:
+attribute variables are assumed to be spatially constant throughout all geometries 
+[1] 0.729712
+
+I agree to participate 
+                  2157 
+[1] 0.2503477
+% latex table generated in R 4.5.1 by xtable 1.8-4 package
+% Mon Dec  7 14:22:48 2026
+\begin{table}[ht]
+\centering
+\begin{tabular}{rrrrr}
+  \hline
+ & Estimate & Std. Error & t value & Pr($>$$|$t$|$) \\ 
+  \hline
+(Intercept) & 0.2865 & 0.0148 & 19.38 & 0.0000 \\ 
+  ad\_old & -0.0189 & 0.0534 & -0.35 & 0.7229 \\ 
+  ad\_male & -0.0623 & 0.0193 & -3.24 & 0.0012 \\ 
+   \hline
+\end{tabular}
+\end{table}
+-> writing replication_output/data_exports/fig3_attritionreg_kenya.csv
+[1] "variable" "mean"     "se"       "ci.low"   "ci.high"  "sample"  
+-> writing replication_output/data_exports/fig4_behavior_kenya.csv
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 1.0000  1.0000  0.0000  0.4293  0.0000  0.0000 
+-> writing replication_output/data_exports/figs1_kenya_adclicker_tab.csv
+
+         0          1 
+0.01902887 0.98097113 
+
+         0          1 
+0.01897906 0.97840314 
+[1] 4
+
+            -99 Other (specify) 
+            695             833 
+
+[table of free-text entries to the attention-check text box omitted]
+
+        0         1 
+0.4594241 0.5405759 
+
+   0    1 
+1526    2 
+  Impressions  Reach Clicks Survey_results Total_spent Click_through_rate
+1      649264 318960   8206           1528     1293.91         0.01263893
+  Completion_rate Cost_per_click Cost_per_completed_survey
+1     0.002353434      0.1576785                 0.8467997
+  CTR_Median CTR_Max CTR_Min Completion_Median Completion_Max Completion_Min
+1       1.19    6.05    0.73              0.15           2.77           0.01
+  CPC_Median CPC_Max CPC_Min CPS_Median CPS_Max CPS_Min
+1       0.15    0.47    0.02       1.15   22.07    0.05
+   Reach Impressions Clicks Survey_results Total_spent
+1 282190      599388   7583           1145        1216
+  Reach Impressions Clicks Survey_results Total_spent
+1 36770       49876    623             66       77.91
+  CTR_Median  CTR_Max   CTR_Min Completion_Median Completion_Max Completion_Min
+1   1.170324 6.045157 0.7319559         0.1481663       2.767662     0.01135332
+  CPC_Median   CPC_Max    CPC_Min CPS_Median CPS_Max    CPS_Min
+1  0.1786744 0.4690678 0.02361446   1.188952   22.07 0.05157895
+  CTR_Median  CTR_Max   CTR_Min Completion_Median Completion_Max Completion_Min
+1   1.292811 3.098592 0.8359873         0.1649469      0.4604758       0.022041
+  CPC_Median   CPC_Max    CPC_Min CPS_Median CPS_Max   CPS_Min
+1 0.09391935 0.3313514 0.03984375  0.7808333   8.715 0.2166667
+    Overall       Men    Women     Urban    Rural
+1 0.8467997 0.3260503 1.495098 0.2157686 2.611189
+
+
+Files written by J38_5_kenya_analysis_replicate.R (all inside replication_output/):
+  kenya replication/kenya_weights_density.pdf
+  kenya replication/data sets/kenya_facebook_cleaned.csv
+  data_exports/fig2_demos_kenya.csv
+  data_exports/fig3_attritionreg_kenya.csv
+  data_exports/fig4_behavior_kenya.csv
+  data_exports/figs1_kenya_adclicker_tab.csv
+  kenya replication/gis/kenya_counties/County.dbf
+  kenya replication/gis/kenya_counties/County.prj
+  kenya replication/gis/kenya_counties/County.sbn
+  kenya replication/gis/kenya_counties/County.sbx
+  kenya replication/gis/kenya_counties/County.shp
+  kenya replication/gis/kenya_counties/County.shp.xml
+  kenya replication/gis/kenya_counties/County.shx
+  kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.cpg
+  kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.dbf
+  kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.prj
+  kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.shp
+  kenya replication/gis/kenya_region_shapefile/kenya_region_shapefile.shx

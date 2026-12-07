@@ -1,0 +1,25 @@
+Output of J42_2_map.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files,
+including the posted map_figures folder of images.
+Run as: Rscript J42_2_map.R  (exit status 0).
+Package start-up messages are omitted. The script reads no survey data and prints no data rows.
+
+===== Rscript J42_2_map.R =====
+Joining with `by = join_by(ISO)`
+Caribbean label positions found: 27 of 27 
+Joining with `by = join_by(ISO)`
+Figure1_Caribbean.pdf written
+Joining with `by = join_by(ISO)`
+Atlantic label positions found: 3 of 3 
+Joining with `by = join_by(ISO)`
+Figure1_Atlantic.pdf written
+Joining with `by = join_by(ISO)`
+Indian Ocean label positions found: 6 of 6 
+Joining with `by = join_by(ISO)`
+Figure1_Indian.pdf written
+Joining with `by = join_by(ISO)`
+Pacific label positions found: 18 of 18 
+Joining with `by = join_by(ISO)`
+Figure1_Pacific.pdf written
+
+===== Files written =====
+J42_figures/: Figure1_Atlantic.pdf, Figure1_Caribbean.pdf, Figure1_Indian.pdf, Figure1_Pacific.pdf

@@ -148,7 +148,7 @@
 <p class="cite">Leah R. Rosenzweig, Parrish Bergquist, Katherine Hoffmann Pham, Francesco Rampazzo and Matto Mildenberger (2025). <em>Political Science Research and Methods</em> 13: 781–797.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1017/psrm.2025.18">10.1017/psrm.2025.18</a></dd>
-<dt>Audited edition</dt><dd>Published article; 17 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 17 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>dacfa3b3942ff23100a228895966d7fc3e0290548050fe0bdaa2a4d9a41554c8</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
@@ -160,33 +160,46 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (2)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports surveys in Kenya, Mexico and Indonesia whose respondents were recruited through Facebook advertisements aimed at groups defined by gender, age, location and education. It asks how well the advertisements reached the groups they aimed at, how many respondents dropped out, whether weighting brings the samples closer to the census, whether a classic survey experiment comes out as it does elsewhere, how the samples' opinions compare with established national surveys, and what the samples cost.</p>
-<p>The paper's numbers reproduce from its replication files. This page has two notes, in order of how much each changes what a reader takes from the paper. One is about a column of Table 2 and one about the replication files. Neither changes any result the paper reports. The page rests on a first reproduction pass.</p>
+<p>The paper asks what recruiting survey respondents through Facebook advertisements can deliver in Kenya, Mexico and Indonesia. Advertisements were aimed at groups defined by gender, age, location and education. The paper reports what the samples cost and how fast they were fielded, how close they come to the census and to established national surveys, and whether a classic survey experiment comes out as it does elsewhere.</p>
+<p>The cost and speed claims rest on the advertising reports and the survey dates, and they reproduce. Advertising cost $0.16, $0.85 and $0.91 per completed survey. The Mexico survey was fielded from 16 August to 10 September 2019, the Kenya survey from 21 to 29 September 2019, and the main Indonesia survey from 31 October to 29 November 2023. The comparisons with the census and the national surveys (Figures 2, 4 and 5) match the published figures, including Kenya's weighted results. The samples are more educated than the population, and weighting narrows the gap without closing it. The disease-problem experiment comes out in the expected direction in both countries where it was run. The paper's explanation of why weighting moved the Indonesian result is less firm than the text says (see <a class="id" href="#J38-1">J38-1</a>).</p>
+<p>Samples of 1,528 to 5,167 respondents per country support the descriptive comparisons well. One fielding in each of three countries cannot show how the method performs in other places or years, and the paper's conclusion says so. Subgroups of under a hundred, such as the over-50 respondents in one arm of the Indonesian experiment, carry little weight.</p>
+<p>This page has four notes, in order of how much each changes what a reader takes from the paper. None changes any of the paper's own estimates.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's cleaning and analysis scripts for all three countries and the code of its two figure notebooks, and compared every number printed in the main text that the replication files can produce with what the scripts give. Of 46 printed numbers, 34 reproduce exactly or to the printed rounding, and 10 cannot be produced from the replication files (listed under Not examined). The Mexico sample size is printed as 5,168; the replication files hold 5,167 respondents. A difference of one respondent changes nothing and has no note of its own. I checked sample sizes against the text and the completeness of every variable the results use, by country group. I reran the Indonesia weighting under each outcome of a random step in the cleaning script.</p>
-<p>Not examined. The Kenya weighted results (the Kenya cells of Table 2, and the weighted Kenya estimates in Figures 2 and 4) need census tables from a software package that could not be installed for this pass; the unweighted Kenya results were checked. The statements about Kenya quota targets need the targets, which are not in the replication files. The cost figures that include respondent payments, the cost of the comparison online panel in Indonesia, and the election result cited for Gerindra come from outside the replication files. The step that builds the Mexico municipality groups from the census was not run. The figures were regenerated by the posted code, but the plotted estimates were not compared point by point with the published figures. The supplementary material was not examined. The figures quoted from Tversky and Kahneman and from Berinsky, Huber and Lenz were not checked against those papers.</p>
+<p>I ran the paper's cleaning and analysis scripts for all three countries and the code of its two figure notebooks. I compared every number in the main text that the replication files can produce with what the scripts give. In the first pass, 34 of 46 printed numbers reproduced exactly or to the printed rounding, and 10 could not be produced. Four of those ten are the Kenya cells of Table 2. The Kenya script reads its census age and urban counts from an R package that is not among the posted files. The same counts are in the posted export for Figure 2, so I rebuilt the Kenya weights from them. The rebuilt weights match the posted ones, and the four cells come out as printed. I checked sample sizes against the text and the completeness of every variable the results use, by country group. I compared Figures 2 to 5 with the published figures, point by point and by eye. Where the text compares two groups by eye, I ran the formal test.</p>
+<p>The supplementary information is covered, part by part. I read the recruitment and sampling sections against the code and the files, and recomputed Table S1 (dates, cells and sample sizes). I checked the Mexico sampling design: the 128 cells, the 184 strata, the municipality groups and their population cut-points, and Table S2. I checked the Kenya site clustering (Figure S2), the strata fill, and the targeting-accuracy section. I checked the Kenya attention checks, the Indonesian experiment by subgroup (Tables S3 and S4), the cost tables (Tables S5 to S9), and the weighting section with its footnote 24. Figure S4 matches by eye. Findings from the supplement are in <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-3">J38-3</a> and <a class="id" href="#J38-4">J38-4</a>.</p>
+<p>Not examined. The case-selection figures for 2022 cannot be produced: the World Bank file in the replication files ends in 2019. The other figures in that section come from outside sources. Figure S1 shows advertisement images that are not among the files. Figure S3, a map, was not compared as an image. Its site and cluster counts agree with the files. Some numbers cannot be produced from the posted files:</p>
+<ul>
+<li>the Mexico response counts for 17 and 18 August 2019 and the range of 17 to 77 respondents per Mexico cell;</li>
+<li>the shares of Kenyan respondents who skipped an age question, and footnote 20's count;</li>
+<li>footnote 24's Mexico range;</li>
+<li>the rule that dropped Kenya sites, which flags a different number of sites when applied to the posted audience columns.</li>
+</ul>
+<p>The costs that include respondent incentives, and the cost of the comparison online panel in Indonesia, are cost figures that would need records not among the posted files. The Gerindra election result is an outside fact. The figures quoted from Tversky and Kahneman, Berinsky, Huber and Lenz, and Im and Chen were not checked against those papers. Footnote 21 and the reference list were not examined.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J38-1">
 <header>
 <span class="id"><a href="#J38-1">J38-1</a></span>
-<h3>In Table 2, the column for Berinsky, Huber and Lenz's &quot;save&quot; condition adds to 110 percent.</h3>
+<h3>The paper explains the weighted Indonesian &quot;die&quot; result by respondents over 50 not showing the expected effect. That difference rests on 86 respondents, is in the stated direction, and is not established.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One column of Table 2, which reports another study's result: its two shares cannot both be right, and which one is has not been checked against that study. The column plays no part in the paper's own estimates, and the paper's point holds either way: in every sample, a majority picks the certain option when the choice is framed as lives saved.</p>
+<p>How firmly to hold the explanation. Respondents over 50 chose the certain option somewhat more often than younger respondents, as the paper says. There are 86 of them in the &quot;die&quot; condition, too few to tell a difference of this size from chance; Table S4 gives the group as 159. The weighted and unweighted results themselves reproduce as printed. The paper's advice to monitor quotas and to use weights with care does not depend on this explanation.</p>
 </div>
-<div class="part"><p class="lab">As printed · Table 2</p>
-<p>The column gives 74 percent choosing the certain option and 36 percent choosing the risky one.</p>
+<div class="part"><p class="lab">The paper says · Section 4</p>
+<blockquote>
+<p>However, the result does not hold for respondents over the age of 50 (Table S4), which suggests that the older individuals in our sample are distinctive in how they respond to this experiment.</p>
+</blockquote>
 </div>
-<div class="part"><p class="lab">The problem</p>
-<p>Each column of Table 2 splits the respondents in one framing between two options, so each should add to 100. The other seven columns do. This one adds to 110. If the certain share of 74 percent is right, the risky share is 26 percent. I have not checked which of the two figures is wrong against Berinsky, Huber and Lenz's paper.</p>
+<div class="part"><p class="lab">What the check shows</p>
+<p>In the Indonesian pilot's &quot;die&quot; condition, 45.4 percent chose the certain option unweighted and 48.8 percent weighted. In the &quot;save&quot; condition the shares are 53.3 and 55.4 percent, so the gap between the two framings runs in the expected direction under both. Among respondents over 50 in the &quot;die&quot; condition, 50.0 percent chose the certain option; among those under 50, 45.0 percent. The difference is 5.0 points (P 0.43), and the over-50 share has a 95 percent interval of 39.0 to 61.0 percent. That interval includes the younger respondents' share.</p>
+<p>Table S4's caption describes respondents assigned to the &quot;die&quot; condition. Its row of sample sizes counts all pilot respondents in both conditions: 159 over 50 against 86 in the &quot;die&quot; condition, and 2,135 under 50 against 1,071. The average posted weight of pilot respondents over 50 is 2.326; the paper prints 2.34. A five-point difference in the stated direction among 86 respondents is consistent with the paper's explanation but cannot establish it. The Conclusion's statement that up-weighting &quot;introduces adjustment bias&quot; in the Indonesian results is one plausible reading of the data, not a demonstrated one.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -195,17 +208,64 @@
 <article class="entry" id="J38-2">
 <header>
 <span class="id"><a href="#J38-2">J38-2</a></span>
-<h3>In the replication files, the Indonesia survey weights cannot be regenerated exactly, and the Mexico file named for incomplete responses holds the completed ones.</h3>
+<h3>In Table 2, the column for Berinsky, Huber and Lenz's &quot;save&quot; condition adds to 110 percent.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. Under either outcome of the random draw, and with the posted weights, the Indonesia cells of Table 2 come out as printed and the point of footnote 7 holds; the Mexico analysis reads the correct file.</p>
+<p>One column of Table 2, which reports another study's result: its two shares cannot both be right. The posted files cannot settle which one is wrong, so it has not been checked against that study. The column plays no part in the paper's own estimates. The paper's point holds either way: in every sample, a majority picks the certain option when the choice is framed as lives saved.</p>
+</div>
+<div class="part"><p class="lab">As printed · Table 2</p>
+<p>The column gives 74 percent choosing the certain option and 36 percent choosing the risky one.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Indonesia. Before weighting, the cleaning script assigns the few respondents who chose &quot;non-binary/other&quot; and have no gender recorded by Facebook to female or male by a random draw. No seed is set, and a single draw applies to all of them, so each rerun of the script produces one of two sets of weights. The line in the analysis script meant to fix the seed, <code>set.seed=1234</code>, creates a variable and does not set the seed. Neither set of weights equals the posted weights: the largest difference for a respondent is 0.06 under one draw and 0.46 under the other. The posted weights therefore came from a run that differed in some further way I have not identified. Footnote 7 gives the average weight of respondents over 50 in the pilot survey as 2.34. The two draws give 2.35 and 2.32, and the posted weights give 2.33.</p>
-<p>Mexico. The cleaning script writes the file of completed responses and the file named for incomplete responses from the same set of completed responses. The posted file named for incomplete responses accordingly holds the 5,167 completed responses and none of the 4,454 incomplete ones. The incomplete responses are in the R data file that the analysis script reads, and the attrition figures were computed from that file.</p>
+<p>Each column of Table 2 splits the respondents in one framing between two options, so each should add to 100. The other seven columns do. This one adds to 110. If the certain share of 74 percent is right, the risky share is 26 percent.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J38-3">
+<header>
+<span class="id"><a href="#J38-3">J38-3</a></span>
+<h3>The posted files cannot regenerate the Indonesia weights exactly or run the Kenya weighting alone, and the Mexico file named for incomplete responses holds the completed ones. No result changes.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Every version of the Indonesia weights gives the printed Indonesia cells of Table 2. Rebuilt Kenya weights match the posted ones. The Mexico analysis reads the correct file.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Indonesia. Before weighting, the cleaning script assigns the few respondents who chose &quot;non-binary/other&quot; and have no gender recorded by Facebook to female or male. It does so by a random draw. No seed is set, and a single draw applies to all of them, so each rerun of the script produces one of two sets of weights. The line in the analysis script meant to fix the seed, <code>set.seed=1234</code>, creates a variable and does not set the seed. Neither set of weights equals the posted weights. The largest difference for a respondent is 0.06 under one draw and 0.46 under the other. The posted weights therefore came from a run that differed in some further way I have not identified. Between the weights from a further run and the posted ones, the weighted Facebook points for Indonesia in Figure 2 move by at most 0.0006, and those in Figures 4 and 5 by at most 0.0002.</p>
+<p>Kenya. The script reads the census counts by age and by urban residence from an R package that is not among the posted files, so the weighting does not run from the files alone. The same counts appear as the census rows of the posted Figure 2 export. With them in place, the rebuilt trimmed weights are within 0.004 of the posted ones.</p>
+<p>Mexico. The cleaning script writes two files from the same set of completed responses: the file of completed responses and the file named for incomplete responses. The posted file named for incomplete responses therefore holds the 5,167 completed responses and none of the 4,454 incomplete ones. The incomplete responses are in the R data file that the analysis script reads, and the attrition figures were computed from that file.</p>
+<p>Figure 4. The published Indonesia panel has a row for Gerindra; the posted notebook draws a &quot;Posted online&quot; row in its place.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>Corrected scripts are posted here, to be run in this order: <a href="J38/J38_1_mexico_datacleaning.R">J38_1_mexico_datacleaning.R</a>, <a href="J38/J38_2_mexico_analysis.R">J38_2_mexico_analysis.R</a>, <a href="J38/J38_3_indonesia_datacleaning.R">J38_3_indonesia_datacleaning.R</a>, <a href="J38/J38_4_indonesia_analysis.R">J38_4_indonesia_analysis.R</a>, <a href="J38/J38_5_kenya_analysis_replicate.R">J38_5_kenya_analysis_replicate.R</a>, <a href="J38/J38_6_allcountries_fbpopulation_datacleaning.py">J38_6_allcountries_fbpopulation_datacleaning.py</a> and <a href="J38/J38_7_allcountries_figures.py">J38_7_allcountries_figures.py</a>, each with the output it prints (<a href="J38/J38_1_mexico_datacleaning_output.txt">1</a>, <a href="J38/J38_2_mexico_analysis_output.txt">2</a>, <a href="J38/J38_3_indonesia_datacleaning_output.txt">3</a>, <a href="J38/J38_4_indonesia_analysis_output.txt">4</a>, <a href="J38/J38_5_kenya_analysis_replicate_output.txt">5</a>, <a href="J38/J38_6_allcountries_fbpopulation_datacleaning_output.txt">6</a>, <a href="J38/J38_7_allcountries_figures_output.txt">7</a>). They are the posted scripts and notebooks with the changes needed for them to run on any computer, each marked in the file, and instructions at the top. No analysis is changed: the random draw in the Indonesia cleaning script is as posted, so its weights still vary from run to run. The Kenya script takes the census counts from the posted Figure 2 export when the R package that holds them is not installed. The set writes into a folder of its own and never over a posted file. Figure S4 needs data that the posted ReadMe says are available only on request. They read the posted replication files, which are not posted here.</p>
+</div>
+</article>
+<article class="entry" id="J38-4">
+<header>
+<span class="id"><a href="#J38-4">J38-4</a></span>
+<h3>Small slips in the text and the supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The weighting section of the supplement says weights were trimmed at both the 5th and the 95th percentiles. The code trims at the 95th only, in all three countries, as the main text and the supplement's own earlier section on survey weights say. The same section lists four education categories for Kenya and Mexico; the code rakes on three in each, the three that Figure 2 shows. Rebuilt from the code, the weights match the posted ones (Mexico within 0.002, Kenya within 0.004), so every weighted result is as computed. The section also cites the 2019 Kenyan census as KNBS 2010.</li>
+<li>Footnote 24 gives 512 Mexico weights (9.9 percent) outside 0.1 to 4.6, and 67 Kenya weights (5 percent) outside 0.7 to 2.5. Rebuilt, 501 Mexico weights (9.7 percent) fall outside 0.04 to 1.70, and 71 Kenya weights (4.6 percent) fall above 2.28.</li>
+<li>The Mexico sample is printed as 5,168; the files hold 5,167.</li>
+<li>Table S1 gives Mexico's start as 17 August 2019 and the end of the main Indonesia survey as 16 November 2023. The first Mexico responses are dated 16 August, and 490 Indonesian respondents completed after 16 November; the last on 29 November.</li>
+<li>The Mexico sampling text's own arithmetic gives 4,186, not the printed 4,396. The Kenya site file has 228 sites; the text says 227.</li>
+<li>Under the rebuilt Kenya quota targets, 20 of 66 strata were filled; the supplement says 17. Indonesia had a respondent in 207 of 272 strata; the supplement says 200.</li>
+<li>The supplement's 13, 10 and 23 percent for Kenyans recruited by the advertisements for unspecified education are counts of 4, 3 and 7 over 31. The file has 34 such respondents, which Table 1's 12 percent uses.</li>
+<li>The text says 10 to 20 percent of respondents in Indonesia and Kenya came from an advertisement aimed at the other gender. The shares are 9.4 percent in Kenya and 23 percent in Indonesia.</li>
+<li>Table S3's unweighted risky share in the &quot;save&quot; condition is 46.7 percent, printed 46. In Table S4, the shares for men and for those under 50 are 46.3 and 45.0, printed 45 and 46, and the sample sizes for college and no college are swapped.</li>
+<li>Table S5's click-through and completion rows are labelled as percentages and hold proportions: 0.049 is 4.9 percent. Table S6's Indonesian median cost per click, 0.12, is the mean; the median is 0.107. The supplement's Indonesian range of $1.99 to $16.22 runs from the median to the maximum; the minimum is $0.019.</li>
+<li>Figure 4's caption says the barometer estimates are weighted. The Afrobarometer series plotted is unweighted, at most 0.008 from the weighted one.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 <h2 id="reproduce">Reproduce this page</h2>
@@ -222,9 +282,10 @@
 <tr><td><code>00g_nb_figures.py</code></td><td>The code of the paper's notebook that draws Figures 2 to 5</td><td></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs the five R scripts and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>01b_run_notebooks.py</code></td><td>Runs the two notebooks' code and logs the output</td><td></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-2">J38-2</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-2">J38-2</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The Indonesia weights under both outcomes of the random step, the Mexico data files, and the column sums of Table 2</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-2">J38-2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-3">J38-3</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The Indonesia weights under both outcomes of the random step, the Mexico data files, and the column sums of Table 2</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-2">J38-2</a>, <a class="id" href="#J38-3">J38-3</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Each part of the supplementary information, the main-text figures against the published ones, the Kenya weights rebuilt from census counts in the replication files, and a formal test of the over-50 comparison</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-3">J38-3</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>

@@ -1,0 +1,30 @@
+Output of J38_6_allcountries_fbpopulation_datacleaning.py, run on 7 December 2026 with Python 3.12.11 in a folder holding only the posted files
+and the seven scripts of the set, after scripts 1 to 5 of the set.
+Run as: python3 J38_6_allcountries_fbpopulation_datacleaning.py  (exit status 0). The whole set was run again from a different working folder
+with each script's full path: exit status 0, same output.
+Package start-up messages are omitted.
+
+===== python3 J38_6_allcountries_fbpopulation_datacleaning.py =====
+./J38_6_allcountries_fbpopulation_datacleaning.py:88: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  return _pd.concat([self, other], ignore_index=ignore_index)
+2.1.4
+1.26.4
+3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:38:53) [Clang 18.1.8 ]
+genders: ['Female', 'Male']
+age_range_min: [18, 30, 50, 60]
+age_range_max: [29.0, 49.0, 59.0, nan]
+education_level: ['Associate degree', 'College grad', 'Doctorate degree', 'High school grad', 'In college', 'In grad school', 'In high school', 'Masters degree', 'Professional degree', 'Some college', 'Some grad school', 'Some high school', 'Unspecified']
+region: [2505, 2506, 2507, 2508, 2509, 2510, 2511, 2512, 2513, 2514, 2515, 2516, 2517, 2518, 2519, 2520, 2521, 2522, 2523, 2524, 2525, 2526, 2527, 2528, 2529, 2530, 2531, 2532, 2533, 2534, 2535, 2536]
+region_name: ['Aguascalientes', 'Baja California', 'Baja California Sur', 'Campeche', 'Chiapas', 'Chihuahua', 'Coahuila de Zaragoza', 'Colima', 'Distrito Federal', 'Durango', 'Guanajuato', 'Guerrero', 'Hidalgo', 'Jalisco', 'Michoacán de Ocampo', 'Morelos', 'México', 'Nayarit', 'Nuevo Leon', 'Oaxaca', 'Puebla', 'Querétaro Arteaga', 'Quintana Roo', 'San Luis Potosí', 'Sinaloa', 'Sonora', 'Tabasco', 'Tamaulipas', 'Tlaxcala', 'Veracruz', 'Yucatán', 'Zacatecas']
+age_range: ['18-29', '30-49', '50-59', '60+']
+ages_ranges: ['18-29', '30-49', '50-59', '60+']
+genders: ['Female', 'Male']
+scholarities: ["{u'name': u'Graduated', u'or': [3, 8, 9, 11]}", "{u'name': u'High School', u'or': [4, 5, 6, 10]}", "{u'name': u'In College', u'or': [2]}", "{u'name': u'In Grad School', u'or': [7]}", "{u'name': u'In High School', u'or': [1]}", "{u'name': u'No Degree', u'or': [13]}", "{u'name': u'Unspecified', u'or': [12]}"]
+ages_ranges: ['18-29', '30-49', '50-59', '60+']
+genders: ['Female', 'Male']
+scholarities: ["{'or': [10], 'name': 'Professional degree'}", "{'or': [11], 'name': 'Doctorate degree'}", "{'or': [12], 'name': 'Unspecified'}", "{'or': [13], 'name': 'Some high school'}", "{'or': [1], 'name': 'In high school'}", "{'or': [2], 'name': 'In college'}", "{'or': [3], 'name': 'College grad'}", "{'or': [4], 'name': 'High school grad'}", "{'or': [5], 'name': 'Some college'}", "{'or': [6], 'name': 'Associate degree'}", "{'or': [7], 'name': 'In grad school'}", "{'or': [8], 'name': 'Some grad school'}", "{'or': [9], 'name': 'Masters degree'}"]
+-> writing replication_output/data_exports/fig2_facebook_population.csv
+
+
+Files written by J38_6_allcountries_fbpopulation_datacleaning.py (all inside replication_output/):
+  data_exports/fig2_facebook_population.csv
