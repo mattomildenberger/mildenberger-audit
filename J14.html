@@ -151,7 +151,7 @@
 <dt>Audited edition</dt><dd>Published article, with its online appendix; 29 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>0ce378dc595ad2c87c51788219cd7bf9b468851cd98033d13e369e439fa83f22</code></dd>
 <dt>Data and code</dt><dd>The paper's replication data and scripts, and the study's files for the March 2015 survey</dd>
-<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
 </dl>
 <div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
 </div>
@@ -169,8 +169,8 @@
 <p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model. Where the paper compares two groups by eye, I ran the formal test of the difference.</p>
-<p>Not examined. The statement in footnote 92 that results are similar with other numbers of topics. The second topic model, in the online appendix, whose texts are not among the replication files. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model, and fitted that model again with 5 to 9 topics. I checked the appendix's second topic model against its fitted model from the study's files, the size of the scholars' poll against the poll's own published report, and the count of &quot;don't know&quot; answers against the raw 2014 survey. Where the paper compares two groups by eye, I ran the formal test of the difference.</p>
+<p>Not examined. The alternative method of choosing the number of topics that footnote 92 mentions. The original export of the congressional staff survey, which would settle its sample size (<a class="id" href="#J14-3">J14-3</a>). The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
@@ -189,6 +189,8 @@
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>Respondents were asked why other people think climate change is happening. In the answers, the science-based topic takes up 26 percent of the text written by respondents who do not themselves think climate change is happening, and 12 percent of the text written by those who do. The plotting code subtracts believers from non-believers, and the legend on the two lower panels reads as if it were the reverse. The upper right panel's legend is correct.</p>
+<p>The two lower panels of the appendix's Figure 5 carry the same reversed legend. No difference in those panels is distinguishable from zero, so nothing the appendix says is affected, and its two statements about topics 5 and 8 reproduce.</p>
+<p>Footnote 92 says results were similar with other numbers of topics. Fitted now with 5 to 9 topics, the pattern the paper describes is stable: the two prompts produce clearly different topics, and respondents who do and do not think climate change is happening differ on at most one topic. A science-based topic is the one that stands out at only one of the five topic numbers, so this one difference is specific to particular fits.</p>
 </div>
 <div class="part"><p class="lab">Corrected statement</p>
 <p>The one significant effect is that respondents who do not think climate change is happening are more likely to give a science-based reason when explaining why other people think it is.</p>
@@ -228,10 +230,10 @@
 <h3>The paper gives two different sample sizes for the survey of congressional staff, and the replication data hold a third.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Two printed sample sizes. The staff survey is printed as 108 and as 106 and the replication data hold 101; the scholars' poll is printed as 1,054 and the data hold 1,042. Which printed figures are right cannot be settled from the replication files, and Figures 6 and 7 reproduce from the replication data as published.</p>
+<p>One printed sample size that is not settled, and one that is. The staff survey is printed as 108 and as 106 and the replication data hold 101; which is right cannot be settled from the replication files. For the scholars' poll, the printed 1,054 is the number of respondents the poll's own report gives; the data file holds 1,042 of them. Figures 6 and 7 reproduce from the replication data as published.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. Which printed figures are right cannot be settled from the replication files.</p>
+<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. The poll's published report says that 1,054 scholars responded, so the printed figure describes the poll and the data file has twelve fewer.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -285,6 +287,10 @@
 <tr><td><code>05_checks.R</code></td><td>Formal tests of the comparisons the paper makes between groups</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-2">J14-2</a>, <a class="id" href="#J14-4">J14-4</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
 <tr><td><code>07_fig5_forty.R</code></td><td>The estimate described in the text as 40 per cent</td><td></td></tr>
+<tr><td><code>08_trip_public_record.py</code></td><td>The number of respondents in the scholars' poll, from the poll's own published report</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
+<tr><td><code>09_politician_topic_model.R</code></td><td>The appendix's second topic model, checked against its fitted model from the study's files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
+<tr><td><code>10_topic_numbers.R</code></td><td>The main topic model fitted with 5 to 9 topics</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
+<tr><td><code>11_dont_know_2014.R</code></td><td>The count of &quot;don't know&quot; answers in the raw 2014 survey</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>
