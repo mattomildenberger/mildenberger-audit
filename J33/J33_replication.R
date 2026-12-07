@@ -4,13 +4,13 @@
 #   "The role of rebates in public support for carbon taxes."
 #   Environmental Research Letters 17: 084040. doi:10.1088/1748-9326/ac8607
 #
-# This is the authors' replication script with the changes needed for it to run
+# This is the posted replication script with the changes needed for it to run
 # on any computer. No analysis has been changed. Every change is marked in the
 # file with a tag of the form "# [fix N]":
 #
 #   [fix 1]  The two survey files and three small input lists are read from a
 #            folder named data/ beside this script. The posted script pointed
-#            to folders on one author's computer.
+#            to folders that exist only on the computer it was written on.
 #   [fix 2]  Figures are written to a folder named figures/ beside this script.
 #   [fix 3]  The posted script opened a graphics window that exists only on a
 #            Mac (quartz). A stand-in of the same name, defined below, opens an
@@ -54,7 +54,7 @@ quartz <- function(width = 7, height = 7, ...) {
   grDevices::dev.control(displaylist = "enable")
 }
 
-# ----------------------- the authors' script follows -------------------------
+# ----------------------- the posted script follows ---------------------------
 
 library(foreign)
 library(plyr)
@@ -1509,5 +1509,5 @@ grid.arrange(uspartisan,swisspartisan, nrow=1)
 
 dev.copy2pdf(file=file.path(fig_dir, "partytreatmenteffects.pdf"))  # [fix 2]
 
-# ------------------------ end of the authors' script -------------------------
+# ------------------------- end of the posted script --------------------------
 graphics.off()   # close the off-screen pages opened by the stand-in above

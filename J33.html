@@ -146,9 +146,9 @@
 <dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/ac8607">10.1088/1748-9326/ac8607</a></dd>
 <dt>Audited edition</dt><dd>Published open-access article, with its six-page supplement; 10 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>d5886d65ae2cd8fd54fb42e810f89ef93d648a4926a52c800efef01deaa9779f</code></dd>
-<dt>Data and code</dt><dd>The two survey exports and the authors' replication script</dd>
+<dt>Data and code</dt><dd>The two survey exports and the posted replication script</dd>
 <dt>Companion</dt><dd><a href="J30.html">J30</a>, the 2022 <em>Nature Climate Change</em> paper on Canadian and Swiss rebate programmes</dd>
-<dt>Status of this page</dt><dd>Draft. A complete draft that has not yet been approved.</dd>
+<dt>Status of this page</dt><dd>Review complete, 6 December 2026. Entries may still be added or removed.</dd>
 </dl>
 <div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
 </div>
@@ -167,7 +167,7 @@
 <p>This page lists two corrections to the paper and two clarifications of its results.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the authors' replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
+<p>I reran the posted replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
 <p>Not examined. The calculator that produced each respondent's personal cost and rebate figures was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="corrections">Corrections</h2>
@@ -203,7 +203,7 @@
 <h3>The replication script posted with the paper does not run.</h3>
 </header>
 <div class="part"><p class="lab">The problem</p>
-<p>The script points to folders on one author's computer. A typo at line 210 stops it before it produces any result. One block that draws a figure fails under current software, and the script opens a graphics window that exists only on a Mac.</p>
+<p>The script points to folders that exist only on the computer it was written on. A typo at line 210 stops it before it produces any result. One block that draws a figure fails under current software, and the script opens a graphics window that exists only on a Mac.</p>
 </div>
 <div class="part"><p class="lab">What does not change</p>
 <p>With those points fixed, the script runs from start to finish and reproduces the paper's results. No reported number depended on the figure block that failed.</p>
@@ -295,7 +295,7 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The authors' script with the folder paths and the typo fixed</td><td><a class="id" href="#J33-C2">J33-C2</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The posted script with the folder paths and the typo fixed</td><td><a class="id" href="#J33-C2">J33-C2</a></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a class="id" href="#J33-C2">J33-C2</a></td></tr>
 <tr><td><code>02_key_numbers.R</code></td><td>Every percentage and difference the paper's text reports</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-R2">J33-R2</a></td></tr>
