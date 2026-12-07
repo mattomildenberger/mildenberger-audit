@@ -163,11 +163,11 @@
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of Canadians in five provinces, fielded in seven waves between February 2019 and July 2022 and analysed mainly in its July 2022 wave (1,008 respondents). It asks whether opposition to carbon pricing follows what the policy actually costs a household, or what people believe it costs and which party they support. It finds that Conservative voters are about 31 percentage points more likely to oppose carbon pricing than other voters, and that perceived costs predict opposition better than measures of actual cost exposure.</p>
-<p>On the numbers, this is a clean reproduction. The authors' scripts ran without changes. Every coefficient, standard error and significance mark in Table 1, 128 cells in all, matches the regenerated table, and the regenerated output files match those posted with the paper. No reported result is overturned.</p>
+<p>On the numbers, this is a clean reproduction. The posted scripts ran without changes. Every coefficient, standard error and significance mark in Table 1, 128 cells in all, matches the regenerated table, and the regenerated output files match those posted with the paper. No reported result is overturned.</p>
 <p>This page lists two corrections, both about how the analysis is described, and two clarifications. It rests on a first reproduction pass.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the authors' scripts on their data and compared the output with every number in the main text, with Table 1, and with the accuracy figures in the Figure 2 caption. I checked each model's sample against the sample the text describes, by survey wave and by province. Where a sentence compares models or summarises a result, I recomputed it for the variables and models the sentence names.</p>
+<p>I ran the posted scripts on the posted data and compared the output with every number in the main text, with Table 1, and with the accuracy figures in the Figure 2 caption. I checked each model's sample against the sample the text describes, by survey wave and by province. Where a sentence compares models or summarises a result, I recomputed it for the variables and models the sentence names.</p>
 <p>Not examined. The supplementary tables were not obtained, so they were not compared with the files that generate them. The plotted results in Figures 1 and 3 were not compared point by point with the published figures. Five figures in the text come from outside sources (provincial carbon costs, the share of fossil-fuelled vehicles, the share of revenue returned) and cannot be produced from the replication files. The construction of the survey file from the original survey exports is not in the replication files and was not checked. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="corrections">Corrections</h2>
@@ -295,13 +295,13 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00a_00_setup_original_patched.R</code></td><td>The authors' setup script, unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>00b_01_impute_original_patched.R</code></td><td>The authors' script that fills in answers from earlier survey waves, unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>00c_02_pca_original_patched.R</code></td><td>The authors' principal components script (Figure 1), unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>00d_03_regressions_original_patched.R</code></td><td>The authors' regression script (Table 1 and supplementary tables), unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>00e_04_trees_original_patched.R</code></td><td>The authors' decision tree and random forest script (Figures 2 and 3), unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>00f_05_robustness_original_patched.R</code></td><td>The authors' robustness script, unchanged apart from a header line</td><td></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs the authors' scripts step by step and logs every step that fails</td><td><a href="#summary">Summary</a></td></tr>
+<tr><td><code>00a_00_setup_original_patched.R</code></td><td>The posted setup script, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00b_01_impute_original_patched.R</code></td><td>The posted script that fills in answers from earlier survey waves, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00c_02_pca_original_patched.R</code></td><td>The posted principal components script (Figure 1), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00d_03_regressions_original_patched.R</code></td><td>The posted regression script (Table 1 and supplementary tables), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00e_04_trees_original_patched.R</code></td><td>The posted decision tree and random forest script (Figures 2 and 3), unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>00f_05_robustness_original_patched.R</code></td><td>The posted robustness script, unchanged apart from a header line</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the posted scripts step by step and logs every step that fails</td><td><a href="#summary">Summary</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by province and survey wave</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the paper against the regenerated output, including every cell of Table 1</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C2">J47-C2</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>Which survey waves each model draws on, the models refitted on July 2022 answers alone, the change from the perceived-costs model to the full model on a common sample, the driving and fuel-spending results, and the size of tree that cross-validation would choose</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J47-C1">J47-C1</a>, <a class="id" href="#J47-C2">J47-C2</a>, <a class="id" href="#J47-R1">J47-R1</a>, <a class="id" href="#J47-R2">J47-R2</a></td></tr>
