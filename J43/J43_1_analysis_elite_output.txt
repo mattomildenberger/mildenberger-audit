@@ -1,0 +1,452 @@
+Output of J43_1_analysis_elite.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files and this script.
+Run as: Rscript J43_1_analysis_elite.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+Package start-up messages and readr's column-type messages are omitted. No line of the script prints rows of data; nothing else is omitted.
+
+===== Rscript J43_1_analysis_elite.R =====
+Joining with `by = join_by(ResponseId)`
+Warning message:
+The `fatten` argument of `geom_pointrange()` is deprecated as of ggplot2 4.0.0.
+ℹ Please use the `size` aesthetic instead. 
+elite_main_index.pdf written
+
+Figure 1a: pooled estimates on the index (elite)
+                    term     estimate  std.error      p.value
+1  Easy to Trace Problem  0.037717697 0.01165141 1.272504e-03
+2        Simple Solution  0.066766930 0.01165244 1.578972e-08
+3       Prob. of Solving  0.062641657 0.01698749 2.466180e-04
+4 Easy to Trace Solution  0.038474790 0.01168285 1.047474e-03
+5       Neg. Side Effect -0.045078006 0.01174436 1.368071e-04
+6          Time to Solve -0.008995953 0.01990563 6.514797e-01
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:04
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Elite Experiment}} 
+  \label{tab:elite_main} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+DV & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+Ease & Easy to Trace Problem & $0.06$ & $0.02$ \\ 
+Ease & Simple Solution & $0.13$ & $0.02$ \\ 
+Ease & Prob. of Solving & $0.08$ & $0.03$ \\ 
+Ease & Easy to Trace Solution & $0.03$ & $0.02$ \\ 
+Ease & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+Ease & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+Electoral Impact & Easy to Trace Problem & $0.02$ & $0.02$ \\ 
+Electoral Impact & Simple Solution & $0.02$ & $0.02$ \\ 
+Electoral Impact & Prob. of Solving & $0.04$ & $0.02$ \\ 
+Electoral Impact & Easy to Trace Solution & $0.06$ & $0.02$ \\ 
+Electoral Impact & Neg. Side Effect & $$-$0.005$ & $0.02$ \\ 
+Electoral Impact & Time to Solve & $$-$0.02$ & $0.03$ \\ 
+Index & Easy to Trace Problem & $0.04$ & $0.01$ \\ 
+Index & Simple Solution & $0.07$ & $0.01$ \\ 
+Index & Prob. of Solving & $0.06$ & $0.02$ \\ 
+Index & Easy to Trace Solution & $0.04$ & $0.01$ \\ 
+Index & Neg. Side Effect & $$-$0.04$ & $0.01$ \\ 
+Index & Time to Solve & $$-$0.01$ & $0.02$ \\ 
+Likelihood & Easy to Trace Problem & $0.07$ & $0.02$ \\ 
+Likelihood & Simple Solution & $0.10$ & $0.02$ \\ 
+Likelihood & Prob. of Solving & $0.05$ & $0.03$ \\ 
+Likelihood & Easy to Trace Solution & $0.03$ & $0.02$ \\ 
+Likelihood & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+Likelihood & Time to Solve & $$-$0.01$ & $0.04$ \\ 
+Priority & Easy to Trace Problem & $0.02$ & $0.01$ \\ 
+Priority & Simple Solution & $0.04$ & $0.01$ \\ 
+Priority & Prob. of Solving & $0.06$ & $0.02$ \\ 
+Priority & Easy to Trace Solution & $0.02$ & $0.01$ \\ 
+Priority & Neg. Side Effect & $$-$0.05$ & $0.01$ \\ 
+Priority & Time to Solve & $$-$0.01$ & $0.02$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+elite_main.tex written
+elite_main_factor.tex written
+
+Reliability analysis   
+Call: psych::alpha(x = .)
+
+  raw_alpha std.alpha G6(smc) average_r S/N   ase mean   sd median_r
+      0.61      0.59    0.61      0.27 1.5 0.012 0.47 0.16     0.18
+
+    95% confidence boundaries 
+         lower alpha upper
+Feldt     0.59  0.61  0.63
+Duhachek  0.59  0.61  0.63
+
+ Reliability if an item is dropped:
+             raw_alpha std.alpha G6(smc) average_r  S/N alpha se  var.r med.r
+dv_ease           0.43      0.45    0.36      0.22 0.82    0.019 0.0055  0.21
+dv_likely         0.39      0.41    0.33      0.19 0.70    0.020 0.0083  0.14
+dv_priority       0.64      0.61    0.60      0.34 1.57    0.011 0.0889  0.21
+dv_elections      0.62      0.59    0.59      0.32 1.43    0.012 0.0989  0.15
+
+ Item statistics 
+               n raw.r std.r r.cor r.drop mean   sd
+dv_ease      715  0.78  0.73  0.68   0.52 0.40 0.25
+dv_likely    711  0.82  0.76  0.73   0.56 0.50 0.27
+dv_priority  694  0.52  0.59  0.32   0.24 0.60 0.20
+dv_elections 708  0.54  0.61  0.36   0.27 0.41 0.20
+
+Non missing response frequency for each item
+                0 0.25  0.5 0.75    1 miss
+dv_ease      0.11 0.42 0.28 0.14 0.05 0.74
+dv_likely    0.08 0.28 0.26 0.31 0.07 0.74
+dv_priority  0.05 0.05 0.38 0.53 0.00 0.75
+dv_elections 0.07 0.34 0.46 0.13 0.00 0.74
+                    PC1        PC2
+dv_ease      -0.6516229  0.2029521
+dv_likely    -0.7243657  0.1182174
+dv_priority  -0.1447737 -0.6915900
+dv_elections -0.1724021 -0.6830361
+                                  Estimate Std. Error    t value     Pr(>|t|)
+prob_traceeasy                  0.03718039 0.01168704  3.1813337 1.540422e-03
+simplicitysimple                0.06648143 0.01162421  5.7192233 1.676952e-08
+solve_prob                      0.06275124 0.01697236  3.6972613 2.375777e-04
+solu_traceeasy                  0.05128568 0.01666511  3.0774286 2.181590e-03
+cobenefitscosts                -0.03165516 0.01633788 -1.9375318 5.314161e-02
+time                           -0.00913054 0.01990272 -0.4587585 6.465710e-01
+solu_traceeasy:cobenefitscosts -0.02599286 0.02335503 -1.1129449 2.661705e-01
+                                  CI Lower     CI Upper  DF
+prob_traceeasy                  0.01422866 0.0601321164 610
+simplicitysimple                0.04365311 0.0893097521 610
+solve_prob                      0.02941990 0.0960825791 610
+solu_traceeasy                  0.01855773 0.0840136235 610
+cobenefitscosts                -0.06374048 0.0004301567 610
+time                           -0.04821670 0.0299556219 610
+solu_traceeasy:cobenefitscosts -0.07185889 0.0198731629 610
+# A tibble: 15 × 10
+# Groups:   name [5]
+   name      term  estimate std.error statistic p.value conf.low conf.high    df
+   <chr>     <chr>    <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl>
+ 1 dv_ease   solu…   0.0644    0.0279     2.31  0.0214   0.00960  0.119      635
+ 2 dv_ease   cobe…  -0.0289    0.0268    -1.08  0.282   -0.0815   0.0237     635
+ 3 dv_ease   solu…  -0.0634    0.0379    -1.67  0.0953  -0.138    0.0111     635
+ 4 dv_elect… solu…   0.0587    0.0228     2.58  0.0102   0.0140   0.103      629
+ 5 dv_elect… cobe…  -0.0119    0.0237    -0.499 0.618   -0.0585   0.0348     629
+ 6 dv_elect… solu…   0.0136    0.0311     0.438 0.661   -0.0474   0.0747     629
+ 7 dv_index  solu…   0.0513    0.0167     3.08  0.00218  0.0186   0.0840     610
+ 8 dv_index  cobe…  -0.0317    0.0163    -1.94  0.0531  -0.0637   0.000430   610
+ 9 dv_index  solu…  -0.0260    0.0234    -1.11  0.266   -0.0719   0.0199     610
+10 dv_likely solu…   0.0453    0.0283     1.60  0.111   -0.0104   0.101      631
+11 dv_likely cobe…  -0.0451    0.0290    -1.56  0.120   -0.102    0.0118     631
+12 dv_likely solu…  -0.0220    0.0417    -0.529 0.597   -0.104    0.0598     631
+13 dv_prior… solu…   0.0403    0.0193     2.09  0.0372   0.00239  0.0782     615
+14 dv_prior… cobe…  -0.0300    0.0203    -1.48  0.140   -0.0698   0.00983    615
+15 dv_prior… solu…  -0.0429    0.0289    -1.48  0.138   -0.0997   0.0139     615
+# ℹ 1 more variable: outcome <chr>
+# A tibble: 2 × 10
+  term     estimate std.error statistic p.value conf.low conf.high    df outcome
+  <chr>       <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl> <chr>  
+1 cobenef…  -0.0590    0.0168     -3.50 5.29e-4  -0.0921  -0.0258    313 dv_ind…
+2 cobenef…  -0.0305    0.0164     -1.86 6.39e-2  -0.0628   0.00178   290 dv_ind…
+# ℹ 1 more variable: solu_trace <chr>
+# A tibble: 10 × 11
+# Groups:   name [5]
+   name      term  estimate std.error statistic p.value conf.low conf.high    df
+   <chr>     <chr>    <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl>
+ 1 dv_ease   solu…  6.56e-2    0.0282    2.33   2.05e-2  0.0102     0.121    319
+ 2 dv_ease   solu…  4.88e-4    0.0260    0.0188 9.85e-1 -0.0507     0.0517   309
+ 3 dv_elect… solu…  5.99e-2    0.0230    2.61   9.46e-3  0.0148     0.105    316
+ 4 dv_elect… solu…  7.27e-2    0.0212    3.43   6.90e-4  0.0310     0.114    306
+ 5 dv_index  solu…  5.26e-2    0.0168    3.13   1.89e-3  0.0196     0.0857   307
+ 6 dv_index  solu…  2.48e-2    0.0165    1.50   1.34e-1 -0.00770    0.0574   296
+ 7 dv_likely solu…  4.62e-2    0.0285    1.62   1.06e-1 -0.00993    0.102    316
+ 8 dv_likely solu…  2.14e-2    0.0309    0.693  4.89e-1 -0.0394     0.0823   308
+ 9 dv_prior… solu…  4.19e-2    0.0195    2.15   3.24e-2  0.00354    0.0803   310
+10 dv_prior… solu… -2.58e-3    0.0215   -0.120  9.04e-1 -0.0448     0.0397   298
+# ℹ 2 more variables: outcome <chr>, cobenefits <chr>
+# A tibble: 2 × 10
+  term     estimate std.error statistic p.value conf.low conf.high    df outcome
+  <chr>       <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl> <chr>  
+1 solu_tr…   0.0248    0.0165      1.50 0.134   -0.00770    0.0574   296 dv_ind…
+2 solu_tr…   0.0526    0.0168      3.13 0.00189  0.0196     0.0857   307 dv_ind…
+# ℹ 1 more variable: cobenefits <chr>
+# A tibble: 15 × 10
+# Groups:   name [5]
+   name      term  estimate std.error statistic p.value conf.low conf.high    df
+   <chr>     <chr>    <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl>
+ 1 dv_ease   cobe…  -0.0289    0.0268    -1.08  0.282   -0.0815   0.0237     635
+ 2 dv_ease   solu…   0.0644    0.0279     2.31  0.0214   0.00960  0.119      635
+ 3 dv_ease   cobe…  -0.0634    0.0379    -1.67  0.0953  -0.138    0.0111     635
+ 4 dv_elect… cobe…  -0.0119    0.0237    -0.499 0.618   -0.0585   0.0348     629
+ 5 dv_elect… solu…   0.0587    0.0228     2.58  0.0102   0.0140   0.103      629
+ 6 dv_elect… cobe…   0.0136    0.0311     0.438 0.661   -0.0474   0.0747     629
+ 7 dv_index  cobe…  -0.0317    0.0163    -1.94  0.0531  -0.0637   0.000430   610
+ 8 dv_index  solu…   0.0513    0.0167     3.08  0.00218  0.0186   0.0840     610
+ 9 dv_index  cobe…  -0.0260    0.0234    -1.11  0.266   -0.0719   0.0199     610
+10 dv_likely cobe…  -0.0451    0.0290    -1.56  0.120   -0.102    0.0118     631
+11 dv_likely solu…   0.0453    0.0283     1.60  0.111   -0.0104   0.101      631
+12 dv_likely cobe…  -0.0220    0.0417    -0.529 0.597   -0.104    0.0598     631
+13 dv_prior… cobe…  -0.0300    0.0203    -1.48  0.140   -0.0698   0.00983    615
+14 dv_prior… solu…   0.0403    0.0193     2.09  0.0372   0.00239  0.0782     615
+15 dv_prior… cobe…  -0.0429    0.0289    -1.48  0.138   -0.0997   0.0139     615
+# ℹ 1 more variable: outcome <chr>
+# A tibble: 15 × 10
+# Groups:   name [5]
+   name      term  estimate std.error statistic p.value conf.low conf.high    df
+   <chr>     <chr>    <dbl>     <dbl>     <dbl>   <dbl>    <dbl>     <dbl> <dbl>
+ 1 dv_ease   prob…  0.0632     0.0267     2.37  0.0180   0.0109     0.116    635
+ 2 dv_ease   solu…  0.0387     0.0261     1.48  0.139   -0.0126     0.0900   635
+ 3 dv_ease   prob… -0.0118     0.0382    -0.308 0.758   -0.0868     0.0633   635
+ 4 dv_elect… prob…  0.0153     0.0236     0.646 0.518   -0.0311     0.0617   629
+ 5 dv_elect… solu…  0.0618     0.0209     2.96  0.00320  0.0208     0.103    629
+ 6 dv_elect… prob…  0.00774    0.0312     0.248 0.804   -0.0534     0.0689   629
+ 7 dv_index  prob…  0.0403     0.0163     2.48  0.0134   0.00839    0.0722   610
+ 8 dv_index  solu…  0.0409     0.0154     2.66  0.00808  0.0107     0.0711   610
+ 9 dv_index  prob… -0.00500    0.0235    -0.213 0.832   -0.0511     0.0411   610
+10 dv_likely prob…  0.0836     0.0289     2.89  0.00396  0.0268     0.140    631
+11 dv_likely solu…  0.0498     0.0287     1.74  0.0830  -0.00651    0.106    631
+12 dv_likely prob… -0.0324     0.0417    -0.778 0.437   -0.114      0.0494   631
+13 dv_prior… prob…  0.00677    0.0201     0.337 0.736   -0.0327     0.0462   615
+14 dv_prior… solu…  0.00739    0.0189     0.391 0.696   -0.0297     0.0445   615
+15 dv_prior… prob…  0.0248     0.0285     0.869 0.385   -0.0312     0.0807   615
+# ℹ 1 more variable: outcome <chr>
+The table was written to the file './output/elite_interactions.tex'.
+
+elite_interactions.tex written
+elite_covar.pdf written
+The table was written to the file './output/elite_main_covar.tex'.
+
+elite_main_covar.tex written
+elite_role.pdf written
+elite_role.tex written
+elite_party.pdf written
+party_int.tex written
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:06
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Elite Experiment by Party}} 
+  \label{tab:elite_party} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+DV & PID & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+Ease & D & Easy to Trace Problem & $0.08$ & $0.03$ \\ 
+Ease & D & Simple Solution & $0.14$ & $0.03$ \\ 
+Ease & D & Prob. of Solving & $0.06$ & $0.04$ \\ 
+Ease & D & Easy to Trace Solution & $0.03$ & $0.03$ \\ 
+Ease & D & Neg. Side Effect & $$-$0.06$ & $0.03$ \\ 
+Ease & D & Time to Solve & $0.03$ & $0.04$ \\ 
+Ease & R & Easy to Trace Problem & $0.01$ & $0.04$ \\ 
+Ease & R & Simple Solution & $0.12$ & $0.04$ \\ 
+Ease & R & Prob. of Solving & $0.13$ & $0.05$ \\ 
+Ease & R & Easy to Trace Solution & $0.005$ & $0.04$ \\ 
+Ease & R & Neg. Side Effect & $$-$0.06$ & $0.04$ \\ 
+Ease & R & Time to Solve & $0.03$ & $0.06$ \\ 
+Electoral Impact & D & Easy to Trace Problem & $0.03$ & $0.02$ \\ 
+Electoral Impact & D & Simple Solution & $0.01$ & $0.02$ \\ 
+Electoral Impact & D & Prob. of Solving & $0.03$ & $0.03$ \\ 
+Electoral Impact & D & Easy to Trace Solution & $0.06$ & $0.02$ \\ 
+Electoral Impact & D & Neg. Side Effect & $$-$0.003$ & $0.02$ \\ 
+Electoral Impact & D & Time to Solve & $$-$0.04$ & $0.03$ \\ 
+Electoral Impact & R & Easy to Trace Problem & $$-$0.01$ & $0.03$ \\ 
+Electoral Impact & R & Simple Solution & $$-$0.01$ & $0.03$ \\ 
+Electoral Impact & R & Prob. of Solving & $0.10$ & $0.04$ \\ 
+Electoral Impact & R & Easy to Trace Solution & $0.04$ & $0.03$ \\ 
+Electoral Impact & R & Neg. Side Effect & $$-$0.03$ & $0.03$ \\ 
+Electoral Impact & R & Time to Solve & $0.09$ & $0.05$ \\ 
+Index & D & Easy to Trace Problem & $0.05$ & $0.01$ \\ 
+Index & D & Simple Solution & $0.07$ & $0.01$ \\ 
+Index & D & Prob. of Solving & $0.05$ & $0.02$ \\ 
+Index & D & Easy to Trace Solution & $0.04$ & $0.01$ \\ 
+Index & D & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+Index & D & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+Index & R & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+Index & R & Simple Solution & $0.05$ & $0.02$ \\ 
+Index & R & Prob. of Solving & $0.11$ & $0.03$ \\ 
+Index & R & Easy to Trace Solution & $0.01$ & $0.02$ \\ 
+Index & R & Neg. Side Effect & $$-$0.05$ & $0.02$ \\ 
+Index & R & Time to Solve & $0.03$ & $0.04$ \\ 
+Likelihood & D & Easy to Trace Problem & $0.08$ & $0.03$ \\ 
+Likelihood & D & Simple Solution & $0.09$ & $0.03$ \\ 
+Likelihood & D & Prob. of Solving & $0.03$ & $0.04$ \\ 
+Likelihood & D & Easy to Trace Solution & $0.06$ & $0.03$ \\ 
+Likelihood & D & Neg. Side Effect & $$-$0.05$ & $0.03$ \\ 
+Likelihood & D & Time to Solve & $$-$0.01$ & $0.05$ \\ 
+Likelihood & R & Easy to Trace Problem & $0.02$ & $0.04$ \\ 
+Likelihood & R & Simple Solution & $0.08$ & $0.04$ \\ 
+Likelihood & R & Prob. of Solving & $0.10$ & $0.05$ \\ 
+Likelihood & R & Easy to Trace Solution & $$-$0.03$ & $0.04$ \\ 
+Likelihood & R & Neg. Side Effect & $$-$0.05$ & $0.04$ \\ 
+Likelihood & R & Time to Solve & $0.02$ & $0.06$ \\ 
+Priority & D & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+Priority & D & Simple Solution & $0.03$ & $0.02$ \\ 
+Priority & D & Prob. of Solving & $0.05$ & $0.03$ \\ 
+Priority & D & Easy to Trace Solution & $0.003$ & $0.02$ \\ 
+Priority & D & Neg. Side Effect & $$-$0.07$ & $0.02$ \\ 
+Priority & D & Time to Solve & $$-$0.03$ & $0.03$ \\ 
+Priority & R & Easy to Trace Problem & $0.03$ & $0.03$ \\ 
+Priority & R & Simple Solution & $0.03$ & $0.03$ \\ 
+Priority & R & Prob. of Solving & $0.09$ & $0.04$ \\ 
+Priority & R & Easy to Trace Solution & $0.02$ & $0.03$ \\ 
+Priority & R & Neg. Side Effect & $$-$0.05$ & $0.03$ \\ 
+Priority & R & Time to Solve & $0.004$ & $0.05$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+elite_party.tex written
+elite_competitive.pdf written
+Warning message:
+There were 17 warnings in `mutate()`.
+The first warning was:
+ℹ In argument: `margin2 = as.numeric(str_remove_all(reelect_margin,
+  "^((?![0-9]).)*$"))`.
+ℹ In row 22.
+Caused by warning:
+! NAs introduced by coercion
+ℹ Run `dplyr::last_dplyr_warnings()` to see the 16 remaining warnings. 
+elite_competitive_second_definition.pdf written
+elite_issue.pdf written
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:07
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Elite Experiment by Issue}} 
+  \label{tab:elite_issue} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+issue & DV & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+farm & Ease & Easy to Trace Problem & $0.08$ & $0.04$ \\ 
+farm & Ease & Simple Solution & $0.23$ & $0.04$ \\ 
+farm & Ease & Prob. of Solving & $0.07$ & $0.05$ \\ 
+farm & Ease & Easy to Trace Solution & $0.02$ & $0.04$ \\ 
+farm & Ease & Neg. Side Effect & $$-$0.03$ & $0.04$ \\ 
+farm & Ease & Time to Solve & $$-$0.01$ & $0.05$ \\ 
+healthcare & Ease & Easy to Trace Problem & $$-$0.02$ & $0.04$ \\ 
+healthcare & Ease & Simple Solution & $0.13$ & $0.04$ \\ 
+healthcare & Ease & Prob. of Solving & $0.09$ & $0.05$ \\ 
+healthcare & Ease & Easy to Trace Solution & $$-$0.004$ & $0.04$ \\ 
+healthcare & Ease & Neg. Side Effect & $$-$0.08$ & $0.04$ \\ 
+healthcare & Ease & Time to Solve & $0.05$ & $0.07$ \\ 
+power plant & Ease & Easy to Trace Problem & $0.14$ & $0.04$ \\ 
+power plant & Ease & Simple Solution & $0.09$ & $0.04$ \\ 
+power plant & Ease & Prob. of Solving & $0.10$ & $0.06$ \\ 
+power plant & Ease & Easy to Trace Solution & $0.07$ & $0.04$ \\ 
+power plant & Ease & Neg. Side Effect & $$-$0.06$ & $0.04$ \\ 
+power plant & Ease & Time to Solve & $0.005$ & $0.05$ \\ 
+tax & Ease & Easy to Trace Problem & $$-$0.01$ & $0.04$ \\ 
+tax & Ease & Simple Solution & $0.04$ & $0.04$ \\ 
+tax & Ease & Prob. of Solving & $0.09$ & $0.06$ \\ 
+tax & Ease & Easy to Trace Solution & $0.01$ & $0.04$ \\ 
+tax & Ease & Neg. Side Effect & $$-$0.07$ & $0.04$ \\ 
+tax & Ease & Time to Solve & $$-$0.14$ & $0.09$ \\ 
+farm & Electoral Impact & Easy to Trace Problem & $0.03$ & $0.03$ \\ 
+farm & Electoral Impact & Simple Solution & $0.07$ & $0.03$ \\ 
+farm & Electoral Impact & Prob. of Solving & $$-$0.01$ & $0.04$ \\ 
+farm & Electoral Impact & Easy to Trace Solution & $0.09$ & $0.03$ \\ 
+farm & Electoral Impact & Neg. Side Effect & $$-$0.04$ & $0.03$ \\ 
+farm & Electoral Impact & Time to Solve & $$-$0.01$ & $0.04$ \\ 
+healthcare & Electoral Impact & Easy to Trace Problem & $$-$0.04$ & $0.04$ \\ 
+healthcare & Electoral Impact & Simple Solution & $$-$0.05$ & $0.04$ \\ 
+healthcare & Electoral Impact & Prob. of Solving & $0.05$ & $0.05$ \\ 
+healthcare & Electoral Impact & Easy to Trace Solution & $0.04$ & $0.04$ \\ 
+healthcare & Electoral Impact & Neg. Side Effect & $0.01$ & $0.04$ \\ 
+healthcare & Electoral Impact & Time to Solve & $0.11$ & $0.07$ \\ 
+power plant & Electoral Impact & Easy to Trace Problem & $0.05$ & $0.03$ \\ 
+power plant & Electoral Impact & Simple Solution & $0.04$ & $0.03$ \\ 
+power plant & Electoral Impact & Prob. of Solving & $0.05$ & $0.05$ \\ 
+power plant & Electoral Impact & Easy to Trace Solution & $0.06$ & $0.03$ \\ 
+power plant & Electoral Impact & Neg. Side Effect & $0.01$ & $0.03$ \\ 
+power plant & Electoral Impact & Time to Solve & $$-$0.03$ & $0.04$ \\ 
+tax & Electoral Impact & Easy to Trace Problem & $0.03$ & $0.03$ \\ 
+tax & Electoral Impact & Simple Solution & $$-$0.02$ & $0.03$ \\ 
+tax & Electoral Impact & Prob. of Solving & $0.11$ & $0.04$ \\ 
+tax & Electoral Impact & Easy to Trace Solution & $0.07$ & $0.03$ \\ 
+tax & Electoral Impact & Neg. Side Effect & $0.01$ & $0.03$ \\ 
+tax & Electoral Impact & Time to Solve & $$-$0.16$ & $0.06$ \\ 
+farm & Index & Easy to Trace Problem & $0.05$ & $0.02$ \\ 
+farm & Index & Simple Solution & $0.14$ & $0.02$ \\ 
+farm & Index & Prob. of Solving & $0.05$ & $0.03$ \\ 
+farm & Index & Easy to Trace Solution & $0.04$ & $0.02$ \\ 
+farm & Index & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+farm & Index & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+healthcare & Index & Easy to Trace Problem & $$-$0.01$ & $0.02$ \\ 
+healthcare & Index & Simple Solution & $0.04$ & $0.02$ \\ 
+healthcare & Index & Prob. of Solving & $0.09$ & $0.03$ \\ 
+healthcare & Index & Easy to Trace Solution & $0.01$ & $0.02$ \\ 
+healthcare & Index & Neg. Side Effect & $$-$0.07$ & $0.02$ \\ 
+healthcare & Index & Time to Solve & $0.08$ & $0.04$ \\ 
+power plant & Index & Easy to Trace Problem & $0.09$ & $0.02$ \\ 
+power plant & Index & Simple Solution & $0.06$ & $0.02$ \\ 
+power plant & Index & Prob. of Solving & $0.05$ & $0.04$ \\ 
+power plant & Index & Easy to Trace Solution & $0.05$ & $0.02$ \\ 
+power plant & Index & Neg. Side Effect & $$-$0.03$ & $0.02$ \\ 
+power plant & Index & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+tax & Index & Easy to Trace Problem & $0.02$ & $0.02$ \\ 
+tax & Index & Simple Solution & $0.01$ & $0.02$ \\ 
+tax & Index & Prob. of Solving & $0.08$ & $0.04$ \\ 
+tax & Index & Easy to Trace Solution & $0.05$ & $0.03$ \\ 
+tax & Index & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+tax & Index & Time to Solve & $$-$0.10$ & $0.05$ \\ 
+farm & Likelihood & Easy to Trace Problem & $0.09$ & $0.04$ \\ 
+farm & Likelihood & Simple Solution & $0.22$ & $0.04$ \\ 
+farm & Likelihood & Prob. of Solving & $0.02$ & $0.06$ \\ 
+farm & Likelihood & Easy to Trace Solution & $0.01$ & $0.04$ \\ 
+farm & Likelihood & Neg. Side Effect & $$-$0.02$ & $0.04$ \\ 
+farm & Likelihood & Time to Solve & $$-$0.01$ & $0.06$ \\ 
+healthcare & Likelihood & Easy to Trace Problem & $0.03$ & $0.04$ \\ 
+healthcare & Likelihood & Simple Solution & $0.07$ & $0.04$ \\ 
+healthcare & Likelihood & Prob. of Solving & $0.10$ & $0.06$ \\ 
+healthcare & Likelihood & Easy to Trace Solution & $$-$0.04$ & $0.04$ \\ 
+healthcare & Likelihood & Neg. Side Effect & $$-$0.09$ & $0.04$ \\ 
+healthcare & Likelihood & Time to Solve & $0.06$ & $0.08$ \\ 
+power plant & Likelihood & Easy to Trace Problem & $0.13$ & $0.04$ \\ 
+power plant & Likelihood & Simple Solution & $0.06$ & $0.04$ \\ 
+power plant & Likelihood & Prob. of Solving & $0.03$ & $0.06$ \\ 
+power plant & Likelihood & Easy to Trace Solution & $0.08$ & $0.04$ \\ 
+power plant & Likelihood & Neg. Side Effect & $$-$0.07$ & $0.04$ \\ 
+power plant & Likelihood & Time to Solve & $$-$0.03$ & $0.06$ \\ 
+tax & Likelihood & Easy to Trace Problem & $$-$0.002$ & $0.05$ \\ 
+tax & Likelihood & Simple Solution & $0.01$ & $0.05$ \\ 
+tax & Likelihood & Prob. of Solving & $0.07$ & $0.06$ \\ 
+tax & Likelihood & Easy to Trace Solution & $0.07$ & $0.05$ \\ 
+tax & Likelihood & Neg. Side Effect & $$-$0.06$ & $0.04$ \\ 
+tax & Likelihood & Time to Solve & $$-$0.03$ & $0.10$ \\ 
+farm & Priority & Easy to Trace Problem & $0.001$ & $0.03$ \\ 
+farm & Priority & Simple Solution & $0.06$ & $0.03$ \\ 
+farm & Priority & Prob. of Solving & $0.10$ & $0.04$ \\ 
+farm & Priority & Easy to Trace Solution & $0.03$ & $0.03$ \\ 
+farm & Priority & Neg. Side Effect & $$-$0.06$ & $0.03$ \\ 
+farm & Priority & Time to Solve & $$-$0.02$ & $0.04$ \\ 
+healthcare & Priority & Easy to Trace Problem & $$-$0.01$ & $0.03$ \\ 
+healthcare & Priority & Simple Solution & $$-$0.01$ & $0.03$ \\ 
+healthcare & Priority & Prob. of Solving & $0.12$ & $0.05$ \\ 
+healthcare & Priority & Easy to Trace Solution & $0.04$ & $0.03$ \\ 
+healthcare & Priority & Neg. Side Effect & $$-$0.12$ & $0.04$ \\ 
+healthcare & Priority & Time to Solve & $0.09$ & $0.07$ \\ 
+power plant & Priority & Easy to Trace Problem & $0.04$ & $0.02$ \\ 
+power plant & Priority & Simple Solution & $0.05$ & $0.02$ \\ 
+power plant & Priority & Prob. of Solving & $$-$0.003$ & $0.03$ \\ 
+power plant & Priority & Easy to Trace Solution & $$-$0.003$ & $0.02$ \\ 
+power plant & Priority & Neg. Side Effect & $$-$0.02$ & $0.02$ \\ 
+power plant & Priority & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+tax & Priority & Easy to Trace Problem & $0.06$ & $0.03$ \\ 
+tax & Priority & Simple Solution & $0.03$ & $0.03$ \\ 
+tax & Priority & Prob. of Solving & $0.06$ & $0.05$ \\ 
+tax & Priority & Easy to Trace Solution & $0.02$ & $0.04$ \\ 
+tax & Priority & Neg. Side Effect & $$-$0.03$ & $0.04$ \\ 
+tax & Priority & Time to Solve & $$-$0.05$ & $0.07$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+elite_issue.tex written
+
+===== Files written to output/ (15) =====
+elite_competitive.pdf  (6645 bytes)
+elite_competitive_second_definition.pdf  (6668 bytes)
+elite_covar.pdf  (13714 bytes)
+elite_interactions.tex  (1262 bytes)
+elite_issue.pdf  (8227 bytes)
+elite_issue.tex  (8037 bytes)
+elite_main.tex  (2049 bytes)
+elite_main_covar.tex  (1899 bytes)
+elite_main_factor.tex  (1852 bytes)
+elite_main_index.pdf  (7748 bytes)
+elite_party.pdf  (6629 bytes)
+elite_party.tex  (3883 bytes)
+elite_role.pdf  (6677 bytes)
+elite_role.tex  (4387 bytes)
+party_int.tex  (1163 bytes)

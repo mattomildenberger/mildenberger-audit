@@ -148,9 +148,9 @@
 <p class="cite">Matto Mildenberger and Alexander Sahn (2025). <em>Legislative Studies Quarterly</em> 50: e70036.</p>
 <dl class="meta">
 <dt>DOI</dt><dd><a href="https://doi.org/10.1111/lsq.70036">10.1111/lsq.70036</a></dd>
-<dt>Audited edition</dt><dd>Published article, with its supplementary information; 8 pages in the audited file</dd>
+<dt>Audited edition</dt><dd>Published article, with its Supporting Information (sections A to H, Tables 1 to 14); 8 pages in the audited file</dd>
 <dt>SHA-256 of the audited file</dt><dd><code>2a69da32ccc4272e865d9641bc4cfc9d41ce183447d66428d2938ef7479becba</code></dd>
-<dt>Data and code</dt><dd>The paper's replication data and scripts</dd>
+<dt>Data and code</dt><dd>The paper's posted replication data and scripts</dd>
 <dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
 </dl>
 <div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
@@ -160,27 +160,29 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (3)</li>
+<li><a href="#notes">Notes</a> (8)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports two survey experiments. One was run on 688 state legislators and legislative staff, the other on a public sample of 1,250. Respondents read short descriptions of policy proposals whose features were varied at random, including whether the problem and its solution could be traced to legislators' actions, how simple the solution was, and how long it would take to work. They then rated each proposal.</p>
-<p>This page has three notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>The paper reports two survey experiments. One was run in 2017 on 688 state legislators and legislative staff, the other in 2021 on a public sample of 1,250. Respondents read short descriptions of policy proposals whose features were varied at random: whether the problem and its solution could be traced to legislators' actions, how simple the solution was, how likely it was to work, whether it raised or lowered prices, and how long it would take. They then rated each proposal.</p>
+<p>The paper's central elite results reproduce exactly on the posted replication files: legislators and staff favour proposals whose problem and whose solution are easy to trace, by about 4 points on the paper's index of support. So do every main-text figure and every table in the Supporting Information but one. One coding error changes the paper's result on time to solve among elites, and leaves the traceability results where they were (<a class="id" href="#J43-1">J43-1</a>). A pooled effect on the elite index is estimated with a standard error of about 0.011, enough for effects of the size reported. A difference between the two samples is estimated with a standard error of about 0.015, and differences between elite subgroups, which rest on 186 to 350 respondents each, less precisely still. The paper's comparisons of that kind are where its samples carry least, and several of them are suggestive rather than established.</p>
+<p>This page has eight notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's models from its replication data and compared the output with the numbers in the text and figures. I reconciled every sample size the paper prints, and tabulated every level of every randomised feature in each vignette. I ran the analysis as it was registered before the study. Where the paper compares the two samples, or two subgroups, by setting their results side by side, I ran the formal test of the difference.</p>
-<p>Not examined. The other experiments carried in the same surveys. The works the paper cites were not read against the sentences that cite them.</p>
+<p>I reran the paper's models on its posted replication files and compared the output with the numbers in the text and figures. I reconciled every sample size the paper prints, checked the completeness of every variable after the posted cleaning, and tabulated every level of every randomised feature in each vignette. I ran the analysis as it was registered before the study. Where the paper compares the two samples, two subgroups or the four issues by setting their results side by side, I ran the formal test of the difference. I ran the posted scripts as posted.</p>
+<p>The Supporting Information has eight parts, A to H, and all are covered. In A, this study's row of Table 1 reproduces, and the sample columns of Tables 2 and 3 were recomputed. Table 4 in B reproduces cell by cell. The vignette wording in C was read against the code and the instrument in the pre-analysis plan, and the deviations in D against the plan and the code. The covariate figure in E was compared with the posted code's output. The results by issue in F were recomputed and their comparisons tested. Every table in G was compared cell by cell: Tables 5 to 8 and 10 to 14 reproduce, and Table 9 reproduces in part (<a class="id" href="#J43-7">J43-7</a>). Section H, the statement on human-subjects research, was read only. Findings from the supplement are in <a class="id" href="#J43-1">J43-1</a>, <a class="id" href="#J43-4">J43-4</a>, <a class="id" href="#J43-6">J43-6</a>, <a class="id" href="#J43-7">J43-7</a> and <a class="id" href="#J43-3">J43-3</a>.</p>
+<p>Not examined. The population columns of SI Tables 2 and 3 need the purchased lists of legislators and staffers and Squire's 2015 professionalism scores, which are not among the posted files, so the paper's statement that the only notable imbalance against the sampling frame is region was not checked; the rows for gender, ideology, chamber and region were not recomputed. The Ease, Likelihood and Priority rows of SI Table 9 could not be produced (<a class="id" href="#J43-7">J43-7</a>). The other experiments carried in the same surveys were not examined. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J43-1">
 <header>
 <span class="id"><a href="#J43-1">J43-1</a></span>
-<h3>A coding error left 67 of the 688 elite respondents out of every model. With them included, a longer time to solve the problem modestly lowers elite support for a policy, where the paper reports no effect.</h3>
+<h3>A coding error left 67 of the 688 elite respondents out of every model. With them included, a longer time to solve modestly lowers elite support for a policy, where the paper reports no effect; the traceability results do not change.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One result for elites. With all 688 elite respondents included, a longer time to see results modestly lowers elite support for a policy, as it does in the public, where the paper reports no effect; three sentences change with it. The estimates for traceability and the other features move by no more than a few thousandths and every stated result for them stands, and the public-sample results are unaffected.</p>
+<p>One result for elites, and three sentences. With all 688 elite respondents included, a policy that takes fifteen years rather than six months to work draws somewhat less elite support, about as much less as it does in the public. The paper reports no effect. This is evidence of a modest effect, not a certainty. The estimates for traceability and every other feature move by no more than six thousandths, every stated result for them stands, and the public-sample results are unaffected.</p>
 </div>
 <div class="part"><p class="lab">As printed · Results</p>
 <blockquote>
@@ -188,11 +190,14 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Two of the four vignettes describe the longest time horizon as &quot;fifteen years or more&quot;. The other two write it as &quot;15 years or more&quot;. The analysis code for the elite sample recognised only the second spelling. The 67 elite respondents who were assigned the longest horizon in the healthcare and tax vignettes were therefore treated as missing and dropped from every model, which ran on 621 respondents. The code for the public sample recognised both spellings.</p>
-<p>With all 688 included, moving from six months to fifteen years lowers elite support by 0.036 on the paper's index of policy support (s.e. 0.017, P 0.03). The published estimate is −0.009 (P 0.65). The estimate is negative on each of the four separate outcomes. The tax vignette remains the one with a clear effect of time on its own.</p>
+<p>The study used two vignette structures. In the instrument, the pollution vignettes word the longest time horizon &quot;15 years or more&quot; and the employment vignettes, on healthcare and tax, word it &quot;fifteen years or more&quot;. SI C prints the first wording for both. The posted elite code recognised only the first spelling. The 67 elite respondents assigned the longest horizon in the healthcare and tax vignettes, 36 and 31, therefore have no value for time and drop out of every model, which runs on 621. The public code recognised both spellings.</p>
+<p>With all 688 included, moving from six months to fifteen years lowers elite support by 0.036 on the paper's index (standard error 0.017, P 0.029). The published estimate is −0.009 (P 0.65). The estimate is negative on each of the four separate outcomes, from −0.031 to −0.044, each less certain on its own. The tax vignette remains the one with the clearest effect of time on its own, as the paper says. The time rows of SI Table 8 rest on the same coding.</p>
 </div>
 <div class="part"><p class="lab">Corrected statement</p>
-<p>Longer time horizons modestly reduce support among elites, as they do in the public sample (−0.030, P 0.02). The two groups do not differ on this feature (P 0.56). Three sentences change with it: the one quoted above; the statement in the introduction that the time horizon did not affect support in either group; and the sentence in the Results that begins &quot;Unlike elites, the public appears more sensitive to the timeframe&quot;. The corrected result matches the hypothesis registered before the study.</p>
+<blockquote>
+<p>Longer time horizons modestly reduce support among elites, as they do in the public sample (−0.030, P 0.02). The two groups do not differ on this feature.</p>
+</blockquote>
+<p>The difference between the groups is +0.013 (P 0.55). Three sentences change with it: the one quoted above; the introduction's statement that the time horizon &quot;did not impact policy support among either group&quot;, which also differs from the paper's own public estimate; and the sentence in the Results that begins &quot;Unlike elites, the public appears more sensitive to the timeframe&quot;. The corrected result matches the hypothesis registered before the study.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -201,10 +206,10 @@
 <article class="entry" id="J43-2">
 <header>
 <span class="id"><a href="#J43-2">J43-2</a></span>
-<h3>The paper compares elites with the public by setting the two samples' results side by side. Tested directly, the two groups differ on solution traceability and on simplicity. The difference on problem traceability is not conclusive.</h3>
+<h3>The paper compares elites with the public by setting the two samples' results side by side. Tested directly, the two groups differ on solution traceability and on simplicity; on problem traceability the difference is in the stated direction but not established.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read the abstract's comparison of elites and the public. Tested directly, the gap between them is clear for solution traceability, and elites favour simple solutions more strongly than the public; for problem traceability the public estimate is smaller than the elite one, but the gap could be chance. Each statement in the abstract describes its own sample accurately, and no result the paper reports changes.</p>
+<p>How to read the abstract's comparison of elites and the public. Tested directly, the gap between them is clear for solution traceability. For problem traceability the public estimate is smaller than the elite one, but the gap could be chance. Elites favour simple solutions several times more strongly than the public, where the abstract says the two share similar preferences on features other than traceability. Each statement in the abstract describes its own sample accurately, and no estimate the paper reports changes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
@@ -212,7 +217,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The table gives, for each feature, how much its effect on the support index differs between the two samples, with the test of that difference. The elite estimates use the corrected coding from <a class="id" href="#J43-1">J43-1</a>.</p>
+<p>The table gives, for each feature, how much its effect on the support index differs between the two samples, with the test of that difference. The elite estimates use the corrected coding from <a class="id" href="#J43-1">J43-1</a>; with the paper's coding, the figures for problem and solution traceability are −0.024 (P 0.11) and −0.046 (P 0.002).</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -225,7 +230,7 @@
 <tr>
 <td>Problem traceability</td>
 <td>−0.022</td>
-<td>0.14</td>
+<td>0.13</td>
 </tr>
 <tr>
 <td>Solution traceability</td>
@@ -250,31 +255,139 @@
 <tr>
 <td>Time to solve</td>
 <td>+0.013</td>
-<td>0.56</td>
+<td>0.55</td>
 </tr>
 </tbody>
 </table></div>
 <p></p>
+<p>In the public sample alone, the two traceability estimates are 0.012 and −0.011, each with a standard error of about 0.009 (P 0.20 for both). The public's indifference is a reasonably precise estimate near zero. What the data do not establish is that elites respond to problem traceability more than the public does.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J43-3">
+<article class="entry" id="J43-4">
 <header>
-<span class="id"><a href="#J43-3">J43-3</a></span>
-<h3>The public sample of 1,250 counts everyone assigned a vignette. The public-sample models rest on the 1,094 who answered at least one.</h3>
+<span class="id"><a href="#J43-4">J43-4</a></span>
+<h3>The elite traceability effects are clear on the paper's index and point the same way on every outcome. Outcome by outcome, and in the analysis as registered, they are less certain than the text says.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one printed sample size. The public-sample estimates rest on the 1,094 respondents who rated at least one vignette; the printed 1,250 is correct as the number recruited.</p>
+<p>How firmly to hold the traceability result for each outcome on its own. Problem traceability is clear on how easy and how likely passage is; solution traceability is clear on electoral impact. On the other outcomes each is in the same direction and uncertain. The analysis as registered points the same way, more weakly. The index result, which the paper leads with, stands.</p>
 </div>
-<div class="part"><p class="lab">The paper says · Research design</p>
+<div class="part"><p class="lab">The paper says · Results; footnote 3</p>
 <blockquote>
-<p>The public sample (n = 1250) was recruited in November 2021 using Lucid Theorem.</p>
+<p>Increased traceability of both societal problems and policy solutions increased policy support. This was true across both an index of dependent variables and for each individual measure.</p>
+</blockquote>
+<blockquote>
+<p>In Table S6, we present the analyses as originally registered.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Of the 1,250 respondents, 1,094 rated at least one vignette and 1,069 rated both. The public-sample models use those 2,163 ratings.</p>
+<p>With all 688 elite respondents, problem traceability raises ease by 0.052 (P 0.005), likelihood by 0.063 (P 0.002), priority by 0.016 (P 0.26) and electoral impact by 0.010 (P 0.52). Solution traceability raises them by 0.033 (P 0.077), 0.032 (P 0.11), 0.016 (P 0.26) and 0.062 (P &lt; 0.001). The paper's own estimates for solution traceability are within 0.003 of these. The text also says that when an index coefficient is significant, &quot;nearly all&quot; the individual measures are as well; among elites that is 11 of 20 such pairs, and in the public 11 of 16.</p>
+<p>Table S6 is SI Table 8. It pools the four vignettes and uses the ordinal scales only, and it has no rows for priority. The pre-analysis plan registered each vignette separately, with the outcomes both on their scales and dichotomised. Run that way, the two traceability features have the hypothesised sign in 26 of 32 tests, and 10 are distinguishable from zero on the registered one-tailed test. SI D discloses the pooling and the index as deviations from the plan.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J43-5">
+<header>
+<span class="id"><a href="#J43-5">J43-5</a></span>
+<h3>Two of the paper's elite subgroup comparisons, and its comparison of Republican and Democratic publics, are read off figures. Tested directly, the elite comparisons are suggestive, not established, and the public one is weaker still.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read three sentences. Staff may respond more than legislators to solution traceability, and Republican elites more than Democratic elites to the probability that a policy works; each estimate is in the stated direction, and each could be chance. Among the public, Republicans' greater response to the probability of success is small and uncertain, so the &quot;mirroring&quot; of elites is not shown. Low-trust members of the public do respond more to that probability, as the paper says. The paper's own test of the party difference on traceability, which it calls suggestive, and its finding of no difference by district competitiveness are as printed.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results; Conclusion</p>
+<blockquote>
+<p>We also find that legislators and legislative staff are equally responsive to the traceability of problems, even as staff are more responsive to the traceability of policy solutions (Figure 2a).</p>
+</blockquote>
+<blockquote>
+<p>Conversely, both Republican elites and Republican publics have preferences that are more responsive to the likelihood that an intervention will solve a particular problem.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The estimates for legislators and staff rest on 271 and 350 respondents. On the paper's sample, legislators respond less than staff to solution traceability by 0.043 (P 0.068), and do not differ on problem traceability (0.005, P 0.84). Republican elites respond more than Democratic elites to the probability of solving by 0.069 (P 0.077). With all 688 elite respondents, these are 0.034 (P 0.14) and 0.071 (P 0.059). In the public, Republicans respond more than Democrats to the probability of solving by 0.034 (P 0.30), and low-trust respondents more than high-trust ones by 0.061 (P 0.027). The interactions with district competitiveness have P values from 0.52 to 0.95.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J43-6">
+<header>
+<span class="id"><a href="#J43-6">J43-6</a></span>
+<h3>The supplement's figure of results by issue is headed &quot;Few Significant Differences Across Issues&quot;. Tested jointly, the effects of the six features among elites differ across the four issues.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the pooled elite estimates. They are averages over four issues whose effects differ, not one common effect. The effect of a simple solution, for example, ranges from 0.014 for tax to 0.138 for farm pollution, and of problem traceability from −0.011 for healthcare to 0.089 for power-plant pollution. Each issue rests on 132 to 179 respondents, so any single-issue estimate is uncertain. No pooled result changes, and the paper's specific statements about issues hold, as below.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>Additionally, we assess whether the importance of these attributes was consistent across the four vignette issue domains (SI Section G), where we find few significant differences across issue areas.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The test that the six effects on the elite index are the same in all four issues gives chi-squared(18) = 41.6, P 0.001. The results by issue are in SI F, not G. SI F's examples hold: farm pollution policy is judged easier and likelier to pass when it is simpler (by 0.144 and 0.178 more than the other issues, P 0.001 and below), and a longer time lowers the expected electoral impact of tax policy more than of the others (by 0.107 with the corrected coding, P 0.020). Its statement that a longer time makes tax policy less easy to pass is suggestive (0.109, P 0.065). The main text's statement that only on tax are elites sensitive to time holds.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J43-7">
+<header>
+<span class="id"><a href="#J43-7">J43-7</a></span>
+<h3>Twenty-seven of the 36 cells of the supplement's covariate-adjusted elite table cannot be produced from the posted files, and the covariates the text lists differ from those in the posted code.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Little. The covariate-adjusted results that the posted code does produce are close to the unadjusted ones, which is what the paper says: the figure in SI E, the public table, and the electoral-impact rows of the elite table. Which specification produced the other rows of the elite table is not known. That they cannot be produced is a fact about the files, not about the result.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Analysis</p>
+<blockquote>
+<p>As a robustness check, and to improve precision, we present covariate-adjusted models in SI Section E, controlling for self-reported race and ethnicity, gender, homeownership status, party identification, and political ideology.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The posted code adjusts the elite models for party and for role, legislator or staffer, and the public models for party, age, education and race. SI Table 13, the public models, reproduces in all 45 cells. In SI Table 9, the elite models, the 9 cells for electoral impact reproduce; the 27 for ease, likelihood and priority do not under any of four candidate specifications. The closest gives problem traceability as 0.070, 0.078 and 0.024 on those three outcomes, against 0.073, 0.082 and 0.027 printed.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J43-8">
+<header>
+<span class="id"><a href="#J43-8">J43-8</a></span>
+<h3>The posted analysis scripts stop before producing any result, for want of an output folder. With the folder created they run, but the run overwrites two of its own outputs, one of them Figure 2c.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Every main-text figure reproduces, and every table in the Supporting Information except the cells in <a class="id" href="#J43-7">J43-7</a>.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Both posted scripts stop at their first command that saves a plot (line 130 of the elite script, line 140 of the public one), because the folder they write to does not exist. With an empty folder created, both run to the end and write 23 files. Two of the elite outputs are written twice, so the second file replaces the first. The table of the main elite models is replaced by the covariate-adjusted models. Figure 2c, drawn first with the competitiveness measure the paper uses, is replaced by a version using a second definition of competitiveness, whose estimates differ from the published figure by up to 0.063. No posted code produces SI Table 8: the block labelled for it prints the continuous model.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>Corrected scripts are posted here: <a href="J43/J43_1_analysis_elite.R">J43_1_analysis_elite.R</a> for the survey of legislators and staff and <a href="J43/J43_2_analysis_public.R">J43_2_analysis_public.R</a> for the public survey, with the output each prints (<a href="J43/J43_1_analysis_elite_output.txt">elite</a>, <a href="J43/J43_2_analysis_public_output.txt">public</a>). They are the posted scripts with the changes needed for them to run on any computer and keep every file they write, each marked in the file, and instructions at the top. No analysis is changed, including the coding of the time levels in <a class="id" href="#J43-1">J43-1</a>. They read the posted replication files, which are not posted here.</p>
+</div>
+</article>
+<article class="entry" id="J43-3">
+<header>
+<span class="id"><a href="#J43-3">J43-3</a></span>
+<h3>The public sample of 1,250 counts everyone assigned a vignette, and other small slips in the text, captions and supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The public sample (n = 1250) is the number assigned a vignette. Of these, 1,094 rated at least one vignette and 1,069 rated both; the public models use their 2,163 ratings.</li>
+<li>Footnote 1 says the elite index's reliability rises to 0.64 and 0.62 &quot;when ease and likelihood are removed&quot;. Those are the values without priority (0.636) and without electoral impact (0.617); without ease or likelihood it falls, to 0.43 and 0.39. The footnote's conclusion, to show each outcome separately, is unchanged.</li>
+<li>A later Results sentence says simplicity matters more for &quot;likelihood of passage and electoral impact than ease or priority&quot;. Its effects are 0.127 on ease, 0.096 on likelihood, 0.035 on priority and 0.016 on electoral impact, as the paper's preceding sentence describes correctly.</li>
+<li>The elite index runs from 0 to 0.875, because two four-point items are divided by 4. With every item on a 0 to 1 scale, the traceability effects are 0.040 and 0.046, against 0.038 and 0.039.</li>
+<li>SI D says a one-unit change in time is one additional year; it is fifteen years, as the main-text captions say. SI D also has the placeholders &quot;SI Tables xx and xx&quot; and &quot;Figure ??&quot;.</li>
+<li>SI C prints the longest time level as &quot;15 years or more&quot; for both vignette structures; the employment vignettes' instrument says &quot;fifteen years or more&quot; (<a class="id" href="#J43-1">J43-1</a>).</li>
+<li>The captions of Figures 1 to 3 say the bars are 95% intervals. Each bar has a thick 90% part and a thin 95% part. The Figure 3 caption calls the public panels &quot;elites&quot;, as does the note to SI F's figure.</li>
+<li>The main text's references to the supplement use other numbers: Tables S4, S5, S6, S8, S9 and S10 are SI Tables 6, 7, 8, 10, 11 and 12. The side-effect test cited to &quot;SI Section F&quot; is SI Table 5 in G. The supplement has no sections I or J and no numbered figures.</li>
+<li>The sample columns of SI Tables 2 and 3 reproduce for age and for staff race; the other cells are within 0.3 to 1.7 points of the values recomputed under three possible denominators.</li>
+</ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -285,9 +398,10 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>01_floor_checks.R</code></td><td>Every sample size the paper prints, the completeness of each variable, and the main estimates against the text</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-3">J43-3</a></td></tr>
-<tr><td><code>02_time_level_defect.R</code></td><td>The time-to-solve coding error and every model rerun with it repaired</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-1">J43-1</a></td></tr>
-<tr><td><code>03_claims_checks.R</code></td><td>Direct tests of the comparisons the paper makes between samples and subgroups, and the analysis as registered</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-1">J43-1</a>, <a class="id" href="#J43-2">J43-2</a></td></tr>
+<tr><td><code>01_floor_checks.R</code></td><td>Every sample size the paper prints, the completeness of each variable, and the main estimates against the text</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_time_level_defect.R</code></td><td>The time-to-solve coding error and every model rerun with it repaired</td><td></td></tr>
+<tr><td><code>03_claims_checks.R</code></td><td>Direct tests of the comparisons the paper makes between samples and subgroups, and the analysis as registered</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-4">J43-4</a>, <a class="id" href="#J43-5">J43-5</a></td></tr>
+<tr><td><code>04_standard.R</code></td><td>The posted scripts run as posted, every main-text figure, and each part of the Supporting Information, checked on the posted replication files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J43-1">J43-1</a>, <a class="id" href="#J43-2">J43-2</a>, <a class="id" href="#J43-4">J43-4</a>, <a class="id" href="#J43-5">J43-5</a>, <a class="id" href="#J43-6">J43-6</a>, <a class="id" href="#J43-7">J43-7</a>, <a class="id" href="#J43-8">J43-8</a>, <a class="id" href="#J43-3">J43-3</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are permanent and are not reused.</footer>

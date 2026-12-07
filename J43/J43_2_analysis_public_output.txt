@@ -1,0 +1,356 @@
+Output of J43_2_analysis_public.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the posted files and this script.
+Run as: Rscript J43_2_analysis_public.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output.
+Package start-up messages and readr's column-type messages are omitted. No line of the script prints rows of data; nothing else is omitted.
+
+===== Rscript J43_2_analysis_public.R =====
+
+Reliability analysis   
+Call: psych::alpha(x = .)
+
+  raw_alpha std.alpha G6(smc) average_r S/N    ase mean   sd median_r
+      0.83      0.83    0.81      0.55 4.8 0.0057 0.62 0.22     0.56
+
+    95% confidence boundaries 
+         lower alpha upper
+Feldt     0.81  0.83  0.84
+Duhachek  0.81  0.83  0.84
+
+ Reliability if an item is dropped:
+              raw_alpha std.alpha G6(smc) average_r S/N alpha se  var.r med.r
+dv_importance      0.74      0.74    0.68      0.49 2.9   0.0090 0.0200  0.46
+dv_likely          0.87      0.87    0.82      0.68 6.5   0.0045 0.0024  0.67
+dv_priority        0.73      0.73    0.68      0.48 2.7   0.0094 0.0278  0.39
+dv_approval        0.77      0.77    0.73      0.53 3.4   0.0081 0.0337  0.46
+
+ Item statistics 
+                 n raw.r std.r r.cor r.drop mean   sd
+dv_importance 2174  0.86  0.86  0.83   0.73 0.63 0.29
+dv_likely     2172  0.69  0.68  0.50   0.46 0.55 0.29
+dv_priority   2166  0.87  0.88  0.84   0.76 0.62 0.27
+dv_approval   2163  0.82  0.83  0.75   0.68 0.67 0.26
+
+Non missing response frequency for each item
+                 0 0.25  0.5 0.75    1 miss
+dv_importance 0.06 0.13 0.29 0.29 0.24 0.16
+dv_likely     0.08 0.20 0.29 0.30 0.13 0.16
+dv_priority   0.05 0.11 0.33 0.32 0.19 0.16
+dv_approval   0.04 0.07 0.31 0.34 0.24 0.16
+25 observations have a computed leverage at or near 1, which happens when the design is close to saturated and the observation is fitted exactly or nearly so. `se_type = "HC2"` divides by (1 - leverage), so they are dropped from the variance. No standard error is affected: each is the one the design without them gives.
+34 observations have a computed leverage at or near 1, which happens when the design is close to saturated and the observation is fitted exactly or nearly so. `se_type = "HC2"` divides by (1 - leverage), so they are dropped from the variance. No standard error is affected: each is the one the design without them gives.
+25 observations have a computed leverage at or near 1, which happens when the design is close to saturated and the observation is fitted exactly or nearly so. `se_type = "HC2"` divides by (1 - leverage), so they are dropped from the variance. No standard error is affected: each is the one the design without them gives.
+32 observations have a computed leverage at or near 1, which happens when the design is close to saturated and the observation is fitted exactly or nearly so. `se_type = "HC2"` divides by (1 - leverage), so they are dropped from the variance. No standard error is affected: each is the one the design without them gives.
+26 observations have a computed leverage at or near 1, which happens when the design is close to saturated and the observation is fitted exactly or nearly so. `se_type = "HC2"` divides by (1 - leverage), so they are dropped from the variance. No standard error is affected: each is the one the design without them gives.
+Warning message:
+The `fatten` argument of `geom_pointrange()` is deprecated as of ggplot2 4.0.0.
+ℹ Please use the `size` aesthetic instead. 
+public_main_index.pdf written
+
+Pooled estimates on the index (public)
+                    term    estimate   std.error      p.value
+1  Easy to Trace Problem  0.01206963 0.009456022 2.020949e-01
+2        Simple Solution  0.01886662 0.009077384 3.791076e-02
+3       Prob. of Solving  0.06103475 0.013845087 1.147326e-05
+4 Easy to Trace Solution -0.01134468 0.008884016 2.018901e-01
+5       Neg. Side Effect -0.05022619 0.009484150 1.440326e-07
+6          Time to Solve -0.03005694 0.013017855 2.114069e-02
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:10
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Public Experiment}} 
+  \label{tab:public_main} 
+\begin{tabular}{@{\extracolsep{5pt}} cccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+DV & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+State Leg. Approval & Easy to Trace Problem & $0.01$ & $0.01$ \\ 
+State Leg. Approval & Simple Solution & $0.01$ & $0.01$ \\ 
+State Leg. Approval & Prob. of Solving & $0.05$ & $0.02$ \\ 
+State Leg. Approval & Easy to Trace Solution & $$-$0.01$ & $0.01$ \\ 
+State Leg. Approval & Neg. Side Effect & $$-$0.06$ & $0.01$ \\ 
+State Leg. Approval & Time to Solve & $$-$0.03$ & $0.02$ \\ 
+Importance & Easy to Trace Problem & $0.01$ & $0.01$ \\ 
+Importance & Simple Solution & $0.02$ & $0.01$ \\ 
+Importance & Prob. of Solving & $0.07$ & $0.02$ \\ 
+Importance & Easy to Trace Solution & $$-$0.02$ & $0.01$ \\ 
+Importance & Neg. Side Effect & $$-$0.04$ & $0.01$ \\ 
+Importance & Time to Solve & $$-$0.05$ & $0.02$ \\ 
+Index & Easy to Trace Problem & $0.01$ & $0.01$ \\ 
+Index & Simple Solution & $0.02$ & $0.01$ \\ 
+Index & Prob. of Solving & $0.06$ & $0.01$ \\ 
+Index & Easy to Trace Solution & $$-$0.01$ & $0.01$ \\ 
+Index & Neg. Side Effect & $$-$0.05$ & $0.01$ \\ 
+Index & Time to Solve & $$-$0.03$ & $0.01$ \\ 
+Likelihood & Easy to Trace Problem & $0.01$ & $0.01$ \\ 
+Likelihood & Simple Solution & $0.03$ & $0.01$ \\ 
+Likelihood & Prob. of Solving & $0.04$ & $0.02$ \\ 
+Likelihood & Easy to Trace Solution & $0.002$ & $0.01$ \\ 
+Likelihood & Neg. Side Effect & $$-$0.05$ & $0.01$ \\ 
+Likelihood & Time to Solve & $0.001$ & $0.02$ \\ 
+Priority & Easy to Trace Problem & $0.01$ & $0.01$ \\ 
+Priority & Simple Solution & $0.01$ & $0.01$ \\ 
+Priority & Prob. of Solving & $0.08$ & $0.02$ \\ 
+Priority & Easy to Trace Solution & $$-$0.01$ & $0.01$ \\ 
+Priority & Neg. Side Effect & $$-$0.05$ & $0.01$ \\ 
+Priority & Time to Solve & $$-$0.05$ & $0.02$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+public_main.tex written
+public_covar.pdf written
+The table was written to the file './output/public_covar.tex'.
+
+public_covar.tex written
+public_pid.pdf written
+public_trust.pdf written
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:11
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Public Experiment by Trust in Government}} 
+  \label{tab:public_trust} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+DV & Trust & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+State Leg. Approval & high trust & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+State Leg. Approval & high trust & Simple Solution & $0.004$ & $0.02$ \\ 
+State Leg. Approval & high trust & Prob. of Solving & $0.02$ & $0.02$ \\ 
+State Leg. Approval & high trust & Easy to Trace Solution & $$-$0.01$ & $0.02$ \\ 
+State Leg. Approval & high trust & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+State Leg. Approval & high trust & Time to Solve & $$-$0.02$ & $0.02$ \\ 
+State Leg. Approval & low trust & Easy to Trace Problem & $0.001$ & $0.02$ \\ 
+State Leg. Approval & low trust & Simple Solution & $0.03$ & $0.02$ \\ 
+State Leg. Approval & low trust & Prob. of Solving & $0.07$ & $0.02$ \\ 
+State Leg. Approval & low trust & Easy to Trace Solution & $0$ & $0.02$ \\ 
+State Leg. Approval & low trust & Neg. Side Effect & $$-$0.09$ & $0.02$ \\ 
+State Leg. Approval & low trust & Time to Solve & $$-$0.03$ & $0.02$ \\ 
+Importance & high trust & Easy to Trace Problem & $0.05$ & $0.02$ \\ 
+Importance & high trust & Simple Solution & $$-$0.002$ & $0.02$ \\ 
+Importance & high trust & Prob. of Solving & $0.05$ & $0.03$ \\ 
+Importance & high trust & Easy to Trace Solution & $$-$0.03$ & $0.02$ \\ 
+Importance & high trust & Neg. Side Effect & $$-$0.07$ & $0.02$ \\ 
+Importance & high trust & Time to Solve & $$-$0.02$ & $0.02$ \\ 
+Importance & low trust & Easy to Trace Problem & $$-$0.004$ & $0.02$ \\ 
+Importance & low trust & Simple Solution & $0.03$ & $0.02$ \\ 
+Importance & low trust & Prob. of Solving & $0.13$ & $0.03$ \\ 
+Importance & low trust & Easy to Trace Solution & $0$ & $0.02$ \\ 
+Importance & low trust & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+Importance & low trust & Time to Solve & $$-$0.06$ & $0.03$ \\ 
+Index & high trust & Easy to Trace Problem & $0.03$ & $0.01$ \\ 
+Index & high trust & Simple Solution & $0.004$ & $0.01$ \\ 
+Index & high trust & Prob. of Solving & $0.04$ & $0.02$ \\ 
+Index & high trust & Easy to Trace Solution & $$-$0.01$ & $0.01$ \\ 
+Index & high trust & Neg. Side Effect & $$-$0.05$ & $0.01$ \\ 
+Index & high trust & Time to Solve & $$-$0.02$ & $0.02$ \\ 
+Index & low trust & Easy to Trace Problem & $0.003$ & $0.01$ \\ 
+Index & low trust & Simple Solution & $0.03$ & $0.01$ \\ 
+Index & low trust & Prob. of Solving & $0.10$ & $0.02$ \\ 
+Index & low trust & Easy to Trace Solution & $$-$0.01$ & $0.01$ \\ 
+Index & low trust & Neg. Side Effect & $$-$0.06$ & $0.01$ \\ 
+Index & low trust & Time to Solve & $$-$0.04$ & $0.02$ \\ 
+Likelihood & high trust & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+Likelihood & high trust & Simple Solution & $0.01$ & $0.02$ \\ 
+Likelihood & high trust & Prob. of Solving & $0.04$ & $0.03$ \\ 
+Likelihood & high trust & Easy to Trace Solution & $$-$0.02$ & $0.02$ \\ 
+Likelihood & high trust & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+Likelihood & high trust & Time to Solve & $$-$0.001$ & $0.03$ \\ 
+Likelihood & low trust & Easy to Trace Problem & $0.002$ & $0.02$ \\ 
+Likelihood & low trust & Simple Solution & $0.04$ & $0.02$ \\ 
+Likelihood & low trust & Prob. of Solving & $0.09$ & $0.03$ \\ 
+Likelihood & low trust & Easy to Trace Solution & $$-$0.004$ & $0.02$ \\ 
+Likelihood & low trust & Neg. Side Effect & $$-$0.02$ & $0.02$ \\ 
+Likelihood & low trust & Time to Solve & $0.002$ & $0.02$ \\ 
+Priority & high trust & Easy to Trace Problem & $0.03$ & $0.02$ \\ 
+Priority & high trust & Simple Solution & $0$ & $0.02$ \\ 
+Priority & high trust & Prob. of Solving & $0.04$ & $0.03$ \\ 
+Priority & high trust & Easy to Trace Solution & $$-$0.01$ & $0.02$ \\ 
+Priority & high trust & Neg. Side Effect & $$-$0.05$ & $0.02$ \\ 
+Priority & high trust & Time to Solve & $$-$0.03$ & $0.02$ \\ 
+Priority & low trust & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+Priority & low trust & Simple Solution & $0.02$ & $0.02$ \\ 
+Priority & low trust & Prob. of Solving & $0.11$ & $0.02$ \\ 
+Priority & low trust & Easy to Trace Solution & $$-$0.02$ & $0.02$ \\ 
+Priority & low trust & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+Priority & low trust & Time to Solve & $$-$0.05$ & $0.02$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+public_trust.tex written
+public_issue.pdf written
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:12
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Tabular Presentation of Public Experiment by Issue}} 
+  \label{tab:public_issue} 
+\begin{tabular}{@{\extracolsep{5pt}} ccccc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+issue & DV & Coefficient & estimate & std.error \\ 
+\hline \\[-1.8ex] 
+farm & State Leg. Approval & Easy to Trace Problem & $$-$0.02$ & $0.02$ \\ 
+farm & State Leg. Approval & Simple Solution & $0.04$ & $0.02$ \\ 
+farm & State Leg. Approval & Prob. of Solving & $0.06$ & $0.03$ \\ 
+farm & State Leg. Approval & Easy to Trace Solution & $0.01$ & $0.02$ \\ 
+farm & State Leg. Approval & Neg. Side Effect & $$-$0.05$ & $0.02$ \\ 
+farm & State Leg. Approval & Time to Solve & $$-$0.07$ & $0.03$ \\ 
+healthcare & State Leg. Approval & Easy to Trace Problem & $0.05$ & $0.02$ \\ 
+healthcare & State Leg. Approval & Simple Solution & $$-$0.01$ & $0.02$ \\ 
+healthcare & State Leg. Approval & Prob. of Solving & $0.01$ & $0.03$ \\ 
+healthcare & State Leg. Approval & Easy to Trace Solution & $0.02$ & $0.02$ \\ 
+healthcare & State Leg. Approval & Neg. Side Effect & $$-$0.09$ & $0.02$ \\ 
+healthcare & State Leg. Approval & Time to Solve & $0.04$ & $0.03$ \\ 
+power plant & State Leg. Approval & Easy to Trace Problem & $0.001$ & $0.02$ \\ 
+power plant & State Leg. Approval & Simple Solution & $0.04$ & $0.02$ \\ 
+power plant & State Leg. Approval & Prob. of Solving & $0.03$ & $0.03$ \\ 
+power plant & State Leg. Approval & Easy to Trace Solution & $0.004$ & $0.02$ \\ 
+power plant & State Leg. Approval & Neg. Side Effect & $$-$0.03$ & $0.02$ \\ 
+power plant & State Leg. Approval & Time to Solve & $0.02$ & $0.03$ \\ 
+tax & State Leg. Approval & Easy to Trace Problem & $$-$0.01$ & $0.02$ \\ 
+tax & State Leg. Approval & Simple Solution & $0.01$ & $0.02$ \\ 
+tax & State Leg. Approval & Prob. of Solving & $0.07$ & $0.03$ \\ 
+tax & State Leg. Approval & Easy to Trace Solution & $$-$0.03$ & $0.02$ \\ 
+tax & State Leg. Approval & Neg. Side Effect & $$-$0.10$ & $0.02$ \\ 
+tax & State Leg. Approval & Time to Solve & $$-$0.10$ & $0.03$ \\ 
+farm & Importance & Easy to Trace Problem & $$-$0.03$ & $0.02$ \\ 
+farm & Importance & Simple Solution & $0.04$ & $0.02$ \\ 
+farm & Importance & Prob. of Solving & $0.13$ & $0.04$ \\ 
+farm & Importance & Easy to Trace Solution & $0.02$ & $0.02$ \\ 
+farm & Importance & Neg. Side Effect & $$-$0.05$ & $0.02$ \\ 
+farm & Importance & Time to Solve & $$-$0.06$ & $0.03$ \\ 
+healthcare & Importance & Easy to Trace Problem & $0.05$ & $0.02$ \\ 
+healthcare & Importance & Simple Solution & $0.004$ & $0.03$ \\ 
+healthcare & Importance & Prob. of Solving & $0.07$ & $0.04$ \\ 
+healthcare & Importance & Easy to Trace Solution & $$-$0.001$ & $0.03$ \\ 
+healthcare & Importance & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+healthcare & Importance & Time to Solve & $$-$0.001$ & $0.03$ \\ 
+power plant & Importance & Easy to Trace Problem & $0.02$ & $0.02$ \\ 
+power plant & Importance & Simple Solution & $0.03$ & $0.02$ \\ 
+power plant & Importance & Prob. of Solving & $0.05$ & $0.03$ \\ 
+power plant & Importance & Easy to Trace Solution & $$-$0.03$ & $0.02$ \\ 
+power plant & Importance & Neg. Side Effect & $$-$0.01$ & $0.02$ \\ 
+power plant & Importance & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+tax & Importance & Easy to Trace Problem & $0.03$ & $0.03$ \\ 
+tax & Importance & Simple Solution & $0.02$ & $0.03$ \\ 
+tax & Importance & Prob. of Solving & $0.09$ & $0.04$ \\ 
+tax & Importance & Easy to Trace Solution & $$-$0.02$ & $0.03$ \\ 
+tax & Importance & Neg. Side Effect & $$-$0.09$ & $0.03$ \\ 
+tax & Importance & Time to Solve & $$-$0.11$ & $0.04$ \\ 
+farm & Index & Easy to Trace Problem & $$-$0.01$ & $0.02$ \\ 
+farm & Index & Simple Solution & $0.05$ & $0.02$ \\ 
+farm & Index & Prob. of Solving & $0.09$ & $0.03$ \\ 
+farm & Index & Easy to Trace Solution & $0.01$ & $0.02$ \\ 
+farm & Index & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+farm & Index & Time to Solve & $$-$0.04$ & $0.02$ \\ 
+healthcare & Index & Easy to Trace Problem & $0.03$ & $0.02$ \\ 
+healthcare & Index & Simple Solution & $$-$0.01$ & $0.02$ \\ 
+healthcare & Index & Prob. of Solving & $0.02$ & $0.03$ \\ 
+healthcare & Index & Easy to Trace Solution & $$-$0.002$ & $0.02$ \\ 
+healthcare & Index & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+healthcare & Index & Time to Solve & $0.01$ & $0.03$ \\ 
+power plant & Index & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+power plant & Index & Simple Solution & $0.02$ & $0.02$ \\ 
+power plant & Index & Prob. of Solving & $0.05$ & $0.03$ \\ 
+power plant & Index & Easy to Trace Solution & $$-$0.01$ & $0.02$ \\ 
+power plant & Index & Neg. Side Effect & $$-$0.02$ & $0.02$ \\ 
+power plant & Index & Time to Solve & $0$ & $0.02$ \\ 
+tax & Index & Easy to Trace Problem & $0.02$ & $0.02$ \\ 
+tax & Index & Simple Solution & $0.02$ & $0.02$ \\ 
+tax & Index & Prob. of Solving & $0.09$ & $0.03$ \\ 
+tax & Index & Easy to Trace Solution & $$-$0.03$ & $0.02$ \\ 
+tax & Index & Neg. Side Effect & $$-$0.08$ & $0.02$ \\ 
+tax & Index & Time to Solve & $$-$0.07$ & $0.03$ \\ 
+farm & Likelihood & Easy to Trace Problem & $0.003$ & $0.03$ \\ 
+farm & Likelihood & Simple Solution & $0.07$ & $0.03$ \\ 
+farm & Likelihood & Prob. of Solving & $0.08$ & $0.04$ \\ 
+farm & Likelihood & Easy to Trace Solution & $0.04$ & $0.03$ \\ 
+farm & Likelihood & Neg. Side Effect & $$-$0.04$ & $0.03$ \\ 
+farm & Likelihood & Time to Solve & $0.003$ & $0.03$ \\ 
+healthcare & Likelihood & Easy to Trace Problem & $0.001$ & $0.02$ \\ 
+healthcare & Likelihood & Simple Solution & $$-$0.01$ & $0.02$ \\ 
+healthcare & Likelihood & Prob. of Solving & $$-$0.005$ & $0.04$ \\ 
+healthcare & Likelihood & Easy to Trace Solution & $$-$0.02$ & $0.02$ \\ 
+healthcare & Likelihood & Neg. Side Effect & $$-$0.03$ & $0.02$ \\ 
+healthcare & Likelihood & Time to Solve & $0.003$ & $0.03$ \\ 
+power plant & Likelihood & Easy to Trace Problem & $0.01$ & $0.02$ \\ 
+power plant & Likelihood & Simple Solution & $0.02$ & $0.02$ \\ 
+power plant & Likelihood & Prob. of Solving & $0.05$ & $0.04$ \\ 
+power plant & Likelihood & Easy to Trace Solution & $$-$0.01$ & $0.02$ \\ 
+power plant & Likelihood & Neg. Side Effect & $$-$0.02$ & $0.02$ \\ 
+power plant & Likelihood & Time to Solve & $0.02$ & $0.03$ \\ 
+tax & Likelihood & Easy to Trace Problem & $0.03$ & $0.03$ \\ 
+tax & Likelihood & Simple Solution & $0.04$ & $0.03$ \\ 
+tax & Likelihood & Prob. of Solving & $0.09$ & $0.04$ \\ 
+tax & Likelihood & Easy to Trace Solution & $$-$0.02$ & $0.03$ \\ 
+tax & Likelihood & Neg. Side Effect & $$-$0.03$ & $0.03$ \\ 
+tax & Likelihood & Time to Solve & $$-$0.003$ & $0.04$ \\ 
+farm & Priority & Easy to Trace Problem & $$-$0.01$ & $0.02$ \\ 
+farm & Priority & Simple Solution & $0.04$ & $0.02$ \\ 
+farm & Priority & Prob. of Solving & $0.10$ & $0.03$ \\ 
+farm & Priority & Easy to Trace Solution & $$-$0.005$ & $0.02$ \\ 
+farm & Priority & Neg. Side Effect & $$-$0.04$ & $0.02$ \\ 
+farm & Priority & Time to Solve & $$-$0.05$ & $0.03$ \\ 
+healthcare & Priority & Easy to Trace Problem & $0.03$ & $0.02$ \\ 
+healthcare & Priority & Simple Solution & $$-$0.02$ & $0.02$ \\ 
+healthcare & Priority & Prob. of Solving & $0.03$ & $0.03$ \\ 
+healthcare & Priority & Easy to Trace Solution & $0.004$ & $0.02$ \\ 
+healthcare & Priority & Neg. Side Effect & $$-$0.06$ & $0.02$ \\ 
+healthcare & Priority & Time to Solve & $$-$0.01$ & $0.03$ \\ 
+power plant & Priority & Easy to Trace Problem & $0.03$ & $0.02$ \\ 
+power plant & Priority & Simple Solution & $0.01$ & $0.02$ \\ 
+power plant & Priority & Prob. of Solving & $0.07$ & $0.03$ \\ 
+power plant & Priority & Easy to Trace Solution & $$-$0.01$ & $0.02$ \\ 
+power plant & Priority & Neg. Side Effect & $$-$0.03$ & $0.02$ \\ 
+power plant & Priority & Time to Solve & $$-$0.02$ & $0.03$ \\ 
+tax & Priority & Easy to Trace Problem & $0.04$ & $0.02$ \\ 
+tax & Priority & Simple Solution & $0.02$ & $0.02$ \\ 
+tax & Priority & Prob. of Solving & $0.09$ & $0.03$ \\ 
+tax & Priority & Easy to Trace Solution & $$-$0.03$ & $0.02$ \\ 
+tax & Priority & Neg. Side Effect & $$-$0.09$ & $0.02$ \\ 
+tax & Priority & Time to Solve & $$-$0.07$ & $0.03$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+public_issue.tex written
+
+% Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
+% Date and time: Mon, Dec 07, 2026 - 15:06:13
+\begin{table}[!htbp] \centering 
+  \caption{\textbf{Demographic Characteristics of Public Sample}} 
+  \label{tab:public_demo} 
+\begin{tabular}{@{\extracolsep{5pt}} cc} 
+\\[-1.8ex]\hline \\[-1.8ex] 
+Variable & Sample Prop. \\ 
+\hline \\[-1.8ex] 
+Race: African-American & $0.10$ \\ 
+Race: Asian or Pacific Islander & $0.04$ \\ 
+Race: Hispanic or Latino & $0.07$ \\ 
+Race: Native American & $0.01$ \\ 
+Race: White/Caucasian & $0.57$ \\ 
+Party: Democrat & $0.35$ \\ 
+Party: Independent & $0.14$ \\ 
+Party: Republican & $0.26$ \\ 
+Education: Associates or vocational degree & $0.10$ \\ 
+Education: Bachelor's degree & $0.18$ \\ 
+Education: Graduate or professional degree & $0.09$ \\ 
+Education: High school diploma & $0.18$ \\ 
+Education: Less than high school & $0.03$ \\ 
+Education: Some college & $0.18$ \\ 
+Gender: Female & $0.40$ \\ 
+Median Age & $44$ \\ 
+\hline \\[-1.8ex] 
+\end{tabular} 
+\end{table} 
+demo_public.tex written
+
+===== Files written to output/ (10) =====
+demo_public.tex  (1064 bytes)
+public_covar.pdf  (13719 bytes)
+public_covar.tex  (4993 bytes)
+public_issue.pdf  (8187 bytes)
+public_issue.tex  (8293 bytes)
+public_main.tex  (2115 bytes)
+public_main_index.pdf  (7824 bytes)
+public_pid.pdf  (6698 bytes)
+public_trust.pdf  (6666 bytes)
+public_trust.tex  (4552 bytes)
