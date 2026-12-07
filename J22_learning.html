@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J22 · What the later evidence adds: wildfire exposure and environmental voting as a learning exercise</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a href="index.html">Papers</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Companion page · J22</p>
+<h1>What the later evidence adds: wildfire exposure and environmental voting as a learning exercise</h1>
+<p class="cite">Companion to <a href="J22.html">J22. Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</a></p>
+<dl class="meta">
+<dt>Status of this page</dt><dd>Exploratory draft of 7 December 2026.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<p>This page is exploratory. It is not a working paper, and it reports no new formal estimate of record. It sets out, as a sequence of updates, how far checks on the paper's own data and new panels for later elections should move belief in the paper's two claims. The reading of record is on the audit page, in <a class="id" href="#J22-1">J22-1</a>, <a class="id" href="#J22-2">J22-2</a> and <a class="id" href="#J22-3">J22-3</a>.</p>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#what-the-paper-claimed-and-the-question-now">What the paper claimed, and the question now</a></li>
+<li><a href="#where-belief-stood-after-the-paper-s-own-data">Where belief stood after the paper's own data</a></li>
+<li><a href="#what-the-later-elections-add">What the later elections add</a></li>
+<li><a href="#what-i-now-believe-and-how-firmly">What I now believe, and how firmly</a></li>
+<li><a href="#what-would-change-this-and-what-is-not-worth-doing">What would change this, and what is not worth doing</a></li>
+</ol>
+</div>
+<h2 id="what-the-paper-claimed-and-the-question-now">What the paper claimed, and the question now</h2>
+<p>The paper makes two claims of different kinds. One is a size: a recent large fire within 5 kilometres raised support for costly environmental measures by 5 to 6 points. The other is a pattern: the effect appears in Democratic areas and not in Republican ones. A size can shrink while a pattern holds, so I take them separately.</p>
+<p>The audit page's revised reading is that the pooled estimate comes mostly from 2008 and is 1 to 3 points against comparable block groups, while the partisan pattern held under each comparison tried.</p>
+
+<h2 id="where-belief-stood-after-the-paper-s-own-data">Where belief stood after the paper's own data</h2>
+<p>Election by election, with the paper's controls, the estimate is −1.62 points in 2006, +10.58 in 2008 and −2.77 in 2010. The 2008 outcome is a different kind of vote. It follows Democratic vote share far less closely (correlation 0.44, against 0.81 in 2006 and 0.77 in 2010), and the 2006 outcome correlates 0.93 with 2010 but 0.32 with 2008. Across fifths of partisanship, support in 2008 runs only from 34 to 44 percent; in 2006 it runs from 32 to 63. Read with <a class="id" href="#J22-2">J22-2</a>, a change from 2006 to 2008 is in large part a change in what the ballot asked, and that change differs by kind of place.</p>
+<p>Two checks speak to whether the 2008 jump reflects experience of fire. In the paper's file, 37 of the 418 fire-affected observations are 2008 block groups whose fire started after election day. Given a term of their own, they sit 9.69 points (s.e. 1.22) above the model's expectation, about as far as block groups that had burned before the vote. A fire that had not yet happened cannot have moved those votes, so for them the jump reflects the place. They come from two fires, so this is a strong hint about those places and a weaker one about the rest. On the other side, election-year fires carry a larger estimate than fires the year before, 7.53 (s.e. 2.10) against 4.84 (s.e. 1.27), the order an effect of experience predicts; but both come from 2008, and there is no clear gradient by size (a slope of 0.58, s.e. 0.51, in log acres). No single fire carries the result: leaving out each in turn gives 5.61 to 6.41.</p>
+<p>On size, comparing with block groups of similar density gives 2.84 (s.e. 0.85); of similar density and partisanship, 1.12 to 1.22 (s.e. 0.58). Without the paper's controls the estimate is 3.59 (s.e. 1.37); the two precipitation terms bring it to 6.06. The paper's specification is one defensible choice, and it sits at the top of the range.</p>
+<p>On the pattern, the most Democratic group's estimate within 5 kilometres is 5.08 points, and 2.65 to 6.35 when one county at a time is left out. As a yardstick of my own devising, which carries less weight than the rest, I ran the same 2006 to 2008 comparison for ballot measures unrelated to the environment. In that group the paper's outcome differs by 4.5 points, and 35 percent of 154 unrelated pairs differ by more. That measures the design's noise, not the world.</p>
+<p>Where this left me: in 2006 to 2010 the general effect is plausibly 1 to 3 points, possibly near zero; Republican areas show nothing; the Democratic-area estimate of about 5 rests on 2008 and is hard to tell apart from the design's noise.</p>
+
+<h2 id="what-the-later-elections-add">What the later elections add</h2>
+<p>A decade separates these elections from the paper's. They test whether the relationship holds out of sample, not whether it was real in 2006 to 2010.</p>
+<p>Three analyses were written down, with their predictions, before their data were compared or fitted: the replication test (88 comparisons, 76 estimable), the 2012 to 2024 panel (26 models) and the joined panel (60 models). Each was designed after seeing the one before, so the sequence was not pre-specified. Not written in advance: the summaries of the replication test, the forensic fits on the rebuild, and every check on the paper's own data above, which include 154 and 208 unrelated pairs under six adjustments each and a fit leaving out each of 112 fires.</p>
+<p>The replication test compared block groups that had burned before the vote with block groups that would burn in the two years after it. Its rule for the paper was a clear positive difference in the most Democratic group on the primary measures, and nothing in the most Republican.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Primary measure</th>
+<th>20 to 40 percent Democratic</th>
+<th>60 to 80 percent Democratic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CA Prop 39, 2012</td>
+<td>−1.5 [−4.0, +1.0]</td>
+<td>too few block groups</td>
+</tr>
+<tr>
+<td>CA Prop 68, June 2018</td>
+<td>−2.0 [−3.5, −0.5]</td>
+<td>+1.0 [−2.1, +4.2]</td>
+</tr>
+<tr>
+<td>CA Prop 30, 2022</td>
+<td>+1.7 [−0.5, +3.8]</td>
+<td>+11.5 [+7.7, +15.3]</td>
+</tr>
+<tr>
+<td>CA Prop 4, 2024</td>
+<td>+0.7 [−2.2, +3.6]</td>
+<td>+0.7 [−1.6, +3.0]</td>
+</tr>
+<tr>
+<td>WA I-1631, 2018</td>
+<td>+0.1 [−2.1, +2.2]</td>
+<td>too few block groups</td>
+</tr>
+</tbody>
+</table></div>
+<p>Points, adjusted for deciles of partisanship and density, with 95 percent intervals. Washington's 2016 measure could not be estimated in any group.</p>
+<p>One of three estimable Democratic-group comparisons met the rule. It rests on one fire: 27 of the 31 burned block groups are nearest the Caldor fire. By its own terms the test came out in between. It could tell 5 points from zero; it could not tell 1 or 2 from zero. After the fact, across all eight Democratic-group estimates, 6 are positive and a random-effects average is 1.75, interval −1.0 to 4.5. The Democratic minus Republican gap is positive in 7 of 8 measures, 1.66 (s.e. 0.68), or 0.83 (s.e. 0.72) without Prop 30.</p>
+<p>The panels use the paper's own design. On the primary measures, 2012 to 2024, the pooled estimate is 0.97 (s.e. 0.37) with the paper's model and 0.98 (s.e. 0.28) when each election is allowed its own trend by density, and the check term for a fire that had not yet happened is −0.09 (s.e. 0.25). Within the three partisan groups it is 0.30, 0.69 and 1.99. With all measures the pooled estimate is 1.23, but its check term is 1.11 (s.e. 0.52), so I give that version less weight.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Panel (within 5 km; election-by-density-decile terms)</th>
+<th>20 to 40</th>
+<th>40 to 60</th>
+<th>60 to 80</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2006 to 2010, rebuilt, partisanship of 2004</td>
+<td>−0.13 (0.47)</td>
+<td>0.34 (1.07)</td>
+<td>−0.58 (0.76)</td>
+</tr>
+<tr>
+<td>2012 to 2024, partisanship of 2012</td>
+<td>0.30 (0.31)</td>
+<td>0.69 (0.40)</td>
+<td>1.99 (0.63)</td>
+</tr>
+<tr>
+<td>2012 to 2024, partisanship of 2004</td>
+<td>0.07 (0.38)</td>
+<td>1.41 (0.42)</td>
+<td>0.99 (0.66)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Points (standard errors).</p>
+<p>The joined panel failed its own validation step. The rebuilt 2006 to 2010 data give 1.78 (s.e. 1.49) for a fire inside the block group, against the paper's 6.0. The forensics trace the gap to the controls and to dating fires by start date; with calendar years and no controls the rebuild gives 3.20, against 3.59 in the paper's file. The rebuilt Democratic-group estimate for 2006 to 2010 is −0.58, and −0.60 with the paper's model, far from the paper's 5. I have not tested why; the candidate causes are the year that fixes partisanship, the dating of fires, and the change of block-group boundaries. Joined, the pooled estimate is 1.66 (s.e. 0.65) with the paper's model and 0.48 (s.e. 0.27) when each election is allowed its own trend by density. I give the joined panel the least weight: it pools two decades across a conversion of block-group boundaries, and I would expect the added noise to pull estimates toward zero.</p>
+
+<h2 id="what-i-now-believe-and-how-firmly">What I now believe, and how firmly</h2>
+<p>The size. In the later decade the relationship between a nearby large fire and these votes is about 1 point, and no later estimate comes near 5. I hold firmly that 5 to 6 points is not a general effect. I hold less firmly that it is above zero: the primary panel and its check point to a small positive relationship, but differences between ballot measures can load onto the fire terms, as the all-measure panel shows. The revised reading of 1 to 3 points holds, at its low end.</p>
+<p>The direction. The later estimates are positive more often than not. Imprecise estimates that agree in direction are evidence and move me toward a small positive relationship, though less than their number suggests, because they reuse the same block groups and many of the same fires.</p>
+<p>The pattern. That Republican areas show no positive effect is my firmest belief; every source agrees. That Democratic areas show more than Republican ones holds in direction out of sample and is suggestive, not established. Its size is about 1 to 2 points, not 5, and whether the middle or the most Democratic group shows more depends on which year fixes partisanship.</p>
+<p>For 2006 to 2010 itself, the later data say nothing, and the paper's own data leave the 2008 jump partly a matter of place.</p>
+
+<h2 id="what-would-change-this-and-what-is-not-worth-doing">What would change this, and what is not worth doing</h2>
+<p>Two analyses would move belief most. The first is the third 2008 measure, which environmental organisations supported, run with the paper's design: it would separate an environmental vote from the kind of place that voted differently in 2008. The second is one script testing why the rebuilt Democratic-group estimate for 2006 to 2010 is near zero when the paper's is near 5.</p>
+<p>More specifications on these panels would add little. They reread the same block groups and fires, one piece of evidence seen many ways, and choosing among them after seeing results is the search this page discounts for. New evidence on the question would be a new study, designed whole before its data are seen.</p>
+<h2 id="reproduce">Scripts behind this page</h2>
+<p>Each script writes a log of its output. The scripts are not yet posted here.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>reproduce/16_placebo_measure_pairs.R</code></td><td>The same 2006 to 2008 comparison for pairs of ballot measures unrelated to the environment, as a yardstick for the design's noise</td></tr>
+<tr><td><code>reproduce/17_recency_and_size.R</code></td><td>The effect split by whether the fire was in the election year or the year before, and by the size of the fire</td></tr>
+<tr><td><code>reproduce/18_fire_by_fire.R</code></td><td>The main estimate with each fire, and each county, left out in turn</td></tr>
+<tr><td><code>reproduce/19_deciles_fixed_at_2006.R</code></td><td>The main estimate against block groups of similar density or partisanship, with the deciles fixed at 2006</td></tr>
+<tr><td><code>reproduce/20_outcome_and_partisanship.R</code></td><td>How closely the outcome in each election follows Democratic vote share</td></tr>
+<tr><td><code>extend/07_replication_test.R</code></td><td>Pre-specified test in California 2012 to 2024 and Washington 2016 and 2018, block groups that had burned against block groups about to burn</td></tr>
+<tr><td><code>extend/08_describe_prop30_group.R</code></td><td>Which fires and counties lie behind the 2022 comparison in the most Democratic group (after the fact)</td></tr>
+<tr><td><code>extend/09_naive_summary.R</code></td><td>The estimates from the test above with their intervals, and simple summaries across measures (after the fact)</td></tr>
+<tr><td><code>extend/10_panel_model.R</code></td><td>Pre-specified panel of California block groups, 2012 to 2024, with the paper's design</td></tr>
+<tr><td><code>extend/11_joined_panel.R</code></td><td>Pre-specified panel joining 2006 to 2010, rebuilt from precinct returns, with 2012 to 2024</td></tr>
+<tr><td><code>extend/12_validation_forensics.R</code></td><td>Why the rebuilt 2006 to 2010 estimate differs from the paper's (after the fact)</td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 7 December 2026.</footer>
+</main>
+</body>
+</html>
+
