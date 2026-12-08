@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J23 · Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">Mildenberger audit</span>
+<nav aria-label="Site"><a class="prev" href="J25.html" title="Unilateral climate policies can substantially reduce national carbon pollution">&larr; J25</a><a href="index.html">All papers</a><a class="next" href="J22.html" title="Wildfire exposure increases pro-environment voting within Democratic but not Republican areas">J22 &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · J23</p>
+<h1>Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</h1>
+<p class="cite">Michaël Aklin and Matto Mildenberger (2020). <em>Global Environmental Politics</em> 20(4), 4-27, November 2020.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1162/glep_a_00578">10.1162/glep_a_00578</a></dd>
+<dt>Audited edition</dt><dd>Published article, as PDF; 24 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>e06e9a981265928ddcb828c853b19757cd1a5d310836b528d8da43b89e3016bb</code></dd>
+<dt>Data and code</dt><dd>The article's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> I wrote it, with AI assistance: AI reran the code, drafted the checks and drafted text, and the judgment is mine. Every number is produced by a script, listed at the foot of the page with the entries it supports. I am solely responsible for this page, and nothing on it speaks for my co-authors. An entry describes what is wrong, not whose hands it came from. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#notes">Notes</a> (8)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article argues that climate politics is shaped mainly by conflict within countries over who bears the costs and gains the benefits of climate policy, and not by countries' fear that others will free-ride. It sets out the collective action view, derives strong and weak sets of predictions from it, and sets them against evidence from national policy adoption, from public opinion, and from episodes in the United States, Canada and Australia. It has no dataset of its own. Its evidence is a historical record, polling, archival documents and interviews.</p>
+<p>In an argument of this kind a citation tells a reader where a point can be followed up. It is not offered as the proof of its sentence. So this page asks of each citation whether a reader who follows it finds a source that bears on the sentence, and whether the source's own conclusion runs against it. It asks a different question of the article's statements of fact: whether they are right. And it asks whether the evidence carries the argument. The readings were done by AI readers under my review.</p>
+<p>Of the article's 84 citations, 56 lead to a source that bears on the sentence and 11 more are of well-known books whose central argument bears on it. None leads to the wrong work or to a source whose conclusion runs against the sentence, so no citation is a note. Of the 84, 20 were read in the full text of the source and 40 in its abstract; 24 were not read. Seventeen could not be checked, two of them citations of my own 2020 book.</p>
+<p>A check of the article's statements of fact found 140 of them. Of these, 65 are confirmed and 33 are right to the precision the passage uses. Six differ from the record, seven are unsettled, 20 could not be found in an adequate source and 9 cannot be checked.</p>
+<p>On the argument, I read the article, the published comment on it in its preprint form, and the authors' 2023 reply to that comment. That distributive conflict within countries shapes climate policy is well supported, and the comment does not dispute it. The strong predictions the article derives from collective action theory fail, but they are a form of the theory that few specialists hold; the reply concedes that evidence on reciprocity cannot directly assess the problem's structure. That free-riding was not the binding constraint in the episodes the article examines is suggestive. The reply states the claim as free-riding not being &quot;currently the binding constraint&quot;, which is narrower than the article's sentence that climate politics can be explained &quot;fully&quot; without it. Neither form is carried on the level of policy, because the evidence does not measure how stringent national policy is, and that is where free-riding should show. How countries respond to each other's policy, the test the reply points to, is not settled by the evidence in the article.</p>
+<p>This page has eight notes. Three concern statements of fact: the years given for renewable energy subsidies (<a class="id" href="#J23-2">J23-2</a>), Figure 1 (<a class="id" href="#J23-3">J23-3</a>) and Figure 2 (<a class="id" href="#J23-4">J23-4</a>). One concerns how the article describes a group in a cited study (<a class="id" href="#J23-8">J23-8</a>). Three concern the argument (<a class="id" href="#J23-5">J23-5</a>, <a class="id" href="#J23-6">J23-6</a>, <a class="id" href="#J23-7">J23-7</a>). Small slips are in one entry (<a class="id" href="#J23-1">J23-1</a>).</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p><strong>The citations.</strong> Every sentence, footnote and figure caption in the article that cites a source was matched to its reference entry: 62 citing passages and 84 citations. The 60 reference entries were compared with the registered record for each work. Apart from one volume number (<a class="id" href="#J23-1">J23-1</a>), the reference list matches the public record. Nine entries print a year that differs from the registered record; each is the year of a working paper, of first publication online, or of an edition, and none leads to a different work.</p>
+<p>Each citation was read against the cited work, with a quoted line from the source kept for each reading. Of the 56 citations that lead to a source bearing on the sentence, 20 were read in the full text and 36 in the abstract. Many of them support part of the sentence, or the general argument it draws on. That is the ordinary use of a citation, and these are counted here, not listed. Eleven are well-known books cited for their central argument, such as Keohane on international institutions and Ostrom on trust in repeated interaction; these were not re-read. No citation leads to a work in which the point is not found, and none to a source whose conclusion runs against its sentence.</p>
+<p><strong>The facts.</strong> Every statement of fact in the article was listed and checked against a source independent of the article: the text of a law or resolution, an official record, the replication data for the article's cited source, the figures as printed, or, for a cited study's result as the article states it, the study itself. A statement of fact here is a number, a date, a named event, law or institution with something said about it, a plotted value, or a study's finding. Interpretations are not statements of fact in this sense and were not listed. The article has 140 such statements; 83 carry no citation, and 42 are the results of cited studies.</p>
+<p>Of the 140, 65 are confirmed and 33 are right to the precision the passage uses. Six differ from the record (<a class="id" href="#J23-3">J23-3</a>, <a class="id" href="#J23-4">J23-4</a>, <a class="id" href="#J23-1">J23-1</a>). Seven are unsettled (<a class="id" href="#J23-2">J23-2</a>). Twenty-one of those confirmed rest on a news account or the text of a search result, because the primary document would not open. Twelve of these are among the 15 years the article gives for national carbon prices. The memorandum cited in footnote 8 was read in the Clinton Library's public release of the folder the footnote names. It is dated 4 October 1997. The four sentences that rest on it are confirmed, two of them to the precision the passage uses. The marginal note the article quotes is on its third page, beside the paragraph on the two-step approach.</p>
+<p><strong>The argument.</strong> I read the article's argument against its own evidence, against the published comment on it, and against the authors' published reply of 2023. The comment was read in its preprint form, which may differ from the published version. The reply was read in full.</p>
+<p>Not examined. Seventeen citations could not be checked. Fifteen are of works for which no text could be reached: books cited at a page, articles with no open text, an unpublished manuscript, an interview and a data page no longer served. Two cite my own 2020 book for the March 2001 Senate episode and for the Australian episode; its abstract does not reach either, and the chapters were not re-read.</p>
+<p>Of the statements of fact, 20 could not be found in an adequate source: 9 results of studies whose full text the fact check did not reach, 3 points in books not reached, 6 statements for which no adequate source was reached (among them the carbon price years for Germany, the United Kingdom in 2001 and Mexico), 1 row of Table 1, and the counts behind Figure 1's first panel, which were read only from the printed figure. Nine cannot be checked: 1 rests on an interview that was not seen, 3 are search counts or an access date on a past day, and 5 are rows of Table 1 that restate evidence listed elsewhere. The online appendix was not examined.</p>
+
+<h2 id="notes">Notes</h2>
+<p class="lede">There is no citation that fails as a pointer. Statements of fact come first, then the argument, then small slips.</p>
+<article class="entry" id="J23-2">
+<header>
+<span class="id"><a href="#J23-2">J23-2</a></span>
+<h3>The years the article gives for renewable energy subsidies in seven countries differ from the first feed-in tariff recorded for them in the data behind Figure 1. The sentence does not say which policy its years refer to.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one list of years. On the dates in the replication data for the article's cited source, several of these countries had a feed-in tariff before 2001. The sentence's point, that the policies were adopted without a binding treaty, holds on either set of dates.</p>
+</div>
+<div class="part"><p class="lab">As printed · National Policy Action Occurs in the Absence of Institutions to Manage Free-Riding</p>
+<blockquote>
+<p>For example, renewable energy subsidies emerged in Germany (1990/2000) and later in the Czech Republic (2005), Italy (2007), Spain (2008), Switzerland (2008), France (2009), the Netherlands (2009), the United Kingdom (2010), and Japan (2012), among others.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The article cites Bayer and Urpelainen 2016 for the feed-in tariff panel of Figure 1. The replication data for the article's cited source give these first years.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country</th>
+<th>Article</th>
+<th>First feed-in tariff in the data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Germany</td>
+<td>1990/2000</td>
+<td>1990</td>
+</tr>
+<tr>
+<td>Czech Republic</td>
+<td>2005</td>
+<td>2002</td>
+</tr>
+<tr>
+<td>Italy</td>
+<td>2007</td>
+<td>1992</td>
+</tr>
+<tr>
+<td>Spain</td>
+<td>2008</td>
+<td>1994</td>
+</tr>
+<tr>
+<td>Switzerland</td>
+<td>2008</td>
+<td>1991</td>
+</tr>
+<tr>
+<td>France</td>
+<td>2009</td>
+<td>2001</td>
+</tr>
+<tr>
+<td>Netherlands</td>
+<td>2009</td>
+<td>2011</td>
+</tr>
+<tr>
+<td>United Kingdom</td>
+<td>2010</td>
+<td>2010</td>
+</tr>
+<tr>
+<td>Japan</td>
+<td>2012</td>
+<td>2009</td>
+</tr>
+</tbody>
+</table></div>
+<p>Several of the article's years fall in the years of later national schemes: the Czech promotion act, solar tariffs in Italy and Spain, Switzerland's cost-covering remuneration, and Japan's general feed-in tariff. Those later dates were not checked against the laws themselves. The sentence names no policy and no source, so which dates it means is not settled.</p>
+<p>It matters to the passage because the paragraph that follows sets these policies against the United States' exit from the Kyoto Protocol in 2001. On the data's dates, Italy, Spain and Switzerland, like Germany, had a feed-in tariff well before 2001.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J23-3">
+<header>
+<span class="id"><a href="#J23-3">J23-3</a></span>
+<h3>Figure 1's third panel shows one country with a renewable portfolio standard from 1989 to 1998, where its source has no such policy before 1999. The text gives the figure's years as 1990 to 2010; two of its panels run to 2012.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The early years of one panel, and the stated range of the figure. The part of the figure that carries its argument, the years around 2001, matches its sources.</p>
+</div>
+<div class="part"><p class="lab">As printed · National Policy Action Occurs in the Absence of Institutions to Manage Free-Riding</p>
+<blockquote>
+<p>Figure 1 charts the number of countries that have introduced a carbon market, feed-in-tariff support for renewable energy, and renewable portfolio standard (RPS) policies, respectively, between 1990 and 2010.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The replication data for the article's cited source code no renewable portfolio standard before 1999. The first adoption is Italy's in 1999, so the count is one in 1999 and 2000. The printed panel sits at one from 1989. From 1999 onward the panel agrees with the data.</p>
+<p>The feed-in tariff and portfolio standard panels run to 2012, and the carbon price panel to 2010. The text names a carbon market; the panel and the caption count carbon taxes and markets.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J23-4">
+<header>
+<span class="id"><a href="#J23-4">J23-4</a></span>
+<h3>Figure 2's caption says the data come from eleven surveys; each series has fifteen points. The text's &quot;over 60 percent&quot; holds for most waves, not all.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The number of surveys behind Figure 2, and how to read one figure in the text. The share of Americans who say the United States should take part in an agreement regardless of other countries runs from about 56 to 68 percent across the waves. The article's point, that this share is a majority and does not trend, stands.</p>
+</div>
+<div class="part"><p class="lab">As printed · National Publics Are Unconditional Cooperators</p>
+<blockquote>
+<p>Large majorities (over 60 percent) of the US public are unconditional climate cooperators, and this fraction has remained stable despite a changing global climate regime.</p>
+</blockquote>
+<p>and in the caption to Figure 2:</p>
+<blockquote>
+<p>Data come from eleven nationally representative surveys of the US public conducted by the Yale Project on Climate Change Communication between September 2008 and November 2016.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Each of the five plotted series has 15 points, which matches the survey's schedule: one wave in 2008, none in 2009, and two a year from 2010 to 2016. The plotted unconditional share ranges from 0.559 to 0.680 and is below 0.60 in 5 of the 15 waves. Its lowest value is the first wave after the Copenhagen conference, and the next wave is back above 0.60.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="J23-8">
+<header>
+<span class="id"><a href="#J23-8">J23-8</a></span>
+<h3>The article describes &quot;counterbalancers&quot; as people whose support for unconditional action rises when other countries do less. In the cited study their preference is conditional, and the same people want to do less when other countries do more.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one piece of evidence. The 5 percent is right. But the group does not show people decoupled from the reasoning of collective action theory. It runs against reciprocity, and half of its pattern is the free-rider response. The main result the article takes from this study, that most respondents hold unconditional preferences, is not affected.</p>
+</div>
+<div class="part"><p class="lab">As printed · National Publics Are Unconditional Cooperators</p>
+<blockquote>
+<p>Further emphasizing how decoupled many individuals are from the empirical predictions of collective action theory, Tingley and Tomz (2013) show how 5 percent of their sample are climate counterbalancers: individuals whose support for unconditional action increases, rather than decreases, in response to global inaction.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The 5 percent is from the study's experiment on 708 US adults recruited online, of whom 53 percent were Democrats. It is not from the study's cross-national surveys. In that sample 55 percent always gave the same answer whatever other countries did, 23 percent consistently did more when other countries did more, and 5 percent were consistent counterbalancers.</p>
+<p>The study defines a counterbalancer as a respondent whose preferred effort for the United States falls as other countries' effort rises. Such a respondent wants more from the United States when other countries do less, as the article says, and less when other countries do more. That is a conditional preference, so &quot;support for unconditional action&quot; misnames it.</p>
+<p>The study presents the second half of the pattern as the possibility that citizens conclude their own country's contribution is no longer needed once others act. Asked to explain their answers, counterbalancers gave two kinds of reason: making up for other countries' behaviour, and &quot;the opportunity to free ride without destroying the environment.&quot; A person who cuts back when others contribute is doing what a simple model of a public good predicts.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J23-5">
+<header>
+<span class="id"><a href="#J23-5">J23-5</a></span>
+<h3>The strong predictions the article tests are a strong form of collective action theory. Their failure says little about the forms most specialists hold. The authors' 2023 reply concedes the main step.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How much to believe that the evidence counts against collective action theory, and in which direction. It counts against the strong form the article sets out, against the expectation in policy debate that a defection would bring collapse, and against summary statements of the paradigm. It counts much less against formal versions in which countries abate some but too little. The authors' 2023 reply concedes that reciprocity belongs to the solution, not the problem. This note concerns the article as printed.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Collective Action Theory's Testable Hypotheses</p>
+<blockquote>
+<p>In this way, climate policy making is fundamentally reciprocal: political actors will implement policy reforms if and only if others do so as well. Unilateral cooperation is irrational considering economic costs and benefits because it implies that an actor is willing to suffer the costs associated with others' free-riding.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The argument</p>
+<p>The article takes the repeated Prisoner's Dilemma as its &quot;starting point&quot; and derives its strong predictions from it. As I read that literature, the standard models of a public good do not predict that unilateral action is irrational. A country abates up to where its own benefit equals its own cost, so some unilateral policy is expected, and the problem is that the total is too low. The article's footnote 3 concedes that only &quot;the grimmest of grim trigger strategies&quot; predict collapse after a defection.</p>
+<p>The authors' 2023 reply concedes the main step. It agrees that reciprocity is &quot;a feature of solutions to the climate problem rather than its structure&quot;, so that evidence on it &quot;cannot offer a direct assessment of the underlying problem structure.&quot; It says the article &quot;took some liberties&quot; with the game. It defends the target as the dynamic that debate over climate institutions assumed, &quot;reciprocal defection after defection by a pivotal player.&quot; That defence holds for policy debate and summary statements. It does not reach the formal versions, and the reply itself cites Barrett to set aside extreme strategies.</p>
+<p>The article labels these predictions strong. That they fail is well supported. What they refute is narrower than the title.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J23-6">
+<header>
+<span class="id"><a href="#J23-6">J23-6</a></span>
+<h3>The existence of national policy and the survey answers do not separate the two accounts, and the case episodes do so only within the cases chosen. The test the authors' 2023 reply points to, how countries respond to each other, is not settled by the article's evidence.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How much weight each body of evidence carries for distributive conflict over the weak form of collective action: little for the existence of unilateral policy, little for survey answers, some for the episodes within the cases chosen. On how countries respond to each other's policy, the evidence in the article points both ways and does not settle it.</p>
+</div>
+<div class="part"><p class="lab">The argument</p>
+<p>National policy. Both accounts expect policy without a treaty, varying across countries. The article concedes that unilateral policy &quot;does not provide dispositive empirical evidence against collective action theory.&quot; The authors' 2023 reply does not defend this evidence as separating the accounts. It argues that variation across countries comes from the distributive part of the comment's model, which applies to the article's evidence too. What would separate them is stringency. The article counts adoptions.</p>
+<p>Publics. Unconditional answers bear on whether domestic politics lets leaders make policy conditional, not on the incentives of states. The items carry no cost, and the experiments the article cites find support rising with others' participation. The reply does not take this up.</p>
+<p>The episodes were chosen because they &quot;have frequently been cited as empirical examples&quot; of conditional cooperation. That is a fair test of cited evidence, not a sample for concluding that national actors &quot;largely behave as unconditional cooperators or noncooperators.&quot; The reply does not take this up.</p>
+<p>Responses to others. The reply says the article's evidence &quot;strongly argues against&quot; the prediction that one country's greater effort lowers others'. The article itself says such responses are &quot;even more difficult to arbitrate&quot; without the counterfactual. Rising adoption after the United States left Kyoto fits that prediction's other direction, which the reply grants is &quot;seemingly supported in words, if not in actions.&quot; Many countries adopting together fits the opposite.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J23-7">
+<header>
+<span class="id"><a href="#J23-7">J23-7</a></span>
+<h3>That distributive conflict shapes climate policy is well supported. That climate politics can be fully explained without free-riding is more than the evidence carries. The authors' 2023 reply states a narrower claim.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How much to believe four claims, and in which direction. That distributive conflict shapes policy is well supported. That free-riding was not the binding constraint in the episodes examined is suggestive. That free-riding is not currently the binding constraint, as the authors' 2023 reply puts it, is suggestive as to whether policy is adopted and silent on how stringent it is. That climate politics can be fully explained without free-riding, as the article prints it, goes beyond the evidence.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Conclusions</p>
+<blockquote>
+<p>Second, it is possible to fully explain patterns of global climate policy making without recourse to free-riding.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The argument</p>
+<p>That distributive conflict within countries shapes climate policy is well supported, and the comment does not dispute it. The authors' 2023 reply calls the two accounts compatible, &quot;something we never argued against.&quot;</p>
+<p>That free-riding was not the binding constraint in the episodes examined is suggestive. The archival reading of the Byrd–Hagel resolution and of the 2001 decision supports a distributive account of those episodes. It does not exclude a bloc of conditional cooperators.</p>
+<p>The reply does not repeat &quot;fully explain&quot;. It states the claim as free-riding not being &quot;currently the binding constraint&quot;, from &quot;admittedly simplified&quot; models. The article already had that narrower form, in its third distributive prediction, beside the stronger sentence.</p>
+<p>Two points apply to both forms, and the reply addresses neither. First, the article says the weak predictions &quot;appear observationally equivalent&quot; to a distributive account. Equivalence runs both ways. The article answers with parsimony, which is a reason to prefer one account, not evidence against the other; it also says inaction &quot;can usually be explained equally by both&quot;. Second, the evidence shows that free-riding is not needed to explain that national policy exists and varies. It is silent on the level of policy against what the global benefit would warrant, which is where free-riding should show.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="J23-1">
+<header>
+<span class="id"><a href="#J23-1">J23-1</a></span>
+<h3>Small slips in dates, names and one reference entry.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. Each work can still be found from its entry, and no claim rests on these details.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The entry for Bayer and Aklin's 2020 article in the <em>Proceedings of the National Academy of Sciences</em> gives the volume as 177. It is volume 117. The title, pages and DOI lead to the right article.</li>
+<li>The article says the Byrd–Hagel resolution was &quot;introduced in July 1997.&quot; It was submitted on 12 June 1997 and agreed to on 25 July 1997.</li>
+<li>The article says the Bush administration's internal debates came &quot;five years later&quot; than the Clinton administration's of October 1997. They came in March 2001, about three and a half years later.</li>
+<li>Footnote 8 spells two officials' names &quot;Spirling&quot; and &quot;Sternberg.&quot; They are Gene Sperling and Jim Steinberg.</li>
+<li>The author note gives the subtitle of <em>Carbon Captured</em> as &quot;How Labor and Business Control Climate Politics.&quot; The book, and the article's own reference list, have &quot;How Business and Labor Control Climate Politics.&quot;</li>
+<li>The text and the reference list spell the first author of a 2017 article in <em>Cosmos</em> &quot;Tvinnerheim.&quot; The name is Tvinnereim.</li>
+<li>The article says the EU Emissions Trading Scheme &quot;was enacted in 2005.&quot; Its directive was adopted in October 2003, and the scheme began operating on 1 January 2005.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The printed reference list, one row per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J23-1">J23-1</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence, footnote and figure caption in the article that cites a source, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_review.py</code></td><td>The second reading of every citation marked as qualified, and the well-known books marked as not re-read</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>13_facts.py</code></td><td>Every statement of fact in the article with the source it was checked against, the review of those that differ, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J23-2">J23-2</a>, <a class="id" href="#J23-3">J23-3</a>, <a class="id" href="#J23-4">J23-4</a>, <a class="id" href="#J23-8">J23-8</a>, <a class="id" href="#J23-1">J23-1</a></td></tr>
+<tr><td><code>14_pointer_classes.py</code></td><td>Each citation sorted by whether a reader who follows it finds a source that bears on the sentence, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are permanent and are not reused.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="J25.html"><span class="dir">Previous</span>J25. Unilateral climate policies can substantially reduce national carbon pollution</a><a class="next" href="J22.html"><span class="dir">Next</span>J22. Wildfire exposure increases pro-environment voting within Democratic but not Republican areas</a></nav>
+</main>
+</body>
+</html>
+
