@@ -184,12 +184,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h2 id="summary">Summary</h2>
 <p>The paper asks what recruiting survey respondents through Facebook advertisements can deliver in Kenya, Mexico and Indonesia. Advertisements were aimed at groups defined by gender, age, location and education. The paper reports what the samples cost and how fast they were fielded, how close they come to the census and to established national surveys, and whether a classic survey experiment comes out as it does elsewhere.</p>
 <p>The cost and speed claims rest on the advertising reports and the survey dates, and they reproduce. Advertising cost $0.16, $0.85 and $0.91 per completed survey. The Mexico survey was fielded from 16 August to 10 September 2019, the Kenya survey from 21 to 29 September 2019, and the main Indonesia survey from 31 October to 29 November 2023. The comparisons with the census and the national surveys (Figures 2, 4 and 5) match the published figures, including Kenya's weighted results. The samples are more educated than the population, and weighting narrows the gap without closing it. The disease-problem experiment comes out in the expected direction in both countries where it was run, weighted and unweighted.</p>
-<p>No reported estimate changes. What changes is how firmly to hold one interpretation: the paper explains the shift in the weighted Indonesian &quot;die&quot; result by respondents over 50 answering differently. Their answers lean the way the paper says, but there are 86 of them, and the difference is not established (see <a class="id" href="#J38-1">J38-1</a>). The other notes record what the posted files can and cannot regenerate, and small slips.</p>
+<p>No reported estimate changes. What changes is how firmly to hold one interpretation: the paper explains the shift in the weighted Indonesian &quot;die&quot; result by respondents over 50 answering differently. Their answers lean the way the paper says, but there are 86 of them, and the difference is not established (see <a class="id" href="#J38-2">J38-2</a>). The other notes record what the posted files can and cannot regenerate, and small slips.</p>
 <p>One fielding in each of three countries cannot show how the method performs in other places or years, and the paper's conclusion says so. Samples of 1,528 to 5,167 respondents per country support the descriptive comparisons well.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's cleaning and analysis scripts for all three countries and the code of its two figure notebooks. I compared every number in the main text that the replication files can produce with what the scripts give. Of 46 printed numbers, 34 reproduced exactly or to the printed rounding and 10 could not be produced at first. Four of those ten are the Kenya cells of Table 2; with the Kenya weights rebuilt (see <a class="id" href="#J38-3">J38-3</a>) they come out as printed. I checked sample sizes against the text and the completeness of every variable the results use, by country group. I compared Figures 2 to 5 with the published figures, point by point and by eye. Where the text compares two groups by eye, I ran the formal test.</p>
-<p>The supplementary information is covered, part by part. I read the recruitment and sampling sections against the code and the files, and recomputed Table S1 (dates, cells and sample sizes). I checked the Mexico sampling design: the 128 cells, the 184 strata, the municipality groups and their population cut-points, and Table S2. I checked the Kenya site clustering (Figure S2), the strata fill, and the targeting-accuracy section. I checked the Kenya attention checks, the Indonesian experiment by subgroup (Tables S3 and S4), the cost tables (Tables S5 to S9), and the weighting section with its footnote 24. Figure S4 matches by eye. Findings from the supplement are in <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-3">J38-3</a> and <a class="id" href="#J38-4">J38-4</a>.</p>
+<p>The supplementary information is covered, part by part. I read the recruitment and sampling sections against the code and the files, and recomputed Table S1 (dates, cells and sample sizes). I checked the Mexico sampling design: the 128 cells, the 184 strata, the municipality groups and their population cut-points, and Table S2. I checked the Kenya site clustering (Figure S2), the strata fill, and the targeting-accuracy section. I checked the Kenya attention checks, the Indonesian experiment by subgroup (Tables S3 and S4), the cost tables (Tables S5 to S9), and the weighting section with its footnote 24. Figure S4 matches by eye. Findings from the supplement are in <a class="id" href="#J38-2">J38-2</a>, <a class="id" href="#J38-3">J38-3</a> and <a class="id" href="#J38-1">J38-1</a>.</p>
 <p>Not examined. The case-selection figures for 2022 cannot be produced: the World Bank file in the replication files ends in 2019. The other figures in that section come from outside sources. Figure S1 shows advertisement images that are not among the files. Figure S3, a map, was not compared as an image. Its site and cluster counts agree with the files. Some numbers cannot be produced from the posted files:</p>
 <ul>
 <li>the Mexico response counts for 17 and 18 August 2019 and the range of 17 to 77 respondents per Mexico cell;</li>
@@ -201,9 +201,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
-<article class="entry" id="J38-4">
+<article class="entry" id="J38-1">
 <header>
-<span class="id"><a href="#J38-4">J38-4</a></span>
+<span class="id"><a href="#J38-1">J38-1</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Small slips in the text and the supplement change no result.</h3>
 </header>
@@ -233,9 +233,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="J38-1">
+<article class="entry" id="J38-2">
 <header>
-<span class="id"><a href="#J38-1">J38-1</a></span>
+<span class="id"><a href="#J38-2">J38-2</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The weighted Indonesian &quot;die&quot; result reproduces. The paper's explanation, that respondents over 50 answer differently, is in the stated direction but rests on 86 respondents and is not established.</h3>
 </header>
@@ -292,9 +292,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>01_run_original.R</code></td><td>Runs the five R scripts and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>01b_run_notebooks.py</code></td><td>Runs the two notebooks' code and logs the output</td><td></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-3">J38-3</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The Indonesia weights under both outcomes of the random step, the Mexico data files, and the column sums of Table 2</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-3">J38-3</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
-<tr><td><code>05_standard.R</code></td><td>Each part of the supplementary information, the main-text figures against the published ones, the Kenya weights rebuilt from census counts in the replication files, and a formal test of the over-50 comparison</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-3">J38-3</a>, <a class="id" href="#J38-4">J38-4</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The Indonesia weights under both outcomes of the random step, the Mexico data files, and the column sums of Table 2</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-3">J38-3</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Each part of the supplementary information, the main-text figures against the published ones, the Kenya weights rebuilt from census counts in the replication files, and a formal test of the over-50 comparison</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J38-1">J38-1</a>, <a class="id" href="#J38-2">J38-2</a>, <a class="id" href="#J38-3">J38-3</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

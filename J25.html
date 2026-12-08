@@ -183,21 +183,21 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper estimates what the United Kingdom's carbon emissions per person would have been without its 2001 Climate Change Programme, using a synthetic control: a weighted blend of 51 countries without a carbon price whose emissions tracked the UK's closely from 1990 to 2001. It finds that by 2005 the UK's emissions per person were 9.8 percent lower than the blend's, a gap that adds up to 148 Mt of CO2 over 2002 to 2005. A placebo test that gives each of the other countries the same treatment finds none with a break as large as the UK's.</p>
-<p>The headline reproduces. On the posted replication files, with the paper's code, the 2005 gap is −9.75 percent (−0.97 t per person), the four-year total −148.3 Mt and the annual mean −0.62 t per person. The donor weights, the fit before 2001 and the placebo result (the UK ranks first of 51, P = 1/51) are as printed. So do every cell of Table 1 and every result the supplement prints for the alternative specifications, recomputed from the posted weights <a class="id" href="#J25-5">J25-5</a>.</p>
-<p>What changes is how some numbers are read, not any estimate. The 9.8 percent is the gap in 2005, at the end of a gap that grew from about 3 percent in 2002; the 148 Mt over 2002 to 2005 is about 6.5 percent of what the comparison emitted over those years <a class="id" href="#J25-3">J25-3</a>. The Discussion sets the four-year total against one year's global budget for 2030; the annual figure is 0.12 to 0.15 percent of that budget, not 0.5 <a class="id" href="#J25-2">J25-2</a>. Figure 3's axis cuts off two placebo countries whose raw gaps are larger than the UK's; the ratio test the paper relies on is unaffected <a class="id" href="#J25-4">J25-4</a>.</p>
-<p>The design has one treated country, 51 comparison countries and four years after treatment. That carries the direction firmly: every specification and every leave-one-out run puts UK emissions below the comparison, and the placebo test reaches the smallest P value this pool allows, 1/51. It carries the size less firmly. The 9.8 percent comes from the best-fitting comparison, chosen by a rule the paper states; the paper's other per-capita specifications, which fit less closely, give 4.4 to 7.7 percent <a class="id" href="#J25-1">J25-1</a>.</p>
+<p>The headline reproduces. On the posted replication files, with the paper's code, the 2005 gap is −9.75 percent (−0.97 t per person), the four-year total −148.3 Mt and the annual mean −0.62 t per person. The donor weights, the fit before 2001 and the placebo result (the UK ranks first of 51, P = 1/51) are as printed. So do every cell of Table 1 and every result the supplement prints for the alternative specifications, recomputed from the posted weights <a class="id" href="#J25-6">J25-6</a>.</p>
+<p>What changes is how some numbers are read, not any estimate. The 9.8 percent is the gap in 2005, at the end of a gap that grew from about 3 percent in 2002; the 148 Mt over 2002 to 2005 is about 6.5 percent of what the comparison emitted over those years <a class="id" href="#J25-5">J25-5</a>. The Discussion sets the four-year total against one year's global budget for 2030; the annual figure is 0.12 to 0.15 percent of that budget, not 0.5 <a class="id" href="#J25-1">J25-1</a>. Figure 3's axis cuts off two placebo countries whose raw gaps are larger than the UK's; the ratio test the paper relies on is unaffected <a class="id" href="#J25-2">J25-2</a>.</p>
+<p>The design has one treated country, 51 comparison countries and four years after treatment. That carries the direction firmly: every specification and every leave-one-out run puts UK emissions below the comparison, and the placebo test reaches the smallest P value this pool allows, 1/51. It carries the size less firmly. The 9.8 percent comes from the best-fitting comparison, chosen by a rule the paper states; the paper's other per-capita specifications, which fit less closely, give 4.4 to 7.7 percent <a class="id" href="#J25-4">J25-4</a>.</p>
 <p>This page lists 3 corrections (1 Moderate, 2 Minor); 2 clarity notes; 1 on the replication materials. None changes the paper's conclusion that the programme lowered UK emissions.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's main analysis script on the posted replication files. One of 328 steps failed, a colour setting in a descriptive figure; no result depends on it. The analysis data the script rebuilds from the raw files are identical to the posted data. I compared all 51 numbers in the main text with the rerun: 45 round to the printed value, 3 are year-by-year effects the text does not print, and 3 differ. Of those, footnote 4 matches once computed as the paper's code computes it, and the other two are specification 3 <a class="id" href="#J25-5">J25-5</a>. I reran specifications 2 to 5 of Table 1 with their placebo tests, compared the leave-one-out and placebo runs with the stored results of the original run, checked the donor pool against the World Bank's 2001 income classification, and tested a different choice of the last year before treatment. I compared Figures 1 to 6 with the published figures, Figures 1, 4 and 6 by eye.</p>
+<p>I ran the paper's main analysis script on the posted replication files. One of 328 steps failed, a colour setting in a descriptive figure; no result depends on it. The analysis data the script rebuilds from the raw files are identical to the posted data. I compared all 51 numbers in the main text with the rerun: 45 round to the printed value, 3 are year-by-year effects the text does not print, and 3 differ. Of those, footnote 4 matches once computed as the paper's code computes it, and the other two are specification 3 <a class="id" href="#J25-6">J25-6</a>. I reran specifications 2 to 5 of Table 1 with their placebo tests, compared the leave-one-out and placebo runs with the stored results of the original run, checked the donor pool against the World Bank's 2001 income classification, and tested a different choice of the last year before treatment. I compared Figures 1 to 6 with the published figures, Figures 1, 4 and 6 by eye.</p>
 <p>The supplementary information has eight parts, Sections A to H, and all are covered, some only in part. A, the imputation of missing data: the code was read against the text, except the block for Germany. B, the donor pool: the counts, Figure S1's weights and the runs without Luxembourg and without Trinidad and Tobago match. C: Tables S1 and S2 match in every cell. D, the placebo tests: the values behind Figures S3 to S5 match. E, placebo years: the values behind Figures S6 to S10 are consistent with the posted runs. F: the text matches; the single-country panels, Figures S11 to S60, were not examined, though the placebo gaps they draw were recomputed together. G, the alternative specifications: Table S3 was traced to the posted weights file, but its typeset cells were not compared; every printed result for specifications 2 to 11 (the percentage, the tonnes, both P values) and Tables S4 to S23 match. These were recomputed from the posted weights and the stored placebo runs. That checks the arithmetic from the weights to the results, not the optimisation that produced the weights. H, the history of UK climate policy, was not examined.</p>
-<p>Not examined. The full rerun of the alternative-specifications script had not finished when this page was drafted, so specifications 6 to 11 rest on the posted weights alone. Specifications 2 to 5 were rerun in full <a class="id" href="#J25-5">J25-5</a>. The supplement's figures for Section G (Figures S61 to S120) were not compared as images. Specifications 12 to 14 appear in the code but not in the paper and were not examined. The construction of the posted data from the World Bank and carbon-inventory sources was not repeated. The claim that membership of the UN climate convention's Annex I biases the estimate downward is an argument and was not tested. The works the paper cites were not read against the sentences that cite them.</p>
+<p>Not examined. The full rerun of the alternative-specifications script had not finished when this page was drafted, so specifications 6 to 11 rest on the posted weights alone. Specifications 2 to 5 were rerun in full <a class="id" href="#J25-6">J25-6</a>. The supplement's figures for Section G (Figures S61 to S120) were not compared as images. Specifications 12 to 14 appear in the code but not in the paper and were not examined. The construction of the posted data from the World Bank and carbon-inventory sources was not repeated. The claim that membership of the UN climate convention's Annex I biases the estimate downward is an argument and was not tested. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
-<article class="entry" id="J25-2">
+<article class="entry" id="J25-1">
 <header>
-<span class="id"><a href="#J25-2">J25-2</a></span>
+<span class="id"><a href="#J25-1">J25-1</a></span>
 <span class="sev sev-moderate">Moderate</span>
 <h3>The Discussion's &quot;about 0.5 percent of the global annual budget&quot; compares the four-year total with one year's budget; the annual figure is 0.12 to 0.15 percent.</h3>
 </header>
@@ -221,9 +221,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J25-4">
+<article class="entry" id="J25-2">
 <header>
-<span class="id"><a href="#J25-4">J25-4</a></span>
+<span class="id"><a href="#J25-2">J25-2</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Figure 3's axis stops at −1, and two of the seven placebo countries it keeps end below that, lower than the UK; the test the paper relies on is unaffected.</h3>
 </header>
@@ -242,9 +242,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J25-6">
+<article class="entry" id="J25-3">
 <header>
-<span class="id"><a href="#J25-6">J25-6</a></span>
+<span class="id"><a href="#J25-3">J25-3</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Small slips in the text and the supplement change no result.</h3>
 </header>
@@ -266,9 +266,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="J25-1">
+<article class="entry" id="J25-4">
 <header>
-<span class="id"><a href="#J25-1">J25-1</a></span>
+<span class="id"><a href="#J25-4">J25-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The 9.8 percent comes from the best-fitting specification; the paper's other per-capita specifications put the 2005 gap at 4.4 to 7.7 percent, a spread the main text calls slight.</h3>
 </header>
@@ -343,9 +343,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None. The supplement prints every specification's result, so this is recorded here and not sent to the journal.</p>
 </div>
 </article>
-<article class="entry" id="J25-3">
+<article class="entry" id="J25-5">
 <header>
-<span class="id"><a href="#J25-3">J25-3</a></span>
+<span class="id"><a href="#J25-5">J25-5</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The 9.8 percent is the gap in 2005 alone; the 148 Mt over 2002 to 2005 is a different quantity, about 6.5 percent of what the comparison emitted over those years.</h3>
 </header>
@@ -377,9 +377,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
-<article class="entry" id="J25-5">
+<article class="entry" id="J25-6">
 <header>
-<span class="id"><a href="#J25-5">J25-5</a></span>
+<span class="id"><a href="#J25-6">J25-6</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
 <h3>Where the rerun differs from the paper, it is the same specification with a different optimiser solution, and no conclusion depends on which is used.</h3>
 </header>
@@ -407,10 +407,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tbody>
 <tr><td><code>00_original_patched.R</code></td><td>The paper's main analysis script, with the changes needed to run it here listed at its head (a working folder, and a stand-in for one spreadsheet-reading package); no analysis line is changed</td><td></td></tr>
 <tr><td><code>00b_alternative_specifications_patched.R</code></td><td>The paper's script for the alternative specifications 2 to 14, with the changes needed to run it here listed at its head; its full run had not finished when this page was drafted</td><td></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs the main analysis script step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-5">J25-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the main analysis script step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-6">J25-6</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>The counts printed in the paper against the data, the completeness of each variable by country, the rebuilt data against the posted data, and arithmetic on the paper's own numbers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text against the rerun, with specifications 2 to 5 of Table 1 rerun and their placebo tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-2">J25-2</a>, <a class="id" href="#J25-3">J25-3</a>, <a class="id" href="#J25-4">J25-4</a></td></tr>
-<tr><td><code>03b_loo_and_stored.R</code></td><td>The leave-one-out and placebo results of the rerun against the stored results of the original run, the run without Luxembourg, and candidates for footnote 4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-5">J25-5</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text against the rerun, with specifications 2 to 5 of Table 1 rerun and their placebo tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-1">J25-1</a>, <a class="id" href="#J25-2">J25-2</a>, <a class="id" href="#J25-5">J25-5</a></td></tr>
+<tr><td><code>03b_loo_and_stored.R</code></td><td>The leave-one-out and placebo results of the rerun against the stored results of the original run, the run without Luxembourg, and candidates for footnote 4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-6">J25-6</a></td></tr>
 <tr><td><code>05_standard.R</code></td><td>The donor pool's make-up, the headline quantities, the placebo tests and leave-one-out runs under both optimiser solutions, the treatment-timing check, specification 3, the supplement's tables and results for specifications 2 to 11, the omnibus P values, and the Discussion's comparison with the 2030 budget</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J25-1">J25-1</a>, <a class="id" href="#J25-2">J25-2</a>, <a class="id" href="#J25-3">J25-3</a>, <a class="id" href="#J25-4">J25-4</a>, <a class="id" href="#J25-5">J25-5</a>, <a class="id" href="#J25-6">J25-6</a></td></tr>
 </tbody>
 </table></div>

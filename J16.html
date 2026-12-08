@@ -184,19 +184,19 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey experiment on residents of the San Francisco Bay Area in June 2017. Respondents in the treatment groups were shown a map of their own zip code with one metre of sea-level rise projected onto it, with or without a hundred-year storm. Respondents in the control group saw no map. All were then asked how much harm they expected from sea-level rise, to themselves and to others.</p>
 <p>The main result holds. In the rerun, showing the map lowered expected personal harm by a little under half a point on the paper's harm scale, and the 2024 study (<a href="J36.html">J36</a>) found the decline again.</p>
-<p>Two notes change how parts of the paper are read. Seven in ten respondents lived in zip codes where the map showed no flooding, and the decline is larger among them than among respondents whose map showed flooding, so the overall estimate mostly describes the first group <a class="id" href="#J16-1">J16-1</a>. The slight increase in expected harm to the United States, found in 2017, did not appear in 2024 <a class="id" href="#J16-2">J16-2</a>. The Methods print a response count and a closing month that the files do not give, and the supplement has five small slips [J16-3, J16-4]. No result the paper reports changes.</p>
+<p>Two notes change how parts of the paper are read. Seven in ten respondents lived in zip codes where the map showed no flooding, and the decline is larger among them than among respondents whose map showed flooding, so the overall estimate mostly describes the first group <a class="id" href="#J16-3">J16-3</a>. The slight increase in expected harm to the United States, found in 2017, did not appear in 2024 <a class="id" href="#J16-4">J16-4</a>. The Methods print a response count and a closing month that the files do not give, and the supplement has five small slips [J16-1, J16-2]. No result the paper reports changes.</p>
 <p>In the most-flooded zip codes the sample is too small to say whether the map works differently, as the paper itself notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I reran the analysis from the study's analysis file and compared the output with every estimate in Figures 3 to 6 and with the willingness-to-pay result. I checked the sizes of the three experimental groups and whether random assignment produced comparable groups. I reconciled the analysed sample against a complete download of the survey's responses. Where the paper compares two results by eye, I ran the formal test of the difference.</p>
-<p>The supplementary material is covered. Its Table 2, the marginal effects behind the willingness-to-pay analysis, reproduces in all 84 of its printed numbers. The coding of belief, ideology and the flood-exposure groups matches its description, as does the coding of the five harm questions, and its map of respondents matches the 258 zip codes and the range of 1 to 27 respondents that the Methods give. Its labels and descriptions are in <a class="id" href="#J16-4">J16-4</a>.</p>
+<p>The supplementary material is covered. Its Table 2, the marginal effects behind the willingness-to-pay analysis, reproduces in all 84 of its printed numbers. The coding of belief, ideology and the flood-exposure groups matches its description, as does the coding of the five harm questions, and its map of respondents matches the 258 zip codes and the range of 1 to 27 respondents that the Methods give. Its labels and descriptions are in <a class="id" href="#J16-2">J16-2</a>.</p>
 <p>Not examined. How the housing value at risk in each zip code was built from census block groups, which needs inputs that are not on hand. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
-<article class="entry" id="J16-3">
+<article class="entry" id="J16-1">
 <header>
-<span class="id"><a href="#J16-3">J16-3</a></span>
+<span class="id"><a href="#J16-1">J16-1</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>The Methods print 2,201 complete responses and a closing month of July; the files give 2,098 analysed responses, all completed in June.</h3>
 </header>
@@ -220,9 +220,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None. No estimate or conclusion depends on either figure.</p>
 </div>
 </article>
-<article class="entry" id="J16-4">
+<article class="entry" id="J16-2">
 <header>
-<span class="id"><a href="#J16-4">J16-4</a></span>
+<span class="id"><a href="#J16-2">J16-2</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Five small items in the supplementary material, none of which changes a result.</h3>
 </header>
@@ -246,9 +246,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="J16-1">
+<article class="entry" id="J16-3">
 <header>
-<span class="id"><a href="#J16-1">J16-1</a></span>
+<span class="id"><a href="#J16-3">J16-3</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>Seven in ten respondents in the Bay Area sample lived in zip codes where the map showed no flooding. The decline in expected personal harm is larger among them than among respondents whose map showed flooding.</h3>
 </header>
@@ -316,9 +316,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="J16-2">
+<article class="entry" id="J16-4">
 <header>
-<span class="id"><a href="#J16-2">J16-2</a></span>
+<span class="id"><a href="#J16-4">J16-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The slight increase in expected harm to the United States, found in the 2017 Bay Area sample, did not appear when the same question was asked in the 2024 study.</h3>
 </header>
@@ -344,12 +344,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tbody>
 <tr><td><code>01_reproduce_figures.R</code></td><td>The estimates behind Figures 3 to 6</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>02_wtp_and_dk.R</code></td><td>Willingness to pay, and the pattern of &quot;don't know&quot; answers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_floor_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a>, <a class="id" href="#J16-2">J16-2</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
-<tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
-<tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a></td></tr>
-<tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
-<tr><td><code>07_supplement.R</code></td><td>The supplementary material, namely the map of respondents, the housing value measure, Table 2 and the survey instrument</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-4">J16-4</a></td></tr>
-<tr><td><code>08_us_harm_2024.R</code></td><td>The map's effect on expected harm to people in the United States in the 2024 study, inside and outside the projected zone</td><td><a class="id" href="#J16-2">J16-2</a></td></tr>
+<tr><td><code>03_floor_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a>, <a class="id" href="#J16-3">J16-3</a>, <a class="id" href="#J16-4">J16-4</a></td></tr>
+<tr><td><code>04_sample_reconciliation.R</code></td><td>The analysed sample against every response the survey recorded</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a></td></tr>
+<tr><td><code>05_risk_gradient.R</code></td><td>The map's effect by how much of the respondent's zip code is projected to flood</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-3">J16-3</a></td></tr>
+<tr><td><code>06_fielding_dates.R</code></td><td>The dates on which the analysed responses were completed</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-1">J16-1</a></td></tr>
+<tr><td><code>07_supplement.R</code></td><td>The supplementary material, namely the map of respondents, the housing value measure, Table 2 and the survey instrument</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J16-2">J16-2</a></td></tr>
+<tr><td><code>08_us_harm_2024.R</code></td><td>The map's effect on expected harm to people in the United States in the 2024 study, inside and outside the projected zone</td><td><a class="id" href="#J16-4">J16-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 4 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

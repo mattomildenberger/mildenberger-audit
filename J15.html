@@ -190,7 +190,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's R replication script, after changing it so that it runs, and recomputed the main text's numbers from the posted replication data. Some variables in the posted replication data are not identical to those used for the paper, as the posted ReadMe states, so I then recomputed every number in the main text, Figures 1 to 7 and both experiments on the study's own analysis file. Of 86 numbers printed in the main text, 73 match or round to the printed value; the others differ at the level of rounding or are in the notes. I compared each figure with the published one, reconciled every sample size the text reports, and checked the completeness of every variable a figure uses. Where the text compares issues or parties by eye, I ran the formal test of the difference. In the communication experiment, staffers judged letters from a company's employees more representative of constituent opinion than letters from constituents or from members of a nonprofit group, and the smaller, uncertain differences on whether they would mention or weigh the letters are as the paper describes them.</p>
-<p>The supplementary appendix has seventeen parts, Appendices A to Q, and all are covered. Every regression table in it, Tables 2 to 6, reproduces exactly. I read the recruitment materials and the survey instrument against the paper's description and the coding of each variable, recomputed the balance table, the figures on persuasion, national opinion, competitiveness, tenure, contributions, ideology and partisan lean, the list experiment's design checks, and the robustness check that drops extreme estimates. Findings from the appendix are in <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-7">J15-7</a>.</p>
+<p>The supplementary appendix has seventeen parts, Appendices A to Q, and all are covered. Every regression table in it, Tables 2 to 6, reproduces exactly. I read the recruitment materials and the survey instrument against the paper's description and the coding of each variable, recomputed the balance table, the figures on persuasion, national opinion, competitiveness, tenure, contributions, ideology and partisan lean, the list experiment's design checks, and the robustness check that drops extreme estimates. Findings from the appendix are in <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-5">J15-5</a>.</p>
 <p>Not examined. The model that produced the district and state opinion estimates (Appendix F) was not rebuilt, and the climate estimates the paper takes from earlier work were taken as given. Appendix F describes state-level estimates for the four issues drawn from the Cooperative Congressional Election Study; the posted opinion files hold district estimates only, so the state values used for Senate staffers on those four issues could not be traced to a file. The national lines in Appendix Figure 2 are entered by hand in the code and their source is not among the files; they lie within about a point of the population-weighted district estimates. The interviews the paper draws on could not be examined. Not checked: footnote 19 on likely voters, footnote 24 on logged contributions, the invited-staffer side of three rows of the balance table, and survey items no variable covers. Appendix Figures 5, 6, 9 and 10 were compared by their slopes, not point by point. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="corrections">Corrections</h2>
@@ -334,9 +334,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J15-7">
+<article class="entry" id="J15-5">
 <header>
-<span class="id"><a href="#J15-7">J15-7</a></span>
+<span class="id"><a href="#J15-5">J15-5</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Small slips in the text, the figures and the appendix change no result.</h3>
 </header>
@@ -364,9 +364,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="J15-5">
+<article class="entry" id="J15-6">
 <header>
-<span class="id"><a href="#J15-5">J15-5</a></span>
+<span class="id"><a href="#J15-6">J15-6</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The list experiment reproduces as printed, with the uncertainty footnote 27 reports. The introduction's paraphrase of it says more than the item asked.</h3>
 </header>
@@ -388,14 +388,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
-<article class="entry" id="J15-6">
+<article class="entry" id="J15-7">
 <header>
-<span class="id"><a href="#J15-6">J15-6</a></span>
+<span class="id"><a href="#J15-7">J15-7</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
 <h3>The R replication script posted with the paper does not run as posted, and the posted files cannot produce Figure 1 or Appendix Table 1.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except a few that differ at the level of rounding and those in <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-7">J15-7</a>.</p>
+<p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except a few that differ at the level of rounding and those in <a class="id" href="#J15-3">J15-3</a> and <a class="id" href="#J15-5">J15-5</a>.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain, so it stops before producing any result. With those two lines changed and the graphics commands that work only on a Mac replaced, it runs to the end except for one block that draws an appendix figure. The posted ReadMe says that the posted data will not always reproduce the paper's figures and findings, and that Figure 1 and Appendix Table 1 cannot be produced from them. The two experiments and the appendix tables are estimated in Stata files posted alongside.</p>
@@ -409,13 +409,13 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-6">J15-6</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-6">J15-6</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#J15-7">J15-7</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, in the posted data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the posted data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>The posted variables that reproduce only approximately, and the printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-5">J15-5</a>, <a class="id" href="#J15-4">J15-4</a>, <a class="id" href="#J15-6">J15-6</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
-<tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-6">J15-6</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
+<tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-4">J15-4</a>, <a class="id" href="#J15-5">J15-5</a>, <a class="id" href="#J15-6">J15-6</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
+<tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J15-1">J15-1</a>, <a class="id" href="#J15-2">J15-2</a>, <a class="id" href="#J15-3">J15-3</a>, <a class="id" href="#J15-5">J15-5</a>, <a class="id" href="#J15-7">J15-7</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
