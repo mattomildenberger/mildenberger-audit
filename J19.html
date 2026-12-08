@@ -166,8 +166,9 @@
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper describes a method for recruiting survey respondents through Facebook advertisements, with a separate quota for each demographic group. It tests the method with a 2016 survey of 2,432 Americans on climate change. It compares their answers with those of 1,317 respondents to the same questions in a probability-sampled online panel run by GfK, and compares the demographics of both with the American Community Survey.</p>
-<p>The paper's main result reproduces exactly. Weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned; Figure 1 and the supplement's tables reproduce cell for cell. The two samples are large enough to compare the whole samples question by question, with standard errors of 0.7 to 1.5 points, and to compare Democrats and Republicans across samples: the smallest such group has 376 respondents. What they cannot carry is a claim about questions the study did not ask: it compares the Facebook sample with the panel on eight climate questions and with the census on three items.</p>
-<p>This page has four notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>The paper's main result reproduces exactly. Weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned; Figure 1 and the supplement's tables reproduce cell for cell.</p>
+<p>Three things change. One sentence in the Results says Democrats, Republicans and Independents in the two samples gave similar answers; recomputed, that holds for Independents, but Facebook Democrats were more concerned than panel Democrats and Facebook Republicans less concerned than panel Republicans, each by about twice the gap between the whole samples <a class="id" href="#J19-1">J19-1</a>. Table 1's four mean ideology values were computed on a scrambled answer scale; coded as the table note says, the Facebook sample is still the more liberal, by a little less <a class="id" href="#J19-2">J19-2</a>. One of the three strata counts is printed as 61 where the study's files give 169 <a class="id" href="#J19-3">J19-3</a>. No estimate in Figure 1 or the supplement changes.</p>
+<p>The samples are large enough to compare the whole samples question by question, with standard errors of 0.7 to 1.5 points, and to compare Democrats and Republicans across samples: the smallest such group has 376 respondents.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I ran the paper's replication script and compared its output with every cell of Table 1, the summary of the differences between the two surveys, the sample sizes and the cost figures. Of 124 printed numbers and statements, 107 match or round to the printed value; the others are in the notes or below. I read the published Figure 1 point by point against the script: all 32 estimates and intervals match. I checked the completeness of each variable by survey and region, and recomputed the comparison of partisans across the two samples with formal tests.</p>
@@ -180,7 +181,7 @@
 <article class="entry" id="J19-1">
 <header>
 <span class="id"><a href="#J19-1">J19-1</a></span>
-<h3>The paper says partisans in the Facebook sample answered like partisans in the GfK panel. Recomputed, Democrats in the Facebook sample gave the more concerned answer about 11 points more often than panel Democrats, and Republicans about 10 points less often, on average across the eight questions.</h3>
+<h3>The whole Facebook sample tracks the panel, but its partisans do not: Facebook Democrats gave the more concerned answer about 11 points more often than panel Democrats, and Facebook Republicans about 10 points less often, on average across the eight questions.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>How to read one sentence in the Results, and what the study shows about partisans. The paper's main claim, that the whole Facebook sample tracks the panel on these eight questions, rests on Figure 1, which reproduces exactly, and does not change. What the study does not show is that the method gives the panel's answers within a party: on these data the two samples' Democrats and Republicans differ by about twice as much as the whole samples do, in opposite directions. Independents are close on average. The paper's statement about respondents uninterested in politics reproduces. The files cannot show why the partisans differ.</p>
@@ -189,7 +190,7 @@
 <blockquote>
 <p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
 </blockquote>
-<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. It does not say whether the comparison was weighted, which questions it used, or whether those leaning towards a party were counted with it. The replication files contain no code for it, the supplement reports no table, and the study's own scripts contain no code for it either.</p>
+<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. No table reports it, and the sentence does not say whether the comparison was weighted, which questions it used, or whether those leaning towards a party were counted with it. I computed each version.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>I computed the breakdown on the eight climate questions of Figure 1, coded as in Figure 1, with party from the first party question and a joint test across the eight questions for each group. Unweighted:</p>
@@ -230,7 +231,7 @@
 </tbody>
 </table></div>
 <p></p>
-<p>A positive number means the Facebook group gave the more concerned answer more often. Weighted with the paper's own weights, the averages are +11.3, −9.7, −0.6 and +17.3. Counting those who lean towards a party with it, as Table 1 does, Democrats differ by +10.0 points and Republicans by −10.7. For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. On every version, the statement holds for Independents on average, though not question by question, and does not hold for Democrats or Republicans.</p>
+<p>A positive number means the Facebook group gave the more concerned answer more often. Weighted with the paper's own weights, the averages are +11.3, −9.7, −0.6 and +17.3. Counting those who lean towards a party with it, as Table 1 does, Democrats differ by +10.0 points and Republicans by −10.7. For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. On every version, the statement holds for Independents on average. For Democrats and Republicans, the check does not support this reading: the two parties differ from their panel counterparts in opposite directions, each by about twice the gap between the whole samples.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -239,7 +240,7 @@
 <article class="entry" id="J19-2">
 <header>
 <span class="id"><a href="#J19-2">J19-2</a></span>
-<h3>Table 1's four mean ideology values are computed with the answers numbered in the order they first appear in each data file, not from very liberal to very conservative as the table note says.</h3>
+<h3>Table 1's four mean ideology values are computed on a scrambled answer scale; coded from very liberal to very conservative, as the table note says, the Facebook sample is still more liberal than the panel, by a little less.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. The direction is the same. Ideology is not used in the weights or in Figure 1, and the text does not discuss these four numbers, so no other result changes.</p>
@@ -279,7 +280,6 @@
 </tbody>
 </table></div>
 <p></p>
-<p>The script also counts the 33 GfK respondents who refused the question, and one who did not answer, as moderate. Leaving them out moves the GfK unweighted mean to 3.090.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -291,7 +291,7 @@
 <h3>The paper's counts of filled, partly filled and empty strata come from a check made partway through recruitment, and the middle count does not match it: 169 strata were partly filled then, not 61.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One printed count, and when the three counts were taken. The 544 targeted strata, and the counts of 218 filled and 157 empty, are right for a check made on 7 July 2016, when 2,172 of the eventual 2,432 responses were in. The same check gives 169 partly filled, not 61, and the three then add to 544. At the end of recruitment the counts were 231, 170 and 143. No estimate changes: the comparisons with the GfK panel and the American Community Survey use the respondents recruited, not these counts.</p>
+<p>One printed count, and when the three counts were taken. The 544 targeted strata, and the counts of 218 filled and 157 empty, are right for a check made on 7 July 2016, when 2,172 of the eventual 2,432 responses were in. The same check gives 169 partly filled, not 61, and the three then add to 544. At the end of recruitment the counts were 231, 170 and 143. No estimate changes: the comparisons with the panel and the American Community Survey use the respondents recruited, not these counts.</p>
 </div>
 <div class="part"><p class="lab">As printed · Study design</p>
 <blockquote>

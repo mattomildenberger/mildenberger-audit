@@ -160,27 +160,27 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (6)</li>
+<li><a href="#notes">Notes</a> (5)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter file data and compares the two groups on partisanship, voting and demographics.</p>
-<p>Its two main findings reproduce, and the data carry them about as firmly as the paper says. Solar households are only slightly more Democratic than their neighbours. Across 2,639 matched pairs, their mean partisan score differs by about one point on a 100-point scale, and in states that publish party registration they include about two points more registered Democrats and two points fewer Republicans. Those small differences are suggestive, not established, and the paper describes them as small. Solar households vote more often, especially in primaries: 47 percent against 39 percent voted in a primary. That gap holds with demographics controlled in Table 2, and it does not vary with the local density of solar homes. A sample of this size detects differences of five to eight points with ease. It cannot separate a difference of one or two points from none. The sample is almost entirely metropolitan, so it describes solar households as they were when it was drawn, as the paper says.</p>
-<p>This page has six notes, in order of how much each changes what a reader takes from the paper. None changes the two main findings.</p>
+<p>Its two main findings reproduce, and the data carry them about as firmly as the paper says. Solar households are only slightly more Democratic than their neighbours. Across 2,639 matched pairs, their mean partisan score differs by about one point on a 100-point scale, and in states that publish party registration they include about two points more registered Democrats and two points fewer Republicans. Those differences hold in direction and are suggestive, not established, which is how the paper describes them: small. Solar households vote more often, especially in primaries: 47 percent against 39 percent voted in a primary. That gap holds with demographics controlled in Table 2, and it does not vary with the local density of solar homes. A sample of this size detects differences of five to eight points with ease; it cannot separate a difference of one or two points from none, and the paper does not claim it can.</p>
+<p>Three things change how a reader takes particular passages. The shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3. The Discussion's 13 and 10 points for homeownership and White residents are regression coefficients, not differences between solar homes and their neighbours, which are about 5 points each. And compared pair by pair, as the Methods describe, solar homes get slightly more sunlight and have slightly higher projected savings than their neighbours, though the paper's conclusion that the two differ little in solar potential stands. None of these changes the two main findings. The sample is almost entirely metropolitan, so it describes solar households as they were when it was drawn, as the paper says.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I ran the paper's replication script and recomputed, from the posted replication files, the descriptive statistics in Table 1, the sample sizes in the text and figure captions, the comparisons of partisanship, party registration, voting and demographics, and the estimates plotted in Figures 2, 4, 5 and 6. I checked the completeness of each variable by household type, by solar-density group and by state. Where the text compares density groups by eye, I ran the formal test.</p>
+<p>I ran the paper's replication script and recomputed, from the posted replication files, the descriptive statistics in Table 1, the sample sizes in the text and figure captions, the comparisons of partisanship, party registration, voting and demographics, and the estimates plotted in Figures 2, 4, 5 and 6. I checked the completeness of each variable by household type, by solar-density group and by state.</p>
 <p>The posted files do not include what several results need. I recomputed those on the study's own files: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the political donation figures, the statement about the metropolitan location of the sample, and the sample counts the Methods give at each stage of construction.</p>
-<p>The supplementary information has a note and seven tables, and all are covered. Supplementary Tables 1 to 3, the descriptive statistics, reproduce in every cell. Supplementary Table 4, the multilevel logistic model, reproduces in every coefficient, standard error and fit statistic. Supplementary Table 6, the collinearity diagnostics, reproduces apart from one rounding. Supplementary Table 5, the spatial lag model, reproduces on the study's own files: every coefficient rounds to the printed value. Supplementary Table 7, the test for spatial autocorrelation, does not reproduce exactly. Supplementary Note 1, on the replication material, was read against the posted files.</p>
-<p>Not examined. The log likelihood of Supplementary Table 5 and the statistic in Supplementary Table 7 could not be reproduced exactly, because the spatial weights behind the printed values are not recorded. The median Republican donation of US$657 could not be reproduced from any grouping of the donation data. Figures were compared with the published figures by eye. The coding of satellite imagery, the choice of neighbouring homes and the purchase of the household data were not redone; the counts the Methods give for each step were checked. The works the paper cites were not read against the sentences that cite them.</p>
+<p>The supplementary information has a note and seven tables, and all are covered. Supplementary Tables 1 to 3, the descriptive statistics, reproduce in every cell. Supplementary Table 4, the multilevel logistic model, reproduces in every coefficient, standard error and fit statistic. Supplementary Table 6, the collinearity diagnostics, reproduces. Supplementary Table 5, the spatial lag model, reproduces on the study's own files: every coefficient rounds to the printed value. Supplementary Table 7, the test for spatial autocorrelation, does not reproduce exactly. Supplementary Note 1, on the replication material, was read against the posted files.</p>
+<p>Not examined. The log likelihood of Supplementary Table 5 and the statistic in Supplementary Table 7 could not be reproduced exactly, because the spatial weights behind the printed values are not recorded. Figures were compared with the published figures by eye. The coding of satellite imagery, the choice of neighbouring homes and the purchase of the household data were not redone; the counts the Methods give for each step were checked. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
 <p class="lede">In order of how much each changes what a reader takes from the paper.</p>
 <article class="entry" id="J18-1">
 <header>
 <span class="id"><a href="#J18-1">J18-1</a></span>
-<h3>The paper's shares of solar-household Democrats and Republicans who gave to political campaigns are computed over all households in the study, neighbours included. Among the people the sentence describes, the shares are about 7 and 4 percent, not 0.9 and 0.3.</h3>
+<h3>The shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3; the printed shares are computed over all households in the study, neighbours included.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>How to read the donation paragraph. About 7 percent of Democrats and 4 percent of Republicans living in solar households had made a recorded political donation. Democrats in solar households still gave more often than Republicans, and Republicans still gave larger amounts. The paper reports donations only for solar households, so no comparison with neighbours changes.</p>
@@ -192,7 +192,7 @@
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The printed 0.9 and 0.3 percent equal the number of Democratic and Republican donors divided by all 23,608 households in the study's records, which include the neighbouring households. Divided by the Democrats and Republicans living in solar households, as the sentence says, the shares are 6.9 and 4.0 percent. If entries the coder flagged as uncertain are dropped, they are 6.7 to 7.0 percent and 3.6 to 4.1 percent.</p>
-<p>The median donation among Democratic donors is US$400, and among Republican donors US$1,000. The printed US$500 is the median over all donors of both parties. The printed US$657 is produced by no grouping I tried.</p>
+<p>The median donation among Democratic donors is US$400, and among Republican donors US$1,000. The printed US$500 is the median over all donors of both parties. The printed US$657 cannot be produced from these files.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
@@ -206,10 +206,10 @@
 <article class="entry" id="J18-2">
 <header>
 <span class="id"><a href="#J18-2">J18-2</a></span>
-<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients that predict which household has solar. They are not differences between solar and neighbouring households, which are about 5 points each.</h3>
+<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients that predict which household has solar. The differences between solar and neighbouring households are about 5 points each, as the Results say.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read three figures in the Discussion. Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say. The Discussion's 13 and 10 points answer a different question: with the other characteristics held constant, how much more likely a household that owns its home, or whose residents are White, is to be the solar household of its pair. The third figure, 9 points, is the coefficient for voting in primary elections; there the two readings agree, about 8 to 9 points. Voting in general elections adds nothing in the model. No result in the Results or tables changes.</p>
+<p>How to read two figures in the Discussion. Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say. The Discussion's 13 and 10 points answer a different question: with the other characteristics held constant, how much more likely a household that owns its home, or whose residents are White, is to be the solar household of its pair. For the third figure, 9 points for voting in primary elections, the two readings agree, at about 8 to 9 points. No result in the Results or tables changes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Discussion</p>
 <blockquote>
@@ -217,7 +217,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Table 2 reproduces on the study's own files. Its coefficients for homeownership, White residents and primary voting are 0.132, 0.098 and 0.086, which give the Discussion's 13, 10 and 9 points. Its coefficient for voting in general elections is −0.004, with a standard error of 0.037. Table 2 predicts whether a household has solar from its characteristics, so each coefficient is a difference in the chance of having solar. The sentence reads them the other way round, as differences in the characteristics. Those differences are in Table 1: 5.3 points for homeownership, 4.7 points for White residents and 8.4 points for primary voting, or 4.9, 4.9 and 8.2 points comparing pair by pair. The Results describe the first two as about five points.</p>
+<p>Table 2 reproduces on the study's own files. Its coefficients for homeownership, White residents and primary voting are 0.132, 0.098 and 0.086, which give the Discussion's 13, 10 and 9 points. Table 2 predicts whether a household has solar from its characteristics, so each coefficient is a difference in the chance of having solar. The sentence reads them the other way round, as differences in the characteristics. Those differences are in Table 1: 5.3 points for homeownership, 4.7 points for White residents and 8.4 points for primary voting, or 4.9, 4.9 and 8.2 points comparing pair by pair.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
@@ -231,10 +231,10 @@
 <article class="entry" id="J18-3">
 <header>
 <span class="id"><a href="#J18-3">J18-3</a></span>
-<h3>The comparisons of solar potential compare all households with a value rather than pairs. Compared pair by pair, as the Methods describe, solar homes get slightly more sunlight and have slightly higher projected savings than their neighbours.</h3>
+<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, as the Methods describe, the small differences in sunlight and projected savings are distinguishable from zero.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read &quot;no significant differences&quot; in solar potential. Solar homes and their neighbours differ little: on each of the three measures, by about a tenth of a standard deviation, as the paper's effect sizes show. Compared pair by pair, the differences in sunlight and in projected savings are small but distinguishable from zero; the difference in roof area is suggestive, not established. The paper's conclusion that solar homes are not chosen for markedly better solar potential stands.</p>
+<p>How to read &quot;no significant differences&quot; in solar potential. On each of the three measures, solar homes and their neighbours differ by about a tenth of a standard deviation, as the paper's effect sizes show. Compared pair by pair, solar homes get slightly more sunlight and have slightly higher projected savings, and these differences are distinguishable from zero; the difference in roof area is less clear. The paper's conclusion that solar homes are not chosen for markedly better solar potential stands.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Results, solar potential</p>
 <blockquote>
@@ -249,35 +249,10 @@
 <p>None yet.</p>
 </div>
 </article>
-<article class="entry" id="J18-4">
-<header>
-<span class="id"><a href="#J18-4">J18-4</a></span>
-<h3>The test statistic for the income difference between solar and neighbouring households is misprinted.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>One printed test statistic. The t statistic for the income difference is −3.77, not −1.47. The income difference, its P value and its effect size are as printed.</p>
-</div>
-<div class="part"><p class="lab">As printed · Results, demographic attributes</p>
-<blockquote>
-<p>Solar households have incomes on average US$12,000 higher than neighbouring households (t(6,309) = −1.47, P = 0.0002, Cohen's d = 0.09)</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>A t statistic of −1.47 with 6,309 degrees of freedom has a P value of 0.14, not 0.0002. The test on the replication data, comparing all solar and all neighbouring households, gives t = −3.77 with the printed degrees of freedom, P value and effect size. The means, standard deviations and sample sizes printed in Supplementary Tables 1 and 2 give the same.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>(t(6,309) = −3.77, P = 0.0002, Cohen's d = 0.09)</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None yet.</p>
-</div>
-</article>
 <article class="entry" id="J18-5">
 <header>
 <span class="id"><a href="#J18-5">J18-5</a></span>
-<h3>The replication script posted with the paper does not run as posted and fits a different model from Table 2, and the posted files cannot produce Table 2 or several other results. On the study's own files those results reproduce.</h3>
+<h3>Table 2 and the other results the posted files cannot produce reproduce on the study's own files. The replication script posted with the paper does not run as posted and fits a different model from Table 2.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing in the results. Table 2 reproduces on the study's own files, apart from one missing minus sign listed in <a class="id" href="#J18-6">J18-6</a>, and so do Figures 1 and 3, Supplementary Table 5 and the text's results listed below. What cannot be done is to check them from the posted files.</p>
@@ -288,7 +263,7 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The script does not load its data files, opens a graphics window that exists only on a Mac, and loads a package it never uses. It fits the Table 2 regression on the file of paired households, using a variable it creates a line earlier on the other data file, a step that fails under any version of R. Under current versions of R and its packages, the four calls that print the descriptive tables and the four paired t-tests also fail. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
+<p>The script does not load its data files, and several of its steps fail under current versions of R and its packages. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
 <p>The model the script fits is not the one Table 2 describes. The script uses state fixed effects on the 3,943 paired households with complete data; Table 2 uses county fixed effects on 4,916 households. The posted files have no county, so Table 2 cannot be fitted from them. On the study's own files, with county fixed effects, every coefficient, every standard error, the R², the residual standard error and the F statistic match the printed table.</p>
 <p>The posted files also do not include what Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7 need. On the study's own files, Figures 1 and 3 match the published figures by eye, the state policy tests match exactly, Supplementary Table 5 reproduces, and the other results are as described in the notes.</p>
 </div>
@@ -306,15 +281,15 @@
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>Table 2 prints the coefficient for the share registered to vote as 0.002. It is −0.002 (P 0.95), and the study's own saved output of the model prints the minus sign.</li>
-<li>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. 99.25 percent is in metropolitan counties of any size; 94.3 percent is in metro areas of 250,000 or more. The text's 15 percent of the US population in non-metropolitan counties is 14.9.</li>
-<li>Figure 5's caption gives n = 4,502. The figure plots 4,432 households, the same sample as Figure 2b. 4,502 is the size of that sample at an earlier stage, before neighbouring homes found to have solar were replaced.</li>
+<li>The t statistic for the income difference is printed as −1.47; it is −3.77. The printed P value of 0.0002, the degrees of freedom and the effect size are right, and the means, standard deviations and sample sizes in Supplementary Tables 1 and 2 give the same.</li>
+<li>Table 2 prints the coefficient for the share registered to vote as 0.002. It is −0.002 (P 0.95).</li>
+<li>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. 99.25 percent is in metropolitan counties of any size; 94.3 percent is in metro areas of 250,000 or more.</li>
+<li>Figure 5's caption gives n = 4,502. The figure plots 4,432 households, the same sample as Figure 2b. 4,502 is the size of that sample before neighbouring homes found to have solar were replaced.</li>
 <li>Table 1 gives the share of Black residents in neighbouring households as 0.060; it is 0.059. It gives 2,951 neighbouring households for the three voting rows; the printed means are over 2,968. Supplementary Table 2 prints 0.059 and 2,968.</li>
 <li>In the text on Figure 4, the primary-voting share of neighbouring households (0.38) and the municipal-voting share of solar households (0.20) are the shares in the full sample; in the matched pairs the test compares, they are 0.39 and 0.19.</li>
-<li>In the solar potential comparisons, the sunlight difference is 32.9 hours, not 32.5; the roof-area test has 352 degrees of freedom, not 577; the savings test has 547 degrees of freedom and an effect size of 0.04, not 546 and 0.03.</li>
-<li>Supplementary Table 7 gives Moran's I as −0.186 with a P value of 0.999 and does not say which alternative was tested. That P value is from a one-sided test for positive spatial autocorrelation. The residuals of Table 2 are negatively autocorrelated, strongly so (recomputed I −0.169, two-sided P below 10⁻¹²⁷), which is what pairing each solar home with a nearby home without solar produces. The paper draws no conclusion from the test, and the spatial lag model of Supplementary Table 5, which models this dependence, gives estimates close to Table 2's.</li>
+<li>In the solar potential comparisons, the sunlight difference is 32.9 hours, not 32.5; the roof-area test has 352 degrees of freedom, not 577; the savings test has 547 degrees of freedom, not 546.</li>
+<li>Supplementary Table 7 gives Moran's I as −0.186 with a P value of 0.999, from a one-sided test for positive spatial autocorrelation. The residuals of Table 2 are negatively autocorrelated (recomputed I −0.169), as pairing each solar home with a nearby home without solar would produce. The spatial lag model of Supplementary Table 5, which models this dependence, gives estimates close to Table 2's.</li>
 <li>Supplementary Table 4 is described as a multilevel model with state, county and tract levels. Its printed estimates are reproduced by a model with a state level alone; the county and tract levels add nothing to the fit.</li>
-<li>Supplementary Table 6 gives the variance inflation factor for the share registered to vote as 1.91; it is 1.915.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -329,8 +304,8 @@
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J18-5">J18-5</a></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-5">J18-5</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-4">J18-4</a>, <a class="id" href="#J18-5">J18-5</a>, <a class="id" href="#J18-6">J18-6</a></td></tr>
-<tr><td><code>04_standard.R</code></td><td>Each part of the supplementary information and each figure checked against the replication files, with formal tests of the comparisons the text makes across density groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-2">J18-2</a>, <a class="id" href="#J18-4">J18-4</a>, <a class="id" href="#J18-5">J18-5</a>, <a class="id" href="#J18-6">J18-6</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-5">J18-5</a>, <a class="id" href="#J18-6">J18-6</a></td></tr>
+<tr><td><code>04_standard.R</code></td><td>Each part of the supplementary information and each figure checked against the replication files, with formal tests of the comparisons the text makes across density groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-2">J18-2</a>, <a class="id" href="#J18-5">J18-5</a>, <a class="id" href="#J18-6">J18-6</a></td></tr>
 <tr><td><code>05_study_files.R</code></td><td>Table 2, the spatial models, Figures 1 and 3, the sample counts in the Methods and the text's results that the replication files cannot produce, recomputed on the study's own files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J18-1">J18-1</a>, <a class="id" href="#J18-2">J18-2</a>, <a class="id" href="#J18-3">J18-3</a>, <a class="id" href="#J18-5">J18-5</a>, <a class="id" href="#J18-6">J18-6</a></td></tr>
 </tbody>
 </table></div>

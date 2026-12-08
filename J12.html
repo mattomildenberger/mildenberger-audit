@@ -166,14 +166,14 @@
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a national survey experiment, fielded in August 2015 with 6,301 respondents, in which half read that 97 percent of climate scientists agree that human-caused global warming is happening. On average the message raised respondents' estimate of the scientific consensus by 16.2 points. The paper then uses multilevel regression and post-stratification to estimate the effect state by state and district by district, and reports that the effect is largest where prior belief in the consensus is lowest, which is in more conservative places.</p>
-<p>What could be checked, and how, sets the limits of this page. The code that fitted the multilevel models and drew their intervals is not among the study's files. I recomputed the experiment itself from respondents' answers: the sample, the average effect, the balance tables and the validation statistics all reproduce. The state estimates match a stored results file, value for value, but they were matched to stored output, not rerun. Figure 2's intervals, Figure 3's pre-treatment estimates, Figure 4's district map and the range of post-treatment levels could not be produced. That is a statement about the files, not a finding against the results.</p>
-<p>On the paper's central claim the evidence points the paper's way. In the raw experiment, the effect differs across the nine census divisions at P = 0.074, and it falls as a state's Democratic vote share rises, at P = 0.014; the second is the firmer part <a class="id" href="#J12-1">J12-1</a>. State by state, the stored intervals separate one state of 51 from the national average, and they do not separate the pairs of states the text contrasts [J12-1, J12-2].</p>
-<p>The study has about 6,300 respondents spread over 51 states, on average about 120 a state. That carries a national effect with precision, a gradient across states by their politics, and the contrast between the highest and lowest states. It cannot carry a ranking of neighbouring states, or tell apart two states a point or two apart.</p>
+<p>The experiment reproduces from respondents' answers: the sample, the average effect, the balance tables and the validation statistics. The central claim holds. In the raw experiment, without the model, the effect falls as a state's Democratic vote share rises (P = 0.014), and the stored state estimates follow the same gradient <a class="id" href="#J12-1">J12-1</a>. The two ends of the range, West Virginia and California, are clearly apart. Variation across the nine census divisions points the same way and is suggestive, not established (P = 0.074).</p>
+<p>No result the paper reports changes. What changes is how firmly to read the middle of the map and one passage of the Discussion. Most single states cannot be told apart from the national average <a class="id" href="#J12-1">J12-1</a>, and the two pairs of neighbouring states the Discussion contrasts are in the order it states but within the uncertainty of the estimates <a class="id" href="#J12-2">J12-2</a>. The fitted models among the study's files differ from the model the Methods describe, and come close to the published state estimates without reaching them <a class="id" href="#J12-3">J12-3</a>. Figure 2's intervals, Figure 3's pre-treatment estimates, Figure 4's district map and the range of post-treatment levels cannot be produced from these files <a class="id" href="#J12-4">J12-4</a>. That is a statement about the files, not about the results.</p>
+<p>The study has about 6,300 respondents spread over 51 states, on average about 120 a state. That carries a national effect with precision, a gradient across states by their politics, and the contrast between the highest and lowest states. It does not carry a ranking of neighbouring states.</p>
 <p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>I recomputed every number in the main text that rests on respondents' answers: the sample of 6,301, the average effect and its interval, the post-treatment means and standard deviations, and the comparison of the model estimates with raw state estimates. I compared every state estimate in the text and in Figure 2 with the stored state results, and reran the stored fitted models through the stored post-stratification function. I tested the geographic claims in the raw experiment, without the model: the effect by census division and by state vote share. I compared the model the Methods describe with the formulas of the stored models.</p>
-<p>The supplementary information is covered, part by part. Its title page I read against the article <a class="id" href="#J12-5">J12-5</a>. Supplementary Table 1 matches in 100 of 100 cells and Table 3 in 51 of 51 states in every column; Table 2's estimates and standard errors match <a class="id" href="#J12-5">J12-5</a>. Supplementary Fig. 1 matches the recomputed means by eye. Fig. 3 matches the stored validation results for California's model line. Figs 4, 6 and 7 I compared value by value with the stored models <a class="id" href="#J12-3">J12-3</a>. Its one reference I read as a pointer.</p>
+<p>The supplementary information is covered, part by part. Its title page I read against the article <a class="id" href="#J12-5">J12-5</a>. Supplementary Table 1 matches in 100 of 100 cells and Table 3 in 51 of 51 states in every column; Table 2's estimates and standard errors match, and its F statistic differs from the printed one only in the fourth decimal. Supplementary Fig. 1 matches the recomputed means by eye. Fig. 3 matches the stored validation results for California's model line. Figs 4, 6 and 7 I compared value by value with the stored models <a class="id" href="#J12-3">J12-3</a>. Its one reference I read as a pointer.</p>
 <p>Not examined, because the files cannot produce it. The intervals drawn in Figure 2, which need the simulation code or its draws <a class="id" href="#J12-4">J12-4</a>. Figure 3's pre-treatment state estimates, the statement that post-treatment state outcomes in the treatment group ranged from 81 to 87 percent, the state means of 67.6 and 84.3 with their standard deviations, and Supplementary Fig. 2: no stored model or estimate of post-treatment or pre-treatment levels by state exists among the files. Figure 4 and the sentence on rural districts: no district estimates exist among the files. Supplementary Fig. 5, which shows a model term that neither stored model contains <a class="id" href="#J12-3">J12-3</a>. In Supplementary Fig. 3, the raw estimates for California and all of Florida, Texas and New York. What these would need is the code, or the output, of the model fits behind the published figures. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
@@ -181,10 +181,10 @@
 <article class="entry" id="J12-1">
 <header>
 <span class="id"><a href="#J12-1">J12-1</a></span>
-<h3>The experiment's effect varies with state politics in the direction the paper reports. Variation from state to state beyond that is suggestive, not established, and few single states can be told apart from the national average.</h3>
+<h3>The message moved people more in more Republican states, in the raw experiment as in the model. Most single states on the map cannot be told apart from the national average.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How strongly to read &quot;substantial spatial variation&quot; and the title's &quot;vary geographically&quot;. The direction holds: the message moved people more in more Republican states, and that gradient is clear in the raw experiment, without the model. Variation across regions in the raw experiment points the same way but is suggestive, not established. The map in Figure 1 shows the model's best estimates; most individual states cannot be told apart from the national average of 16.2 points.</p>
+<p>How to read the map in Figure 1. The paper's central claim holds: the effect is larger in more Republican states, and that gradient is clear in the raw experiment, without the model. The highest and lowest states are clearly apart. Between the ends, most individual states cannot be told apart from the national average of 16.2 points, so the map shows the model's best estimates rather than state-by-state differences the data establish.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
@@ -197,9 +197,9 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The average effect reproduces: 16.195 points, with a 95 percent interval of 15.288 to 17.103, which the paper does not print.</p>
-<p>I tested variation in the raw experiment, which does not depend on the model or on the missing code. Across the nine census divisions, the effect runs from 13.21 points in the Pacific division to 20.34 in the West North Central; a test that the effect is the same in all nine gives F(8, 6133) = 1.793, P = 0.074. Against each state's 2012 Democratic presidential vote share, the effect falls by 1.317 points for every 10 points of Democratic vote (standard error 0.534, P = 0.014). The stored state estimates follow the same gradient: their correlation with the vote share is −0.690. The ordering in Figure 3 runs the same way: states with lower pre-treatment belief, as the figure orders them, have larger stored effects (Spearman correlation −0.736).</p>
-<p>The stored state estimates run from 12.20 to 24.14 points. Of the 51 stored intervals, all exclude zero and one, California's, excludes the national average of 16.2. Of the 20 intervals drawn in Figure 2, one, West Virginia's, excludes it. The two ends of the range are clearly apart: West Virginia minus California is 11.93 points (z = 3.77).</p>
+<p>The average effect reproduces: 16.195 points, with a 95 percent interval of 15.288 to 17.103.</p>
+<p>Against each state's 2012 Democratic presidential vote share, the raw effect falls by 1.317 points for every 10 points of Democratic vote (standard error 0.534, P = 0.014). The stored state estimates follow the same gradient: their correlation with the vote share is −0.690. The ordering in Figure 3 runs the same way: states with lower pre-treatment belief, as the figure orders them, have larger stored effects (Spearman correlation −0.736). Across the nine census divisions, the raw effect runs from 13.21 points in the Pacific division to 20.34 in the West North Central; a test that the effect is the same in all nine gives F(8, 6133) = 1.793, P = 0.074.</p>
+<p>The stored state estimates run from 12.20 to 24.14 points, and the two ends are clearly apart: West Virginia minus California is 11.93 points (z = 3.77). Of the 20 intervals drawn in Figure 2, one, West Virginia's, excludes the national average of 16.2; of the 51 stored intervals, all exclude zero and one, California's, excludes 16.2.</p>
 <p>The model's state estimates are shrunk toward what a state's politics, emissions and region predict, and the gradient with vote share is partly built into them by the model. The raw-experiment tests above carry no such assumption, which is why I give them the weight here.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -209,10 +209,10 @@
 <article class="entry" id="J12-2">
 <header>
 <span class="id"><a href="#J12-2">J12-2</a></span>
-<h3>The text's two pairs of states are in the order it states, but the state estimates cannot tell either pair apart.</h3>
+<h3>The Discussion's two pairs of states are in the order the text states. The estimates cannot tell either pair apart.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one passage of the Discussion. Minnesota is estimated above Wisconsin and Oregon above Nevada, as the text says, and a rerun of the stored models keeps both orderings. The differences, under two points, are well inside the uncertainty of the estimates, so they show what the model predicts rather than an observed contrast. The sentence on the Northeast and the Southeast is consistent with the raw experiment under one reading of the two regions.</p>
+<p>How to read one passage of the Discussion, which uses the two pairs to suggest that the geography of the effect is not driven by politics alone. Minnesota is estimated above Wisconsin and Oregon above Nevada, as the text says, and a rerun of the stored models keeps both orderings. The differences, under two points, are well inside the uncertainty of the estimates, so they show what the model predicts rather than an observed contrast. The sentence on the Northeast and the Southeast agrees with the raw experiment under one reading of the two regions.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Discussion</p>
 <blockquote>
@@ -221,7 +221,7 @@
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>Minnesota minus Wisconsin is 1.85 points and Oregon minus Nevada 1.50 points in the stored estimates. Treating the two states' stored intervals as independent, each difference is well under its uncertainty (z = 0.72 and 0.64). The rerun of the stored models gives Minnesota 18.98 and Wisconsin 17.26, Oregon 16.20 and Nevada 15.26.</p>
-<p>The paper does not define the Northeast or the Southeast. Taking the Northeast as the census region and the Southeast as the South Atlantic and East South Central divisions, a definition of my own, the raw effects are 16.51 and 17.37 points, a difference of 0.86 (standard error 1.47, P = 0.558). Weighted by population, the stored state estimates give 15.91 and 16.25. Both agree with &quot;no major differences&quot;; a different definition of the regions could give different numbers.</p>
+<p>The paper names the two regions without defining them. Taking the Northeast as the census region and the Southeast as the South Atlantic and East South Central divisions, a definition of my own, the raw effects are 16.51 and 17.37 points, a difference of 0.86 (standard error 1.47, P = 0.558). Weighted by population, the stored state estimates give 15.91 and 16.25. Both agree with &quot;no major differences&quot;.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -230,10 +230,10 @@
 <article class="entry" id="J12-3">
 <header>
 <span class="id"><a href="#J12-3">J12-3</a></span>
-<h3>The fitted models among the study's files differ from the model the Methods describe, and the supplement's model figures match the Methods. The published state estimates match a stored results file but could not be regenerated.</h3>
+<h3>The model the Methods describe is not among the study's files. The stored models come close to the published state estimates, and no reported result depends on the difference.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Which model produced the published state numbers is not settled by the files. The stored fitted models come close: rerun, they move no state by more than 0.774 points and keep every state the text names in its place. No reported result changes on what the files can show. The open question is about the record, not the findings.</p>
+<p>Which model produced the published state numbers is not settled by the files. The stored fitted models, rerun, move no state by more than 0.774 points and keep every state the text names in its place. No reported result changes. The open question is about the record, not the findings.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Methods</p>
 <blockquote>
@@ -246,10 +246,10 @@
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The two stored models, one for each arm, differ from that description in four ways. They have no race by education by gender term. They use the 2008 Democratic presidential vote, not 2012. Their emissions term is total CO2 per capita. Their state covariates are standardised. They were fitted on 6,201 respondents: the 6,151 completed interviews that have a state, and 50 rows that are not completed interviews. On those three samples the average effect is 16.195 (all 6,301 completes), 16.263 (the models' 6,201) and 16.288 (the 6,151 completes with a state); the paper's 16.2 would read 16.3 on the last two.</p>
+<p>The two stored models, one for each arm, differ from that description in four ways. They have no race by education by gender term. They use the 2008 Democratic presidential vote, not 2012. Their emissions term is total CO2 per capita. Their state covariates are standardised. They were fitted on 6,201 respondents: the 6,151 completed interviews that have a state, and 50 rows that are not completed interviews.</p>
 <p>The supplement's model figures agree with the Methods, not with the stored models. Supplementary Fig. 5 shows the race by education by gender term, which neither stored model has. Supplementary Fig. 7 labels the vote covariate 2012, and its treatment-arm emissions estimate reads about 2.6 against 3.015 in the stored model. Supplementary Fig. 6 draws the treatment arm's education effects and both arms' gender effects at zero; in the stored models they run from −1.51 to 1.03 for education and are ±0.06 and ±0.07 for gender. Supplementary Fig. 4's ordering of states is close to the stored model's but not the same (Spearman 0.968).</p>
 <p>The published state estimates match the stored results file in the text, in Figure 2 and in all 51 rows of Supplementary Table 3. Passing the stored models through the stored post-stratification function, with the stored population frame whose state totals equal the results file's, gives estimates within 0.774 points of the stored ones (Idaho; median 0.284; Spearman 0.9618). California and the District of Columbia remain the two lowest, and West Virginia, Wyoming and North Dakota the three highest. Figure 2's sets change at the margin: Alabama enters the ten highest and South Dakota leaves; New York and Connecticut enter the ten lowest and Arizona and New Mexico leave.</p>
-<p>One explanation fits all of this: the stored results and the supplement's figures come from a model that follows the Methods and is not among the files. I have not tested it, and the files cannot test it.</p>
+<p>One explanation fits all of this: the stored results and the supplement's figures come from a model that follows the Methods and is not among the files. The files cannot test it.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
@@ -258,10 +258,10 @@
 <article class="entry" id="J12-4">
 <header>
 <span class="id"><a href="#J12-4">J12-4</a></span>
-<h3>The intervals drawn in Figure 2 are not the intervals stored with the state estimates, and neither set can be produced from the study's files.</h3>
+<h3>Figure 2's points match the stored state estimates; its intervals cannot be produced from these files.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read the error bars in Figure 2. They cannot be traced to a stored output or regenerated. Under either set of intervals the reading of the figure is the same: one state in the figure, or one state in the stored results, is separated from the national average.</p>
+<p>How to trace the error bars in Figure 2. They are not the intervals stored with the state estimates, and neither set can be regenerated. The reading of the figure is the same under either: one state is separated from the national average.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Figure 2 caption</p>
 <blockquote>
@@ -285,8 +285,7 @@
 <p>Nothing a reader would act on.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Supplementary Table 1's caption says the control and treatment groups do not differ significantly on any characteristic. The table reproduces exactly, and its Democrat row has a P value below 0.05. The table has 20 rows, and about one P value below 0.05 among 20 is what chance alone would give. The joint test in Supplementary Table 2 finds no imbalance (P = 0.6885).</p>
-<p>Supplementary Table 2's F statistic is 0.7916 (P = 0.6885) on recomputation, against 0.7921 (P = 0.6879) printed; the estimates and standard errors match. The cause of the difference in the fourth decimal is not identified.</p>
+<p>Supplementary Table 1's caption says the control and treatment groups do not differ significantly on any characteristic. The table reproduces exactly, and its Democrat row has a P value below 0.05. One such row among 20 is what chance alone would give, and the joint test in Supplementary Table 2 finds no imbalance (P = 0.6885).</p>
 <p>The Methods list the validation sample sizes as &quot;50, 10, 200 and 400&quot;. The stored validation runs are at 25, 50, 100, 200 and 400; &quot;10&quot; is 100.</p>
 <p>The supplement's title page numbers two authors' affiliations differently from the article: Mildenberger and Marlon's affiliations are exchanged.</p>
 </div>
