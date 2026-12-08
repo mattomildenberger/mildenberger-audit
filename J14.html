@@ -160,16 +160,17 @@
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#notes">Notes</a> (5)</li>
+<li><a href="#notes">Notes</a> (4)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports six surveys, of the American and Chinese publics, of international relations scholars and of congressional staff, run between 2014 and 2016. Each asked respondents what they believe about climate change and what share of other people they think hold the same beliefs. The March 2015 survey of Americans included an experiment that told some respondents how many Chinese people believe global warming is happening.</p>
-<p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
+<p>The paper's results hold. Every figure the replication script covers reproduces. From the study's own files, Figure 5, the experiment's effect on support for the agreement and the mediation estimate reproduce as printed. The topic model's conclusion, that respondents who do and do not think climate change is happening attribute similar reasons to others, holds when the model is fitted with 5 to 9 topics.</p>
+<p>What changes is how three things are read. Footnote 91 and the legend of Figure 8's two lower panels state the one significant difference in the topic model the wrong way round: respondents who do not think climate change is happening are the more likely to give a science-based reason. The experiment's outcome is described as a compliance scale; it is support for the agreement, and the estimate does not depend on the name. The printed sizes of the congressional staff survey are close to the number who opened it, and Figure 7 rests on 92 respondents. No estimate the paper reports changes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model, and fitted that model again with 5 to 9 topics. I checked the appendix's second topic model against its fitted model from the study's files, the size of the scholars' poll against the poll's own published report, the count of &quot;don't know&quot; answers against the raw 2014 survey, and the size of the staff survey against its original export. Where the paper compares two groups by eye, I ran the formal test of the difference. The online appendix has five figures and all five are covered: the replication script regenerates Figures 1 to 4, which match the published ones, and Figure 5 is the second topic model.</p>
+<p>I reran the paper's replication script, after changing it so that it runs, and compared its output with every figure it covers. I checked each sample size in Table 1 and the completeness of every variable a figure uses. Figure 5, the survey experiment and the mediation analysis are not covered by the replication files, and I reproduced them from the study's own files for that survey. I regenerated Figure 8 from the fitted topic model, and fitted that model again with 5 to 9 topics. I checked the appendix's second topic model against its fitted model from the study's files, the size of the scholars' poll against the poll's own published report, the count of &quot;don't know&quot; answers against the raw 2014 survey, and the size of the staff survey against its original export. The poll of scholars is given as 1,054 in the text and Table 1, which is the number the poll's own report gives; the data file holds 1,042 of them. For the March 2015 survey of Americans, the 2,073 in Table 1 is the sample of the mediation analysis. The survey recorded 2,203 responses; the analysis drops respondents who finished in less than about half the median time, leaving 2,109, and the experiment's effect is estimated on those. Where the paper compares two groups by eye, I ran the formal test of the difference. The online appendix has five figures and all five are covered: the replication script regenerates Figures 1 to 4, which match the published ones, and Figure 5 is the second topic model.</p>
 <p>Not examined. The alternative method of choosing the number of topics that footnote 92 mentions. The works the paper cites were not read against the sentences that cite them.</p>
 
 <h2 id="notes">Notes</h2>
@@ -230,33 +231,13 @@
 <h3>The two sample sizes printed for the survey of congressional staff, 108 and 106, are close to the number who opened the survey. Ninety-eight answered a question, and Figure 7 rests on 92.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read two printed sample sizes. For the staff survey, 107 people opened the survey, 98 answered at least one question and 92 answered both questions in Figure 7; the printed 108 and 106 match none of these exactly and are closest to the number who opened it. For the scholars' poll, the printed 1,054 is the number of respondents the poll's own report gives, and the data file holds 1,042 of them. Figures 6 and 7 reproduce from the replication data as published.</p>
+<p>How to read the printed sample size of the staff survey. 107 people opened the survey, 98 answered at least one question and 92 answered both questions in Figure 7; the printed 108 and 106 match none of these exactly and are closest to the number who opened it. Figure 7 reproduces from the replication data as published.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. In the survey's original export, 107 people opened the survey and were assigned to its first experiment, and 105 were assigned to a later one; with one test entry these counts are 108 and 106. Ninety-eight answered at least one question. The 101 in the replication data are those who answered a question or gave consent. No count in the export equals 108 or 106 exactly, so this is the nearest account of the printed figures, not a confirmed one. For the poll of international relations scholars, the text and Table 1 give 1,054 and the replication data hold 1,042. The poll's published report says that 1,054 scholars responded, so the printed figure describes the poll and the data file has twelve fewer.</p>
+<p>Table 1 gives the staff sample as 108. The text gives it as 106. The replication data hold 101 respondents, of whom 92 answered both questions used in Figure 7. In the survey's original export, 107 people opened the survey and were assigned to its first experiment, and 105 were assigned to a later one; with one test entry these counts are 108 and 106. Ninety-eight answered at least one question. The 101 in the replication data are those who answered a question or gave consent. No count in the export equals 108 or 106 exactly, so this is the nearest account of the printed figures, not a confirmed one.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
-</div>
-</article>
-<article class="entry" id="J14-4">
-<header>
-<span class="id"><a href="#J14-4">J14-4</a></span>
-<h3>For the March 2015 survey of Americans, the sample size in Table 1 is the number of respondents in the mediation analysis. The experiment's main estimate uses a slightly larger group.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>Which analysis one printed number describes. The 2,073 in Table 1 is correct for the mediation analysis; the experiment's effect of 0.35 rests on 2,109 respondents. No result the paper reports changes.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Table 1</p>
-<blockquote>
-<p>2073</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>The survey recorded 2,203 responses. The analysis drops respondents who finished in less than about half the median time, leaving 2,109, and the experiment's effect on support is estimated on those. The mediation analysis needs complete answers on several further questions, which leaves 2,073.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
 </div>
 </article>
 <article class="entry" id="J14-5">
@@ -280,18 +261,18 @@
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#J14-5">J14-5</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it and prints every summary table it builds</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against Table 1, the completeness of each variable, and the poll of international relations scholars</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
-<tr><td><code>03_stm.R</code></td><td>Figure 8 from the fitted topic model, and the model fitted again from the texts</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
-<tr><td><code>04_stm_sign.R</code></td><td>Which group the significant contrast in Figure 8 favours</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and prints every summary table it builds</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against Table 1, the completeness of each variable, and the poll of international relations scholars</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_stm.R</code></td><td>Figure 8 from the fitted topic model, and the model fitted again from the texts</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>04_stm_sign.R</code></td><td>Which group the significant contrast in Figure 8 favours</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
 <tr><td><code>05_checks.R</code></td><td>Formal tests of the comparisons the paper makes between groups</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-2">J14-2</a>, <a class="id" href="#J14-4">J14-4</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
+<tr><td><code>06_experiment.R</code></td><td>Figure 5, the survey experiment and the mediation analysis</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-2">J14-2</a>, <a class="id" href="#J14-5">J14-5</a></td></tr>
 <tr><td><code>07_fig5_forty.R</code></td><td>The estimate described in the text as 40 per cent</td><td></td></tr>
-<tr><td><code>08_trip_public_record.py</code></td><td>The number of respondents in the scholars' poll, from the poll's own published report</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
+<tr><td><code>08_trip_public_record.py</code></td><td>The number of respondents in the scholars' poll, from the poll's own published report</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>09_politician_topic_model.R</code></td><td>The appendix's second topic model, checked against its fitted model from the study's files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
-<tr><td><code>10_topic_numbers.R</code></td><td>The main topic model fitted with 5 to 9 topics</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
+<tr><td><code>10_topic_numbers.R</code></td><td>The main topic model fitted with 5 to 9 topics</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-1">J14-1</a></td></tr>
 <tr><td><code>11_dont_know_2014.R</code></td><td>The count of &quot;don't know&quot; answers in the raw 2014 survey</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>12_staff_survey_counts.R</code></td><td>Counts of responses in the original export of the congressional staff survey</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
+<tr><td><code>12_staff_survey_counts.R</code></td><td>Counts of responses in the original export of the congressional staff survey</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J14-3">J14-3</a></td></tr>
 <tr><td><code>13_appendix_coverage.R</code></td><td>Which survey each figure in the online appendix is computed from, and the numbers behind its Figure 1</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>

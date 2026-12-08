@@ -166,7 +166,10 @@
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level. Some were also told they would receive a rebate, and some were shown partisan messaging about the policy. Respondents were then asked whether they would support the tax.</p>
+<p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level. Some were also told they would receive a rebate, and some were shown partisan messaging about the policy. Respondents were then asked whether they would support the tax. It finds that, without political messaging, the rebate raises support at both tax levels in both countries, and that messaging dampens or removes that effect.</p>
+<p>The posted script, once fixed so that it runs, reproduces the paper's results <a class="id" href="#J33-4">J33-4</a>. The main findings hold. Without messaging, the rebate raises support by 11.5 and 20.3 points in the United States and by 11.8 points at each tax level in Switzerland; with messaging, the effect across both tax levels falls from 15.9 to 5.9 points in the United States and from 11.3 to about zero in Switzerland. In the United States the rebate's effect falls steadily as income rises, as the paper reports <a class="id" href="#J33-3">J33-3</a>.</p>
+<p>What changes is one printed number and the reading of one sentence of the abstract. The rebate's effect on support in the second-lowest US income group is 27 points, not the 36 printed <a class="id" href="#J33-1">J33-1</a>. The abstract's statement that rebates work by building support among lower-income groups is a United States result; in Switzerland the effect does not fall with income, a distinction the paper's Results already draw <a class="id" href="#J33-3">J33-3</a>. In one US comparison the rebate and no-rebate groups differed in income by chance; accounting for it moves that estimate from 11.5 to about 9 points and changes no result the paper reports <a class="id" href="#J33-2">J33-2</a>.</p>
+<p>Each rebate comparison at one tax level rests on 353 to 396 respondents, and each income group on 51 to 261. That carries the whole-sample effects and the US income trend more firmly than any single group's estimate.</p>
 <p>This page has five notes, in order of how much each changes what a reader takes from the paper.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
@@ -224,10 +227,10 @@
 <article class="entry" id="J33-3">
 <header>
 <span class="id"><a href="#J33-3">J33-3</a></span>
-<h3>Without political messaging, the rebate's effect is concentrated among lower-income households in the United States. In Switzerland it shows no income pattern.</h3>
+<h3>Without political messaging, the rebate's effect is concentrated among lower-income households in the United States. In Switzerland it does not fall with income.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence of the abstract. The gain among lower-income households is a United States result; Switzerland shows no income pattern. The paper's Results already draw that distinction, so no reported result changes.</p>
+<p>How to read one sentence of the abstract. The gain among lower-income households is a United States result; in Switzerland the effect does not fall with income. The paper's Results already draw that distinction, so no reported result changes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
@@ -317,15 +320,15 @@
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The posted script with the folder paths and the typo fixed</td><td><a class="id" href="#J33-4">J33-4</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a class="id" href="#J33-4">J33-4</a></td></tr>
-<tr><td><code>02_key_numbers.R</code></td><td>Every percentage and difference the paper's text reports</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-3">J33-3</a></td></tr>
-<tr><td><code>04_quintile_and_balance_forensics.R</code></td><td>The income-group results against the text; the size of each income group</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-1">J33-1</a>, <a class="id" href="#J33-3">J33-3</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The posted script with the folder paths and the typo fixed</td><td><a href="#summary">Summary</a>, <a class="id" href="#J33-4">J33-4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a href="#summary">Summary</a>, <a class="id" href="#J33-4">J33-4</a></td></tr>
+<tr><td><code>02_key_numbers.R</code></td><td>Every percentage and difference the paper's text reports</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-3">J33-3</a></td></tr>
+<tr><td><code>04_quintile_and_balance_forensics.R</code></td><td>The income-group results against the text; the size of each income group</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-1">J33-1</a>, <a class="id" href="#J33-3">J33-3</a></td></tr>
 <tr><td><code>05_rebate_balance_within_tax.R</code></td><td>The rebate's effect after accounting for income and other characteristics</td><td></td></tr>
 <tr><td><code>06_si_figures.R</code></td><td>The two supplementary figures</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>07_messaging_pooled.R</code></td><td>The rebate's effect with and without political messaging, with both tax levels together</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>08_lower_tax_adjustment_checks.R</code></td><td>Whether the income-adjusted effect at the lower tax depends on how the adjustment is done, and how unusual the random draw was</td><td><a class="id" href="#J33-2">J33-2</a></td></tr>
+<tr><td><code>07_messaging_pooled.R</code></td><td>The rebate's effect with and without political messaging, with both tax levels together</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_lower_tax_adjustment_checks.R</code></td><td>Whether the income-adjusted effect at the lower tax depends on how the adjustment is done, and how unusual the random draw was</td><td><a href="#summary">Summary</a>, <a class="id" href="#J33-2">J33-2</a></td></tr>
 <tr><td><code>09_supplement.R</code></td><td>The supplement's table of cost and rebate estimates against the amounts respondents were shown, and its survey instrument and notes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#J33-5">J33-5</a></td></tr>
 </tbody>
 </table></div>
