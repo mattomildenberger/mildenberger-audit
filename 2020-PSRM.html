@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2020-PSRM · Quota sampling using Facebook advertisements</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2020-PLOSONE.html" title="Scientists’ political behaviors are not driven by individual-level government benefits">&larr; 2020-PLOSONE</a><a href="index.html">All papers</a><a class="next" href="2019-NatEnergy.html" title="Households with solar installations are ideologically diverse and more politically active than their neighbours">2019-NatEnergy &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2020-PSRM</p>
+<h1>Quota sampling using Facebook advertisements</h1>
+<p class="cite">Baobao Zhang, Matto Mildenberger, Peter D. Howe, Jennifer Marlon, Seth A. Rosenthal and Anthony Leiserowitz (2020). <em>Political Science Research and Methods</em> 8: 558–564.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/psrm.2018.49">10.1017/psrm.2018.49</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 7 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>430f547299f4391ddf2733c9c9f649079c5cde39b70f9196c3f8e7f1197430f6</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision, and it follows the structure of <a href="https://pmaronow.github.io/llm-audit/">P. M. Aronow's audit</a> of their own research. In contrast to that audit, this effort is not at present a blind audit: parts of this page are the result of back-and-forth between me and the model about what a result shows. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper describes a method for recruiting survey respondents through Facebook advertisements, with a separate quota for each demographic group. It tests the method with a 2016 survey of 2,432 Americans on climate change. It compares their answers with those of 1,317 respondents to the same questions in a probability-sampled online panel run by GfK, and compares the demographics of both with the American Community Survey.</p>
+<p>The paper's main result reproduces exactly. Weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned; Figure 1 and the supplement's tables reproduce cell for cell.</p>
+<p>Three things change. One sentence in the Results says Democrats, Republicans and Independents in the two samples gave similar answers; recomputed, that holds for Independents, but Facebook Democrats were more concerned than panel Democrats and Facebook Republicans less concerned than panel Republicans, each by about twice the gap between the whole samples <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>. Table 1's four mean ideology values were computed on a scrambled answer scale; coded as the table note says, the Facebook sample is still the more liberal, by a little less <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>. One of the three strata counts is printed as 61 where the study's files give 169 <a class="id" href="#2020-PSRM-3">2020-PSRM-3</a>. No estimate in Figure 1 or the supplement changes.</p>
+<p>The samples are large enough to compare the whole samples question by question, with standard errors of 0.7 to 1.5 points, and to compare Democrats and Republicans across samples: the smallest such group has 376 respondents.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's replication script and compared its output with every cell of Table 1, the summary of the differences between the two surveys, the sample sizes and the cost figures. Of 124 printed numbers and statements, 107 match or round to the printed value; the others are in the notes or below. I read the published Figure 1 point by point against the script: all 32 estimates and intervals match. I checked the completeness of each variable by survey and region, and recomputed the comparison of partisans across the two samples with formal tests.</p>
+<p>The posted script runs once its working folder and three unused package calls are dealt with. A copy with those changes, each marked in the file, is posted here: <a href="J19/J19_replication.R">J19_replication.R</a>, with <a href="J19/J19_replication_output.txt">the output it prints</a>. No analysis is changed, including the ideology coding in <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>. It reads the posted replication files, which are not posted here.</p>
+<p>The supplementary information is covered part by part. Tables A2, A3 and A4, the 2017 GfK figures on page A4, and Figures A1 and A3 reproduce exactly, the figures bar by bar and point by point. The strata arithmetic, the budget rules and the advertisement versions in the first section agree with the advertising file. The coding tables A5 and A6 match the code, and the answer options in the survey text match the data except for one item, in <a class="id" href="#2020-PSRM-4">2020-PSRM-4</a>. The supplement reports no breakdown by party.</p>
+<p>Not examined. The supplement says respondents outside the United States were rejected; the posted files cannot show that filter, and 35 respondents name another country or a US territory when asked their state. The example advertisement (Figure A2) and the supplement's section of advice were read, not checked. The fbsample R package was not tested; its code is not among the posted files. Three items could not be settled even from the study's own files. The number of users who clicked is printed as 7,642; the posted advertising file records 7,064, and the study's advertising reports give 7,708 link clicks for the survey's advertisements. The GfK panel's sample, completion and recruitment figures and its fielding dates appear in no field report among the files. The statement that the two surveys shared 25 identical questions was not checked. The statement that the panel cost nearly six times as much per response matches the study's own cost figures, $25 against $4.27 per completed response, a ratio of 5.85. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2020-PSRM-1">
+<header>
+<span class="id"><a href="#2020-PSRM-1">2020-PSRM-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The whole Facebook sample tracks the panel, but its partisans do not: Facebook Democrats gave the more concerned answer about 11 points more often than panel Democrats, and Facebook Republicans about 10 points less often, on average across the eight questions.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence in the Results, and what the study shows about partisans. The paper's main claim, that the whole Facebook sample tracks the panel on these eight questions, rests on Figure 1, which reproduces exactly, and does not change. What the study does not show is that the method gives the panel's answers within a party: on these data the two samples' Democrats and Republicans differ by about twice as much as the whole samples do, in opposite directions. Independents are close on average. The paper's statement about respondents uninterested in politics reproduces. The files cannot show why the partisans differ.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
+</blockquote>
+<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. No table reports it, and the sentence does not say whether the comparison was weighted, which questions it used, or whether those leaning towards a party were counted with it. I computed each version.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>I computed the breakdown on the eight climate questions of Figure 1, coded as in Figure 1, with party from the first party question and a joint test across the eight questions for each group. Unweighted:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group (respondents, Facebook / GfK)</th>
+<th>Facebook minus GfK, average across eight questions</th>
+<th>Range across the questions</th>
+<th>Questions where Facebook is higher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Democrats (771 / 460)</td>
+<td>+11.0 points (standard error 1.2)</td>
+<td>+6.8 to +17.7</td>
+<td>8 of 8</td>
+</tr>
+<tr>
+<td>Republicans (433 / 376)</td>
+<td>−10.1 points (2.3)</td>
+<td>−19.5 to −3.2</td>
+<td>0 of 8</td>
+</tr>
+<tr>
+<td>Independents (678 / 311)</td>
+<td>+0.5 points (2.3)</td>
+<td>−6.7 to +9.5</td>
+<td>4 of 8</td>
+</tr>
+<tr>
+<td>No party or not interested in politics (321 / 131)</td>
+<td>+20.9 points (3.2)</td>
+<td>+17.0 to +27.3</td>
+<td>8 of 8</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>A positive number means the Facebook group gave the more concerned answer more often. Weighted with the paper's own weights, the averages are +11.3, −9.7, −0.6 and +17.3. Counting those who lean towards a party with it, as Table 1 does, Democrats differ by +10.0 points and Republicans by −10.7. For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. On every version, the statement holds for Independents on average. For Democrats and Republicans, the check does not support this reading: the two parties differ from their panel counterparts in opposite directions, each by about twice the gap between the whole samples.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2020-PSRM-2">
+<header>
+<span class="id"><a href="#2020-PSRM-2">2020-PSRM-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Table 1's four mean ideology values are computed on a scrambled answer scale; coded from very liberal to very conservative, as the table note says, the Facebook sample is still more liberal than the panel, by a little less.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. The direction is the same. Ideology is not used in the weights or in Figure 1, and the text does not discuss these four numbers, so no other result changes.</p>
+</div>
+<div class="part"><p class="lab">As printed · Table 1</p>
+<blockquote>
+<p>Political ideology was measured using a 5-point scale such that 1 is very liberal and 5 is very conservative.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script numbers the five answers by the order in which each first appears in the data file. In the GfK file this gives &quot;somewhat liberal&quot; 1, &quot;very conservative&quot; 2, &quot;moderate&quot; 3, &quot;very liberal&quot; 4 and &quot;somewhat conservative&quot; 5. In the Facebook file it swaps &quot;somewhat liberal&quot; and &quot;moderate&quot;. Coded as the table note describes, the means are:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mean political ideology</th>
+<th>GfK, unweighted</th>
+<th>Facebook, unweighted</th>
+<th>GfK, weighted</th>
+<th>Facebook, weighted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>As printed</td>
+<td>3.05</td>
+<td>2.77</td>
+<td>3.04</td>
+<td>2.76</td>
+</tr>
+<tr>
+<td>Coded 1 (very liberal) to 5 (very conservative)</td>
+<td>3.09</td>
+<td>2.86</td>
+<td>3.05</td>
+<td>2.89</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2020-PSRM-3">
+<header>
+<span class="id"><a href="#2020-PSRM-3">2020-PSRM-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The paper's counts of filled, partly filled and empty strata come from a check made partway through recruitment, and the middle count does not match it: 169 strata were partly filled then, not 61.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One printed count, and when the three counts were taken. The 544 targeted strata, and the counts of 218 filled and 157 empty, are right for a check made on 7 July 2016, when 2,172 of the eventual 2,432 responses were in. The same check gives 169 partly filled, not 61, and the three then add to 544. At the end of recruitment the counts were 231, 170 and 143. No estimate changes: the comparisons with the panel and the American Community Survey use the respondents recruited, not these counts.</p>
+</div>
+<div class="part"><p class="lab">As printed · Study design</p>
+<blockquote>
+<p>For our quota sampling, we generated 544 strata according to demographic characteristics […] At the end of the recruitment period, we filled or overfilled 218 strata, partially filled 61 strata, and failed to recruit anyone for 157 strata.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The three printed counts add to 436, not 544. The study's own quota sheet lists 544 strata with a quota above zero, out of 576 possible. The study's quota-check script, run on the survey file of 7 July 2016, gives 218 strata filled or overfilled, 169 partly filled and 157 with no respondent, which add to 544. The printed 218 and 157 match that check; the printed 61 does not. On the final file of 2,432 responses the same check gives 231, 170 and 143.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>At the end of the recruitment period, we filled or overfilled 231 strata, partially filled 170 strata, and failed to recruit anyone for 143 strata.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2020-PSRM-4">
+<header>
+<span class="id"><a href="#2020-PSRM-4">2020-PSRM-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Two small slips, in the fielding dates and in the survey text, change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The text says respondents were recruited &quot;over a period of two weeks in July 2016&quot;. The survey file records completions from 27 June to 3 August 2016: 149 in June, 2,023 in July and 260 in August.</li>
+<li>The supplement's survey text lists three answers to the question on whether global warming is caused mostly by human activities. The data hold a fourth, &quot;None of the above because global warming isn't happening&quot;, chosen by 189 Facebook respondents. They are counted as not agreeing, as the supplement's coding table implies.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only in its working folder and three unused package calls</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-3">2020-PSRM-3</a>, <a class="id" href="#2020-PSRM-4">2020-PSRM-4</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement and the published Figure 1 compared point by point, the supplement's text read against the data, and the party comparison with formal tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>, <a class="id" href="#2020-PSRM-4">2020-PSRM-4</a></td></tr>
+<tr><td><code>06_study_files.R</code></td><td>The strata counts, the click and panel figures and the cost comparison, checked against the study's own files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-3">2020-PSRM-3</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2020-PLOSONE.html"><span class="dir">Previous</span>2020-PLOSONE. Scientists’ political behaviors are not driven by individual-level government benefits</a><a class="next" href="2019-NatEnergy.html"><span class="dir">Next</span>2019-NatEnergy. Households with solar installations are ideologically diverse and more politically active than their neighbours</a></nav>
+</main>
+</body>
+</html>
+

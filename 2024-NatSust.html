@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2024-NatSust · Unintended consequences of using maps to communicate sea-level rise</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2025-PSRM.html" title="Survey sampling in the Global South using Facebook advertisements">&larr; 2025-PSRM</a><a href="index.html">All papers</a><a class="next" href="2022-ERL-Fremstad.html" title="The role of rebates in public support for carbon taxes">2022-ERL-Fremstad &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2024-NatSust</p>
+<h1>Unintended consequences of using maps to communicate sea-level rise</h1>
+<p class="cite">Matto Mildenberger, Alexander Sahn, Chris Miljanich, Michelle A. Hummel, Mark Lubell and Jennifer R. Marlon (2024). <em>Nature Sustainability</em> 7: 1018–1026.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41893-024-01380-0">10.1038/s41893-024-01380-0</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its extended data and supplementary information; 22 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>cc26519f9e9ae418d66fa88bf3bfa127ecc9762801b663ce6202a148ca09e986</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Companion</dt><dd><a href="2019-GEC.html">2019-GEC</a>, the 2019 <em>Global Environmental Change</em> paper, whose experiment this study repeats at finer resolution</dd>
+<dt>Status of this page</dt><dd>Complete, 6 December 2026. Entries may still be added or removed.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision, and it follows the structure of <a href="https://pmaronow.github.io/llm-audit/">P. M. Aronow's audit</a> of their own research. In contrast to that audit, this effort is not at present a blind audit: parts of this page are the result of back-and-forth between me and the model about what a result shows. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (8)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a survey experiment run in 2019 and 2020 on 1,243 households living on either side of the projected one-metre sea-level-rise line in California, Florida, New Jersey and Virginia. Respondents in the treatment group were shown a map of their own neighbourhood with their house marked on it. In California, a second experiment told some respondents how much longer their commute was projected to become. The paper's central finding is that the map lowered expected personal harm from sea-level rise, even among households projected to flood, while the commute information raised concern.</p>
+<p>The central finding holds. Under the model the Methods describe and under the one the Results quote, in California alone and in all four sites, the map lowers expected personal harm on both sides of the projected line. The Supplementary Information's tables and robustness figures reproduce as printed.</p>
+<p>What changes is mostly the printed record, and most of it is in an Author Correction in progress: the effect sizes in the Results come from a California-only model and are converted to standard deviations wrongly (<a class="id" href="#2024-NatSust-1">2024-NatSust-1</a>); one sentence on response rates (<a class="id" href="#2024-NatSust-2">2024-NatSust-2</a>); two exchanged figure captions (<a class="id" href="#2024-NatSust-4">2024-NatSust-4</a>); reversed column headings in a balance table (<a class="id" href="#2024-NatSust-5">2024-NatSust-5</a>); four analyses that omit the Virginia respondents without changing their results (<a class="id" href="#2024-NatSust-3">2024-NatSust-3</a>); and five smaller numbers (<a class="id" href="#2024-NatSust-6">2024-NatSust-6</a>). Two readings shift. Inside the projected zone, most of the map group's lower expected harm comes from the respondents who did not find the map credible, which gives the paper's own caution about them its size (<a class="id" href="#2024-NatSust-9">2024-NatSust-9</a>). The heading of one supplementary figure, that partisans do not respond to the traffic information, describes only the half of the California sample the figure uses (<a class="id" href="#2024-NatSust-7">2024-NatSust-7</a>).</p>
+<p>The sample carries the map's main effect clearly. Comparisons between subgroups are less certain: the paper's contrast between believers and non-believers holds with the 2019 study's definition of belief; with the paper's own definition it holds in direction outside the projected zone only (<a class="id" href="#2024-NatSust-10">2024-NatSust-10</a>).</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I reran the paper's replication script, after changing two lines so that it runs, and compared its output with the numbers in the paper's text, with Figures 3 to 6, and with the extended data figures and table. For every variable used in a figure I checked how complete it is in each state, and I reconciled each sample size the paper reports. I checked whether random assignment produced comparable groups, and estimated the main effect under several alternative analyses. Where the paper compares two subgroups by eye, I ran the formal test of the difference. The Supplementary Information has seven sections and all are covered. Its robustness figures, its three tables and its figure on the traffic experiment by belief about the cause of warming reproduce as printed. The heading of that last figure, that respondents who do not accept human-caused warming increase their concern more, holds for harm to the United States, developing countries and future generations (differences of 0.40 to 0.82 points) and not for personal harm (0.07 points). The figure on the traffic experiment by party is <a class="id" href="#2024-NatSust-7">2024-NatSust-7</a>, the figure on response rates is <a class="id" href="#2024-NatSust-2">2024-NatSust-2</a>, and the labels and captions are <a class="id" href="#2024-NatSust-8">2024-NatSust-8</a>.</p>
+<p>Not examined. The traffic model that produced each respondent's projected commute delay could not be rerun. The flood projections used to draw the maps were taken as given. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2024-NatSust-1">
+<header>
+<span class="id"><a href="#2024-NatSust-1">2024-NatSust-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The effect sizes quoted in the Results come from a California-only model, not from the four-site model described in the Methods.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Which model the headline effect sizes come from. The printed figures are the map's effect among California respondents without the traffic message; estimated the same way on all four sites they are −0.49 and −0.33 (0.49 and 0.33 standard deviations, not 0.58 and 0.37), and the model the Methods describe gives −0.40 and −0.25. The finding stands: under either model and in either sample, the map lowers expected personal harm on both sides of the projected line.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>Among individuals located just outside projected SLR boundaries, map exposure decreased perceived personal harm by 0.50 points on a 4-point scale (equivalent to 0.58 standard deviations (s.d.), P &lt; 0.01). […] we still find a similar treatment with projected flood impacts lowering perceived levels of personal harm by 0.33 on a 4-point scale (0.37 s.d., P = 0.03).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The two figures are the map's effect among California respondents who did not also receive the traffic message. Estimated the same way on all four sites, that effect is −0.49 outside the projected zone (P &lt; 0.001, 669 respondents) and −0.33 inside it (P 0.005, 478 respondents). The model the Methods describe is a different one. It averages over California respondents who did and did not see the traffic message, and it gives −0.40 and −0.25.</p>
+<p>The conversions to standard deviations are also off. The outcome's standard deviation is 1.00, so the effects are 0.49 and 0.33 standard deviations.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-2">
+<header>
+<span class="id"><a href="#2024-NatSust-2">2024-NatSust-2</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The Results describe response rates as uniform across distance from the projected boundary. The supplementary figure they cite shows lower rates at the boundary.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the Results about response rates. The supplementary figure it cites shows rates that are lower right at the projected boundary, not uniform. The figure is correct; only the sentence describing it changes.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>shows uniform density in the distribution of complete responses by distance to the projected SLR boundary.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The sentence refers to Supplementary Information Section 6. The figure there shows response rates that are lower immediately at the boundary, particularly on the inside of the line and in the New Jersey and Florida sites. The average response rates are 2.6 percent inside the zone and 3.1 percent outside, as that figure's caption states.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-3">
+<header>
+<span class="id"><a href="#2024-NatSust-3">2024-NatSust-3</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>Four analyses described as covering four sites were computed without the Virginia respondents.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>A few printed numbers in four analyses, not their results. With Virginia restored, the FEMA shares are 72 and 28 percent, the 250-metre window holds 574 respondents rather than 441 with an effect inside the zone of −0.356 against −0.352, and Extended Data Figure 9 shows the same absence of difference by FEMA zone. Whether a respondent lives inside or outside the projected zone was recorded separately, so the main treatment effects, Figures 3, 5 and 6, and Extended Data Figures 1 to 8 are unchanged.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Because of a column-name mismatch in the analysis code, the 212 Virginia respondents were not matched to their distance from the projected boundary or to their FEMA flood-zone designation. Every analysis that uses either measure therefore ran on the other three sites. There are four: Figure 4; the 250-metre comparison in Extended Data Table 1; Extended Data Figure 9; and the statement in the Discussion that 72 percent of respondents live in moderate-risk and 27 percent in high-risk FEMA zones.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>, with corrected versions of Figure 4, Extended Data Table 1 and Extended Data Figure 9.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-4">
+<header>
+<span class="id"><a href="#2024-NatSust-4">2024-NatSust-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The captions of Figure 3 and Extended Data Figure 2 are exchanged.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Which sample two figures show. Figure 3 shows California only and Extended Data Figure 2 shows all four sites; each carries the other's caption. Both figures are drawn correctly.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Figure 3 shows results for California respondents only. Its caption says it shows all four sites. Extended Data Figure 2 shows the results for all four sites together. Its caption says California only.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-5">
+<header>
+<span class="id"><a href="#2024-NatSust-5">2024-NatSust-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The column headings of Extended Data Table 1 are reversed.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Which group each column of Extended Data Table 1 describes, and the sample description in the Reporting Summary that quotes one of them. The comparison the table makes stands: the two groups are as similar as it shows.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The values under &quot;In SLR&quot; describe respondents outside the projected zone, and the values under &quot;Out SLR&quot; describe those inside it. The sample description in the Reporting Summary quotes the mislabelled column. The full sample is 56 percent male, 71 percent white, 33 percent college-educated and 84 percent homeowners.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-6">
+<header>
+<span class="id"><a href="#2024-NatSust-6">2024-NatSust-6</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Five smaller numbers are wrong.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Four small printed numbers and one detail of the traffic treatment the paper does not mention. No estimate changes; the analysis used the correct delay figures throughout.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>In the Results, the P value for respondents 200 metres inside the boundary in Figure 4 is 0.046, not 0.01.</li>
+<li>Extended Data Figure 1 gives the New Jersey sample as 177. It is 178, as the text says.</li>
+<li>The sample size of 899 in the caption of Figure 4 cannot be reproduced.</li>
+<li>The median projected commute delay shown to respondents was 11 minutes, not 15. This appears in the description of the traffic treatment and in the caption of Extended Data Figure 3. The analysis itself divides respondents at 11 minutes.</li>
+<li>Ten of the 344 respondents who received the traffic message were shown a projected delay of zero or less, because the traffic model projects a shorter commute under flooding in a few census tracts. The paper does not mention this.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>An Author Correction in progress for <em>Nature Sustainability</em>.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-7">
+<header>
+<span class="id"><a href="#2024-NatSust-7">2024-NatSust-7</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The heading of Supplementary Figure S4 says Independents respond to the traffic information and partisans do not. The figure uses only the California respondents who were not shown the map. In the full California sample, Democrats and Republicans respond as well.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one supplementary figure. In the full California sample the traffic information raises concern among Democrats and Republicans taken together on every question, as it does among Independents, and whether it raises concern more among Independents is not settled. The main text points to this figure without drawing a conclusion from it, and no result in the main text changes.</p>
+</div>
+<div class="part"><p class="lab">As printed · Supplementary Information, Section 3, Figure S4</p>
+<blockquote>
+<p>Independents increase perceived concern when shown traffic information; partisans do not.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The caption says the regressions control for whether respondents received the map, and gives 335 Democrats, 120 Republicans and 90 Independents. The plotted estimates are reproduced only when the sample is limited to California respondents who were not shown the map: 234 Democrats, 51 Republicans and 54 Independents. A line under the figure says the comparison group received neither treatment, which fits that sample. The caption's three counts are the numbers of respondents not shown the map in all four sites; the traffic experiment ran only in California.</p>
+<p>In that half of the California sample, the estimates for Independents run from 0.28 to 0.56 points on the four-point scale and those for Democrats are near zero, as the figure shows. The Independent groups are small. The difference between Independents and partisans is 0.16 to 0.45 points across the five questions, with P values from 0.11 to 0.58.</p>
+<p>In the full California sample, with the map as a control, which is the model the paper uses for the traffic experiment as a whole, Democrats and Republicans together report more concern on every question, by 0.15 to 0.26 points. Republicans alone move by 0.43 to 0.75 points on harm to the United States, developing countries and future generations. Independents move by 0.30 to 0.60 points. The difference between Independents and partisans is 0.42 points for personal harm (P = 0.05), which is suggestive, and 0.13 to 0.28 points on the other four questions, which the sample cannot distinguish from no difference.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-8">
+<header>
+<span class="id"><a href="#2024-NatSust-8">2024-NatSust-8</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Six labels, captions and cross-references in or to the Supplementary Information differ from what they describe.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Each item is a label or a description; the tables and figures themselves reproduce.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The three tables in Section 2 are all numbered Table S3. The caption of Figure 1 in the main text cites the first of them as Supplementary Table 1.</li>
+<li>The caption of the first table says the concern variable is scaled from 0 to 1. The means in the table, 1.49 to 2.55, are on the questions' own scale of 0 to 3.</li>
+<li>The second table, on the map experiment, gives the estimates for California only and does not say so. It is the table behind Figure 3 as printed (<a class="id" href="#2024-NatSust-4">2024-NatSust-4</a>, <a class="id" href="#2024-NatSust-1">2024-NatSust-1</a>). For expected personal harm it gives −0.30 outside the projected zone and −0.22 inside; across all four sites the same model gives −0.40 and −0.24.</li>
+<li>The caption of Figure 1 says respondents inside and outside the projected zone report statistically similar levels of personal and distant concern. The table it cites, and the Results, give a difference of 0.22 points in personal concern (P = 0.01), which the Results describe as mild. The other four questions show no difference.</li>
+<li>The captions of Figures S4 and S5, and of Extended Data Figure 8, describe the estimate as the effect of a projected one-minute increase in zip-code-level traffic. The estimate is the effect of being shown the projection at all, and the projections are by census tract, as the caption of Figure S9 and the Methods say.</li>
+<li>The Methods say that Supplementary Information Section 3 shows the distribution of traffic delays. It is Section 7.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2024-NatSust-9">
+<header>
+<span class="id"><a href="#2024-NatSust-9">2024-NatSust-9</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>Among respondents shown the map, those who did not find it credible reported much lower expected personal harm than those who did. The paper raises this possibility; the breakdown shows its size.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the map's effect inside the projected zone. Among respondents there who accepted the map, the decline in expected personal harm is small, and the paper's caution about a backfire among those who doubted it was warranted. The breakdown describes who reported what and does not show that doubt lowered concern; no result the paper reports changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>We ask respondents about the credibility of the treatments in the experiment, and while 81% find the treatment somewhat or very credible, some of the results may be driven by a backfire effect among those who did not.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Average expected personal harm, on the paper's 4-point scale:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Inside the projected zone</th>
+<th>Outside it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No map</td>
+<td>1.71 (235 respondents)</td>
+<td>1.49 (349)</td>
+</tr>
+<tr>
+<td>Shown the map, found it credible</td>
+<td>1.61 (197)</td>
+<td>1.21 (249)</td>
+</tr>
+<tr>
+<td>Shown the map, did not find it credible</td>
+<td>0.67 (39)</td>
+<td>0.58 (65)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Inside the zone, the 39 respondents who did not find the map credible account for about two thirds of the difference between the map group and the no-map group. Outside the zone the two groups contribute about equally. Credibility was asked after the map was shown and only of respondents who saw it. Respondents who already expected little harm may have been the ones who doubted the map, so the table cannot show that doubt lowered concern.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2024-NatSust-10">
+<header>
+<span class="id"><a href="#2024-NatSust-10">2024-NatSust-10</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The paper reports that the map lowered expected personal harm more among respondents who believe global warming is human-caused. With belief defined as in the 2019 study, this holds. With the paper's narrower definition, it holds in direction outside the projected zone, and inside it the two declines are about equal.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How strongly to read one comparison in the Discussion. With belief defined as in the 2019 study, the map's effect is larger among believers, which supports the paper's reading and repeats the 2019 finding. With the paper's own narrower definition, tested directly, the difference holds in direction outside the projected zone and the two declines are about equal inside it.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>Similarly, Extended Data Fig. 6 shows significant decreases in personal concern among those who believe global warming is caused by humans both inside and outside the SLR zone, more so than among those who do not believe in global warming or that it is caused by humans.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper compares the two groups by looking at their separate estimates. Tested directly, the two groups' declines differ by 0.08 points inside the projected zone, with the slightly larger decline among non-believers (P 0.74). Outside the zone the decline is 0.22 points larger among believers (P 0.16).</p>
+<p>The 2019 study that this paper follows (<a href="2019-GEC.html">2019-GEC</a>) divided respondents differently: by whether they believe global warming is happening, whatever its cause. With that definition, and both zones taken together, the map's effect is 0.31 points larger among believers (P 0.036).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a log or table. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td></td></tr>
+<tr><td><code>01_main_numbers.R</code></td><td>The numbers quoted in the paper's text</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_which_model_matches_text.R</code></td><td>Which model produces the effect sizes printed in the Results</td><td><a class="id" href="#2024-NatSust-1">2024-NatSust-1</a></td></tr>
+<tr><td><code>03_regenerate_figures.R</code></td><td>The paper's figures, regenerated from its own code</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2024-NatSust-4">2024-NatSust-4</a></td></tr>
+<tr><td><code>04_balance_table.R</code></td><td>Extended Data Table 1, recomputed</td><td><a class="id" href="#2024-NatSust-5">2024-NatSust-5</a></td></tr>
+<tr><td><code>05_traffic_policy_fig4.R</code></td><td>The traffic experiment, the policy results and Figure 4</td><td><a class="id" href="#2024-NatSust-6">2024-NatSust-6</a></td></tr>
+<tr><td><code>06_central_claim.R</code></td><td>The map's effect on expected personal harm under alternative analyses</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>07_outcomes_policy_traffic.R</code></td><td>The other harm questions, the results by state, and the policy and traffic results</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_heterogeneity.R</code></td><td>Differences between subgroups, each tested directly</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2024-NatSust-10">2024-NatSust-10</a></td></tr>
+<tr><td><code>09_wtp.R</code></td><td>Willingness to pay</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>10_dk_and_credibility.R</code></td><td>Answers of &quot;don't know&quot;, and expected harm by whether the map was found credible</td><td><a class="id" href="#2024-NatSust-9">2024-NatSust-9</a></td></tr>
+<tr><td><code>11_response_rate_and_timing.R</code></td><td>Response rates by distance from the projected boundary</td><td><a class="id" href="#2024-NatSust-2">2024-NatSust-2</a></td></tr>
+<tr><td><code>12_belief_interaction_pooled.R</code></td><td>The map's effect by belief in global warming, under two definitions of belief</td><td><a class="id" href="#2024-NatSust-10">2024-NatSust-10</a></td></tr>
+<tr><td><code>13_virginia_join_defect.R</code></td><td>The Virginia matching error</td><td><a class="id" href="#2024-NatSust-3">2024-NatSust-3</a></td></tr>
+<tr><td><code>14_virginia_consequences.R</code></td><td>Every analysis the Virginia error touched, rerun with it repaired</td><td><a class="id" href="#2024-NatSust-3">2024-NatSust-3</a></td></tr>
+<tr><td><code>15_coverage_table.R</code></td><td>Completeness of every variable used in a figure, by state, and each reported sample size</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2024-NatSust-3">2024-NatSust-3</a></td></tr>
+<tr><td><code>18_pooling_and_traffic.R</code></td><td>The effect sizes in the Results, estimated on one state and on all four</td><td><a class="id" href="#2024-NatSust-1">2024-NatSust-1</a></td></tr>
+<tr><td><code>19_traffic_delay_forensics.R</code></td><td>The projected commute delays shown to respondents</td><td><a class="id" href="#2024-NatSust-6">2024-NatSust-6</a></td></tr>
+<tr><td><code>20_response_rate_forensics.R</code></td><td>The paper's description of response rates against its own supplementary figure</td><td><a class="id" href="#2024-NatSust-2">2024-NatSust-2</a></td></tr>
+<tr><td><code>21_factorial_cells.R</code></td><td>Expected harm in each combination of map and traffic message, California</td><td></td></tr>
+<tr><td><code>22_supplement.R</code></td><td>The Supplementary Information's three tables, its two figures on the traffic experiment by party and by belief, and its map of projected delays</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2024-NatSust-7">2024-NatSust-7</a>, <a class="id" href="#2024-NatSust-8">2024-NatSust-8</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 4 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2025-PSRM.html"><span class="dir">Previous</span>2025-PSRM. Survey sampling in the Global South using Facebook advertisements</a><a class="next" href="2022-ERL-Fremstad.html"><span class="dir">Next</span>2022-ERL-Fremstad. The role of rebates in public support for carbon taxes</a></nav>
+</main>
+</body>
+</html>
+

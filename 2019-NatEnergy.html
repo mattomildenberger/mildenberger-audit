@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2019-NatEnergy · Households with solar installations are ideologically diverse and more politically active than their neighbours</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2020-PSRM.html" title="Quota sampling using Facebook advertisements">&larr; 2020-PSRM</a><a href="index.html">All papers</a><a class="next" href="2019-GEC.html" title="Personalized risk messaging can reduce climate concerns">2019-GEC &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2019-NatEnergy</p>
+<h1>Households with solar installations are ideologically diverse and more politically active than their neighbours</h1>
+<p class="cite">Matto Mildenberger, Peter D. Howe and Chris Miljanich (2019). <em>Nature Energy</em> 4: 1033–1039.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41560-019-0498-8">10.1038/s41560-019-0498-8</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 7 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>68bbb827a3d212e951a3bfea375081970f74b78955a94125cb8a775805930eef</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script, and the study's own files</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision, and it follows the structure of <a href="https://pmaronow.github.io/llm-audit/">P. M. Aronow's audit</a> of their own research. In contrast to that audit, this effort is not at present a blind audit: parts of this page are the result of back-and-forth between me and the model about what a result shows. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter file data and compares the two groups on partisanship, voting and demographics.</p>
+<p>Its two main findings reproduce, and the data carry them about as firmly as the paper says. Solar households are only slightly more Democratic than their neighbours. Across 2,639 matched pairs, their mean partisan score differs by about one point on a 100-point scale, and in states that publish party registration they include about two points more registered Democrats and two points fewer Republicans. Those differences hold in direction and are suggestive, not established, which is how the paper describes them: small. Solar households vote more often, especially in primaries: 47 percent against 39 percent voted in a primary. That gap holds with demographics controlled in Table 2, and it does not vary with the local density of solar homes. A sample of this size detects differences of five to eight points with ease; it cannot separate a difference of one or two points from none, and the paper does not claim it can.</p>
+<p>Three things change how a reader takes particular passages. The shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3. The Discussion's 13 and 10 points for homeownership and White residents are regression coefficients, not differences between solar homes and their neighbours, which are about 5 points each. And compared pair by pair, as the Methods describe, solar homes get slightly more sunlight and have slightly higher projected savings than their neighbours, though the paper's conclusion that the two differ little in solar potential stands. None of these changes the two main findings. The sample is almost entirely metropolitan, so it describes solar households as they were when it was drawn, as the paper says.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>I ran the paper's replication script and recomputed, from the posted replication files, the descriptive statistics in Table 1, the sample sizes in the text and figure captions, the comparisons of partisanship, party registration, voting and demographics, and the estimates plotted in Figures 2, 4, 5 and 6. I checked the completeness of each variable by household type, by solar-density group and by state.</p>
+<p>The posted files do not include what several results need. I recomputed those on the study's own files: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the political donation figures, the statement about the metropolitan location of the sample, and the sample counts the Methods give at each stage of construction.</p>
+<p>The supplementary information has a note and seven tables, and all are covered. Supplementary Tables 1 to 3, the descriptive statistics, reproduce in every cell. Supplementary Table 4, the multilevel logistic model, reproduces in every coefficient, standard error and fit statistic. Supplementary Table 6, the collinearity diagnostics, reproduces. Supplementary Table 5, the spatial lag model, reproduces on the study's own files: every coefficient rounds to the printed value. Supplementary Table 7, the test for spatial autocorrelation, does not reproduce exactly. Supplementary Note 1, on the replication material, was read against the posted files.</p>
+<p>Not examined. The log likelihood of Supplementary Table 5 and the statistic in Supplementary Table 7 could not be reproduced exactly, because the spatial weights behind the printed values are not recorded. Figures were compared with the published figures by eye. The coding of satellite imagery, the choice of neighbouring homes and the purchase of the household data were not redone; the counts the Methods give for each step were checked. The works the paper cites were not read against the sentences that cite them.</p>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes how much an entry changes what a reader takes from the paper. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2019-NatEnergy-1">
+<header>
+<span class="id"><a href="#2019-NatEnergy-1">2019-NatEnergy-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3; the printed shares are computed over all households in the study, neighbours included.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the donation paragraph. About 7 percent of Democrats and 4 percent of Republicans living in solar households had made a recorded political donation. Democrats in solar households still gave more often than Republicans, and Republicans still gave larger amounts. The paper reports donations only for solar households, so no comparison with neighbours changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results, political donations</p>
+<blockquote>
+<p>Of the Democrats living at sampled solar addresses, 0.9% had made a political donation. By contrast, only 0.3% of our Republican sample had made political donations over this period. The median donation size among Democrats was US$500. The median donation size among the sample Republicans was US$657.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The printed 0.9 and 0.3 percent equal the number of Democratic and Republican donors divided by all 23,608 households in the study's records, which include the neighbouring households. Divided by the Democrats and Republicans living in solar households, as the sentence says, the shares are 6.9 and 4.0 percent. If entries the coder flagged as uncertain are dropped, they are 6.7 to 7.0 percent and 3.6 to 4.1 percent.</p>
+<p>The median donation among Democratic donors is US$400, and among Republican donors US$1,000. The printed US$500 is the median over all donors of both parties. The printed US$657 cannot be produced from these files.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>Of the Democrats living at sampled solar addresses, 6.9% had made a political donation. By contrast, 4.0% of our Republican sample had made political donations over this period. The median donation size among Democrats was US$400. The median donation size among the sample Republicans was US$1,000.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2019-NatEnergy-2">
+<header>
+<span class="id"><a href="#2019-NatEnergy-2">2019-NatEnergy-2</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The Discussion's figures of 13 and 10 percentage points for homeownership and White residents are regression coefficients that predict which household has solar. The differences between solar and neighbouring households are about 5 points each, as the Results say.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read two figures in the Discussion. Solar households differ from their neighbours by about 5 points in homeownership and in the share of White residents, as the Results say. The Discussion's 13 and 10 points answer a different question: with the other characteristics held constant, how much more likely a household that owns its home, or whose residents are White, is to be the solar household of its pair. For the third figure, 9 points for voting in primary elections, the two readings agree, at about 8 to 9 points. No result in the Results or tables changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>All things being equal, when comparing a house having solar panels with its neighbours, our analysis suggests that the people living in the house with solar panels are more likely to own their home (by 13 percentage points), identify as White, non-Hispanic (by 10 percentage points) and participate in elections (by 9 percentage points).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Table 2 reproduces on the study's own files. Its coefficients for homeownership, White residents and primary voting are 0.132, 0.098 and 0.086, which give the Discussion's 13, 10 and 9 points. Table 2 predicts whether a household has solar from its characteristics, so each coefficient is a difference in the chance of having solar. The sentence reads them the other way round, as differences in the characteristics. Those differences are in Table 1: 5.3 points for homeownership, 4.7 points for White residents and 8.4 points for primary voting, or 4.9, 4.9 and 8.2 points comparing pair by pair.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>All things being equal, when comparing a house having solar panels with its neighbours, our analysis suggests that the people living in the house with solar panels are more likely to own their home and to identify as White, non-Hispanic (each by about 5 percentage points) and to vote in primary elections (by about 8 percentage points).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2019-NatEnergy-3">
+<header>
+<span class="id"><a href="#2019-NatEnergy-3">2019-NatEnergy-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, as the Methods describe, the small differences in sunlight and projected savings are distinguishable from zero.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read &quot;no significant differences&quot; in solar potential. On each of the three measures, solar homes and their neighbours differ by about a tenth of a standard deviation, as the paper's effect sizes show. Compared pair by pair, solar homes get slightly more sunlight and have slightly higher projected savings, and these differences are distinguishable from zero; the difference in roof area is less clear. The paper's conclusion that solar homes are not chosen for markedly better solar potential stands.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results, solar potential</p>
+<blockquote>
+<p>There are no significant differences between solar households and neighbouring non-solar households with respect to usable sunlight hours per year (difference in means: 32.5 h, t(577) = −1.51, P = 0.13, d = 0.12)</p>
+</blockquote>
+<p>The Methods say that comparisons between solar and matched neighbouring households used two-sided paired t-tests.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The printed tests reproduce as tests that compare the 294 solar and 291 neighbouring households with a value, without pairing them. On the 291 complete pairs, compared pair by pair, solar homes get 31.1 more hours of usable sunlight a year (P 0.003) and have 176 square feet less roof area (P 0.100). On 265 complete pairs, their projected savings over 20 years are US$703 higher (P 0.001). The effect sizes are 0.12, 0.13 and 0.10.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2019-NatEnergy-4">
+<header>
+<span class="id"><a href="#2019-NatEnergy-4">2019-NatEnergy-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Small slips in the text, the tables and the supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The t statistic for the income difference is printed as −1.47; it is −3.77. The printed P value of 0.0002, the degrees of freedom and the effect size are right, and the means, standard deviations and sample sizes in Supplementary Tables 1 and 2 give the same.</li>
+<li>Table 2 prints the coefficient for the share registered to vote as 0.002. It is −0.002 (P 0.95).</li>
+<li>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. 99.25 percent is in metropolitan counties of any size; 94.3 percent is in metro areas of 250,000 or more.</li>
+<li>Figure 5's caption gives n = 4,502. The figure plots 4,432 households, the same sample as Figure 2b. 4,502 is the size of that sample before neighbouring homes found to have solar were replaced.</li>
+<li>Table 1 gives the share of Black residents in neighbouring households as 0.060; it is 0.059. It gives 2,951 neighbouring households for the three voting rows; the printed means are over 2,968. Supplementary Table 2 prints 0.059 and 2,968.</li>
+<li>In the text on Figure 4, the primary-voting share of neighbouring households (0.38) and the municipal-voting share of solar households (0.20) are the shares in the full sample; in the matched pairs the test compares, they are 0.39 and 0.19.</li>
+<li>In the solar potential comparisons, the sunlight difference is 32.9 hours, not 32.5; the roof-area test has 352 degrees of freedom, not 577; the savings test has 547 degrees of freedom, not 546.</li>
+<li>Supplementary Table 7 gives Moran's I as −0.186 with a P value of 0.999, from a one-sided test for positive spatial autocorrelation. The residuals of Table 2 are negatively autocorrelated (recomputed I −0.169), as pairing each solar home with a nearby home without solar would produce. The spatial lag model of Supplementary Table 5, which models this dependence, gives estimates close to Table 2's.</li>
+<li>Supplementary Table 4 is described as a multilevel model with state, county and tract levels. Its printed estimates are reproduced by a model with a state level alone; the county and tract levels add nothing to the fit.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2019-NatEnergy-5">
+<header>
+<span class="id"><a href="#2019-NatEnergy-5">2019-NatEnergy-5</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>Table 2 and the other results the posted files cannot produce reproduce on the study's own files. The replication script posted with the paper does not run as posted and fits a different model from Table 2.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. Table 2 reproduces on the study's own files, apart from one missing minus sign listed in <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, and so do Figures 1 and 3, Supplementary Table 5 and the text's results listed below. What cannot be done is to check them from the posted files.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Code availability</p>
+<blockquote>
+<p>Replication code to produce the figures and analyses reported in this study have been deposited […]</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script does not load its data files, and several of its steps fail under current versions of R and its packages. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
+<p>The model the script fits is not the one Table 2 describes. The script uses state fixed effects on the 3,943 paired households with complete data; Table 2 uses county fixed effects on 4,916 households. The posted files have no county, so Table 2 cannot be fitted from them. On the study's own files, with county fixed effects, every coefficient, every standard error, the R², the residual standard error and the F statistic match the printed table.</p>
+<p>The posted files also do not include what Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7 need. On the study's own files, Figures 1 and 3 match the published figures by eye, the state policy tests match exactly, Supplementary Table 5 reproduces, and the other results are as described in the notes.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>A corrected script is posted here: <a href="J18/J18_replication.R">J18_replication.R</a>, with <a href="J18/J18_replication_output.txt">the output it prints</a>. It is the posted script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. Its regression block is left as posted, so its output is not Table 2, which needs the county of each household. It reads the posted replication files, which are not posted here.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>04_standard.R</code></td><td>Each part of the supplementary information and each figure checked against the replication files, with formal tests of the comparisons the text makes across density groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>05_study_files.R</code></td><td>Table 2, the spatial models, Figures 1 and 3, the sample counts in the Methods and the text's results that the replication files cannot produce, recomputed on the study's own files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-1">2019-NatEnergy-1</a>, <a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>, <a class="id" href="#2019-NatEnergy-3">2019-NatEnergy-3</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+</tbody>
+</table></div>
+<footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2020-PSRM.html"><span class="dir">Previous</span>2020-PSRM. Quota sampling using Facebook advertisements</a><a class="next" href="2019-GEC.html"><span class="dir">Next</span>2019-GEC. Personalized risk messaging can reduce climate concerns</a></nav>
+</main>
+</body>
+</html>
+
