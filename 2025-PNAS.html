@@ -176,17 +176,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
 <li><a href="#corrections">Corrections</a> (6)</li>
-<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
 <li><a href="#replication-materials">Replication materials</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports an online survey of 14,710 adults in 55 small-island states, territories and subnational regions in the Caribbean, the Indian Ocean and the Pacific, recruited through Facebook advertising in June and July 2022. It describes how respondents see climate risk, which countries they hold responsible for causing and for solving climate change, and, in an experiment, whether telling them a country's share of global emissions changes how much they think that country should pay into an international climate fund.</p>
-<p>Nothing substantive in the paper changes. Its findings on how respondents see climate risk, on which countries they hold responsible for causing and for solving climate change, and on the experiment all stand. One comparison carries less than it appears to: the contrast with Americans in Figure 2 sets answers about impacts so far beside answers about harm to come (<a class="id" href="#2025-PNAS-7">2025-PNAS-7</a>).</p>
+<p>Nothing substantive in the paper changes. Its findings on how respondents see climate risk, on which countries they hold responsible for causing and for solving climate change, and on the experiment all stand. Its two comparisons with Americans carry less than they appear to: each sets answers to differently worded questions side by side (<a class="id" href="#2025-PNAS-7">2025-PNAS-7</a>).</p>
 <p>Errors in the survey weights (<a class="id" href="#2025-PNAS-1">2025-PNAS-1</a>) and in two pieces of code (<a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a>) mean that many of the printed numbers need correction. The sample is 17,947, not 14,710. Averages across places move by at most 0.02 on the four-point scales, and numbers for a single place move by more, most where few people answered. The largest change to a printed estimate is in Figure 4: information on current emissions lowers what respondents want the United States to contribute by 4.83 billion dollars, where 7.55 was printed. The remaining notes concern wording and small slips.</p>
 <p>For anyone using the data: the posted file carries the weights as published, which are wrong for 25 places. A corrected data file and replication script are to be posted with the replication files.</p>
-<p>This page lists 6 corrections (1 Moderate, 5 Minor); 2 clarity notes; 1 on the replication materials.</p>
+<p>This page lists 6 corrections (1 Moderate, 5 Minor); 1 clarity note; 1 on the replication materials.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -570,22 +570,28 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2025-PNAS-7">2025-PNAS-7</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>Figure 2 and Figure S6 set island answers about the impacts each group has experienced so far beside American answers about the harm each will suffer in future, and the paper does not say the questions differ. The contrast with Americans is an illustration, not a like-for-like comparison; the island results are unaffected.</h3>
+<h3>The paper's two comparisons with Americans set answers to different questions side by side: impacts so far against harm to come in Figures 2 and S6, and whether climate change is happening against whether it is human-caused. Both contrasts are illustrations, not like-for-like comparisons; the island results are unaffected.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How much to take from the paper's contrast between island respondents and Americans. Island respondents rate most groups as similarly exposed to climate change, and that result stands on its own. The contrast with Americans, who rate themselves as less exposed than others, is drawn across two differently worded questions. Asking about harm to come invites thinking about distant places and later times in a way that asking about impacts so far does not, so the wording may account for part of the contrast. The files hold no American answers about impacts to date, so how much cannot be measured.</p>
+<p>How much to take from the paper's contrasts between island respondents and Americans. What the paper reports about island respondents stands on its own: belief that climate change is happening is near universal, and respondents rate most groups as similarly exposed. The two comparisons with Americans are each drawn across differently worded questions. On belief, the matching American figure is 72 percent, not the 56 printed, so the contrast holds and is smaller than it reads. On exposure, asking about harm to come invites thinking about distant places and later times in a way that asking about impacts so far does not, so the wording may account for part of the contrast, and the files hold no American answers about impacts to date with which to measure how much.</p>
 </div>
 <div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>By comparison, around the time our study was fielded, only 56% of the US public believed that climate change is caused by human activity […]</p>
+</blockquote>
 <blockquote>
 <p>To assess whether small-island residents perceive a similar gradient, we modeled our question on a survey item asked in the US context and show responses from a US sample […] alongside those from our sample.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The survey asked: &quot;How much do you think the following people or groups experienced the impacts of climate change up to this point?&quot; The caption of Figure 2 prints this wording, and the caption of Figure S6 prints the same wording for sea-level rise. The Results describe the question as &quot;asking whether climate change will impact a series of groups&quot;.</p>
-<p>The United States points in Figure 2 come from a national survey of 1,033 Americans fielded from 20 to 26 October 2023, whose question reads: &quot;How much do you think global warming will harm&quot; you personally, people in the United States, and people in developing countries. The United States points in Figure S6 come from the 2024 study of households in four coastal states (<a href="2024-NatSust.html">2024-NatSust</a>), whose questions read: &quot;How much do you think sea-level rise will harm you personally in the next 10 years?&quot;, and likewise for people in the local community, in the United States and in developing countries.</p>
-<p>So in both figures the island answers are about impacts to date and the American answers are about harm in future. The text cites the national survey's April 2022 report for the United States points; the script takes them from the October 2023 wave. The same contrast is on this page in another form: the belief question in <a class="id" href="#2025-PNAS-8">2025-PNAS-8</a>.</p>
+<p>Belief. The island survey asked: &quot;Do you think that climate change is happening?&quot; The shares the paper reports, from 89 to 100 percent, are of respondents who answered yes. The report the paper cites for the United States, a national survey of 1,018 Americans fielded from 13 April to 2 May 2022, gives 56 percent who say global warming is mostly human-caused and 72 percent who think it is happening. The paper prints the first beside island answers to the second question.</p>
+<p>Exposure. The island survey asked: &quot;How much do you think the following people or groups experienced the impacts of climate change up to this point?&quot; The caption of Figure 2 prints this wording, and the caption of Figure S6 prints the same wording for sea-level rise. The Results describe the question as &quot;asking whether climate change will impact a series of groups&quot;. The United States points in Figure 2 come from the same national survey's October 2023 wave, 1,033 respondents, whose question reads: &quot;How much do you think global warming will harm&quot; you personally, people in the United States, and people in developing countries. The United States points in Figure S6 come from the 2024 study of households in four coastal states (<a href="2024-NatSust.html">2024-NatSust</a>), whose questions read: &quot;How much do you think sea-level rise will harm you personally in the next 10 years?&quot;, and likewise for people in the local community, in the United States and in developing countries. So in both figures the island answers are about impacts to date and the American answers are about harm in future.</p>
+<p>The abstract's sentence that awareness and concern are widespread &quot;in contrast to what existing research finds in the Global North&quot; draws on these two comparisons as well as on earlier research.</p>
 </div>
 <div class="part"><p class="lab">Closer wording</p>
+<blockquote>
+<p>By comparison, around the time our study was fielded, 72% of the US public thought that global warming was happening […]</p>
+</blockquote>
 <blockquote>
 <p>To assess whether small-island residents perceive a similar gradient, we asked how much each group has experienced the impacts of climate change so far, and show beside these answers how Americans answered a related question, about how much global warming will harm each group.</p>
 </blockquote>
@@ -594,40 +600,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2025-PNAS-8">
-<header>
-<span class="id"><a href="#2025-PNAS-8">2025-PNAS-8</a></span>
-<span class="sev sev-clarity-note">Clarity note</span>
-<h3>The paper describes its measure as acceptance of human-caused climate change. The survey asked whether climate change is happening.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>How to read the paper's first descriptive finding. The near-universal shares are of respondents who think climate change is happening; the survey asked nothing about its causes. The comparison the Results draw with the share of the US public who think climate change is caused by human activity therefore sets two different questions side by side. The lower end of the range is printed as 89 percent in Anguilla; the files give 87.1 percent. That the belief is near universal does not change.</p>
-</div>
-<div class="part"><p class="lab">As printed · Results</p>
-<blockquote>
-<p>We found near-universal acceptance of anthropogenic climate change in our samples (SI Appendix, Fig. S3), ranging from a low of 89% in Anguilla to 100% in our Marshall Islands and Turks and Caicos samples. By comparison, around the time our study was fielded, only 56% of the US public believed that climate change is caused by human activity […]</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The figure the sentence cites, Figure S3, is titled &quot;Belief in climate change&quot;. Its item, in the survey instrument, defines climate change as a rise in the world's average temperature and asks: &quot;Do you think that climate change is happening?&quot; No item in the instrument asks about human causes. The same phrase, acceptance of anthropogenic climate change, appears in the Significance statement, the introduction, the Conclusion and the caption of Table S4.</p>
-<p>In the posted files Anguilla is the lowest of the 55 places, at 87.1 percent with survey weights and 87.8 without, from 49 respondents; the Marshall Islands and Turks and Caicos reproduce at 100. No other way of computing the share that I tried gives 89. Table S9 counts 85 Anguilla respondents in the block that asked the question, more than the 49 in the paper's analysis sample. The printed 89 percent cannot be produced from these files.</p>
-</div>
-<div class="part"><p class="lab">Closer wording</p>
-<blockquote>
-<p>We found near-universal belief that climate change is happening in our samples (SI Appendix, Fig. S3), ranging from a low of 87% in Anguilla to 100% in our Marshall Islands and Turks and Caicos samples.</p>
-</blockquote>
-<p>A comparison with the US public would use the share who think climate change is happening.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None. The paper's wording drifted from the wording of the survey question; this is recorded here as a note on wording and is not a correction for the journal.</p>
-</div>
-</article>
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
-<article class="entry" id="2025-PNAS-9">
+<article class="entry" id="2025-PNAS-8">
 <header>
-<span class="id"><a href="#2025-PNAS-9">2025-PNAS-9</a></span>
+<span class="id"><a href="#2025-PNAS-8">2025-PNAS-8</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
 <h3>The main replication script does not run as posted, and the map script needs its file paths changed before it assembles Figure 1.</h3>
 </header>
@@ -648,14 +626,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00a_original_patched.R</code></td><td>The paper's main replication script, changed only so that it runs</td><td><a class="id" href="#2025-PNAS-9">2025-PNAS-9</a></td></tr>
-<tr><td><code>00b_map_original_patched.R</code></td><td>The paper's map script, changed only so that it runs without a screen</td><td><a class="id" href="#2025-PNAS-9">2025-PNAS-9</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs both scripts step by step and logs every step that fails</td><td><a class="id" href="#2025-PNAS-9">2025-PNAS-9</a></td></tr>
+<tr><td><code>00a_original_patched.R</code></td><td>The paper's main replication script, changed only so that it runs</td><td><a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
+<tr><td><code>00b_map_original_patched.R</code></td><td>The paper's map script, changed only so that it runs without a screen</td><td><a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs both scripts step by step and logs every step that fails</td><td><a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
 <tr><td><code>lib_load_env.R</code></td><td>A helper that runs the main script quietly so later scripts can use what it builds</td><td></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country or territory</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a>, <a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>The country labels in the finance experiment, the territory answers in Figure 3, and the other leads from the first pass, each checked against the sentence it concerns</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a></td></tr>
-<tr><td><code>05_standard.R</code></td><td>Each part of the supporting information checked against the data, the code and the survey instrument; each main-text figure compared with the published image; and the leads left open by the first pass</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a>, <a class="id" href="#2025-PNAS-4">2025-PNAS-4</a>, <a class="id" href="#2025-PNAS-6">2025-PNAS-6</a>, <a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Each part of the supporting information checked against the data, the code and the survey instrument; each main-text figure compared with the published image; and the leads left open by the first pass</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a>, <a class="id" href="#2025-PNAS-4">2025-PNAS-4</a>, <a class="id" href="#2025-PNAS-6">2025-PNAS-6</a></td></tr>
 <tr><td><code>08_figure4_low_emitters_pooled.R</code></td><td>For each country in the finance experiment, the effect of any emissions information against none, in the paper's model</td><td><a class="id" href="#2025-PNAS-4">2025-PNAS-4</a></td></tr>
 <tr><td><code>09_seventeen_of_26.R</code></td><td>Every reading of the count of former British colonies in the Results, on place averages, on respondents, by test, and from Figure S8 as drawn</td><td><a class="id" href="#2025-PNAS-3">2025-PNAS-3</a></td></tr>
 <tr><td><code>10_survey_file_colonial_power.py</code></td><td>What the survey's definition file shows about the colonial power displayed to respondents</td><td><a class="id" href="#2025-PNAS-5">2025-PNAS-5</a></td></tr>
@@ -667,7 +645,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>21_map_bars_and_quota_tables.py</code></td><td>The bars of the two maps under published and corrected weights, and Tables S8 to S14 rebuilt from each respondent's quota and progress through the survey</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a></td></tr>
 <tr><td><code>22_table_s1_and_s5.py</code></td><td>Table S5's regions against the population tables, and Table S1 against a list of the countries the cited database covers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>23_citations_and_figure2_wording.py</code></td><td>Counts from the reading of each citation against its source, and the wording of the question behind Figure 2 in the survey, the article and the script</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-7">2025-PNAS-7</a></td></tr>
-<tr><td><code>06_figure1_tiles.py</code></td><td>The bars in the posted map images behind Figure 1 and the map in Figure S3, measured and compared with the survey answers place by place</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-9">2025-PNAS-9</a></td></tr>
+<tr><td><code>06_figure1_tiles.py</code></td><td>The bars in the posted map images behind Figure 1 and the map in Figure S3, measured and compared with the survey answers place by place</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
