@@ -397,13 +397,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>The Results say that &quot;large majorities in every country or territory&quot; are worried about their personal vulnerability to extreme weather. In Comoros the share is 49.0 percent, from 576 respondents; every other place is above half.</li>
-<li>The footnote's 9.6 percent of the 14,710 respondents divides by all 14,710, of whom 11,398 answered the open-ended question; the 11.5 percent in the text divides by those who answered.</li>
 <li>Table S7's printed total for the first block is 25,931; its rows sum to 24,826, and the Methods give 25,095. The attrition shares computed from Table S7 are 4.4, 9.9, 14.8 and 22.8 percent; the Methods print 4.3, 9.6, 13.4 and 22.1. The 19,375 who reached the final block are 22.8 percent fewer than 25,095. Neither set can be produced from the posted files.</li>
-<li>Table S2 spells three place codes differently from the data and the figures (BH, HN-BI and CO-SP for BS, HN-IB and CO-SAP).</li>
 <li>Table S3's caption says the outcome is standardized; the model uses the four-point scale, as the text on page 14 reads it.</li>
 <li>In Table S6, reach is larger than impressions in 17 rows, all from one row of the table onward; the two columns appear exchanged from there.</li>
-<li>In Figures S7 and S8 the points are moved sideways at random by up to 0.2 scale points; Figure 3's caption mentions its jitter, these captions do not.</li>
 <li>Figure S9 draws unweighted averages with 95 percent intervals; its caption states neither.</li>
 <li>Figure S10 lists Saudi Arabia among the countries in the finance experiment; the data, Table 1 and the Methods have India.</li>
 </ul>
@@ -474,7 +470,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>01_run_original.R</code></td><td>Runs both scripts step by step and logs every step that fails</td><td><a class="id" href="#2025-PNAS-6">2025-PNAS-6</a></td></tr>
 <tr><td><code>lib_load_env.R</code></td><td>A helper that runs the main script quietly so later scripts can use what it builds</td><td></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by country or territory</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-4">2025-PNAS-4</a>, <a class="id" href="#2025-PNAS-5">2025-PNAS-5</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-5">2025-PNAS-5</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>The country labels in the finance experiment, the territory answers in Figure 3, and the other leads from the first pass, each checked against the sentence it concerns</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-4">2025-PNAS-4</a></td></tr>
 <tr><td><code>05_standard.R</code></td><td>Each part of the supporting information checked against the data, the code and the survey instrument; each main-text figure compared with the published image; and the leads left open by the first pass</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a>, <a class="id" href="#2025-PNAS-2">2025-PNAS-2</a>, <a class="id" href="#2025-PNAS-3">2025-PNAS-3</a>, <a class="id" href="#2025-PNAS-4">2025-PNAS-4</a>, <a class="id" href="#2025-PNAS-5">2025-PNAS-5</a></td></tr>
 <tr><td><code>06_figure1_tiles.py</code></td><td>The bars in the posted map images behind Figure 1 and the map in Figure S3, measured and compared with the survey answers place by place</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-6">2025-PNAS-6</a></td></tr>
