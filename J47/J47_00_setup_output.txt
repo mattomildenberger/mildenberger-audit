@@ -1,0 +1,12 @@
+Output of J47_00_setup.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the six scripts and the posted
+replication package (its output/ folder left out, so every output is newly written), after the scripts before it in the set.
+Run as: Rscript J47_00_setup.R  (exit status 0). The set was run again in a second fresh folder from a different working folder
+with each script's full path: exit status 0, the same console output and identical table files.
+Package start-up messages (package build-version warnings) are omitted. The script prints counts, frequency tables and model
+summaries only; no row of survey data is printed.
+
+===== Rscript J47_00_setup.R =====
+Setup loaded. Plot font: montserrat 
+
+===== Files written =====
+(none: this script loads packages and creates output/figures/, output/tables/ and data/derived/)
