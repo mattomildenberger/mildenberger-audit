@@ -196,12 +196,13 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>each main-text figure against the published image, and the posted map images behind Figure 1 against the survey answers;</li>
 <li>the supporting information: Figures S2 to S10, Tables S2 to S4 and S6 to S14, and the survey instrument against the data and the code;</li>
 <li>the two printed shares from the coded open-ended answers;</li>
-<li>the survey weights, rebuilt from the population table of each place, and every analysis above rerun with corrected weights.</li>
+<li>the survey weights, rebuilt from the population table of each place, and every analysis above rerun with corrected weights;</li>
+<li>the bars of the maps in Figure 1 and Figure S3, recomputed with corrected weights;</li>
+<li>Tables S8 to S14, rebuilt from each respondent's quota and progress through the survey.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
 <li>the weighting script, which is not among the files I have, so the cause in <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a> is inferred from reproducing every weight;</li>
-<li>the map in Figure 1 and Tables S8 to S14 with corrected weights;</li>
 <li>whether the keywords used to code the open-ended answers pick out environmental reasons accurately;</li>
 <li>Figure S1 and Tables S1 and S5, which draw on sources outside the posted files;</li>
 <li>the US comparison figures the paper cites, and whether the works it cites support the sentences that cite them.</li>
@@ -290,6 +291,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </table></div>
 <p></p>
 <p>The three places where the Results report majorities saying their drinking water is already affected remain majorities (55, 75 and 63 percent as published; 50.3, 78 and 58 percent corrected). In Figure 2, the averages across places move by less than 0.01, and the share worried about sea-level rise moves by at most 7.8 points, in Tuvalu. In Figure 3, the averages across places move by at most 0.02. Place means there are unchanged in the 30 places with unchanged weights; in the others they move by a median of 0.02 where the published sample is 100 or more (largest 0.12) and 0.08 where it is under 100 (largest 0.32). In the experiment, the estimates for India, China and the United Kingdom are indistinguishable from zero under both sets of weights. The three predictors of low concern that the Results name keep their sign and size. In Figures S2, S4 and S5 the order of places changes and the shares for the smallest places move by several points. Tuvalu, Nauru and Anguilla remain the only places with fewer than 50 respondents.</p>
+<p>The maps in Figure 1 and Figure S3 are assembled from one posted image for each place, and those images were drawn with the published weights. With corrected weights the bars for the 25 places change. In Figure 1 the largest change in any segment of a bar is 2.6 points at the median and 8.0 at most, in Nauru; in the map of Figure S3 it is 0.5 points at the median and 4.5 at most. The images have not been redrawn.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet. A new version of the replication files is to be posted with the corrected data file, the script that builds the weights, and a note explaining the change.</p>
@@ -548,7 +550,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>Table S7's Total row counts every respondent the survey reached, including 1,104 in its first block who are outside the paper's 55 places; the 55 printed rows sum to 24,826. The Methods' 25,095 who completed the first module and 19,375 who answered a question in the final block are the paper's places together with respondents who have no recorded place, and both counts reproduce. The attrition shares from those counts are 4.4, 9.9, 14.9 and 22.8 percent; the Methods print 4.3, 9.6, 13.4 and 22.1. In Table S7, Haiti's third block is 1,220 where 1,120 is printed, and Sint Maarten's first block is 122 where 121 is printed.</li>
+<li>Table S7's Total row counts every respondent the survey reached, including 1,104 in its first block who are outside the paper's 55 places; the 55 printed rows sum to 24,826. The Methods' 25,095 who completed the first module and 19,375 who answered a question in the final block are the paper's places together with respondents who have no recorded place, and both counts reproduce. The attrition shares from those counts are 4.4, 9.9, 14.9 and 22.8 percent; the Methods print 4.3, 9.6, 13.4 and 22.1. In Table S7, Haiti's third block is 1,220 where 1,120 is printed, and Sint Maarten's first block is 122 where 121 is printed. In Table S12, the fifth-block counts for women aged 50 and over in Barbados are 12 and 46 where 14 and 48 are printed; the other 286 counts in Tables S8 to S14 match.</li>
 <li>Table S3's caption says the outcome is standardized; the model uses the four-point scale, as the text on page 14 reads it.</li>
 <li>In Table S6, reach is larger than impressions in 17 rows, all from one row of the table onward; the two columns appear exchanged from there.</li>
 <li>Figure S9 draws unweighted averages with 95 percent intervals; its caption states neither.</li>
@@ -632,6 +634,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>14_attrition_from_cleaned_file.py</code></td><td>The counts of respondents reaching each survey block, in Table S7 and in the Methods, from the flags that record how far each respondent got</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-6">2025-PNAS-6</a></td></tr>
 <tr><td><code>15_weights_rebuilt.py</code></td><td>The survey weights rebuilt from the population table of each place and compared with the published weights, respondent by respondent</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a></td></tr>
 <tr><td><code>18_compare_stored_and_corrected_weights.py</code></td><td>Every output of the scripts above under the published weights beside the same output under corrected weights</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a></td></tr>
+<tr><td><code>21_map_bars_and_quota_tables.py</code></td><td>The bars of the two maps under published and corrected weights, and Tables S8 to S14 rebuilt from each respondent's quota and progress through the survey</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-1">2025-PNAS-1</a>, <a class="id" href="#2025-PNAS-6">2025-PNAS-6</a></td></tr>
 <tr><td><code>06_figure1_tiles.py</code></td><td>The bars in the posted map images behind Figure 1 and the map in Figure S3, measured and compared with the survey answers place by place</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-PNAS-8">2025-PNAS-8</a></td></tr>
 </tbody>
 </table></div>
