@@ -176,7 +176,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#corrections">Corrections</a> (2)</li>
 <li><a href="#clarity-notes">Clarity notes</a> (2)</li>
 <li><a href="#replication-materials">Replication materials</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
@@ -184,10 +184,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of 101 chiefs of staff and legislative directors in US House and Senate offices, fielded in August 2016, who estimated public support in their Member's district or state for five policies. It compares those estimates with constituent opinion, asks what predicts the size of the gap, and reports two survey experiments with the same staffers.</p>
-<p>Nothing substantive in the paper changes. Its central findings stand: staffers misjudge constituent opinion on all five issues, their errors track their own views, and more contact with corporate and conservative groups goes with larger errors.</p>
-<p>A few sentences should be read as corrected. That staffer experience is unrelated to accuracy should be held less firmly (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Three summary sentences in the Results describe a different statistic, or more issues, than the analysis shows; the pooled results behind them stand (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
-<p>The interest-group result is, if anything, understated. For two issues the survey had no groups of their own, the paper uses economy-wide stand-ins without saying so, and the relationship is larger when those two issues are set aside (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>). The Introduction's paraphrase of the list experiment says more than the item asked (<a class="id" href="#2019-APSR-6">2019-APSR-6</a>).</p>
-<p>For anyone using the replication files: the R script does not run as posted, some posted variables differ from those used for the paper, as the posted ReadMe states, and the posted files cannot produce Figure 1 or Appendix Table 1 (<a class="id" href="#2019-APSR-7">2019-APSR-7</a>).</p>
+<p>Nothing substantive in the paper changes. Its central findings stand: staffers misjudge constituent opinion on all five issues, their errors track their own views, and more contact with corporate and conservative groups goes with larger errors. Every regression table in the appendix and both survey experiments reproduce from the study's own analysis file.</p>
+<p>That staffer experience is unrelated to accuracy should be held less firmly (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
+<p>The paper does not say which interest groups it uses for which issue. For two issues it uses economy-wide groups, a choice that works against its result: with those two issues set aside, the relationship is somewhat larger (<a class="id" href="#2019-APSR-3">2019-APSR-3</a>). The Introduction's paraphrase of the list experiment says more than the item asked (<a class="id" href="#2019-APSR-4">2019-APSR-4</a>).</p>
+<p>For anyone using the replication files: the R script does not run as posted, some posted variables differ from those used for the paper, as the posted ReadMe states, and the posted files cannot produce Figure 1 or Appendix Table 1 (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -244,63 +244,21 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-APSR-2">2019-APSR-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Three summary sentences describe a different statistic, or more issues, than the analysis shows: the order of the five correlations, union density on &quot;all five&quot; issues, and the check that drops extreme estimates. The pooled results stand.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>Three specific readings. The issue on which staffers' estimates track district opinion most closely is the Affordable Care Act, not the minimum wage. Stronger unions go with more accurate estimates on four of the five issues, not on the Affordable Care Act. Dropping every staffer with an extreme estimate on any issue, as footnote 20 describes, lowers the infrastructure correlation from 0.25 to 0.12. The pooled union result, infrastructure as the weakest relationship, and the robustness of the other four issues are unchanged.</p>
-</div>
-<div class="part"><p class="lab">As printed · Results, Figure 3</p>
-<blockquote>
-<p>the correlation between staffer estimates and constituent preferences was strongest for attitudes about raising the minimum wage, followed by CO2 limits, repealing the ACA, gun sale checks, and then infrastructure spending.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The correlations are 0.657 for the Affordable Care Act, 0.624 for carbon limits, 0.543 for the minimum wage, 0.425 for gun checks and 0.253 for infrastructure. The printed order is the order of a different statistic, the slope of district opinion on staffers' estimates (0.192, 0.173, 0.160, 0.070 and 0.032 in the printed order).</p>
-<p>The text says that staffers in places with stronger unions &quot;were more accurate in their predictions of constituent preferences along all five dimensions&quot;. Issue by issue, the slope of the error on union density is negative for gun checks (−1.07), carbon limits (−0.44), the minimum wage (−0.52) and infrastructure (−0.60), and positive for the Affordable Care Act (0.14, P 0.30). The pooled slope in Figure 7 is −0.50.</p>
-<p>Footnote 20 describes the robustness check as dropping staffers who estimate support over 90 or under 10 percent &quot;of any individual policy&quot;. Appendix Q drops them panel by panel instead, which leaves 77 to 86 staffers per issue; on the footnote's rule 23 staffers are dropped from every panel, leaving 69. Panel by panel, the correlations hardly move. On the footnote's rule, four of them stay within 0.03 of the full sample's and infrastructure falls from 0.25 to 0.12.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="2019-APSR-3">
-<header>
-<span class="id"><a href="#2019-APSR-3">2019-APSR-3</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>The text's statements about Figures 5 and 7 hold on all respondents; the fitted lines drawn in those figures use only the points inside each panel's plotted range.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>How to read the lines drawn in two figures. In the panel of Figure 5 for Republican staffers on gun checks, the drawn line is fitted to 16 of 31 staffers and is flatter than the relationship the text describes. In Figure 7 the drawn slopes are somewhat shallower than those fitted on all points. Every sentence that draws on the two figures holds on all respondents.</p>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>Figure 5 plots errors between −50 and 50 points, and the plotting software drops points outside that range before it fits each line. For Republican staffers on gun checks, the slope on all 31 is −0.237; the line drawn through the 16 inside the range is −0.156. The text calls this panel the &quot;strongest exception&quot; and says staffers expecting a two-point win &quot;were estimated to be off of their constituents' preferences by about 43-percentage points&quot;. The fit on all 31 gives −43.4 at a two-point margin; the drawn line reaches only about −34 at its left end. The other nine panels drop between none and five staffers, and the text's reading that there is &quot;little consistent relationship&quot; holds either way.</p>
-<p>Figure 7's axis limits drop 15 to 17 points from each panel. Fitted on all points, the three slopes are −3.55, 4.66 and −0.50; as drawn, −3.00, 4.01 and −0.40.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="2019-APSR-4">
-<header>
-<span class="id"><a href="#2019-APSR-4">2019-APSR-4</a></span>
-<span class="sev sev-minor">Minor</span>
 <h3>Small slips in the text, the figures and the appendix change no result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on.</p>
+<p>Nothing a reader would act on. The pooled results behind each of these stand.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
+<li>The Results rank the five issues by how closely staffers' estimates track district opinion, with the minimum wage first. By correlation the order is the Affordable Care Act (0.66), carbon limits (0.62), the minimum wage (0.54), gun checks (0.43) and infrastructure (0.25). The printed order is that of the regression slope.</li>
+<li>The text says staffers in places with stronger unions were more accurate &quot;along all five dimensions&quot;. It is four of the five: the slope for the Affordable Care Act is positive and indistinguishable from zero.</li>
+<li>Footnote 20 describes the check that drops extreme estimates as dropping a staffer with an extreme estimate on any policy. Appendix Q drops them issue by issue. On the footnote's rule the infrastructure correlation falls from 0.25 to 0.12 and the other four hardly move.</li>
+<li>The fitted lines drawn in Figures 5 and 7 use only the points inside each panel's plotted range, so they are somewhat flatter than the relationships the text describes; in one panel of Figure 5 the line rests on 16 of 31 staffers. The text's statements hold on all respondents.</li>
 <li>In Figure 1 the rows labelled Member Seniority and Member in Leadership carry each other's estimates.</li>
-<li>The sentence on Figure 6 names infrastructure as the issue where staffers' own views make the smallest difference, 17 points. That is the minimum wage, 17.3; infrastructure is 21.0.</li>
-<li>&quot;Nearly every&quot; Republican overestimating support for repeal is 78.0 percent.</li>
-<li>&quot;Half&quot; of staffers were assigned to each list condition: 43 and 58.</li>
-<li>Appendix C's column headed &quot;Whole sample&quot; holds the staffers who did not respond; the main text's 43 percent is the share among all invited.</li>
-<li>Appendix E gives the survey's wording on the Affordable Care Act with &quot;of 2010&quot;; the instrument has no &quot;of 2010&quot;.</li>
+<li>The sentence on Figure 6 names infrastructure as the issue where staffers' own views make the smallest difference, 17 points. That is the minimum wage; infrastructure is 21 points.</li>
+<li>Appendix C's column headed &quot;Whole sample&quot; holds the staffers who did not respond.</li>
 <li>The captions of Appendix Tables 2 and 3 call their entries correlation coefficients; they are regression slopes. The paragraph introducing Table 2, on re-election margins, says &quot;staffer experience&quot;.</li>
-<li>Appendix I gives its sample as 50 Democrats; it is 51.</li>
-<li>Appendix N describes the size of the error; its figure plots the signed error.</li>
-<li>Appendix O says 6 percent of the control group chose no items; it is 5.3 percent, 2 of 38.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -310,9 +268,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="2019-APSR-5">
+<article class="entry" id="2019-APSR-3">
 <header>
-<span class="id"><a href="#2019-APSR-5">2019-APSR-5</a></span>
+<span class="id"><a href="#2019-APSR-3">2019-APSR-3</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The paper does not say which interest groups it uses for which issue. For the Affordable Care Act and infrastructure it uses economy-wide stand-ins, a choice that works against its result: without those two issues the relationship with staffers' errors is larger.</h3>
 </header>
@@ -396,14 +354,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2019-APSR-6">
+<article class="entry" id="2019-APSR-4">
 <header>
-<span class="id"><a href="#2019-APSR-6">2019-APSR-6</a></span>
+<span class="id"><a href="#2019-APSR-4">2019-APSR-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The list experiment reproduces as printed, with the uncertainty footnote 27 reports. The introduction's paraphrase of it says more than the item asked.</h3>
+<h3>The Introduction's paraphrase of the list experiment says more than the item asked. The experiment reproduces as printed.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read the 45 percent. It is the experiment's best single estimate, with a standard error of 27 points: suggestive, not established, as the paper's footnote gives it. It measures staffers who developed a new perspective after speaking with a group that had given to their Member, not staffers who changed their opinion because of a contribution.</p>
+<p>How to read one sentence of the Introduction. The 45 percent measures staffers who developed a new perspective about a policy after speaking with a group that had given to their Member. The Introduction describes it as having changed their opinion about legislation after a group gave a contribution. The Results section words the item exactly.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Introduction</p>
 <blockquote>
@@ -411,7 +369,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Of the staffers who answered, 38 saw the four-item list and 54 the five-item list. They chose 2.84 and 3.30 items on average. The difference is 0.454 with a standard error of 0.271, P 0.049 on the paper's one-tailed test and 0.098 two-tailed, both as printed. The Results section words the item exactly: staffers &quot;developed a new perspective about a policy&quot; after speaking with a group that had given to their Member.</p>
+<p>The experiment reproduces as printed: a difference of 0.454 items between the two lists, with the standard error and both P values that footnote 27 reports.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -420,14 +378,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
-<article class="entry" id="2019-APSR-7">
+<article class="entry" id="2019-APSR-5">
 <header>
-<span class="id"><a href="#2019-APSR-7">2019-APSR-7</a></span>
+<span class="id"><a href="#2019-APSR-5">2019-APSR-5</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
 <h3>The R replication script posted with the paper does not run as posted, and the posted files cannot produce Figure 1 or Appendix Table 1.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except a few that differ at the level of rounding and those in <a class="id" href="#2019-APSR-2">2019-APSR-2</a> and <a class="id" href="#2019-APSR-4">2019-APSR-4</a>.</p>
+<p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except a few that differ at the level of rounding and those in <a class="id" href="#2019-APSR-2">2019-APSR-2</a>.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain, so it stops before producing any result. With those two lines changed and the graphics commands that work only on a Mac replaced, it runs to the end except for one block that draws an appendix figure. The posted ReadMe says that the posted data will not always reproduce the paper's figures and findings, and that Figure 1 and Appendix Table 1 cannot be produced from them. The two experiments and the appendix tables are estimated in Stata files posted alongside. The posted codebook describes the corporate index for infrastructure as business associations; it is built from Americans for Prosperity and the Club for Growth.</p>
@@ -441,14 +399,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#2019-APSR-7">2019-APSR-7</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-7">2019-APSR-7</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's R replication script, changed only so that it runs</td><td><a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, in the posted data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the posted data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>The posted variables that reproduce only approximately, and the printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-4">2019-APSR-4</a>, <a class="id" href="#2019-APSR-6">2019-APSR-6</a>, <a class="id" href="#2019-APSR-7">2019-APSR-7</a></td></tr>
-<tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-1">2019-APSR-1</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-4">2019-APSR-4</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a>, <a class="id" href="#2019-APSR-7">2019-APSR-7</a></td></tr>
-<tr><td><code>07_state_values_and_group_measure.R</code></td><td>The district or state opinion figure attached to each staffer against the study's files, and which interest groups build each contact measure</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a>, <a class="id" href="#2019-APSR-7">2019-APSR-7</a></td></tr>
+<tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-4">2019-APSR-4</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
+<tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-1">2019-APSR-1</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
+<tr><td><code>07_state_values_and_group_measure.R</code></td><td>The district or state opinion figure attached to each staffer against the study's files, and which interest groups build each contact measure</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>08_citations.py</code></td><td>The tally of the reading of each place the paper cites a reference</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
