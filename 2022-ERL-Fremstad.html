@@ -183,16 +183,27 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level. Some were also told they would receive a rebate, and some were shown partisan messaging about the policy. Respondents were then asked whether they would support the tax. It finds that, without political messaging, the rebate raises support at both tax levels in both countries, and that messaging dampens or removes that effect.</p>
-<p>The posted script, once fixed so that it runs, reproduces the paper's results <a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a>. The main findings hold. Without messaging, the rebate raises support by 11.5 and 20.3 points in the United States and by 11.8 points at each tax level in Switzerland; with messaging, the effect across both tax levels falls from 15.9 to 5.9 points in the United States and from 11.3 to about zero in Switzerland. In the United States the rebate's effect falls steadily as income rises, as the paper reports <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a>.</p>
+<p>The paper reports a survey experiment run in early 2021 in the United States (1,430 respondents) and Switzerland (1,525). Each respondent was told what a carbon tax would cost their household, at a lower or a higher tax level; some were also told they would receive a rebate, and some were shown partisan messaging about the policy. It finds that, without political messaging, the rebate raises support at both tax levels in both countries, and that messaging dampens or removes that effect.</p>
+<p>Nothing substantive in the paper changes. Its findings on the rebate and on political messaging stand, and in the United States the rebate's effect falls steadily as income rises, as the paper reports <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a>.</p>
 <p>What changes is one printed number, in one sentence of the Results. The rebate's effect on support in the second-lowest US income group is 27 points, not the 36 printed; the figure beside the sentence is correct, and the sentence's claim holds on either number <a class="id" href="#2022-ERL-Fremstad-1">2022-ERL-Fremstad-1</a>.</p>
-<p>Two further points are for reading the paper and change no result. The abstract's statement that rebates build support among lower-income groups is clearest in the United States; in Switzerland the estimates are positive in the four lower income groups and do not fall steadily with income, as the paper's Results already say <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a>. In one US comparison the rebate and no-rebate groups differed in income by chance; accounting for it moves that estimate from 11.5 to about 9 points and changes no result the paper reports <a class="id" href="#2022-ERL-Fremstad-3">2022-ERL-Fremstad-3</a>.</p>
-<p>Each rebate comparison at one tax level rests on 353 to 396 respondents, and each income group on 51 to 261. That carries the whole-sample effects and the US income trend more firmly than any single group's estimate.</p>
+<p>Two further points change no result. The abstract's gain among lower-income groups is a United States result, as the paper's Results already say <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a>. One US estimate moves from 11.5 to about 9 points once a chance difference in income between groups is accounted for <a class="id" href="#2022-ERL-Fremstad-3">2022-ERL-Fremstad-3</a>.</p>
+<p>For anyone using the replication files: the script posted with the paper does not run as posted; a corrected script, which reproduces the paper's results, is posted on this page <a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a>.</p>
 <p>This page lists 2 corrections (2 Minor); 2 clarity notes; 1 on the replication materials.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the posted replication script on the survey data and compared its output with the survey results reported in the paper's text, with Figure 3, with the whole-sample estimates in Figure 4, and with the two supplementary figures. I checked the sample and group sizes against Table 1. I tested whether random assignment produced comparable groups on income, age, gender and education. Where the paper compares two results by eye, I ran the formal test of the difference. The supplement's three parts are covered: its two figures, its table of monthly cost and rebate estimates, which I compared with the amounts each respondent was shown, and its survey instrument, which I read against the coding of the outcomes. Of the table's 60 amounts, 58 are the amounts shown; the other two, and the supplement's labels, are in <a class="id" href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a>.</p>
-<p>Not examined. The calculator that produced each respondent's personal cost and rebate figures was not rerun. The works the paper cites were not read against the sentences that cite them.</p>
+<p>Examined:</p>
+<ul>
+<li>the posted replication script, rerun on the survey data, against the survey results reported in the text, Figure 3, the whole-sample estimates in Figure 4 and the two supplementary figures;</li>
+<li>the sample and group sizes against Table 1;</li>
+<li>whether random assignment produced comparable groups on income, age, gender and education;</li>
+<li>formal tests of the differences the paper compares by eye;</li>
+<li>the supplement's table of monthly cost and rebate estimates against the amounts each respondent was shown, and its survey instrument against the coding of the outcomes.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the calculator that produced each respondent's personal cost and rebate figures, which was not rerun;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
@@ -349,10 +360,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The posted script with the folder paths and the typo fixed</td><td><a href="#summary">Summary</a>, <a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a href="#summary">Summary</a>, <a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The posted script with the folder paths and the typo fixed</td><td><a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it block by block and logs the output</td><td><a class="id" href="#2022-ERL-Fremstad-5">2022-ERL-Fremstad-5</a></td></tr>
 <tr><td><code>02_key_numbers.R</code></td><td>Every percentage and difference the paper's text reports</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a></td></tr>
+<tr><td><code>03_floor_and_checks.R</code></td><td>Group sizes, comparability of the groups, and formal tests of the comparisons the paper makes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a></td></tr>
 <tr><td><code>04_quintile_and_balance_forensics.R</code></td><td>The income-group results against the text; the size of each income group</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-1">2022-ERL-Fremstad-1</a>, <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a></td></tr>
 <tr><td><code>05_rebate_balance_within_tax.R</code></td><td>The rebate's effect after accounting for income and other characteristics</td><td></td></tr>
 <tr><td><code>06_si_figures.R</code></td><td>The two supplementary figures</td><td><a href="#what-was-examined">What was examined</a></td></tr>

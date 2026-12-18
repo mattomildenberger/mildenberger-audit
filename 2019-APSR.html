@@ -185,7 +185,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of 101 chiefs of staff and legislative directors in US House and Senate offices, fielded in August 2016, who estimated public support in their Member's district or state for five policies. It compares those estimates with constituent opinion, asks what predicts the size of the gap, and reports two survey experiments with the same staffers.</p>
 <p>Nothing substantive in the paper changes. Its central findings stand: staffers misjudge constituent opinion on all five issues, their errors track their own views, and more contact with corporate and conservative groups goes with larger errors. Every regression table in the appendix and both survey experiments reproduce from the study's own analysis file.</p>
-<p>That staffer experience is unrelated to accuracy should be held less firmly (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
+<p>The paper's statement that staffer experience is unrelated to accuracy should be held less firmly: its own appendix tables show a small relationship in the expected direction (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
 <p>The paper does not say which interest groups it uses for which issue. For two issues it uses economy-wide groups, a choice that works against its result: with those two issues set aside, the relationship is somewhat larger (<a class="id" href="#2019-APSR-3">2019-APSR-3</a>). The Introduction's paraphrase of the list experiment says more than the item asked (<a class="id" href="#2019-APSR-4">2019-APSR-4</a>).</p>
 <p>For anyone using the replication files: the posted data are altered by design to keep the staffers' answers confidential, as the posted ReadMe explains, so they reproduce the paper only approximately. Separately, the posted R script needs two lines changed before it runs (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>).</p>
 
@@ -217,10 +217,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-APSR-1">2019-APSR-1</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>The paper says staffers' experience is unrelated to the accuracy of their estimates. The bivariate table it cites fits that reading; its own multivariate tables show a small relationship in the expected direction.</h3>
+<h3>The paper says staffers' experience is unrelated to the accuracy of their estimates. The table of one-by-one comparisons it cites fits that reading; its own tables that hold other factors constant show a small relationship in the expected direction.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read the third of the paper's four explanations. When interest-group contact is held constant, the appendix tables, which reproduce exactly, show staffers with more years in their Member's office making somewhat smaller errors, by about half a point per year. The relationship appears in two of the three multivariate models and not in the third, and it is not consistent across issues or parties. The paper's other conclusions do not change.</p>
+<p>How to read the third of the paper's four explanations. When interest-group contact is held constant, the appendix tables, which reproduce exactly, show staffers with more years in their Member's office making somewhat smaller errors, by about half a point per year. The relationship appears in two of those three models and not in the third, and it is not consistent across issues or parties. The paper's other conclusions do not change.</p>
 </div>
 <div class="part"><p class="lab">As printed · Results, staffer experience</p>
 <blockquote>
@@ -228,8 +228,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>Appendix Table 3 has twenty bivariate slopes. Two are distinguishable from zero, both for Democratic staffers on the minimum wage: −0.78 for years in the office (P 0.016) and −0.66 for years in Congress (P 0.038). The other eighteen have P values of 0.17 or more, and among Republicans the signs are mixed. Appendix I's summary, that experience is not &quot;consistently&quot; related to accuracy, fits this table.</p>
-<p>In the multivariate models of Appendix Table 4, years in the office has coefficients of −0.46 (P 0.030) and −0.52 (P 0.028) in Models 1 and 2, which the table marks as significant, and −0.19 (P 0.37) in Model 3. In Appendix Table 5 the coefficient is negative for all five issues, and largest for gun checks (−1.15, standard error 0.36) and the minimum wage (−0.76, 0.36). A negative coefficient means a smaller error, the direction the paper's hypothesis predicts. The appendix text beside Table 4 says tenure was &quot;not related at statistically significant levels&quot;.</p>
+<p>Appendix Table 3 gives twenty slopes, each relating experience to the size of the error for one party on one issue. Two are distinguishable from zero, both for Democratic staffers on the minimum wage: −0.78 for years in the office (P 0.016) and −0.66 for years in Congress (P 0.038). The other eighteen have P values of 0.17 or more, and among Republicans the signs are mixed. Appendix I's summary, that experience is not &quot;consistently&quot; related to accuracy, fits this table.</p>
+<p>In the models of Appendix Table 4, which hold other factors constant, years in the office has coefficients of −0.46 (P 0.030) and −0.52 (P 0.028) in Models 1 and 2, which the table marks as significant, and −0.19 (P 0.37) in Model 3. In Appendix Table 5 the coefficient is negative for all five issues, and largest for gun checks (−1.15, standard error 0.36) and the minimum wage (−0.76, 0.36). A negative coefficient means a smaller error, the direction the paper's hypothesis predicts. The appendix text beside Table 4 says tenure was &quot;not related at statistically significant levels&quot;.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
