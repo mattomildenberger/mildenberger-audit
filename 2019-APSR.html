@@ -187,7 +187,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>Nothing substantive in the paper changes. Its central findings stand: staffers misjudge constituent opinion on all five issues, their errors track their own views, and more contact with corporate and conservative groups goes with larger errors. Every regression table in the appendix and both survey experiments reproduce from the study's own analysis file.</p>
 <p>That staffer experience is unrelated to accuracy should be held less firmly (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
 <p>The paper does not say which interest groups it uses for which issue. For two issues it uses economy-wide groups, a choice that works against its result: with those two issues set aside, the relationship is somewhat larger (<a class="id" href="#2019-APSR-3">2019-APSR-3</a>). The Introduction's paraphrase of the list experiment says more than the item asked (<a class="id" href="#2019-APSR-4">2019-APSR-4</a>).</p>
-<p>For anyone using the replication files: the R script does not run as posted, some posted variables differ from those used for the paper, as the posted ReadMe states, and the posted files cannot produce Figure 1 or Appendix Table 1 (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>).</p>
+<p>For anyone using the replication files: the posted data are altered by design to keep the staffers' answers confidential, as the posted ReadMe explains, so they reproduce the paper only approximately. Separately, the posted R script needs two lines changed before it runs (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -198,7 +198,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>a formal test of the difference wherever the text compares issues or parties by eye;</li>
 <li>the supplementary appendix, Appendices A to Q: every regression table, the recruitment materials and the survey instrument against the paper's description and the coding of each variable, the balance table, the appendix figures, the list experiment's design checks, and the robustness check that drops extreme estimates;</li>
 <li>which interest groups build each contact measure, from the study's analysis code;</li>
-<li>the constituent-opinion figure attached to each staffer, against the study's files of district and state estimates;</li>
+<li>the state opinion estimates against the district estimates for the same states;</li>
 <li>each place the paper cites a reference, read by an AI reader under my review against the cited work where a text of it could be reached.</li>
 </ul>
 <p>Not examined:</p>
@@ -382,13 +382,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-APSR-5">2019-APSR-5</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>The R replication script posted with the paper does not run as posted, and the posted files cannot produce Figure 1 or Appendix Table 1.</h3>
+<h3>The posted replication data are altered by design, to keep the confidentiality promised to the staffers, so they reproduce the paper's results only approximately. Separately, the posted R script needs two lines changed before it runs.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing in the results. On the study's own analysis file Figure 1 reproduces, every regression table in the appendix reproduces exactly, and the numbers in the main text match or round to the printed values except a few that differ at the level of rounding and those in <a class="id" href="#2019-APSR-2">2019-APSR-2</a>.</p>
 </div>
-<div class="part"><p class="lab">The problem</p>
-<p>The script opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain, so it stops before producing any result. With those two lines changed and the graphics commands that work only on a Mac replaced, it runs to the end except for one block that draws an appendix figure. The posted ReadMe says that the posted data will not always reproduce the paper's figures and findings, and that Figure 1 and Appendix Table 1 cannot be produced from them. The two experiments and the appendix tables are estimated in Stata files posted alongside. The posted codebook describes the corporate index for infrastructure as business associations; it is built from Americans for Prosperity and the Club for Growth.</p>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The posted ReadMe explains that the survey was answered under a promise of confidentiality, that the posted file is altered for that reason, and that it will not always generate the paper's figures and findings; Figure 1 and Appendix Table 1 cannot be produced from it. This is the deposit working as designed, not a defect. The ReadMe offers to run new analyses on the real data on request.</p>
+<p>The one thing that does not work as intended is the R script. It opens a data file under a name that differs from the posted file's, and then reads a data object that the posted file does not contain, so it stops before producing any result. With those two lines changed and the graphics commands that work only on a Mac replaced, it runs to the end except for one block that draws an appendix figure. The two experiments and the appendix tables are estimated in Stata files posted alongside. The posted codebook describes the corporate index for infrastructure as business associations; it is built from Americans for Prosperity and the Club for Growth.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>A corrected script is posted here: <a href="J15/J15_replication.R">J15_replication.R</a>, with <a href="J15/J15_replication_output.txt">the output it prints</a>. It is the posted R script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. It reads the posted replication files, which are not posted here. The two experiments and the appendix tables remain in the posted Stata files.</p>
@@ -403,10 +404,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by party, in the posted data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed from the posted data, including the two survey experiments</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The posted variables that reproduce only approximately, and the printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The posted variables that reproduce only approximately, and the printed numbers that did not reproduce at first</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>05_study_file_main.R</code></td><td>Every number in the main text, Figures 1 to 7 and the two experiments, recomputed on the study's own analysis file, with formal tests of the comparisons the text makes by eye</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-4">2019-APSR-4</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-1">2019-APSR-1</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
-<tr><td><code>07_state_values_and_group_measure.R</code></td><td>The district or state opinion figure attached to each staffer against the study's files, and which interest groups build each contact measure</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
+<tr><td><code>07_state_values_and_group_measure.R</code></td><td>The state opinion estimates against the district estimates for the same states, and which interest groups build each contact measure</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>08_citations.py</code></td><td>The tally of the reading of each place the paper cites a reference</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
