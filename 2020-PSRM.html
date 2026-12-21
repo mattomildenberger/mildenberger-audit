@@ -175,14 +175,15 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#corrections">Corrections</a> (2)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper describes a method for recruiting survey respondents through Facebook advertisements, with a separate quota for each demographic group. It tests the method with a 2016 survey of 2,432 Americans on climate change, compared with 1,317 respondents to the same questions in a probability-sampled online panel run by GfK, and compares the demographics of both with the American Community Survey.</p>
-<p>The paper's main result stands: weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned. What changes is one sentence in the Results, that Democrats, Republicans and Independents in the two samples gave similar answers. It holds for Independents, but Facebook Democrats were more concerned than panel Democrats and Facebook Republicans less concerned than panel Republicans, each by about twice the gap between the whole samples (<a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>). The study supports the method for estimates on the whole sample; it does not show that the method gives the panel's answers within a party.</p>
-<p>Two printed values need correction, and neither bears on any estimate in Figure 1 or the supplement. Table 1's mean ideology values were computed on a scrambled answer scale; coded as the table note says, the Facebook sample is still the more liberal (<a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>). One of the three strata counts is misprinted (<a class="id" href="#2020-PSRM-3">2020-PSRM-3</a>).</p>
+<p>The paper's main result stands: weighted or not, the Facebook sample's answers to the eight climate questions in Figure 1 are close to the panel's, and on most questions somewhat more concerned. What changes is one sentence in the Results, that Democrats, Republicans and Independents in the two samples gave similar answers. It holds for Independents on average. Facebook Democrats were more concerned than panel Democrats and Facebook Republicans less concerned than panel Republicans, each by about 10 points, so the gap between the parties is 21 points wider in the Facebook sample than in the panel (<a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>). The paper drew its caution about people sorting into the sample by their views from respondents uninterested in politics, and reported no such difference for partisans; the comparison shows one among partisans too. Nothing in the abstract or conclusion changes. The study supports the method for estimates on the whole sample; it does not show that the method gives the panel's answers within a party.</p>
+<p>Three small slips are gathered in one note (<a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>); none bears on any estimate in Figure 1 or the supplement.</p>
+<p>For anyone using the files: the posted script runs and reproduces Figure 1. It numbers the ideology answers by the order in which they appear in each file, so recode ideology from the answer labels.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -192,14 +193,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the published Figure 1, point by point against the script;</li>
 <li>the completeness of each variable by survey and region;</li>
 <li>the comparison of partisans across the two samples, with formal tests;</li>
+<li>the supplement's statement that respondents outside the United States were rejected, against the state each respondent reported;</li>
 <li>the supplementary information part by part: Tables A2, A3 and A4, the 2017 GfK figures on page A4, Figures A1 and A3, the strata arithmetic, budget rules and advertisement versions against the advertising file, the coding tables A5 and A6 against the code, and the answer options in the survey text against the data.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the supplement's statement that respondents outside the United States were rejected, a filter the posted files cannot show;</li>
 <li>the example advertisement (Figure A2) and the supplement's section of advice, which were read, not checked;</li>
 <li>the fbsample R package, whose code is not among the posted files;</li>
-<li>the number of users who clicked, and the GfK panel's sample, completion and recruitment figures and fielding dates, which even the study's own files could not settle;</li>
+<li>the number of users who clicked, and the GfK panel's sample, completion and recruitment figures and fielding dates;</li>
 <li>the statement that the two surveys shared 25 identical questions;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
@@ -210,25 +211,24 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-PSRM-1">2020-PSRM-1</a></span>
 <span class="sev sev-moderate">Moderate</span>
-<h3>The whole Facebook sample tracks the panel, but its partisans do not: Facebook Democrats gave the more concerned answer about 11 points more often than panel Democrats, and Facebook Republicans about 10 points less often, on average across the eight questions.</h3>
+<h3>One Results sentence says partisans answered alike in the two samples. Facebook Democrats were about 11 points more concerned than panel Democrats, and Facebook Republicans about 10 points less.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence in the Results, and what the study shows about partisans. The paper's main claim, that the whole Facebook sample tracks the panel on these eight questions, rests on Figure 1, which reproduces exactly, and does not change. What the study does not show is that the method gives the panel's answers within a party: on these data the two samples' Democrats and Republicans differ by about twice as much as the whole samples do, in opposite directions. Independents are close on average. The paper's statement about respondents uninterested in politics reproduces. The files cannot show why the partisans differ.</p>
+<p>How to read one sentence in the Results, and what the study shows about partisans. The paper's main claim, that the whole Facebook sample tracks the panel on these eight questions, rests on Figure 1, which reproduces exactly, and does not change. Within the two parties the samples differ, in opposite directions, so the study does not show that the method gives the panel's answers within a party. The paper drew its caution about people sorting into the sample by their views from respondents uninterested in politics, and reported no such difference for partisans; the comparison shows one among partisans too. Independents are close on average, and the paper's statement about respondents uninterested in politics reproduces.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Results</p>
 <blockquote>
 <p>A breakdown of the survey results by partisanship reveals that Democrats, Republicans, and Independents within the Facebook survey provided similar responses to Democrats, Republicans, and Independents in the GfK survey, respectively. However, respondents in the Facebook survey who said they are uninterested in politics were significantly more pro-climate action than their counterparts in the GfK survey.</p>
 </blockquote>
-<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. No table reports it, and the sentence does not say whether the comparison was weighted, which questions it used, or whether those leaning towards a party were counted with it. I computed each version.</p>
+<p>This is the only sentence in the paper or its supplement that compares partisans across the two samples. No table reports it, and no analysis behind it is among the posted files or the study's own.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>I computed the breakdown on the eight climate questions of Figure 1, coded as in Figure 1, with party from the first party question and a joint test across the eight questions for each group. Unweighted:</p>
+<p>The eight climate questions of Figure 1, coded as in Figure 1, with party from the first party question, unweighted:</p>
 <div class="tw"><table>
 <thead>
 <tr>
 <th>Group (respondents, Facebook / GfK)</th>
 <th>Facebook minus GfK, average across eight questions</th>
-<th>Range across the questions</th>
 <th>Questions where Facebook is higher</th>
 </tr>
 </thead>
@@ -236,31 +236,27 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr>
 <td>Democrats (771 / 460)</td>
 <td>+11.0 points (standard error 1.2)</td>
-<td>+6.8 to +17.7</td>
 <td>8 of 8</td>
 </tr>
 <tr>
 <td>Republicans (433 / 376)</td>
 <td>−10.1 points (2.3)</td>
-<td>−19.5 to −3.2</td>
 <td>0 of 8</td>
 </tr>
 <tr>
 <td>Independents (678 / 311)</td>
 <td>+0.5 points (2.3)</td>
-<td>−6.7 to +9.5</td>
 <td>4 of 8</td>
 </tr>
 <tr>
 <td>No party or not interested in politics (321 / 131)</td>
 <td>+20.9 points (3.2)</td>
-<td>+17.0 to +27.3</td>
 <td>8 of 8</td>
 </tr>
 </tbody>
 </table></div>
 <p></p>
-<p>A positive number means the Facebook group gave the more concerned answer more often. Weighted with the paper's own weights, the averages are +11.3, −9.7, −0.6 and +17.3. Counting those who lean towards a party with it, as Table 1 does, Democrats differ by +10.0 points and Republicans by −10.7. For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. On every version, the statement holds for Independents on average. For Democrats and Republicans, the check does not support this reading: the two parties differ from their panel counterparts in opposite directions, each by about twice the gap between the whole samples.</p>
+<p>A positive number means the Facebook group gave the more concerned answer more often. The gap between Democrats and Republicans averages 55 points in the Facebook sample and 34 in the panel, and is wider in the Facebook sample on all eight questions. The result is the same weighted with the paper's own weights (+11.3 and −9.7) and counting those who lean towards a party with it (+10.0 and −10.7). For comparison, the whole samples differ by 5.1 points on average unweighted and 4.3 weighted. The files cannot show why the partisans differ.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -270,90 +266,16 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-PSRM-2">2020-PSRM-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Table 1's four mean ideology values are computed on a scrambled answer scale; coded from very liberal to very conservative, as the table note says, the Facebook sample is still more liberal than the panel, by a little less.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>Four printed means in Table 1. Coded as the table note describes, the Facebook sample is more liberal than the GfK sample by 0.23 points rather than 0.28 unweighted, and by 0.17 rather than 0.28 weighted. The direction is the same. Ideology is not used in the weights or in Figure 1, and the text does not discuss these four numbers, so no other result changes.</p>
-</div>
-<div class="part"><p class="lab">As printed · Table 1</p>
-<blockquote>
-<p>Political ideology was measured using a 5-point scale such that 1 is very liberal and 5 is very conservative.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The script numbers the five answers by the order in which each first appears in the data file. In the GfK file this gives &quot;somewhat liberal&quot; 1, &quot;very conservative&quot; 2, &quot;moderate&quot; 3, &quot;very liberal&quot; 4 and &quot;somewhat conservative&quot; 5. In the Facebook file it swaps &quot;somewhat liberal&quot; and &quot;moderate&quot;. Coded as the table note describes, the means are:</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Mean political ideology</th>
-<th>GfK, unweighted</th>
-<th>Facebook, unweighted</th>
-<th>GfK, weighted</th>
-<th>Facebook, weighted</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>As printed</td>
-<td>3.05</td>
-<td>2.77</td>
-<td>3.04</td>
-<td>2.76</td>
-</tr>
-<tr>
-<td>Coded 1 (very liberal) to 5 (very conservative)</td>
-<td>3.09</td>
-<td>2.86</td>
-<td>3.05</td>
-<td>2.89</td>
-</tr>
-</tbody>
-</table></div>
-<p></p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="2020-PSRM-3">
-<header>
-<span class="id"><a href="#2020-PSRM-3">2020-PSRM-3</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>The paper's counts of filled, partly filled and empty strata come from a check made partway through recruitment, and the middle count does not match it: 169 strata were partly filled then, not 61.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>One printed count, and when the three counts were taken. The 544 targeted strata, and the counts of 218 filled and 157 empty, are right for a check made on 7 July 2016, when 2,172 of the eventual 2,432 responses were in. The same check gives 169 partly filled, not 61, and the three then add to 544. At the end of recruitment the counts were 231, 170 and 143. No estimate changes: the comparisons with the panel and the American Community Survey use the respondents recruited, not these counts.</p>
-</div>
-<div class="part"><p class="lab">As printed · Study design</p>
-<blockquote>
-<p>For our quota sampling, we generated 544 strata according to demographic characteristics […] At the end of the recruitment period, we filled or overfilled 218 strata, partially filled 61 strata, and failed to recruit anyone for 157 strata.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The three printed counts add to 436, not 544. The study's own quota sheet lists 544 strata with a quota above zero, out of 576 possible. The study's quota-check script, run on the survey file of 7 July 2016, gives 218 strata filled or overfilled, 169 partly filled and 157 with no respondent, which add to 544. The printed 218 and 157 match that check; the printed 61 does not. On the final file of 2,432 responses the same check gives 231, 170 and 143.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>At the end of the recruitment period, we filled or overfilled 231 strata, partially filled 170 strata, and failed to recruit anyone for 143 strata.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="2020-PSRM-4">
-<header>
-<span class="id"><a href="#2020-PSRM-4">2020-PSRM-4</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>Two small slips, in the fielding dates and in the survey text, change no result.</h3>
+<h3>Three small slips, in Table 1, the strata counts and the survey text, change no result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing a reader would act on.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>The text says respondents were recruited &quot;over a period of two weeks in July 2016&quot;. The survey file records completions from 27 June to 3 August 2016: 149 in June, 2,023 in July and 260 in August.</li>
-<li>The supplement's survey text lists three answers to the question on whether global warming is caused mostly by human activities. The data hold a fourth, &quot;None of the above because global warming isn't happening&quot;, chosen by 189 Facebook respondents. They are counted as not agreeing, as the supplement's coding table implies.</li>
+<li>Table 1's four mean ideology values were computed with the five answers numbered in the order they appear in each file. Coded from very liberal to very conservative, as the table note says, they are 3.09, 2.86, 3.05 and 2.89, where the table prints 3.05, 2.77, 3.04 and 2.76. The Facebook sample is still the more liberal. Ideology is not used in the weights or in Figure 1.</li>
+<li>Of the three counts of filled, partly filled and empty strata, the middle one is misprinted. The printed 218 and 157 are the counts on 7 July 2016, before a last three-day round of recruitment in August; on that date 169 strata were partly filled, not 61. After the August round the counts were 231, 170 and 143.</li>
+<li>The supplement's survey text lists three answers to the question on whether global warming is caused mostly by human activities. The data hold a fourth, &quot;None of the above because global warming isn't happening&quot;, chosen by 189 Facebook respondents and counted as not agreeing, as the supplement's coding table implies.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -367,11 +289,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tbody>
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only in its working folder and three unused package calls</td><td></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs any step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-3">2020-PSRM-3</a>, <a class="id" href="#2020-PSRM-4">2020-PSRM-4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes, costs and dates against the text, and the completeness of each variable by survey and region</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Every number in Table 1, Figure 1 and the text, recomputed where the replication files allow</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a></td></tr>
 <tr><td><code>04_review_checks.R</code></td><td>The coding of political ideology, the strata arithmetic, the advertising file, and climate opinions by party in the two surveys</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement and the published Figure 1 compared point by point, the supplement's text read against the data, and the party comparison with formal tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a>, <a class="id" href="#2020-PSRM-4">2020-PSRM-4</a></td></tr>
-<tr><td><code>06_study_files.R</code></td><td>The strata counts, the click and panel figures and the cost comparison, checked against the study's own files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-3">2020-PSRM-3</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement and the published Figure 1 compared point by point, the supplement's text read against the data, and the party comparison with formal tests</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a></td></tr>
+<tr><td><code>06_study_files.R</code></td><td>The strata counts, the click and panel figures and the cost comparison, checked against the study's own files</td><td><a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a></td></tr>
+<tr><td><code>07_second_pass.R</code></td><td>The days on which responses were completed, and the party comparison question by question with the gap between Democrats and Republicans in each sample</td><td><a class="id" href="#2020-PSRM-1">2020-PSRM-1</a>, <a class="id" href="#2020-PSRM-2">2020-PSRM-2</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
