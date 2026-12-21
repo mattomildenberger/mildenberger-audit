@@ -194,11 +194,11 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the completeness of each variable by household type, by solar-density group and by state;</li>
 <li>on the study's own files, the results the posted files do not cover: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the political donation figures, the statement about the metropolitan location of the sample, and the sample counts the Methods give at each stage of construction;</li>
 <li>the supplementary information, its note and seven tables: Supplementary Tables 1 to 4 and 6, Supplementary Tables 5 and 7, and Supplementary Note 1 against the posted files;</li>
+<li>the two spatial statistics in the supplement, recomputed on the study's own files. The spatial model's coefficients match the printed ones, and its log likelihood (−2,944.2 against the printed −2,942.6) and Moran's I (−0.169 against −0.186) come out close. The paper does not say how its spatial weights were built, so the last digits cannot be matched;</li>
 <li>the figures against the published figures, by eye.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the exact log likelihood of Supplementary Table 5 and the exact statistic in Supplementary Table 7, because the spatial weights behind the printed values are not recorded;</li>
 <li>the coding of satellite imagery, the choice of neighbouring homes and the purchase of the household data, which were not redone, though the counts the Methods give for each step were checked;</li>
 <li>whether the works the paper cites support the sentences that cite them.</li>
 </ul>
@@ -312,7 +312,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>The paper's Supplementary Note 1 and the readme posted with the files explain that the files are de-identified to protect the privacy of the households sampled. The results that depend on where a household is therefore cannot be produced from them: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7. That is the deposit working as designed, and the supplement invites researchers to ask the authors for anything not included.</p>
-<p>On the study's own files these reproduce. Table 2 matches the printed table on every coefficient, every standard error, the R², the residual standard error and the F statistic, apart from a minus sign missing from one coefficient of 0.002. The state policy tests match exactly, Supplementary Table 5 reproduces, and Figures 1 and 3 match the published figures by eye.</p>
+<p>On the study's own files these reproduce. Table 2 matches the printed table on every coefficient, every standard error, the R², the residual standard error and the F statistic, apart from a minus sign missing from one coefficient of 0.002. The state policy tests match exactly, the coefficients of Supplementary Table 5 reproduce, and Figures 1 and 3 match the published figures by eye.</p>
 <p>Two things do not work as the deposit intends. The script does not run as posted. With six changes it runs from start to finish: three to the script itself, which does not load its data files, opens a window that exists only on a Mac, and creates one variable on a different file from the one its model uses; and three for changes in R and its packages since 2019. And the readme says the files allow replication of Table 2. The script's regression is a substitute, with state fixed effects on 3,943 paired households where the printed table uses county fixed effects on 4,916.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
