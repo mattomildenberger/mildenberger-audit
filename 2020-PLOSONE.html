@@ -185,7 +185,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship: among applicants given an honourable mention the year before, whether a person then won is treated as close to random within each year and field. It compares 1,033 winners with 1,086 non-winners on political donations, and 204 winners with 204 non-winners on a 2017 survey about the March for Science, science funding and political identity, and finds no difference between winners and non-winners on any of these.</p>
 <p>Nothing substantive in the paper changes. Its finding of no difference stands, with the reach the samples allow. The survey rules out large effects of winning, not small ones. On donations, winners were slightly more likely to have given at all (5.7 against 5.1 percent; the paper's model puts the difference at 1.3 points, not distinguishable from zero), and the typical donor in each group gave the same amount, US$300. Winners gave more on average, a difference the paper reports as not distinguishable from zero. It comes from the four largest donors, all of them winners, and the paper's supplement shows it falls away when they are set aside.</p>
 <p>A few printed descriptions are wrong: the main text reverses the gender difference between survey respondents and non-respondents (<a class="id" href="#2020-PLOSONE-1">2020-PLOSONE-1</a>), and some numbers and labels are misprinted (<a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>). One Discussion sentence on the second survey experiment is more general than its result (<a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>).</p>
-<p>For anyone using the files: the replication script posted with the paper does not run as posted; a corrected copy is posted here (<a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a>).</p>
+<p>For anyone using the files: the replication script posted with the paper does not run as posted; a corrected copy is posted here. In the posted survey file, missing answers are filled in with averages (<a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -312,13 +312,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-PLOSONE-4">2020-PLOSONE-4</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>The replication script posted with the paper does not run as posted.</h3>
+<h3>The replication script posted with the paper does not run as posted, and missing answers in the posted survey file are filled in with averages.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the misprints in <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files. The axis label the posted script draws for the supplement's Figure 2 has the scale reversed; the published figure's label is correct.</p>
+<p>In the posted survey file, a missing answer is filled in with the average of the answers given to that question, which the paper does not say. Of the 408 respondents, 96 have at least one such value on the outcomes in Figure 3. With the filled-in answers left out, no estimate moves by more than 0.012.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>A corrected script is posted here: <a href="J20/J20_replication.R">J20_replication.R</a>, with <a href="J20/J20_replication_output.txt">the output it prints</a>. It is the posted script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. It reads the posted replication files, which are not posted here. The analyses that the posted files cannot run remain switched off in it.</p>
