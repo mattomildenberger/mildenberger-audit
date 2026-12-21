@@ -175,16 +175,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
 <li><a href="#replication-materials">Replication materials</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter file data and compares the two groups on partisanship, voting and demographics.</p>
-<p>The paper's two main findings stand, about as firmly as the paper states them. Solar households are only slightly more Democratic than their neighbours, a difference that holds in direction and is suggestive, not established, which is how the paper describes it: small. Solar households vote more often, especially in primaries, and that gap holds with demographics controlled in Table 2.</p>
-<p>One secondary result changes: the shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3 (<a class="id" href="#2019-NatEnergy-1">2019-NatEnergy-1</a>). Two passages should be read as corrected: the Discussion's figures for homeownership and White residents are regression coefficients, not differences between solar homes and their neighbours (<a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>); and pair by pair, solar homes get slightly more sunlight and projected savings, though the two still differ little in solar potential (<a class="id" href="#2019-NatEnergy-3">2019-NatEnergy-3</a>).</p>
-<p>For anyone using the replication files: the posted script does not run as posted and fits a different model from Table 2; Table 2 and the other results the posted files cannot produce reproduce on the study's own files (<a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a>).</p>
+<p>The paper's two main findings stand. Solar households are only slightly more Democratic than their neighbours, as the paper says. They vote more often, especially in primaries, and that gap holds with demographics held constant. Table 2 reproduces on the study's own files, as do the state policy tests and Figures 1 and 3.</p>
+<p>One secondary result changes: the shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3 (<a class="id" href="#2019-NatEnergy-1">2019-NatEnergy-1</a>). One Discussion sentence should be read as corrected: its 13 and 10 points for homeownership and White residents are regression coefficients, and the differences between solar homes and their neighbours are about 5 points, as the Results say (<a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>). Compared pair by pair, solar homes get slightly more sunlight and projected savings, though the two still differ little in solar potential (<a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>).</p>
+<p>For anyone using the replication files: they are de-identified by design, as the paper's supplement explains, so the results that need a household's location cannot be run from them. Separately, the posted script needs six changes to run, and its regression is a version of Table 2 on a smaller sample (<a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -219,7 +220,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The printed 0.9 and 0.3 percent equal the number of Democratic and Republican donors divided by all 23,608 households in the study's records, which include the neighbouring households. Divided by the Democrats and Republicans living in solar households, as the sentence says, the shares are 6.9 and 4.0 percent. If entries the coder flagged as uncertain are dropped, they are 6.7 to 7.0 percent and 3.6 to 4.1 percent.</p>
+<p>The printed 0.9 and 0.3 percent equal the number of Democratic and Republican donors divided by all 23,608 households in the study's records, which include the neighbouring households. Divided by the Democrats and Republicans living in solar households, as the sentence says, the shares are 6.9 and 4.0 percent.</p>
 <p>The median donation among Democratic donors is US$400, and among Republican donors US$1,000. The printed US$500 is the median over all donors of both parties. The printed US$657 cannot be produced from these files.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
@@ -261,45 +262,37 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-NatEnergy-3">2019-NatEnergy-3</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, as the Methods describe, the small differences in sunlight and projected savings are distinguishable from zero.</h3>
+<h3>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. It is 94 percent.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read &quot;no significant differences&quot; in solar potential. On each of the three measures, solar homes and their neighbours differ by about a tenth of a standard deviation, as the paper's effect sizes show. Compared pair by pair, solar homes get slightly more sunlight and have slightly higher projected savings, and these differences are distinguishable from zero; the difference in roof area is less clear. The paper's conclusion that solar homes are not chosen for markedly better solar potential stands.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Results, solar potential</p>
-<blockquote>
-<p>There are no significant differences between solar households and neighbouring non-solar households with respect to usable sunlight hours per year (difference in means: 32.5 h, t(577) = −1.51, P = 0.13, d = 0.12)</p>
-</blockquote>
-<p>The Methods say that comparisons between solar and matched neighbouring households used two-sided paired t-tests.</p>
+<p>Nothing a reader would act on. The sample is overwhelmingly metropolitan either way.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The printed tests reproduce as tests that compare the 294 solar and 291 neighbouring households with a value, without pairing them. On the 291 complete pairs, compared pair by pair, solar homes get 31.1 more hours of usable sunlight a year (P 0.003) and have 176 square feet less roof area (P 0.100). On 265 complete pairs, their projected savings over 20 years are US$703 higher (P 0.001). The effect sizes are 0.12, 0.13 and 0.10.</p>
+<p>99.25 percent of the sample is in metropolitan counties of any size; 94.3 percent is in metro areas of 250,000 residents or more. The printed figure is the first, under the description of the second.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
 </div>
 </article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
 <article class="entry" id="2019-NatEnergy-4">
 <header>
 <span class="id"><a href="#2019-NatEnergy-4">2019-NatEnergy-4</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>Small slips in the text, the tables and the supplement change no result.</h3>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, the small differences in sunlight and projected savings are distinguishable from zero.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on.</p>
+<p>How to read &quot;no significant differences&quot; in solar potential. Solar homes get slightly more sunlight and have slightly higher projected savings than their neighbours. Each difference is about a tenth of a standard deviation, as the paper's own effect sizes show, so its conclusion stands: solar homes are not chosen for markedly better solar potential.</p>
 </div>
-<div class="part"><p class="lab">The problem</p>
-<ul>
-<li>The t statistic for the income difference is printed as −1.47; it is −3.77. The printed P value of 0.0002, the degrees of freedom and the effect size are right, and the means, standard deviations and sample sizes in Supplementary Tables 1 and 2 give the same.</li>
-<li>Table 2 prints the coefficient for the share registered to vote as 0.002. It is −0.002 (P 0.95).</li>
-<li>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. 99.25 percent is in metropolitan counties of any size; 94.3 percent is in metro areas of 250,000 or more.</li>
-<li>Figure 5's caption gives n = 4,502. The figure plots 4,432 households, the same sample as Figure 2b. 4,502 is the size of that sample before neighbouring homes found to have solar were replaced.</li>
-<li>Table 1 gives the share of Black residents in neighbouring households as 0.060; it is 0.059. It gives 2,951 neighbouring households for the three voting rows; the printed means are over 2,968. Supplementary Table 2 prints 0.059 and 2,968.</li>
-<li>In the text on Figure 4, the primary-voting share of neighbouring households (0.38) and the municipal-voting share of solar households (0.20) are the shares in the full sample; in the matched pairs the test compares, they are 0.39 and 0.19.</li>
-<li>In the solar potential comparisons, the sunlight difference is 32.9 hours, not 32.5; the roof-area test has 352 degrees of freedom, not 577; the savings test has 547 degrees of freedom, not 546.</li>
-<li>Supplementary Table 7 gives Moran's I as −0.186 with a P value of 0.999, from a one-sided test for positive spatial autocorrelation. The residuals of Table 2 are negatively autocorrelated (recomputed I −0.169), as pairing each solar home with a nearby home without solar would produce. The spatial lag model of Supplementary Table 5, which models this dependence, gives estimates close to Table 2's.</li>
-<li>Supplementary Table 4 is described as a multilevel model with state, county and tract levels. Its printed estimates are reproduced by a model with a state level alone; the county and tract levels add nothing to the fit.</li>
-</ul>
+<div class="part"><p class="lab">The paper says · Results, solar potential</p>
+<blockquote>
+<p>There are no significant differences between solar households and neighbouring non-solar households with respect to usable sunlight hours per year (difference in means: 32.5 h, t(577) = −1.51, P = 0.13, d = 0.12)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The printed tests reproduce. They compare the solar and neighbouring households without pairing them, where the Methods describe paired tests for comparisons of this kind. Compared pair by pair, solar homes get 31.1 more hours of usable sunlight a year (P 0.003) and their projected savings over 20 years are US$703 higher (P 0.001); they have 176 square feet less roof area (P 0.100).</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -312,20 +305,15 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-NatEnergy-5">2019-NatEnergy-5</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>Table 2 and the other results the posted files cannot produce reproduce on the study's own files. The replication script posted with the paper does not run as posted and fits a different model from Table 2.</h3>
+<h3>The posted replication files are de-identified by design, so the results that need a household's location cannot be run from them; all of those reproduce on the study's own files. Separately, the posted script needs six changes to run, and its regression is not the printed Table 2.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. Table 2 reproduces on the study's own files, apart from one missing minus sign listed in <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, and so do Figures 1 and 3, Supplementary Table 5 and the text's results listed below. What cannot be done is to check them from the posted files.</p>
+<p>Nothing in the results.</p>
 </div>
-<div class="part"><p class="lab">The paper says · Code availability</p>
-<blockquote>
-<p>Replication code to produce the figures and analyses reported in this study have been deposited […]</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The script does not load its data files, and several of its steps fail under current versions of R and its packages. With six changes, each listed at the top of the patched script, it runs from start to finish.</p>
-<p>The model the script fits is not the one Table 2 describes. The script uses state fixed effects on the 3,943 paired households with complete data; Table 2 uses county fixed effects on 4,916 households. The posted files have no county, so Table 2 cannot be fitted from them. On the study's own files, with county fixed effects, every coefficient, every standard error, the R², the residual standard error and the F statistic match the printed table.</p>
-<p>The posted files also do not include what Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7 need. On the study's own files, Figures 1 and 3 match the published figures by eye, the state policy tests match exactly, Supplementary Table 5 reproduces, and the other results are as described in the notes.</p>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper's Supplementary Note 1 and the readme posted with the files explain that the files are de-identified to protect the privacy of the households sampled. The results that depend on where a household is therefore cannot be produced from them: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7. That is the deposit working as designed, and the supplement invites researchers to ask the authors for anything not included.</p>
+<p>On the study's own files these reproduce. Table 2 matches the printed table on every coefficient, every standard error, the R², the residual standard error and the F statistic, apart from a minus sign missing from one coefficient of 0.002. The state policy tests match exactly, Supplementary Table 5 reproduces, and Figures 1 and 3 match the published figures by eye.</p>
+<p>Two things do not work as the deposit intends. The script does not run as posted. With six changes it runs from start to finish: three to the script itself, which does not load its data files, opens a window that exists only on a Mac, and creates one variable on a different file from the one its model uses; and three for changes in R and its packages since 2019. And the readme says the files allow replication of Table 2. The script's regression is a substitute, with state fixed effects on 3,943 paired households where the printed table uses county fixed effects on 4,916.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>A corrected script is posted here: <a href="J18/J18_replication.R">J18_replication.R</a>, with <a href="J18/J18_replication_output.txt">the output it prints</a>. It is the posted script with the changes needed for it to run on any computer, each marked in the file, and instructions at the top. No analysis is changed. Its regression block is left as posted, so its output is not Table 2, which needs the county of each household. It reads the posted replication files, which are not posted here.</p>
@@ -339,8 +327,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
 <tr><td><code>02_floor.R</code></td><td>Sample sizes against the text and tables, and the completeness of each variable by household type, density group and state</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
-<tr><td><code>04_standard.R</code></td><td>Each part of the supplementary information and each figure checked against the replication files, with formal tests of the comparisons the text makes across density groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and tables, recomputed where the replication files allow, including the regression in Table 2 under several specifications</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
+<tr><td><code>04_standard.R</code></td><td>Each part of the supplementary information and each figure checked against the replication files, with formal tests of the comparisons the text makes across density groups</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
 <tr><td><code>05_study_files.R</code></td><td>Table 2, the spatial models, Figures 1 and 3, the sample counts in the Methods and the text's results that the replication files cannot produce, recomputed on the study's own files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-NatEnergy-1">2019-NatEnergy-1</a>, <a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>, <a class="id" href="#2019-NatEnergy-3">2019-NatEnergy-3</a>, <a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>, <a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a></td></tr>
 </tbody>
 </table></div>
