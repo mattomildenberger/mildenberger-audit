@@ -175,17 +175,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#corrections">Corrections</a> (2)</li>
 <li><a href="#clarity-notes">Clarity notes</a> (1)</li>
 <li><a href="#replication-materials">Replication materials</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship: among applicants given an honourable mention the year before, whether a person then won is treated as close to random within each year and field. It compares 1,033 winners with 1,086 non-winners on political donations, and 204 winners with 204 non-winners on a 2017 survey about the March for Science, science funding and political identity, and finds that winning made no difference to any of these.</p>
-<p>Nothing substantive in the paper changes. Its finding of no difference stands, with the reach the samples allow: the survey rules out large effects of winning, not small ones, and with only 114 of the 2,119 applicants matched to any donation, the donation data do not rule out an effect as large as the non-winner average.</p>
-<p>A few printed descriptions need correction. The main text says survey respondents were more likely than non-respondents to be male, where the supplement's own tables show they were less likely (<a class="id" href="#2020-PLOSONE-1">2020-PLOSONE-1</a>); two numbers describing the design are misprinted (<a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>); and one Discussion sentence about the second survey experiment should be read differently (<a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a>).</p>
-<p>For anyone using the files: the replication script posted with the paper does not run as posted; a corrected copy is posted here (<a class="id" href="#2020-PLOSONE-5">2020-PLOSONE-5</a>).</p>
+<p>The paper uses a natural experiment in the US National Science Foundation's Graduate Research Fellowship: among applicants given an honourable mention the year before, whether a person then won is treated as close to random within each year and field. It compares 1,033 winners with 1,086 non-winners on political donations, and 204 winners with 204 non-winners on a 2017 survey about the March for Science, science funding and political identity, and finds no difference between winners and non-winners on any of these.</p>
+<p>Nothing substantive in the paper changes. Its finding of no difference stands, with the reach the samples allow. The survey rules out large effects of winning, not small ones. On donations, winners were slightly more likely to have given at all (5.7 against 5.1 percent; the paper's model puts the difference at 1.3 points, not distinguishable from zero), and the typical donor in each group gave the same amount, US$300. Winners gave more on average, a difference the paper reports as not distinguishable from zero. It comes from the four largest donors, all of them winners, and the paper's supplement shows it falls away when they are set aside.</p>
+<p>A few printed descriptions are wrong: the main text reverses the gender difference between survey respondents and non-respondents (<a class="id" href="#2020-PLOSONE-1">2020-PLOSONE-1</a>), and some numbers and labels are misprinted (<a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>). One Discussion sentence on the second survey experiment is more general than its result (<a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>).</p>
+<p>For anyone using the files: the replication script posted with the paper does not run as posted; a corrected copy is posted here (<a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -193,9 +193,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the paper's replication script, changed so that it runs, and its output against every number in the main text the replication files can produce: the sample sizes, the balance tests, the survey results in Figure 3, the donation results in Figure 4, the randomization tests, and the two survey experiments;</li>
 <li>the completeness of each variable by award status;</li>
 <li>each comparison a sentence makes, computed for the group the sentence names;</li>
+<li>whether winners were more likely to have donated at all, which the abstract states and the paper's six donation outcomes do not measure, and how far the dollars donated come from a few donors;</li>
 <li>the printed labels of Figures 1 and 2, Figures 3 and 4 against the reproduced estimates by eye, and Figure 3 with the filled-in missing answers left out;</li>
 <li>all nineteen pages of the supplement: the procedure for matching applicants to donation records and the definitions of the six donation outcomes against the files, Tables 1 to 4, 7 to 11, 13 and 14, and the survey instrument against the paper's description and the files;</li>
-<li>the reference list, against the sentences that cite it (<a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>).</li>
+<li>the reference list, against the sentences that cite it (<a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>).</li>
 </ul>
 <p>Not examined:</p>
 <ul>
@@ -203,7 +204,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the counts from earlier stages of recruitment, from 6,428 eligible applicants to 499 complete responses, which the files cannot show;</li>
 <li>the matching of applicants to donation records, which cannot be redone from the files;</li>
 <li>the share registered to vote, which the Discussion reports and which has no variable in the files;</li>
-<li>the works the paper cites.</li>
+<li>whether the works the paper cites support the sentences that cite them.</li>
 </ul>
 
 <h2 id="corrections">Corrections</h2>
@@ -223,7 +224,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The replication files cannot produce Tables 5 and 6, so this note compares the sentence with the tables as printed. Table 5 gives the share predicted male as 0.560 among applicants who did not take the survey and 0.481 among those who did, a difference of 0.080 (standard error 0.026). Table 6, which predicts taking the survey from all the characteristics together, gives a coefficient of −0.045 for being male (P 0.021). Both say respondents were less often male. In the replication files, the share predicted male is 0.461 among the 408 respondents analysed and 0.561 among the other 1,711 applicants, the same direction.</p>
+<p>Table 5 gives the share predicted male as 0.560 among applicants who did not take the survey and 0.481 among those who did, a difference of 0.080 (standard error 0.026). Table 6, which predicts taking the survey from all the characteristics together, gives a coefficient of −0.045 for being male (P 0.021). Both say respondents were less often male. In the replication files, the share predicted male is 0.461 among the 408 respondents analysed and 0.561 among the other 1,711 applicants, the same direction.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
@@ -238,38 +239,6 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-PLOSONE-2">2020-PLOSONE-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants in the analysis, they are 156 and 0.49.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>Two printed numbers in the balance tests section. The 2,119 applicants fall in 156 blocks, not 56, and their mean probability of winning is 0.49, not 0.45. No estimate changes; the analysis weights use the 156 blocks, for the survey sample as well as for the donation analysis.</p>
-</div>
-<div class="part"><p class="lab">As printed · Balance tests</p>
-<blockquote>
-<p>There are a total of 56 year/field-of-study blocks.</p>
-</blockquote>
-<blockquote>
-<p>These probabilities range from 0.17 to 0.83, with a mean of 0.45 and a median of 0.50.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">The problem</p>
-<p>The 2,119 applicants fall in 156 blocks. Each applicant's probability of winning is the share of winners in their block. The probabilities range from 0.17 to 0.83 with a median of 0.50, as printed. Their mean is 0.4875, which equals the share of all applicants who won. The printed 0.45 matches the mean among non-winners alone (0.449). No count of blocks I tested gives 56. The 408 survey respondents fall in 72 of those blocks, and their weights are the probabilities from the 156 blocks; the supplement's survey balance tables, Tables 7 and 8, reproduce exactly that way.</p>
-</div>
-<div class="part"><p class="lab">Corrected passage</p>
-<blockquote class="fixed">
-<p>There are a total of 156 year/field-of-study blocks.</p>
-</blockquote>
-<blockquote>
-<p>These probabilities range from 0.17 to 0.83, with a mean of 0.49 and a median of 0.50.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
-<article class="entry" id="2020-PLOSONE-3">
-<header>
-<span class="id"><a href="#2020-PLOSONE-3">2020-PLOSONE-3</a></span>
-<span class="sev sev-minor">Minor</span>
 <h3>Small slips in the text, the supplement and the reference list change no result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
@@ -277,11 +246,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
+<li>The balance tests section gives 56 year-and-field blocks and a mean award probability of 0.45. For the 2,119 applicants they are 156 and 0.49; the printed 0.45 is the mean among non-winners alone. No estimate changes, because the analysis weights use the 156 blocks.</li>
 <li>The Discussion and the supplement describe the second group of the first experiment as reading about the Republican Party and the third about the Trump administration. The instrument and the code have it the other way round. The labels in the supplement's Table 14 are correct.</li>
-<li>The Data section says the 27 applicants with no contact information were dropped from the study. They could not be surveyed, but they are among the 2,119 in the donation analysis, and the printed contact counts (2,090, 4 and 25) also sum to 2,119.</li>
-<li>The caption of Figure 2 does not say that its estimates adjust for background characteristics; they do.</li>
-<li>In the survey instrument printed in the supplement, the second experiment's vignette shows the bracket for the colleague's field in the place of the text describing the colleague's advocacy, and gives the field as &quot;climate science&quot; where the texts shown to respondents say &quot;atmospheric chemistry&quot;.</li>
-<li>Entries 9 to 17 of the reference list do not match the sentences that cite them. For example, the sentence on an earlier study of fellowship applicants cites [15], a textbook on rank statistics, and the sentence on the rank statistic cites [17], the study of fellowship applicants.</li>
+<li>The Methods say the 27 applicants with no contact information were dropped from the study. They could not be surveyed, but they are among the 2,119 in the donation analysis. The printed number e-mailed, 2,090, is the 2,119 less the 29 reached by web form or post, so it does not take the 27 out.</li>
+<li>Between entries 9 and 17, the reference list is out of step with the sentences that cite it. For example, the sentence on an earlier study of fellowship applicants cites [15], a textbook on rank statistics, and the sentence on the rank statistic cites [17], the study of fellowship applicants.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -291,14 +259,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="2020-PLOSONE-4">
+<article class="entry" id="2020-PLOSONE-3">
 <header>
-<span class="id"><a href="#2020-PLOSONE-4">2020-PLOSONE-4</a></span>
+<span class="id"><a href="#2020-PLOSONE-3">2020-PLOSONE-3</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>In the second survey experiment, respondents were not less comfortable with a colleague's policy advocacy than with science only, as the paper says; but when the colleague is an economist, comfort does vary with content, and is lowest for science only.</h3>
+<h3>One Discussion sentence says comfort did not vary with the colleague's advocacy; in the economist version it was lowest for science only.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence of the Discussion. Its point, that respondents were not less comfortable with a colleague who advocated a policy, holds in both versions of the experiment. Its wording, that comfort &quot;does not shift&quot; with content, fits the atmospheric chemist version and not the economist version, where respondents were least comfortable with the colleague who spoke only about atmospheric chemistry and climate models. The supplement notes this as the one exception, described by discipline. The paper's main finding does not rest on this experiment.</p>
+<p>How to read one sentence of the Discussion. Respondents were not less comfortable with a colleague who advocated a policy, which is the paper's point. In the version with an economist they were least comfortable with the colleague who spoke only about the science, an exception the supplement notes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Discussion</p>
 <blockquote>
@@ -306,7 +274,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Each respondent read about a colleague who studies climate change, described as either an atmospheric chemist or an economist. The colleague had either spoken publicly only about atmospheric chemistry and climate models, or endorsed a carbon tax, or endorsed a carbon tax and political candidates who support one. The table gives average comfort with this, from 1 (very uncomfortable) to 5 (very comfortable), as in the supplement's Figure 2, which reproduces.</p>
+<p>Average comfort with the colleague's public statements, from 1 (very uncomfortable) to 5 (very comfortable), as in the supplement's Figure 2, which reproduces:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -331,9 +299,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </tr>
 </tbody>
 </table></div>
-<p>For the atmospheric chemist, comfort is about 0.2 points lower for either kind of policy advocacy than for science only (−0.21, P 0.15; −0.22, P 0.11; P 0.19 for any difference among the three). &quot;As comfortable&quot; is a fair reading, with a lean toward slightly less comfort. For the economist, respondents were least comfortable with the colleague who spoke only about science, by 0.86 and 0.63 points (P 0.0001 for any difference among the three). Pooled over the two versions, respondents were 0.26 points more comfortable with the carbon tax than with science only (P 0.038).</p>
-<p>The supplement says that respondents are &quot;equally comfortable&quot; with scientists and economists, the only exception being economists speaking about climate science. That matches: economists and atmospheric chemists differ by 0.96 points for science only (P 0.000001), and by 0.11 or less for the two kinds of policy advocacy.</p>
-<p>Two cautions about the economist version. Its science-only text describes an economist speaking about atmospheric chemistry, which is outside an economist's field; the files cannot show whether that is why comfort is lower. And its three versions were shown to 52, 61 and 93 respondents, a less even split than random assignment usually gives (P 0.001).</p>
+<p>For the atmospheric chemist, the three differ by about 0.2 points, which is not distinguishable from no difference (P 0.19). For the economist they do differ (P 0.0001): comfort is 0.86 and 0.63 points lower for science only than for the two kinds of policy advocacy. In that version the science-only text has an economist speaking about atmospheric chemistry, which is outside an economist's field; the files cannot show whether that is the reason.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -342,14 +308,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
-<article class="entry" id="2020-PLOSONE-5">
+<article class="entry" id="2020-PLOSONE-4">
 <header>
-<span class="id"><a href="#2020-PLOSONE-5">2020-PLOSONE-5</a></span>
+<span class="id"><a href="#2020-PLOSONE-4">2020-PLOSONE-4</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
 <h3>The replication script posted with the paper does not run as posted.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the numbers in <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a> and <a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>.</p>
+<p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the misprints in <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files. The axis label the posted script draws for the supplement's Figure 2 has the scale reversed; the published figure's label is correct.</p>
@@ -363,12 +329,13 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#2020-PLOSONE-5">2020-PLOSONE-5</a></td></tr>
-<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-5">2020-PLOSONE-5</a></td></tr>
-<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>, <a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a></td></tr>
-<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>, <a class="id" href="#2020-PLOSONE-5">2020-PLOSONE-5</a></td></tr>
-<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>, <a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a></td></tr>
-<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement that the replication files allow, the four main-text figures value by value, and formal tests for the first three notes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-1">2020-PLOSONE-1</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>, <a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>, <a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a>, <a class="id" href="#2020-PLOSONE-5">2020-PLOSONE-5</a></td></tr>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs</td><td><a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and the completeness of each variable by award status</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text, recomputed where the replication files allow</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The second survey experiment compared within each discipline, the filled-in survey answers, and the block count and award probabilities</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Every table and figure of the supplement that the replication files allow, the four main-text figures value by value, and formal tests for the first three notes</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-1">2020-PLOSONE-1</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a>, <a class="id" href="#2020-PLOSONE-3">2020-PLOSONE-3</a>, <a class="id" href="#2020-PLOSONE-4">2020-PLOSONE-4</a></td></tr>
+<tr><td><code>06_donating_at_all.R</code></td><td>Whether winners were more likely to have donated at all, in all and by party, under the paper's own model; how far the dollars donated come from a few donors; and the printed recruitment counts beside the files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a></td></tr>
 </tbody>
 </table></div>
 <footer>Page drafted 5 December 2026. Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
