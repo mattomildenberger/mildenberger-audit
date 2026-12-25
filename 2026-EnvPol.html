@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-EnvPol · Policy bundling and the political economy of climate policymaking</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><span class="prev"></span><a href="index.html">All papers</a><a class="next" href="2026-GEP.html" title="Public opinion and the political logic of international climate pledges">2026-GEP &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2026-EnvPol</p>
+<h1>Policy bundling and the political economy of climate policymaking</h1>
+<p class="cite">Parrish Bergquist and Matto Mildenberger (2026). <em>Environmental Politics</em> Published online 10 November 2026.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1080/09644016.2026.2756773">10.1080/09644016.2026.2756773</a></dd>
+<dt>Audited edition</dt><dd>Published article, with the supplementary information of the final submitted manuscript (June 2026) and the pre-analysis plan; 23 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>543350a35b4f37b86baf9564e237ec69a7311901d663020cdaad0d246d0292a9</code></dd>
+<dt>Data and code</dt><dd>The published article, the supplement of the last manuscript, the study's code, and the survey data, on which the code was rerun</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper reports a conjoint experiment fielded in October 2021 with 12,584 adults in ten countries, from 1,010 in South Africa to 1,692 in China: Brazil, China, Germany, India, Indonesia, Japan, Mexico, South Africa, the United Kingdom and the United States. Each respondent chose three times between two climate policy packages that varied in social, economic, energy and transportation policy, a carbon tax, and the cost to households. It finds that packages including social and economic policy are more popular, pooled and in each country; that cost lowers support; that differences between left and right are strong support on the left against indifference on the right; and that cost is the most salient feature.</p>
+<p>The paper's findings hold. The study's code, rerun on the survey data, reproduces 812 of the 987 numbers in the supplement's nineteen tables exactly, and 39 more to within one unit of the last printed digit. Every number in the pooled AMCEs, the marginal means, the salience measure, the differences between left and right and their F tests is among them. The other 136 are in the country AMCE tables, where every estimate is within 0.025 of the printed one but the standard errors come out larger <a class="id" href="#2026-EnvPol-4">2026-EnvPol-4</a>. Every comparison of policies that the Results draw from the pooled estimates matches the supplement's table, eleven levels in all, and so do the statements about where liberals and conservatives stand above or below even odds. So does the statement that only two country-level differences between left and right arise where the pooled data show none, the United States on a carbon tax and Indonesia on cost: eight such differences appear in the country tables, and six fall in policy areas where the pooled data differ too. No reported direction changes, and every test the article reports from the pooled data and from the comparisons of left and right reproduces.</p>
+<p>Two things change how the numbers should be read. The marginal means and the salience measure in Figures 3 to 5 are not corrected for measurement error, although the paper says all estimates are; only the AMCEs in Figures 1 and 2 are <a class="id" href="#2026-EnvPol-1">2026-EnvPol-1</a>. And the estimates for the United Kingdom in Figure 2 are 4.7 times the uncorrected ones, against 1.7 to 2.5 times in the other countries. The difference comes from the correction, not from British respondents' choices, which lie within the other countries' range on every policy. The UK's estimated reliability, 0.541, is close to one half, where the correction has no limit; two UK estimates lie outside the range a change in a probability can take. The pooled results and the direction of every UK estimate are unaffected <a class="id" href="#2026-EnvPol-2">2026-EnvPol-2</a>. Four slips in the published text are gathered in one note <a class="id" href="#2026-EnvPol-3">2026-EnvPol-3</a>.</p>
+<p>For anyone using the code: with current versions of the software, the standard errors in the country tables come out larger than printed, and under them 17 of the 150 country estimates whose printed intervals exclude zero have intervals that just reach it. The versions the tables were made with are not recorded <a class="id" href="#2026-EnvPol-4">2026-EnvPol-4</a>. The comparisons of left and right rest on the 4,701 respondents who placed themselves on the left (1,977) or the right (2,724); the other 7,883 chose the centre, said they did not know, or did not answer. Within some countries a group is near 100 respondents: 91 on the left in Japan, 102 in Indonesia.</p>
+<p>The pre-analysis plan specified the tests within each country of whether social policy, economic policy and cost move support, and differences by party and by income. The supplement reports each of them. It also says that party was not collected and was replaced by left-right ideology, and that the analyses were updated after the plan was filed. The pooled estimates, the correction for measurement error, the shrinkage for multiple testing, the marginal means and the salience measure were added after the plan.</p>
+<p>This page has four notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the study's analysis code, rerun on the survey data as far as the country tables of marginal means and their F tests, and every number in the supplement's Tables S1 to S19 against the rerun;</li>
+<li>respondents, choice tasks and ideology groups by country, and the completeness of every variable the tables use;</li>
+<li>the correction for measurement error: the reliability each country's estimates use, the agreement between tasks it is extrapolated from, and each AMCE beside the same estimate without the correction;</li>
+<li>the published article against the supplementary information of the final submitted manuscript (June 2026): every number in the supplement's tables, checked against one another and against the statements in the article;</li>
+<li>every statement in the article and supplement about which estimates are corrected, and the captions of the figures and tables of marginal means and salience;</li>
+<li>the pre-analysis plan's hypotheses, model, subgroups and inference rule against what the article and supplement report.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the results by household income (Figures S6 to S8) and further figures of marginal means, which the code's later sections produce; those sections were not rerun;</li>
+<li>the supplement as posted by the journal, which was not on hand and may differ from the June 2026 manuscript's in numbering and content;</li>
+<li>Figures S2, S4 and S5 and Table 1, for which no code was found, and the survey instrument;</li>
+<li>the cleaning that produced the analysis files, and any exclusions it made;</li>
+<li>the national population benchmarks in Figure S3;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2026-EnvPol-2">
+<header>
+<span class="id"><a href="#2026-EnvPol-2">2026-EnvPol-2</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The measurement-error correction is unstable for the United Kingdom: its estimates in Figure 2 are about 4.7 times the uncorrected ones, against 1.7 to 2.5 times for the other nine countries, and two fall outside the possible range.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the UK panel of Figure 2 and the UK rows of the supplement's Table S2. Their directions hold. Their sizes do not compare with the other countries', and the two largest should not be read as a change in the chance that British respondents chose a package. The pooled estimates and the other nine countries' estimates are unaffected.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>We find that the results are directionally consistent across our sample's diverse economic and political contexts. Effect magnitudes vary slightly across national contexts.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The UK's AMCE for a cost of $75 a month is −1.28, with an interval from −1.41 to −1.15. Its AMCE for $55 is −0.93, with an interval reaching −1.06. A change in a probability cannot be larger than 1, so the first estimate and all of its interval lie outside the possible range. Of the UK's 17 printed estimates, 15 lie outside the range of the other nine countries'.</p>
+<p>British respondents' choices do not explain it. Without the correction, the UK's estimate lies within the other nine countries' range for all 17 policy levels. For a cost of $75 it is −0.27, against −0.03 to −0.32 elsewhere.</p>
+<p>The difference lies in the correction. Each country's estimates are corrected with that country's reliability: the chance that a respondent shown the same pair of packages twice would choose the same one. The correction divides each difference by the square root of twice the reliability minus one, which grows without limit as the reliability approaches one half, the value for choosing at random. The UK's reliability is 0.541; the other nine countries' run from 0.631 to 0.782. That divisor alone multiplies the UK's estimates by 3.5, against 1.33 to 1.95 elsewhere. Together with leaving out pairs that share a level, the printed UK estimates are 4.7 times the uncorrected ones, against 1.7 to 2.5 times in the other countries, and the formula gives each country's ratio to within 6 per cent.</p>
+<p>The reliability is not observed directly, because no pair was shown twice. It is predicted from how often a respondent chose the package in the same position in two different tasks, by the number of policy areas in which the two tasks differ, and extrapolated to none. The supplement describes this method but does not print the values. The tasks observed differ in three to six of the six areas. Among British respondents, agreement where four, five or six areas differ, with 160 or more pairs each, is 0.50 to 0.53, so the line reaches little above one half at zero. Only 19 pairs differ in three areas; without them, the UK's reliability would be 0.620. The same change moves the other countries' values by up to 0.11.</p>
+<p>The United States has the next-lowest reliability, 0.631. Its printed estimates are 2.5 times the uncorrected ones, the most after the UK, and none lies outside the possible range. The UK's standard errors are also the largest: a median of 0.07, against 0.02 to 0.04. Figure 2 in the published article shows the UK estimates on the same scale as the supplement's table. The article does not discuss the UK.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2026-EnvPol-1">
+<header>
+<span class="id"><a href="#2026-EnvPol-1">2026-EnvPol-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The paper says all estimates are corrected for measurement error; the effect estimates are, and the marginal means and the salience measure are not.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read the scale of Figures 3, 4 and 5. Their marginal means and salience values are uncorrected; the AMCEs in Figures 1 and 2 are corrected. The sentence should read that all effect estimates are corrected. No test, direction or ranking changes. The differences between left and right that the paper calls slight are slight on the uncorrected scale. The correction the AMCEs carry would make each difference between two marginal means 1.6 times as large at the pooled reliability.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Statistical analysis</p>
+<blockquote>
+<p>We correct all estimates for measurement error using the extrapolation method introduced by.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The rerun reproduces the marginal means, the salience values, the differences between left and right and the F tests in the supplement's Tables S5 to S19 with no correction applied: all 800 numbers, 797 exactly and three to within one unit of the last digit. The code applies the correction to the AMCEs only. It leaves the pooled marginal means uncorrected, with a comment that each country would need its own reliability, and computes the marginal means by ideology with a package that has no correction.</p>
+<p>The article says the estimates are corrected three times: in the section on statistical analysis and in the captions of Figures 1 and 2. The supplement says so only of the AMCE tables and of the figure that compares corrected and uncorrected AMCEs. No caption of Figures 3 to 5, or of the supplement's tables of marginal means and salience, says either way.</p>
+<p>The supplement's table of pooled marginal means (Table S5) is also a different kind of marginal mean from the tables by ideology and from Figure 3. It leaves out pairs in which both packages carry the same level of a policy, the default of the package that computes it, and the rerun reproduces it that way. Such pairs pull a marginal mean toward even odds. On that reading the salience table follows from Table S5 for all six policy areas, against three of six if Table S5 were the same kind of marginal mean as the others. It also brings back within the left-right range twelve of the thirteen pooled values that fall outside it. The caption does not say so.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2026-EnvPol-3">
+<header>
+<span class="id"><a href="#2026-EnvPol-3">2026-EnvPol-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Four slips in the published text.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>The sentence naming the method of correction for measurement error ends &quot;introduced by.&quot; with no citation, and the caption of Figure 1 has empty brackets where the citation belongs. The method is Clayton, Horiuchi and colleagues' (2023), as the caption of Figure 2 and the supplement say.</li>
+<li>The sentence on ethics approval still reads &quot;[REDACTED FOR PEER REVIEW]&quot; in place of the approving office.</li>
+<li>Note 4 repeats Note 1 word for word.</li>
+<li>The caption of Figure 2 has stray characters in &quot;each country sample analyzed independently&quot;.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2026-EnvPol-4">
+<header>
+<span class="id"><a href="#2026-EnvPol-4">2026-EnvPol-4</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>With current software, the country AMCEs reproduce but their standard errors come out larger.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the pooled results, and no direction. In the country tables, whether some intervals exclude zero depends on the software. Under the rerun's standard errors, 17 of the 150 country estimates whose printed intervals exclude zero have intervals that just reach it. One is Germany's estimate for requiring all new cars to be electric by 2035, which the Conclusion discusses: −0.08 printed, with an interval from −0.14 to −0.03, against −0.074 in the rerun, with an interval from −0.152 to 0.004. The estimate is negative either way.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Conclusion</p>
+<blockquote>
+<p>In Germany, a phase-out of gas-powered cars results in a reduction in support for the policy package.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Every country estimate in the supplement's Tables S2 to S4 is within 0.025 of the printed value, and none changes sign. The standard errors are larger in the rerun in every country, by 0.003 to 0.014 on average. In the pooled table the estimates and standard errors match, and six interval bounds differ by one unit in the last digit. The country tables were made with versions of the estimation and shrinkage packages that are not recorded, and the rerun used current ones. Which set of standard errors is right cannot be told from the files.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. Scripts 01 to 04 read the printed numbers and text only. Scripts 10 to 14 rerun the study's code on the survey data, which are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_internal_consistency.py</code></td><td>The printed numbers checked against each other, and the article's statements against the supplement's tables</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_ties_and_salience.py</code></td><td>Why the pooled marginal means do not give the salience table, while the marginal means by ideology do</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2026-EnvPol-1">2026-EnvPol-1</a></td></tr>
+<tr><td><code>03_correction_by_country.py</code></td><td>The size of the measurement-error correction in each country's estimates, against the printed marginal means</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_text_plan_and_labels.py</code></td><td>What the article and supplement say about which estimates are corrected, the pre-analysis plan against the paper, and small slips in the published text</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2026-EnvPol-1">2026-EnvPol-1</a>, <a class="id" href="#2026-EnvPol-3">2026-EnvPol-3</a></td></tr>
+<tr><td><code>10_original_patched.R</code></td><td>The study's analysis code with its folder paths replaced and a random seed added, run on the survey data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>11_floor.R</code></td><td>Respondents, choice tasks and ideology groups by country, and the completeness of every variable the tables use</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>12_key_numbers.R</code></td><td>Every number in the supplement's Tables S1 to S19 against the rerun</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2026-EnvPol-1">2026-EnvPol-1</a>, <a class="id" href="#2026-EnvPol-4">2026-EnvPol-4</a></td></tr>
+<tr><td><code>13_amce_ratios.R</code></td><td>Each printed AMCE against the same estimate without the correction for measurement error, by country</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2026-EnvPol-2">2026-EnvPol-2</a></td></tr>
+<tr><td><code>14_correction_mechanism.R</code></td><td>How the correction scales each estimate, what each country's reliability is extrapolated from, the United Kingdom beside the other countries, and the country tables' standard errors</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2026-EnvPol-1">2026-EnvPol-1</a>, <a class="id" href="#2026-EnvPol-2">2026-EnvPol-2</a>, <a class="id" href="#2026-EnvPol-4">2026-EnvPol-4</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><span class="prev"></span><a class="next" href="2026-GEP.html"><span class="dir">Next</span>2026-GEP. Public opinion and the political logic of international climate pledges</a></nav>
+</main>
+</body>
+</html>
+
