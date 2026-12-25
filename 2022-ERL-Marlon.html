@@ -177,16 +177,16 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
 <li><a href="#corrections">Corrections</a> (5)</li>
-<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper estimates sixteen climate opinions for every state and for each survey year from 2008 to 2020. It pools 23 national online surveys and fits one multilevel model with a time trend for each state, then weights the model's predictions to each state's population. It finds that the importance of global warming and the sense that it causes harm rose almost everywhere, most of all in Democratic-voting states, while support for climate policies moved by less than five points.</p>
-<p>The findings stand. Of the 252 numbers printed in the article, 182 match the saved estimates exactly or to rounding, including every cell of Table 2 and all but three cells of Table 1. Importance rose in every state from 2015 to 2020, by at least 5.6 points (Wyoming). Comparing 2008–2011 with 2018–2020, three of the four harm questions rose in every state, and the fourth in every state but Wyoming.</p>
-<p>What changes is how one validation and one paragraph should be read. The model's advantage over the earlier single-year estimates against four state telephone surveys rests on a step the paper does not report: each question's estimates were moved to the telephone surveys' own average before the error was computed. Done without using the surveys being scored, the two methods are about equally accurate <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a>. And the sentences on perceived personal harm in the past five years report the change in personal experience of global warming; personal harm rose by 3 to 6.5 points in the states named, not 12 to 13 <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>.</p>
-<p>Four further notes change no result: the sample size describes the survey files rather than the respondents the model uses <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a>; the ±6.87 points the paper calls a cross-validation error is the spread of its uncertainty runs <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>; three cells of Table 1 are wrong <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>; and several small slips are gathered in one note <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a>.</p>
-<p>This page lists 5 corrections (1 Moderate, 4 Minor); 1 clarity note.</p>
+<p>The paper estimates sixteen climate opinions for every state and for each survey year from 2008 to 2020. It pools 23 national online surveys and fits one multilevel model with a time trend for each state, then weights the model's predictions to each state's population. It finds that the importance of global warming and the sense that it causes harm rose in every state, most of all in Democratic-voting states, while support for climate policies moved by less than five points, rising in the more liberal states and stable elsewhere.</p>
+<p>The findings on beliefs and risk perceptions stand. Of the 252 numbers printed in the article, 182 match the saved estimates exactly or to rounding, including every cell of Table 2 and all but three cells of Table 1. Importance rose in every state from 2015 to 2020, by at least 5.6 points (Wyoming). Comparing 2008–2011 with 2018–2020, three of the four harm questions rose in every state, and the fourth in every state but Wyoming, where it fell by less than a point. Policy support moved by less than five points, as the paper says; it rose more in Democratic-voting states, but it rose in Republican-voting states too, by less, so &quot;stable elsewhere&quot; is sharper than the estimates <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a>.</p>
+<p>What changes is how one validation and one paragraph should be read. The model's advantage over the earlier single-year estimates against four state telephone surveys rests on a step the paper does not report: each question's estimates were moved to the telephone surveys' own average before the error was computed. With that step taken from the other states rather than the state being scored, or applied to both methods as the paper's figure 10 does, the two methods are about equally accurate <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a>. And the sentences on perceived personal harm in the past five years report the change in personal experience of global warming; personal harm rose by 3 to 6.5 points in the states named, not 12 to 13 <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>.</p>
+<p>Four further notes change no result: the sample size describes the survey files rather than the respondents the model uses <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>; the ±6.87 points the paper calls a cross-validation error is the spread of its uncertainty runs <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>; three cells of Table 1 are wrong <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a>; and several small slips are gathered in one note <a class="id" href="#2022-ERL-Marlon-7">2022-ERL-Marlon-7</a>.</p>
+<p>This page lists 5 corrections (1 Moderate, 4 Minor); 2 clarity notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -195,15 +195,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the completeness of the saved estimates by state, year and question, and the survey respondents by wave, year and state;</li>
 <li>the sample size in the text and Table A-3 against the survey files, and against the respondents the model uses;</li>
 <li>the model code against the methods section, the model equation and Table A-2;</li>
-<li>the three external validations and the comparison with the earlier single-year estimates, against their saved files;</li>
-<li>the summary of the uncertainty runs against the text and figure 8, and the code that produced the runs.</li>
+<li>the three external validations and the comparison with the earlier single-year estimates, against their saved files, and the errors printed in figure 10;</li>
+<li>the abstract's statement on policy support, against the change in the five policy items in Democratic- and Republican-voting states;</li>
+<li>the summary of the uncertainty runs against the text and figure 8, the code that produced the runs, and the number of runs saved.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
 <li>the models themselves, which were not rerun, either for the point estimates or for the uncertainty runs;</li>
 <li>the population tables used to weight the predictions to each state;</li>
 <li>the Climate Nexus and Bergquist and Warshaw source data, beyond the saved comparison files;</li>
-<li>the maps and figures point by point;</li>
+<li>the maps and figures point by point, apart from the errors printed in figure 10;</li>
+<li>the specification and fitting data of the model behind the earlier single-year estimates;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
@@ -213,10 +215,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a></span>
 <span class="sev sev-moderate">Moderate</span>
-<h3>The model beats the earlier estimates against the 2013 state telephone surveys only after its estimates are moved to those surveys' own averages, a step the paper does not report.</h3>
+<h3>The model's advantage over the earlier estimates against the 2013 state telephone surveys rests on an unreported step that sets each question's level from those same surveys.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How much weight to give one of the paper's three validations. The paper reports that the new model is 0.8 points more accurate than the earlier single-year estimates and within three points of the telephone surveys in every state. Both statements hold only after an adjustment that sets each question's level from the very surveys being scored. With the adjustment taken from the other states, the new model's average error is 2.39 points against 2.59 for the earlier estimates, about equal. Without any adjustment it is 6.10. No estimate in the paper changes.</p>
+<p>How much weight to give one of the paper's three validations. The paper reports that both methods came within three points of the telephone surveys in every state, and that the new model is 0.8 points more accurate than the earlier single-year estimates. The new model's estimates as produced are 4.9 to 7.5 points off by state. The printed 1.79 comes after each question's estimates were moved to the four telephone surveys' own average, a step the paper does not describe and the earlier estimates in the text did not receive. With the step taken from the other three states, the new model's error is 2.39 against 2.59; with it applied to both methods, as the paper's own figure 10 does, it is 1.79 against 1.89. Either way the two methods are about equally accurate. Nothing was miscomputed, and no estimate in the paper changes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Section 2.3</p>
 <blockquote>
@@ -224,8 +226,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The comparison covers eight questions in four states, 32 numbers. The earlier estimates came from a model that included telephone respondents and so could predict telephone answers directly; their average error is 2.59 points. The new model is fitted to online respondents only. Its estimates are lower than the telephone results in 28 of the 32 comparisons, and their average error is 6.10 points.</p>
-<p>Before computing the printed 1.79, each question's estimates were raised or lowered by the gap between the average of the four telephone results and the average of the four model estimates. The shifts run from −0.9 to 10.0 points. This removes, by construction, any difference in level on each question; what is left is how well the model ranks the four states. Taking each state's shift from the other three states instead gives 2.39. One shift for all questions gives 3.91.</p>
+<p>The comparison covers eight questions in four states, 32 numbers. The new model is fitted to online respondents only. Its estimates are lower than the telephone results in 28 of the 32 comparisons, and their average error is 6.10 points; that of the earlier estimates is 2.59. The study's code describes the earlier estimates as already adjusted for the difference between telephone and online answers; the files do not show how, or whether the four state surveys were among the data that model was fitted to.</p>
+<p>Before computing the printed 1.79, each question's estimates from the new model were raised or lowered by the gap between the average of the four telephone results and the average of the four model estimates. The shifts run from −0.9 to 10.0 points. This removes, by construction, any difference in level on each question; what is left is how well the model ranks the four states. A shift taken from all four surveys, including the one being scored, flatters the model. Taking each state's shift from the other three states instead gives 2.39; with four states this is exactly four-thirds of 1.79. The two bracket what an allowance fixed without the state being scored would plausibly give. Against the earlier estimates' 2.59, the new model is ahead by 0.8 points at the first and 0.2 at the second, where the difference over the 32 comparisons has a 95% interval from −0.4 to 0.8 and cannot be told from zero. With the shift from the other three states, three states are within three points and California is at 3.1. One shift for all questions gives 3.91.</p>
+<p>Figure 10 prints state errors for the earlier estimates of 2.12, 2.3, 1.12 and 2 points; the text's 2.59 corresponds to 2.7, 2.7, 2.3 and 2.6. The figure's values are exactly what the same per-question shift gives when it is applied to the earlier estimates as well, and its values for the new model are the shifted ones. The figure therefore compares both methods shifted, 1.89 against 1.79, while the text compares the earlier estimates unshifted with the new model shifted. The figure and the text describe different comparisons; neither has a wrong digit.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -236,9 +239,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </thead>
 <tbody>
 <tr>
-<td>Earlier single-year estimates</td>
+<td>Earlier single-year estimates (text)</td>
 <td>2.59</td>
 <td>2.3 to 2.7</td>
+</tr>
+<tr>
+<td>Earlier estimates, shift from all four states (figure 10)</td>
+<td>1.89</td>
+<td>1.1 to 2.3</td>
 </tr>
 <tr>
 <td>New model, as estimated</td>
@@ -248,17 +256,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr>
 <td>New model, shift from the other three states</td>
 <td>2.39</td>
-<td></td>
+<td>1.4 to 3.1</td>
 </tr>
 <tr>
-<td>New model, shift from the surveys being scored (printed)</td>
+<td>New model, shift from all four states (printed)</td>
 <td>1.79</td>
 <td>1.0 to 2.3</td>
 </tr>
 </tbody>
 </table></div>
 <p></p>
-<p>Telephone respondents may well answer differently from online ones, and some allowance for that is reasonable. The paper does not describe one, and the one used here draws on the benchmark itself. The model follows the differences between states closely: across the 32 comparisons its estimates correlate with the telephone results at 0.96, against 0.98 for the earlier estimates.</p>
+<p>Telephone respondents may well answer differently from online ones, and the pattern here looks like a difference in level rather than in states: the shifts differ by question, and across the 32 comparisons the model's estimates correlate with the telephone results at 0.96, against 0.98 for the earlier estimates. A constant for each question is a natural form for that allowance. What the paper leaves out is the step itself; that its level came from the surveys being scored; and that, in the text, only one of the two methods received it.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -343,14 +351,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2022-ERL-Marlon-3">
+<article class="entry" id="2022-ERL-Marlon-4">
 <header>
-<span class="id"><a href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a></span>
+<span class="id"><a href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>The sample size of 27,075 counts the survey respondents who carry a survey weight; the model is fitted to 26,473.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>The description of the sample. The paper's sample size and Table A-3 describe the survey files, not the respondents the model uses, of whom there are 1,306 fewer. No estimate changes.</p>
+<p>The description of the sample. The paper's sample size and Table A-3 describe the survey files, not the respondents the model uses: 602 fewer than the printed sample size, and 1,306 fewer than Table A-3's total. No estimate changes.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Section 2.1</p>
 <blockquote>
@@ -365,9 +373,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2022-ERL-Marlon-5">
+<article class="entry" id="2022-ERL-Marlon-6">
 <header>
-<span class="id"><a href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a></span>
+<span class="id"><a href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Table 1 prints three wrong values in its 2015–2020 column for all states.</h3>
 </header>
@@ -407,9 +415,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2022-ERL-Marlon-6">
+<article class="entry" id="2022-ERL-Marlon-7">
 <header>
-<span class="id"><a href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></span>
+<span class="id"><a href="#2022-ERL-Marlon-7">2022-ERL-Marlon-7</a></span>
 <span class="sev sev-minor">Minor</span>
 <h3>Six smaller slips, none of which changes a result.</h3>
 </header>
@@ -433,9 +441,86 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 
 <h2 id="clarity-notes">Clarity notes</h2>
 <p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
-<article class="entry" id="2022-ERL-Marlon-4">
+<article class="entry" id="2022-ERL-Marlon-3">
 <header>
-<span class="id"><a href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a></span>
+<span class="id"><a href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The abstract says policy support rose in the more liberal states and stayed stable elsewhere; it rose in both groups of states, more in the liberal ones.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the abstract. The direction holds: policy support rose more in the states that voted Democratic in 2020 than in those that voted Republican. But it also rose in the Republican-voting states, by less, and the rises in both groups are small. Nothing printed is wrong.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>Policy support, however, increased in more liberal states like California and New York, but remained stable elsewhere.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper groups states as Blue or Red by the 2020 presidential result (Table 1, figure A-1). Change from 2008–2011 to 2018–2020, the measure behind the paper's 2008–2020 comparisons, averaged over states, in points:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Policy item</th>
+<th>Blue states (26)</th>
+<th>Red states (25)</th>
+<th>California</th>
+<th>New York</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fund research into renewable energy</td>
+<td>1.5</td>
+<td>−0.9</td>
+<td>3.5</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>Regulate CO2 as a pollutant</td>
+<td>3.1</td>
+<td>2.3</td>
+<td>3.9</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>Congress should do more</td>
+<td>5.9</td>
+<td>2.9</td>
+<td>6.4</td>
+<td>6.8</td>
+</tr>
+<tr>
+<td>Governor should do more</td>
+<td>2.2</td>
+<td>2.1</td>
+<td>−1.2</td>
+<td>2.9</td>
+</tr>
+<tr>
+<td>Local officials should do more</td>
+<td>5.8</td>
+<td>3.9</td>
+<td>7.1</td>
+<td>8.3</td>
+</tr>
+<tr>
+<td>Mean of the five</td>
+<td>3.7</td>
+<td>2.1</td>
+<td>3.9</td>
+<td>4.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the mean of the five items, 21 of the 26 Blue states rose by three points or more, against 7 of the 25 Red states, and the ten largest rises are all in Blue states, Maryland first at 5.8. Red states range from −1.0 to 4.0. Measured instead from the single year 2008 to 2020, the mean of the five fell in every state, by less in Blue states. Read with the paper's own measure, the estimates support a larger rise in policy support in the more liberal states, not a rise there and stability elsewhere.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2022-ERL-Marlon-5">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
 <h3>The ±6.87 points the paper calls a cross-validation error is the average width of the spread of state estimates across its 1,000 uncertainty runs.</h3>
 </header>
@@ -448,7 +533,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Over all 9,792 estimates (51 states, 12 years, 16 questions), the half-width averages 6.87 points; for the human-caused question in 2014, the case in figure 8, it averages 7.21. No cross-validation of this model is among the study's code. The width is nearly the same in states with fewer than 100 respondents in all as in states with 1,000 or more (6.38 and 6.14 points).</p>
+<p>Over all 9,792 estimates (51 states, 12 years, 16 questions), the half-width averages 6.87 points; for the human-caused question in 2014, the case in figure 8, it averages 7.21. The saved file of runs holds 1,000 of them, one for each random seed. No cross-validation of this model is among the study's code. The width is nearly the same in states with fewer than 100 respondents in all as in states with 1,000 or more (6.38 and 6.14 points).</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -461,11 +546,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tbody>
 <tr><td><code>00_printed_numbers.R</code></td><td>Every number printed in the text, tables and captions, listed with the sentence around it</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_printed_vs_saved.R</code></td><td>Each printed number against the saved state estimates and validation tables</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>04_floor.R</code></td><td>Completeness of the saved estimates, and respondents by wave, year and state in the survey files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
-<tr><td><code>05_estimates_forensics.R</code></td><td>Table 1's five-year column, the personal-harm sentences, the counts in the prose, the Climate Nexus comparison, and the spread of the uncertainty runs</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>, <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>, <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
-<tr><td><code>06_sample_forensics.R</code></td><td>Which respondents the printed sample size and Table A-3 count, against the respondents the model uses</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a></td></tr>
-<tr><td><code>07_scripts_against_text.R</code></td><td>The model code against Table A-2, and the code for the uncertainty runs</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
+<tr><td><code>04_floor.R</code></td><td>Completeness of the saved estimates, and respondents by wave, year and state in the survey files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-7">2022-ERL-Marlon-7</a></td></tr>
+<tr><td><code>05_estimates_forensics.R</code></td><td>Table 1's five-year column, the personal-harm sentences, the counts in the prose, the Climate Nexus comparison, and the spread of the uncertainty runs</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>, <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a>, <a class="id" href="#2022-ERL-Marlon-7">2022-ERL-Marlon-7</a></td></tr>
+<tr><td><code>06_sample_forensics.R</code></td><td>Which respondents the printed sample size and Table A-3 count, against the respondents the model uses</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a></td></tr>
+<tr><td><code>07_scripts_against_text.R</code></td><td>The model code against Table A-2, and the code for the uncertainty runs</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>, <a class="id" href="#2022-ERL-Marlon-7">2022-ERL-Marlon-7</a></td></tr>
 <tr><td><code>08_srbi_mode_shift.R</code></td><td>How the error against the 2013 state telephone surveys is computed, with and without the adjustment applied to the model's estimates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a></td></tr>
+<tr><td><code>09_srbi_floor_and_figure10.R</code></td><td>The telephone-survey error with the adjustment taken from the other states, figure 10's printed errors against the ways they could arise, and what the files show of how the earlier estimates treated telephone answers</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a></td></tr>
+<tr><td><code>10_policy_change_by_state_colour.R</code></td><td>Change in the five policy items from 2008 to 2020 in Democratic- and Republican-voting states, and the number of uncertainty runs in the saved file</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a>, <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a></td></tr>
+<tr><td><code>11_sample_size_gaps.R</code></td><td>The gaps between the printed sample size, Table A-3 and the respondents the model uses</td><td><a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

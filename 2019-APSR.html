@@ -185,9 +185,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a survey of 101 chiefs of staff and legislative directors in US House and Senate offices, fielded in August 2016, who estimated public support in their Member's district or state for five policies. It compares those estimates with constituent opinion, asks what predicts the size of the gap, and reports two survey experiments with the same staffers.</p>
-<p>Nothing substantive in the paper changes. Its central findings stand: staffers misjudge constituent opinion on all five issues, their errors track their own views, and more contact with corporate and conservative groups goes with larger errors. Every regression table in the appendix and both survey experiments reproduce from the study's own analysis file.</p>
-<p>The paper's statement that staffer experience is unrelated to accuracy should be held less firmly: its own appendix tables show a small relationship in the expected direction (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>).</p>
-<p>The paper does not say which interest groups it uses for which issue. For two issues it uses economy-wide groups, a choice that works against its result: with those two issues set aside, the relationship is somewhat larger (<a class="id" href="#2019-APSR-3">2019-APSR-3</a>). The Introduction's paraphrase of the list experiment says more than the item asked (<a class="id" href="#2019-APSR-4">2019-APSR-4</a>).</p>
+<p>No printed estimate changes: every regression table in the appendix and both survey experiments reproduce from the study's own analysis file. What changes is how far to believe two of the paper's four explanations of staffers' errors.</p>
+<p>Two central findings stand: staffers misjudge constituent opinion on all five issues, and their estimates track their own views, a relationship that is about two fifths as large among staffers of the same party and still clear. Staffers with more contact with corporate and conservative groups do make larger errors, but this is mostly the gap between Republican and Democratic staffers and is slight within either party; the paper calls the correlation at best suggestive, and its evidence on interest groups rests on its two experiments (<a class="id" href="#2019-APSR-3">2019-APSR-3</a>). Of those, the list experiment's 45 percent is imprecise, as footnote 27 says, and one of the letters experiment's three outcomes is clearly distinguishable from zero.</p>
+<p>One statement does not hold as written: the paper says staffer experience is unrelated to accuracy in any policy domain, and its own appendix tables show a small relationship in the expected direction (<a class="id" href="#2019-APSR-1">2019-APSR-1</a>). Several sentences in the text and appendix misstate a detail; none changes a result (<a class="id" href="#2019-APSR-2">2019-APSR-2</a>). Two sentences of the Introduction say more about the experiments than the Results do (<a class="id" href="#2019-APSR-4">2019-APSR-4</a>).</p>
 <p>For anyone using the replication files: the posted data are altered by design to keep the staffers' answers confidential, as the posted ReadMe explains, so they reproduce the paper only approximately. Separately, the posted R script needs two lines changed before it runs (<a class="id" href="#2019-APSR-5">2019-APSR-5</a>).</p>
 
 <h2 id="what-was-examined">What was examined</h2>
@@ -199,6 +199,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>a formal test of the difference wherever the text compares issues or parties by eye;</li>
 <li>the supplementary appendix, Appendices A to Q: every regression table, the recruitment materials and the survey instrument against the paper's description and the coding of each variable, the balance table, the appendix figures, the list experiment's design checks, and the robustness check that drops extreme estimates;</li>
 <li>which interest groups build each contact measure, from the study's analysis code;</li>
+<li>the interest-group models and the own-views comparison with the staffer's party held constant, and within each party;</li>
 <li>the state opinion estimates against the district estimates for the same states;</li>
 <li>each place the paper cites a reference, read by an AI reader under my review against the cited work where a text of it could be reached.</li>
 </ul>
@@ -217,8 +218,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <article class="entry" id="2019-APSR-1">
 <header>
 <span class="id"><a href="#2019-APSR-1">2019-APSR-1</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>The paper says staffers' experience is unrelated to the accuracy of their estimates. The table of one-by-one comparisons it cites fits that reading; its own tables that hold other factors constant show a small relationship in the expected direction.</h3>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The paper says staffers' experience is unrelated to the accuracy of their estimates in any policy domain. The table of one-by-one comparisons it cites mostly fits that reading; its own tables that hold other factors constant show a small relationship in the expected direction.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>How to read the third of the paper's four explanations. When interest-group contact is held constant, the appendix tables, which reproduce exactly, show staffers with more years in their Member's office making somewhat smaller errors, by about half a point per year. The relationship appears in two of those three models and not in the third, and it is not consistent across issues or parties. The paper's other conclusions do not change.</p>
@@ -230,7 +231,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>Appendix Table 3 gives twenty slopes, each relating experience to the size of the error for one party on one issue. Two are distinguishable from zero, both for Democratic staffers on the minimum wage: −0.78 for years in the office (P 0.016) and −0.66 for years in Congress (P 0.038). The other eighteen have P values of 0.17 or more, and among Republicans the signs are mixed. Appendix I's summary, that experience is not &quot;consistently&quot; related to accuracy, fits this table.</p>
-<p>In the models of Appendix Table 4, which hold other factors constant, years in the office has coefficients of −0.46 (P 0.030) and −0.52 (P 0.028) in Models 1 and 2, which the table marks as significant, and −0.19 (P 0.37) in Model 3. In Appendix Table 5 the coefficient is negative for all five issues, and largest for gun checks (−1.15, standard error 0.36) and the minimum wage (−0.76, 0.36). A negative coefficient means a smaller error, the direction the paper's hypothesis predicts. The appendix text beside Table 4 says tenure was &quot;not related at statistically significant levels&quot;.</p>
+<p>In the models of Appendix Table 4, which hold other factors constant, years in the office has coefficients of −0.46 (P 0.030) and −0.52 (P 0.028) in Models 1 and 2, which the table marks as significant, and −0.19 (P 0.37) in Model 3. In Appendix Table 5 the coefficient is negative for all five issues, and largest for gun checks (−1.15, standard error 0.36) and the minimum wage (−0.76, 0.36). A negative coefficient means a smaller error, the direction the paper's hypothesis predicts. The appendix text beside Table 4 says that neither re-election pressure &quot;nor staffer tenure in an office was related at statistically significant levels to staffer accuracy&quot;, beside a table that marks the tenure coefficient as significant in two of its three models.</p>
 </div>
 <div class="part"><p class="lab">Corrected passage</p>
 <blockquote class="fixed">
@@ -252,12 +253,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>The Results rank the five issues by how closely staffers' estimates track district opinion, with the minimum wage first. By correlation the order is the Affordable Care Act (0.66), carbon limits (0.62), the minimum wage (0.54), gun checks (0.43) and infrastructure (0.25). The printed order is that of the regression slope.</li>
+<li>The Results rank the five issues by how closely staffers' estimates track district opinion, with the minimum wage first. The ranking is by regression slope, which the paper calls a correlation throughout. By correlation coefficient the order is the Affordable Care Act (0.66), carbon limits (0.62), the minimum wage (0.54), gun checks (0.43) and infrastructure (0.25).</li>
 <li>The text says staffers in places with stronger unions were more accurate &quot;along all five dimensions&quot;. It is four of the five: the slope for the Affordable Care Act is positive and indistinguishable from zero.</li>
-<li>Footnote 20 describes the check that drops extreme estimates as dropping a staffer with an extreme estimate on any policy. Appendix Q drops them issue by issue. On the footnote's rule the infrastructure correlation falls from 0.25 to 0.12 and the other four hardly move.</li>
 <li>The fitted lines drawn in Figures 5 and 7 use only the points inside each panel's plotted range, so they are somewhat flatter than the relationships the text describes; in one panel of Figure 5 the line rests on 16 of 31 staffers. The text's statements hold on all respondents.</li>
 <li>In Figure 1 the rows labelled Member Seniority and Member in Leadership carry each other's estimates.</li>
 <li>The sentence on Figure 6 names infrastructure as the issue where staffers' own views make the smallest difference, 17 points. That is the minimum wage; infrastructure is 21 points.</li>
+<li>The Results say &quot;nearly every Republican staffer over-estimated support for repeal&quot; of the Affordable Care Act. It is 78 percent.</li>
 <li>Appendix C's column headed &quot;Whole sample&quot; holds the staffers who did not respond.</li>
 <li>The captions of Appendix Tables 2 and 3 call their entries correlation coefficients; they are regression slopes. The paragraph introducing Table 2, on re-election margins, says &quot;staffer experience&quot;.</li>
 </ul>
@@ -273,18 +274,89 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-APSR-3">2019-APSR-3</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The paper does not say which interest groups it uses for which issue. For the Affordable Care Act and infrastructure it uses economy-wide stand-ins, a choice that works against its result: without those two issues the relationship with staffers' errors is larger.</h3>
+<h3>The link between interest-group contact and staffers' errors is mostly the difference between the two parties. Among staffers of the same party it is about a sixth of its printed size and not distinguishable from zero.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read the interest-group result. It holds as published. The design behind it was conservative, and an exploratory reading the paper does not report is somewhat stronger.</p>
+<p>How far to read the observational interest-group result. The abstract's sentence is true as a description: staffers who rely more on conservative and business groups misjudge more. Those staffers are overwhelmingly Republican, and Republican staffers' errors are larger on four of five issues. Comparing staffers of the same party on the same issue, the relationship is about a sixth as large and cannot be distinguished from zero. The contributions measure falls similarly; union density keeps about two fifths of its size. The paper calls these correlations &quot;at best suggestive&quot; and rests its causal claim on two experiments, which are unaffected. Nothing printed is miscomputed.</p>
 </div>
-<div class="part"><p class="lab">The paper says · Results, interest groups</p>
+<div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
-<p>We average and sum standardized versions of these measures across multiple interest groups involved in each of the five policy domains.</p>
+<p>Staffers who rely more heavily on conservative and business interest groups for policy information have more skewed perceptions of constituent opinion.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Footnote 23 lists twelve groups without assigning them to issues. The study's analysis code assigns them as follows:</p>
+<p>The index of contact with mass-based groups minus corporate and conservative groups correlates 0.89 with being a Democratic staffer, and the two parties' staffers err by different amounts:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mean error, in points</th>
+<th>Democratic staffers</th>
+<th>Republican staffers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gun checks</td>
+<td>13.1</td>
+<td>49.1</td>
+</tr>
+<tr>
+<td>Carbon limits</td>
+<td>12.6</td>
+<td>31.0</td>
+</tr>
+<tr>
+<td>Infrastructure</td>
+<td>12.0</td>
+<td>28.0</td>
+</tr>
+<tr>
+<td>Minimum wage</td>
+<td>10.9</td>
+<td>23.9</td>
+</tr>
+<tr>
+<td>Repeal of the Affordable Care Act</td>
+<td>23.5</td>
+<td>12.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>The paper compares the parties separately when it tests electoral pressure and experience (Appendix Tables 2 and 3). Its interest-group models pool them. With party held constant:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>As printed (standard error)</th>
+<th>With party held constant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Figure 7, top left: contact index, staffer-issue pairs</td>
+<td>−3.55 (0.62)</td>
+<td>−0.61 (1.01)</td>
+</tr>
+<tr>
+<td>Appendix Table 4, Model 1: contact index</td>
+<td>−4.11 (0.73)</td>
+<td>0.13 (2.07)</td>
+</tr>
+<tr>
+<td>Appendix Table 4, Model 2: corporate contributions</td>
+<td>7.64 (2.45)</td>
+<td>1.49 (2.79)</td>
+</tr>
+<tr>
+<td>Appendix Table 4, Model 3: union density</td>
+<td>−0.52 (0.14)</td>
+<td>−0.21 (0.10)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row compares staffers of the same party on the same issue; the other three add party to the paper's model. Within each party the sign is as the paper reports on carbon limits (−3.1 among Democratic staffers, −4.2 among Republican), on infrastructure (−3.8, −3.3) and, among Democratic staffers, on gun checks (−3.7); it is reversed on the minimum wage and on repeal of the Affordable Care Act.</p>
+<p>This does not show that contact with interest groups has no effect. The index and party move so closely together that the within-party estimate is imprecise: its interval reaches about −2.6, some seven tenths of the printed slope. Nor does it show that party is the cause: which groups a staffer hears from may be part of what party means. It shows that the observational result does not separate the two.</p>
+<p>The paper also does not say which groups build the index for each issue. Footnote 23 lists twelve groups without assigning them. The study's analysis code assigns them as follows:</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -321,35 +393,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </tr>
 </tbody>
 </table></div>
-<p>The survey asked about no health-care group and no mass-based group on infrastructure, so the groups for those two issues are economy-wide ones. The paper's account of the issues fits the choice: it says the Chamber of Commerce backed the infrastructure bill, and that health-industry interests on repeal are mixed.</p>
-<p>On the Affordable Care Act the coefficient runs the other way, as Appendix Table 5 reports and Appendix L notes, so that issue pulls the pooled estimate towards zero. Slopes fitted on staffer-issue pairs:</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th></th>
-<th>Figure 7, top left (pairs)</th>
-<th>Table 4, Model 1 (standard error)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>As published, five issues</td>
-<td>−3.55 (404)</td>
-<td>−4.11 (0.73)</td>
-</tr>
-<tr>
-<td>Without the Affordable Care Act</td>
-<td>−5.27 (323)</td>
-<td>−4.26 (0.69)</td>
-</tr>
-<tr>
-<td>Without the Affordable Care Act and infrastructure</td>
-<td>−5.63 (241)</td>
-<td>−4.37 (0.71)</td>
-</tr>
-</tbody>
-</table></div>
-<p>This is exploratory. It is not a specification the paper set out, and the Table 4 estimates differ by less than their standard errors.</p>
+<p>The survey asked about no health-care group and no mass-based group on infrastructure, so the groups for those two issues are economy-wide ones. On the Affordable Care Act the coefficient runs the other way, as Appendix Table 5 reports and Appendix L notes; the main text's summary of the result does not mention the exception. Repeal is the one issue on which Democratic staffers' errors are the larger, so an index that tracks party reverses there.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -359,14 +403,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-APSR-4">2019-APSR-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The Introduction's paraphrase of the list experiment says more than the item asked. The experiment reproduces as printed.</h3>
+<h3>Two sentences of the Introduction say more about the experiments than the Results do. Both experiments reproduce as printed.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How to read one sentence of the Introduction. The 45 percent measures staffers who developed a new perspective about a policy after speaking with a group that had given to their Member. The Introduction describes it as having changed their opinion about legislation after a group gave a contribution. The Results section words the item exactly.</p>
+<p>How to read two sentences of the Introduction. The 45 percent measures staffers who developed a new perspective about a policy after speaking with a group that had given to their Member. The Introduction describes it as having changed their opinion about legislation after a group gave a contribution; the Results section words the item exactly. The Introduction also says the two experiments give &quot;credible causal evidence for interest groups' role in explaining the opinion-representation gap&quot;. Neither experiment measures the accuracy of staffers' estimates: the first measures whether staffers report a new perspective after contact with a group that had given to their Member, and the second how letters from constituents, citizens' associations or a company's employees move staffers' views and their sense of constituent opinion. The Results describe the first as suggesting &quot;a potential mechanism&quot; for the observational correlations.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Introduction</p>
 <blockquote>
-<p>Using a list experiment, we find that about 45% of senior legislative staffers report having changed their opinion about legislation after a group gave their Member a campaign contribution.</p>
+<p>We present results from two survey experiments embedded in the legislative staffer survey that provide credible causal evidence for interest groups' role in explaining the opinion-representation gap. Using a list experiment, we find that about 45% of senior legislative staffers report having changed their opinion about legislation after a group gave their Member a campaign contribution.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
@@ -410,6 +454,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>06_appendix.R</code></td><td>Each part of the supplementary appendix, Appendices A to Q, checked on the study's own analysis file, and the interest-group measure under each reading of how it is built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-1">2019-APSR-1</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>07_state_values_and_group_measure.R</code></td><td>The state opinion estimates against the district estimates for the same states, and which interest groups build each contact measure</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a>, <a class="id" href="#2019-APSR-5">2019-APSR-5</a></td></tr>
 <tr><td><code>08_citations.py</code></td><td>The tally of the reading of each place the paper cites a reference</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>09_group_measure_by_party.R</code></td><td>The interest-group models with the staffer's party held constant, and within each party</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2019-APSR-2">2019-APSR-2</a>, <a class="id" href="#2019-APSR-3">2019-APSR-3</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
