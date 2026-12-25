@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2015-NCC · Geographic variation in opinions on climate change at state and local scales in the USA</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2017-ClimChange.html" title="The spatial distribution of Republican and Democratic climate opinions at state and local scales">&larr; 2017-ClimChange</a><a href="index.html">All papers</a><a class="next" href="2025-ClimateGovernance.html" title="The illusion of "apolitical" climate policy">2025-ClimateGovernance &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2015-NCC</p>
+<h1>Geographic variation in opinions on climate change at state and local scales in the USA</h1>
+<p class="cite">Peter D. Howe, Matto Mildenberger, Jennifer R. Marlon and Anthony Leiserowitz (2015). <em>Nature Climate Change</em> 5: 596–603.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1038/nclimate2583">10.1038/nclimate2583</a></dd>
+<dt>Audited edition</dt><dd>Published article, with the manuscript-stage copy of its supplementary information; 8 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>1e353db9ed94d98912a1a2aea9b1f63f45adf87995bca773d93552690c5b4746</code></dd>
+<dt>Data and code</dt><dd>The study's own survey files, census tables, scripts and saved estimate tables</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper estimates, for 2013, the share of American adults holding seven opinions about global warming in every state, congressional district, county and metropolitan area. It pools national surveys fielded from 2008 to 2013, 12,061 respondents in all, in a multilevel regression with poststratification to census counts, and checks the estimates against independent surveys in four states and two metropolitan areas. It finds that opinion varies widely within the country and within states.</p>
+<p>The estimates hold. The state estimates of all seven questions reproduce from the survey files to within a thousandth of a point, and the census frame rebuilt from the census tables equals the one used in every state and district. Every state and county number in the text and all twenty names in Table 1 match the saved tables. District estimates of six of the seven questions reproduce to within about a tenth of a point at the median. In the supplement, the estimate tables, the national averages on the county maps and the internal cross-validation figures match the study's files. Nothing substantive in the paper changes.</p>
+<p>What does not hold as printed is one sentence of margins of error. The state and county figures are averages of saved intervals that the model run does not regenerate; refitted as specified, state margins average about ±3.5 points rather than ±5, and the district figure has no computation behind it among the saved results (<a class="id" href="#2015-NCC-1">2015-NCC-1</a>). For the seven states with a single district, the state and district tables give different estimates for the same people, by up to 6.6 points (<a class="id" href="#2015-NCC-2">2015-NCC-2</a>). The district estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts (<a class="id" href="#2015-NCC-3">2015-NCC-3</a>). Three small slips are gathered in one note (<a class="id" href="#2015-NCC-4">2015-NCC-4</a>).</p>
+<p>For anyone using the estimates: take each level from its own table, and for a state with one district, or the District of Columbia, expect the tables to disagree.</p>
+<p>This page has four notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the survey files of 2014 and 2015, wave by wave, against the article's account of its data;</li>
+<li>the completeness of every model variable by wave and state, the model samples, and the census frame;</li>
+<li>the seven state models and the seven district models, refitted from the study's scripts, against the saved tables;</li>
+<li>the saved state intervals, and the margins of error printed in the text;</li>
+<li>every number in the text and Table 1 against the saved tables;</li>
+<li>the external-validation summary against the study's validation results;</li>
+<li>agreement between the state, district and county tables;</li>
+<li>the supplementary information, in its manuscript-stage copy of December 2014: question wording and coding, the model equations, the state dot plots, the validation figure, the cross-validation figures and numbers, the CCES comparison, and the county maps' averages and legends.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the county and metropolitan-area models, which were not refitted;</li>
+<li>the placing of respondents in counties and metropolitan areas;</li>
+<li>the maps and figures as drawn, and the cross-validation simulations behind Figure 5;</li>
+<li>the CCES comparison, whose data are not among the files on hand;</li>
+<li>the validation surveys' own samples and weights;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2015-NCC-1">
+<header>
+<span class="id"><a href="#2015-NCC-1">2015-NCC-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The margins of error printed for state and county estimates are averages of saved intervals that the model run does not regenerate. Refitted as specified, state margins average about ±3.5 points, not ±5, and the district margin has no computation behind it.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The precision a reader attaches to the estimates. No estimate changes, and no claim rests on these margins. The paper's case for accuracy rests on its validation against independent surveys, which does not use them. At the state level the printed margin is wider than the one the model gives, so it errs on the side of caution.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Introduction</p>
+<blockquote>
+<p>Bootstrap margins of error based on 95% confidence intervals average ±5% points for the state-level models, ±7% points for congressional district-level models, and ±8% points for the county-level models.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The ±5 and ±8 are the averages, over the seven questions, of the half-widths of the 95 percent intervals in the saved state and county tables: 5.37 and 8.07 points. Those intervals are not bootstrap intervals. They are simulated from the fitted model, by drawing its coefficients 199 times; the supplement says 999.</p>
+<p>With the state models refitted, the point estimates reproduce, but the intervals come out narrower for six of the seven questions:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Saved interval, median width (points)</th>
+<th>Refitted, median width (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Global warming is happening</td>
+<td>7.6</td>
+<td>5.4</td>
+</tr>
+<tr>
+<td>Mostly caused by humans</td>
+<td>7.5</td>
+<td>5.2</td>
+</tr>
+<tr>
+<td>Most scientists think it is happening</td>
+<td>8.2</td>
+<td>8.3</td>
+</tr>
+<tr>
+<td>Worried</td>
+<td>12.8</td>
+<td>6.6</td>
+</tr>
+<tr>
+<td>Will harm people in the US</td>
+<td>10.5</td>
+<td>5.4</td>
+</tr>
+<tr>
+<td>Regulate CO2 as a pollutant</td>
+<td>15.5</td>
+<td>5.2</td>
+</tr>
+<tr>
+<td>Require renewable electricity</td>
+<td>10.6</td>
+<td>8.5</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>Averaged as the article averages them, the refitted state margins come to 3.50 points; with 999 draws and another starting seed, 3.53. Drawing the coefficients independently of one another gives margins averaging 12.8 points. The saved intervals lie between, and the files on hand do not show how they were made.</p>
+<p>The district estimates were computed without simulation, and the saved district tables carry no intervals, so nothing among the saved results produces the ±7. The county intervals were not refitted.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2015-NCC-4">
+<header>
+<span class="id"><a href="#2015-NCC-4">2015-NCC-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Three small slips, in the validation summary, a count of population types and the range of county estimates, change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Over the eleven questions of Figure 4, the study's validation results give a mean absolute difference of 2.7 points (s.d. 1.5) for the four states and 3.8 (2.9) for the two metropolitan areas, where the text prints 2.9 (1.5) and 3.6 (2.9). The printed metropolitan figure is the one over twelve questions, the twelfth not shown in Figure 4. Either way the model is within a few points of the independent surveys.</li>
+<li>The Methods give 13,952 population types for the district model, which is 32 types in 436 districts. The district frame has 435 districts and 13,920 types.</li>
+<li>The abstract and Results give county estimates of belief that global warming is happening as ranging from 43 to 80 percent, the highest in New York County. The paper's 3,143 counties include the District of Columbia, whose county estimate is 84.1 percent.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2015-NCC-2">
+<header>
+<span class="id"><a href="#2015-NCC-2">2015-NCC-2</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>For the seven states with a single district, and for the District of Columbia, the tables give two estimates for the same people, which differ by a median of 2 points and by up to 6.6.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to use the tables. The paper fits a separate model at each level and says nothing about whether the levels agree, so no statement in it is wrong. A reader who looks up Vermont, Alaska or Wyoming in both the state and the district tables will find two numbers.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Alaska, Delaware, Montana, North Dakota, South Dakota, Vermont and Wyoming each form one congressional district. Across the seven questions, the district estimate minus the state estimate has a median size of 2.1 points, and 25 of the 49 pairs differ by more than 2. The largest: belief that most scientists think global warming is happening, Vermont, 50.3 percent in the state table and 43.7 in the district table; support for a renewable electricity standard, Alaska, 46.5 and 52.6. The District of Columbia is both a state and a county-equivalent; its county estimates are 0.8 to 3.3 points above its state estimates, 84.1 against 81.4 percent for belief that global warming is happening.</p>
+<p>The census counts behind each pair are identical. The whole difference comes from the two models. The district model measures carbon emissions as the district's total, where the state model uses emissions per person, and measures the 2008 vote as the Democratic share of the two-party vote, where the state model uses the Democratic share of all votes; it also has an effect for each district that the state model lacks. The supplement describes the district model's variables as identical to the state model's.</p>
+<p>Elsewhere the levels agree more closely. The population-weighted average of a state's districts differs from the state estimate by a median of 0.7 points (largest 5.9), and the average of its counties by 0.6 points (largest 5.7).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2015-NCC-3">
+<header>
+<span class="id"><a href="#2015-NCC-3">2015-NCC-3</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>The district estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts. The other six questions do.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the paper, which reports no district result for this question. The difference concerns the saved table for anyone using it.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Refitted from the same files, the district estimates of belief that most scientists think global warming is happening differ from the saved ones by a median of 0.69 points and by up to 2.44. The state estimates of the same question reproduce exactly. Almost all of the difference, 99 percent of its variance, is a shift common to every district in a state, and the refitted estimates are a little less spread out than the saved ones. That places the difference in the model's state effects rather than in district boundaries or district covariates. Every alternative fit tried, with three optimizers, a longer run, the fast approximation and different starting values, reaches the same fit and the same difference.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>03_printed_vs_saved.R</code></td><td>Every number printed in the text and Table 1 against the saved estimate tables</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-1">2015-NCC-1</a></td></tr>
+<tr><td><code>04_survey_versions.R</code></td><td>Respondents by survey wave in each version of the survey file</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_dataprep_patched.R</code></td><td>The study's data-preparation script for the state models, changed only so that it runs here</td><td></td></tr>
+<tr><td><code>06_floor.R</code></td><td>Completeness of every model variable by wave and state, model sample sizes, and the census frame against the saved counts</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>07_state_models.R</code></td><td>The seven state models refitted as the model-run script specifies, against the saved state tables</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
+<tr><td><code>08_district_models.R</code></td><td>The seven district models refitted, against the saved district tables, and the states with a single district</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-2">2015-NCC-2</a>, <a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
+<tr><td><code>09_interval_forensics.R</code></td><td>The saved state intervals against intervals simulated four ways from the refitted models</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-1">2015-NCC-1</a></td></tr>
+<tr><td><code>10_survey_count.R</code></td><td>How the survey file's waves relate to the number of surveys the article gives</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>11_supplement_and_validation.R</code></td><td>The supplement's maps, counts and cross-validation figures, and the external-validation summary</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-4">2015-NCC-4</a></td></tr>
+<tr><td><code>12_district_consensus.R</code></td><td>The pattern of the differences between saved and refitted district estimates</td><td><a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
+<tr><td><code>13_district_consensus_fits.R</code></td><td>Alternative fits of the district model for belief in the scientific consensus</td><td><a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
+<tr><td><code>14_levels.R</code></td><td>State estimates against the averages of their districts and counties</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-2">2015-NCC-2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2017-ClimChange.html"><span class="dir">Previous</span>2017-ClimChange. The spatial distribution of Republican and Democratic climate opinions at state and local scales</a><a class="next" href="2025-ClimateGovernance.html"><span class="dir">Next</span>2025-ClimateGovernance. The illusion of "apolitical" climate policy</a></nav>
+</main>
+</body>
+</html>
+
