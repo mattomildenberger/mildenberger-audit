@@ -185,6 +185,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>The paper is a reply to Sovacool and colleagues (2020), who concluded from two cross-sections of countries that national nuclear shares do not go with lower carbon dioxide emissions per person while renewable shares do. Re-analysing their data and a panel of countries followed over time, the paper finds both associated with lower emissions.</p>
 <p>That answer holds: every nuclear and every renewable estimate the paper prints is negative, and in the panel the nuclear estimate has P below 0.05 in 15 of 18 models. Nothing substantive in the paper changes. Table 1 is not built as the text describes, though built as described it gives nearly the same result (<a class="id" href="#2022-NatEnergy-Fell-1">2022-NatEnergy-Fell-1</a>). The claim that the two sources go with nearly equal reductions holds in some models only; in the panel the renewable estimate is always the larger (<a class="id" href="#2022-NatEnergy-Fell-2">2022-NatEnergy-Fell-2</a>).</p>
 <p>These notes do not support the original's conclusion that nuclear power does not go with lower emissions. Nor do they support its claim that renewables are the more effective, which rested on one estimate being significant and the other not; the panel's larger renewable estimates are on a different outcome from the original's.</p>
+<p>The original authors' published rejoinder makes four points of fact about this paper, and each agrees with what these checks show. Table 1 gives the original's result again: its full-sample columns are the original's own variables (<a class="id" href="#2022-NatEnergy-Fell-1">2022-NatEnergy-Fell-1</a>). In those four full samples nuclear is significant at the 10 percent level once, and renewables every time; in the four samples limited to countries above US$2,000 a head, nuclear is significant every time. That limit is a choice this paper makes and gives a reason for. And the panel's outcomes are not the original's (<a class="id" href="#2022-NatEnergy-Fell-4">2022-NatEnergy-Fell-4</a>). The rejoinder accepts that in the panel more nuclear generation goes with lower emissions from electricity and heat.</p>
 <p>This page has five notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
@@ -197,14 +198,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>every significance star, and each comparison of nuclear with renewables, tested formally;</li>
 <li>how the panel codes renewable generation where the source has no value;</li>
 <li>Figure 1's sensitivity analysis and labels;</li>
-<li>the log and inverse hyperbolic sine results, reconstructed from the paper's description.</li>
+<li>the log and inverse hyperbolic sine results, reconstructed from the paper's description;</li>
+<li>the first page of the original authors' published rejoinder (Nature Energy 7: 30–31, 2022), its statements about this paper set against these checks.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the original authors' published rejoinder to this paper (Nature Energy 7: 30–31, 2022);</li>
-<li>column 6 recomputed: the files hold no series of emissions from all fuel combustion;</li>
+<li>column 6 recomputed: the paper's files do not hold its outcome, emissions from all fuel combustion, and no public series tried reproduces the column;</li>
+<li>the second page of the original authors' rejoinder;</li>
 <li>the typeset original against its accepted manuscript;</li>
-<li>the original's crowding-out argument, which the paper does not test;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
@@ -379,6 +380,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>16_further_checks.R</code></td><td>Nuclear against renewables with standard errors clustered by country in every panel column; column 6's nuclear estimate on a t distribution with one fewer degree of freedom than countries; the fixed-effects intensity model without the renewable share; a confounder 55 times as strong as GDP in shares of remaining variation; the original study's renewable estimates in the 30 nuclear countries; Table 1's full renewable-country columns</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-NatEnergy-Fell-2">2022-NatEnergy-Fell-2</a></td></tr>
 <tr><td><code>17_worldbank_fetch.py</code></td><td>The World Bank's public yearly series for nuclear and renewable shares of electricity, GDP per capita and emissions per person, 1990 to 2014, in ten archived versions of its database and the current one</td><td></td></tr>
 <tr><td><code>18_table1_whole_timeframe.R</code></td><td>Which version of those series reproduces the original study's posted variables; Table 1 run on averages over each whole timeframe, with variants by version and by completeness of countries' years; nuclear against renewables in those columns</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-NatEnergy-Fell-1">2022-NatEnergy-Fell-1</a></td></tr>
+<tr><td><code>19_worldbank_fetch_fuel.py</code></td><td>Fetches the World Bank's archived series of total and sectoral carbon dioxide emissions</td><td></td></tr>
+<tr><td><code>20_column6_candidates.R</code></td><td>Column 6 of Tables 2 to 4 refitted with three public candidates for its outcome, against the printed cells</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
