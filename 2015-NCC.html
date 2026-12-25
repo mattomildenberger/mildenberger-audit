@@ -184,9 +184,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper estimates, for 2013, the share of American adults holding seven opinions about global warming in every state, congressional district, county and metropolitan area. It pools national surveys fielded from 2008 to 2013, 12,061 respondents in all, in a multilevel regression with poststratification to census counts, and checks the estimates against independent surveys in four states and two metropolitan areas. It finds that opinion varies widely within the country and within states.</p>
-<p>The estimates hold. The state estimates of all seven questions reproduce from the survey files to within a thousandth of a point, and the census frame rebuilt from the census tables equals the one used in every state and district. Every state and county number in the text and all twenty names in Table 1 match the saved tables. District estimates of six of the seven questions reproduce to within about a tenth of a point at the median. In the supplement, the estimate tables, the national averages on the county maps and the internal cross-validation figures match the study's files. Nothing substantive in the paper changes.</p>
-<p>What does not hold as printed is one sentence of margins of error. The state and county figures are averages of saved intervals that the model run does not regenerate; refitted as specified, state margins average about ±3.5 points rather than ±5, and the district figure has no computation behind it among the saved results (<a class="id" href="#2015-NCC-1">2015-NCC-1</a>). For the seven states with a single district, the state and district tables give different estimates for the same people, by up to 6.6 points (<a class="id" href="#2015-NCC-2">2015-NCC-2</a>). The district estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts (<a class="id" href="#2015-NCC-3">2015-NCC-3</a>). Three small slips are gathered in one note (<a class="id" href="#2015-NCC-4">2015-NCC-4</a>).</p>
-<p>For anyone using the estimates: take each level from its own table, and for a state with one district, or the District of Columbia, expect the tables to disagree.</p>
+<p>The estimates hold. The state estimates of all seven questions reproduce from the survey files to within a thousandth of a point, and the census frame rebuilt from the census tables equals the one used in every state and district. Every state and county number in the text and all twenty names in Table 1 match the saved tables. District estimates of six of the seven questions reproduce to within about a tenth of a point at the median, and county estimates of the same six to within a point in 99 percent of counties; the metropolitan estimates are, as the supplement describes, built up from the counties. In the supplement, the estimate tables, the national averages on the county maps and the internal cross-validation figures match the study's files. Nothing substantive in the paper changes.</p>
+<p>What does not hold as printed is one sentence of margins of error. The state figure is an average of saved intervals that the model run does not regenerate; refitted as specified, state margins average about ±3.5 points rather than ±5. The county figure regenerates, and the district figure has no computation behind it among the saved results (<a class="id" href="#2015-NCC-1">2015-NCC-1</a>). For the seven states with a single district, the state and district tables give different estimates for the same people, by up to 6.6 points (<a class="id" href="#2015-NCC-2">2015-NCC-2</a>). The district and county estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts and in about three counties in ten (<a class="id" href="#2015-NCC-3">2015-NCC-3</a>). Small slips are gathered in one note, among them a county correlation with the Cooperative Congressional Election Study that is 0.72 with the published estimates, not 0.80 (<a class="id" href="#2015-NCC-4">2015-NCC-4</a>).</p>
+<p>For anyone using the estimates: take each level from its own table; for a state with one district, or the District of Columbia, expect the tables to disagree; and skip five Alaska entries of the county table, which hold the national average rather than an estimate.</p>
 <p>This page has four notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
@@ -195,6 +195,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the survey files of 2014 and 2015, wave by wave, against the article's account of its data;</li>
 <li>the completeness of every model variable by wave and state, the model samples, and the census frame;</li>
 <li>the seven state models and the seven district models, refitted from the study's scripts, against the saved tables;</li>
+<li>the seven county and metropolitan-area models and the placing of respondents in counties and metropolitan areas, refitted from the study's scripts, against the saved tables, and the county intervals for one question;</li>
+<li>the saved metropolitan tables against the supplement's account of them as aggregations of counties, the county entries the county model cannot estimate, and the printed county and metropolitan results from the refitted estimates;</li>
+<li>the comparison with the Cooperative Congressional Election Study, from the study's script, against the supplement's numbers and its Figure 8 as drawn;</li>
 <li>the saved state intervals, and the margins of error printed in the text;</li>
 <li>every number in the text and Table 1 against the saved tables;</li>
 <li>the external-validation summary against the study's validation results;</li>
@@ -203,10 +206,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the county and metropolitan-area models, which were not refitted;</li>
-<li>the placing of respondents in counties and metropolitan areas;</li>
-<li>the maps and figures as drawn, and the cross-validation simulations behind Figure 5;</li>
-<li>the CCES comparison, whose data are not among the files on hand;</li>
+<li>the maps and figures as drawn, other than the supplement's Figure 8, and the cross-validation simulations behind Figure 5;</li>
 <li>the validation surveys' own samples and weights;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
@@ -217,7 +217,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2015-NCC-1">2015-NCC-1</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>The margins of error printed for state and county estimates are averages of saved intervals that the model run does not regenerate. Refitted as specified, state margins average about ±3.5 points, not ±5, and the district margin has no computation behind it.</h3>
+<h3>The margin of error printed for state estimates is an average of saved intervals that the model run does not regenerate. Refitted as specified, state margins average about ±3.5 points, not ±5, and the district margin has no computation behind it.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>The precision a reader attaches to the estimates. No estimate changes, and no claim rests on these margins. The paper's case for accuracy rests on its validation against independent surveys, which does not use them. At the state level the printed margin is wider than the one the model gives, so it errs on the side of caution.</p>
@@ -278,7 +278,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </table></div>
 <p></p>
 <p>Averaged as the article averages them, the refitted state margins come to 3.50 points; with 999 draws and another starting seed, 3.53. Drawing the coefficients independently of one another gives margins averaging 12.8 points. The saved intervals lie between, and the files on hand do not show how they were made.</p>
-<p>The district estimates were computed without simulation, and the saved district tables carry no intervals, so nothing among the saved results produces the ±7. The county intervals were not refitted.</p>
+<p>The district estimates were computed without simulation, and the saved district tables carry no intervals, so nothing among the saved results produces the ±7.</p>
+<p>The county intervals regenerate. Refitted as specified, with 199 draws, the county intervals for belief that global warming is happening have a mean half-width of 9.35 points, against 9.38 in the saved table, so the ±8 stands as the average of the saved county intervals. Like the state intervals, they are simulated from the model, not bootstrapped.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -288,16 +289,18 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2015-NCC-4">2015-NCC-4</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Three small slips, in the validation summary, a count of population types and the range of county estimates, change no result.</h3>
+<h3>Small slips in the validation summary, the comparison with the CCES, a count of population types, the range of county estimates and five entries of the county table change no result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on. Only the first item touches the estimates: the printed validation differences are 2.9 and 3.6 where the study's results give 2.7 and 3.8, and either way the model is within a few points of the independent surveys. The second is a count in the description of the model, and the third a range stated in the abstract and Results that leaves out the District of Columbia.</p>
+<p>Nothing a reader would act on. The first two items touch the validation of the estimates. The printed validation differences are 2.9 and 3.6 where the study's results give 2.7 and 3.8, and either way the model is within a few points of the independent surveys. The comparison with the CCES, which the supplement itself calls a second-best check on a differently worded question, gives a county correlation of 0.72 with the published estimates, not 0.80; the state and district correlations hold. The third item is a count in the description of the model, the fourth a range stated in the abstract and Results that leaves out the District of Columbia, and the last five entries of the county table that hold the national average.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
 <li>The validation summary. Over the eleven questions of Figure 4, the study's validation results give a mean absolute difference of 2.7 points (s.d. 1.5) for the four states and 3.8 (2.9) for the two metropolitan areas, where the text prints 2.9 (1.5) and 3.6 (2.9). The printed metropolitan figure is the one over twelve questions, the twelfth not shown in Figure 4. Either way the model is within a few points of the independent surveys.</li>
+<li>The comparison with the CCES. The article says the CCES and the model correlate above 0.8 for all geographies, and the supplement gives 0.84 for states, 0.80 for counties with more than 100 CCES respondents (&quot;n=629&quot;) and 0.81 for districts. With the published estimates of worry, the study's script gives correlations of 0.85 for states and 0.84 for districts, and 0.72 for the 361 counties with more than 100 respondents. The study's own county file from the comparison holds 369 such counties, not 629, and its CCES shares give 0.71; a lower threshold of 50 respondents gives 621 counties and 0.67. The 0.80 is not producible from the files on hand. Figure 8 plots the CCES state shares exactly, but state estimates of worry 2.3 to 3.6 points below the published ones, which suggests the comparison was run on another set of model estimates. The supplement also says the CCES has the lower mean; its state shares lie above the published estimates in 45 of 51 states.</li>
 <li>The count of population types. The Methods give 13,952 population types for the district model, which is 32 types in 436 districts. The district frame has 435 districts and 13,920 types.</li>
 <li>The range of county estimates. The abstract and Results give county estimates of belief that global warming is happening as ranging from 43 to 80 percent, the highest in New York County. The paper's 3,143 counties include the District of Columbia, whose county estimate is 84.1 percent.</li>
+<li>Five entries of the county table. For five Alaska areas, Hoonah-Angoon, Petersburg, Prince of Wales-Hyder, Skagway and Wrangell, the county table gives for every question the national average, with an interval of zero width, in place of an estimate; the county carbon-emissions file on hand has no entry for them, and the refitted model cannot estimate them. They hold 0.01 percent of the adult population and lie in no metropolitan area, and no printed number rests on them.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -332,13 +335,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2015-NCC-3">2015-NCC-3</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>The district estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts. The other six questions do.</h3>
+<h3>The district and county estimates of belief in the scientific consensus do not reproduce within a point in 152 of 435 districts and in about three counties in ten. The other six questions do.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the paper, which reports no district result for this question. The difference concerns the saved table for anyone using it.</p>
+<p>Nothing in the paper, which reports no district result for this question and whose county map for it is unchanged. The difference concerns the saved tables for anyone using them.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>Refitted from the same files, the district estimates of belief that most scientists think global warming is happening differ from the saved ones by a median of 0.69 points and by up to 2.44. The state estimates of the same question reproduce exactly. Almost all of the difference, 99 percent of its variance, is a shift common to every district in a state, and the refitted estimates are a little less spread out than the saved ones. That places the difference in the model's state effects rather than in district boundaries or district covariates. Every alternative fit tried, with three optimizers, a longer run, the fast approximation and different starting values, reaches the same fit and the same difference.</p>
+<p>The county models show the same pattern. Refitted, the county estimates of the other six questions are within a point of the saved ones in 99 percent or more of counties; those of belief in the scientific consensus in 69 percent, with a median difference of 0.64 points and a largest of 3.36. As for districts, 93 percent of the variance of the difference is a shift common to every county in a state. Fitting on other versions of the survey file, or setting refusals aside rather than counting them as not believing, leaves the difference in place. The metropolitan estimates, built up from the counties, carry it: 72 percent are within a point. Drawn from the refitted estimates, the supplement's county map for this question keeps its national average of 43 percent and its range of −19 to +23 points about it.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -361,6 +365,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>12_district_consensus.R</code></td><td>The pattern of the differences between saved and refitted district estimates</td><td><a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
 <tr><td><code>13_district_consensus_fits.R</code></td><td>Alternative fits of the district model for belief in the scientific consensus</td><td><a class="id" href="#2015-NCC-3">2015-NCC-3</a></td></tr>
 <tr><td><code>14_levels.R</code></td><td>State estimates against the averages of their districts and counties</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-2">2015-NCC-2</a></td></tr>
+<tr><td><code>15_county_metro_models.R</code></td><td>The seven county and metropolitan-area models refitted, against the saved tables, and the county intervals for one question</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-1">2015-NCC-1</a>, <a class="id" href="#2015-NCC-3">2015-NCC-3</a>, <a class="id" href="#2015-NCC-4">2015-NCC-4</a></td></tr>
+<tr><td><code>16_cces_comparison.R</code></td><td>The supplement's comparison with the Cooperative Congressional Election Study, from the study's script, and its Figure 8 as drawn</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-4">2015-NCC-4</a></td></tr>
+<tr><td><code>17_county_tables.R</code></td><td>The saved metropolitan tables against the county tables, the county entries the model cannot estimate, and the printed county results from the refitted estimates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2015-NCC-3">2015-NCC-3</a>, <a class="id" href="#2015-NCC-4">2015-NCC-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
