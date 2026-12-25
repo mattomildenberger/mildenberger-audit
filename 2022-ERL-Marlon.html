@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022-ERL-Marlon · Change in US state-level public opinion about climate change: 2008–2020</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2023-GEP.html" title="Reply: The persistent absence of empirical evidence for free-riding in global climate politics">&larr; 2023-GEP</a><a href="index.html">All papers</a><a class="next" href="2022-ERL-Fremstad.html" title="The role of rebates in public support for carbon taxes">2022-ERL-Fremstad &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2022-ERL-Marlon</p>
+<h1>Change in US state-level public opinion about climate change: 2008–2020</h1>
+<p class="cite">Jennifer R. Marlon, Xinran Wang, Parrish Bergquist, Peter D. Howe, Anthony Leiserowitz, Edward Maibach, Matto Mildenberger and Seth Rosenthal (2022). <em>Environmental Research Letters</em> 17: 124046.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1088/1748-9326/aca702">10.1088/1748-9326/aca702</a></dd>
+<dt>Audited edition</dt><dd>Published open-access article, with its appendix tables and figures; 19 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>a37494cf18233a193e215d5992bdc602b32a7cb47e4f26382be1c7750c6c464c</code></dd>
+<dt>Data and code</dt><dd>The study's survey files, saved state estimates and model code</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (5)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper estimates sixteen climate opinions for every state and for each survey year from 2008 to 2020. It pools 23 national online surveys and fits one multilevel model with a time trend for each state, then weights the model's predictions to each state's population. It finds that the importance of global warming and the sense that it causes harm rose almost everywhere, most of all in Democratic-voting states, while support for climate policies moved by less than five points.</p>
+<p>The findings stand. Of the 252 numbers printed in the article, 182 match the saved estimates exactly or to rounding, including every cell of Table 2 and all but three cells of Table 1. Importance rose in every state from 2015 to 2020, by at least 5.6 points (Wyoming). Comparing 2008–2011 with 2018–2020, three of the four harm questions rose in every state, and the fourth in every state but Wyoming.</p>
+<p>What changes is how one validation and one paragraph should be read. The model's advantage over the earlier single-year estimates against four state telephone surveys rests on a step the paper does not report: each question's estimates were moved to the telephone surveys' own average before the error was computed. Done without using the surveys being scored, the two methods are about equally accurate <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a>. And the sentences on perceived personal harm in the past five years report the change in personal experience of global warming; personal harm rose by 3 to 6.5 points in the states named, not 12 to 13 <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>.</p>
+<p>Four further notes change no result: the sample size describes the survey files rather than the respondents the model uses <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a>; the ±6.87 points the paper calls a cross-validation error is the spread of its uncertainty runs <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>; three cells of Table 1 are wrong <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>; and several small slips are gathered in one note <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a>.</p>
+<p>This page lists 5 corrections (1 Moderate, 4 Minor); 1 clarity note.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every number in the text, tables and figure captions, against the saved state estimates and validation tables;</li>
+<li>the completeness of the saved estimates by state, year and question, and the survey respondents by wave, year and state;</li>
+<li>the sample size in the text and Table A-3 against the survey files, and against the respondents the model uses;</li>
+<li>the model code against the methods section, the model equation and Table A-2;</li>
+<li>the three external validations and the comparison with the earlier single-year estimates, against their saved files;</li>
+<li>the summary of the uncertainty runs against the text and figure 8, and the code that produced the runs.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the models themselves, which were not rerun, either for the point estimates or for the uncertainty runs;</li>
+<li>the population tables used to weight the predictions to each state;</li>
+<li>the Climate Nexus and Bergquist and Warshaw source data, beyond the saved comparison files;</li>
+<li>the maps and figures point by point;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2022-ERL-Marlon-1">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The model beats the earlier estimates against the 2013 state telephone surveys only after its estimates are moved to those surveys' own averages, a step the paper does not report.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How much weight to give one of the paper's three validations. The paper reports that the new model is 0.8 points more accurate than the earlier single-year estimates and within three points of the telephone surveys in every state. Both statements hold only after an adjustment that sets each question's level from the very surveys being scored. With the adjustment taken from the other states, the new model's average error is 2.39 points against 2.59 for the earlier estimates, about equal. Without any adjustment it is 6.10. No estimate in the paper changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 2.3</p>
+<blockquote>
+<p>We compared both the MRT and MRP methods and both produced estimates for 2013 within three percentage points of the SRBI results for each state. However, the MRT results are 0.8 percentage points (pp) more accurate than the MRP results (figure 10). The MAE across eight identically-worded questions and four states is 2.59 pp for MRP and 1.79 pp for MRT.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The comparison covers eight questions in four states, 32 numbers. The earlier estimates came from a model that included telephone respondents and so could predict telephone answers directly; their average error is 2.59 points. The new model is fitted to online respondents only. Its estimates are lower than the telephone results in 28 of the 32 comparisons, and their average error is 6.10 points.</p>
+<p>Before computing the printed 1.79, each question's estimates were raised or lowered by the gap between the average of the four telephone results and the average of the four model estimates. The shifts run from −0.9 to 10.0 points. This removes, by construction, any difference in level on each question; what is left is how well the model ranks the four states. Taking each state's shift from the other three states instead gives 2.39. One shift for all questions gives 3.91.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Error against the telephone surveys</th>
+<th>Average, points</th>
+<th>By state</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earlier single-year estimates</td>
+<td>2.59</td>
+<td>2.3 to 2.7</td>
+</tr>
+<tr>
+<td>New model, as estimated</td>
+<td>6.10</td>
+<td>4.9 to 7.5</td>
+</tr>
+<tr>
+<td>New model, shift from the other three states</td>
+<td>2.39</td>
+<td></td>
+</tr>
+<tr>
+<td>New model, shift from the surveys being scored (printed)</td>
+<td>1.79</td>
+<td>1.0 to 2.3</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>Telephone respondents may well answer differently from online ones, and some allowance for that is reasonable. The paper does not describe one, and the one used here draws on the benchmark itself. The model follows the differences between states closely: across the 32 comparisons its estimates correlate with the telephone results at 0.96, against 0.98 for the earlier estimates.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2022-ERL-Marlon-2">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The sentences on perceived personal harm in the past five years report the change in personal experience of global warming.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One paragraph of the discussion. Read as written, it says perceived personal harm rose by 12 to 13 points from 2015 to 2020 in nine states. It rose by 3 to 6.5 points in those states; the numbers belong to the question on personal experience of global warming, which the paragraph introduces two sentences earlier. The paper's own tables give the right values for personal harm: an average rise of 3.57 points (Table 1), largest in Kansas at 6.52 (Table 2).</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 4</p>
+<blockquote>
+<p>Risk perceptions have also accelerated in the years prior to 2020, with Florida, Virginia, and North Carolina in the south showing large increases in perceived personal harm from global warming (+13 pp for each), along with Arizona, Washington, Oregon, and California in the west (also 13 pp or larger increases), and Kansas and Michigan (+12 pp) in the Midwest during the past five years.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Change from 2015 to 2020, in points:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Personal harm</th>
+<th>Personal experience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Florida</td>
+<td>3.7</td>
+<td>13.4</td>
+</tr>
+<tr>
+<td>Virginia</td>
+<td>4.5</td>
+<td>13.0</td>
+</tr>
+<tr>
+<td>North Carolina</td>
+<td>3.3</td>
+<td>13.3</td>
+</tr>
+<tr>
+<td>Arizona</td>
+<td>4.7</td>
+<td>14.2</td>
+</tr>
+<tr>
+<td>Washington</td>
+<td>3.6</td>
+<td>13.3</td>
+</tr>
+<tr>
+<td>Oregon</td>
+<td>4.0</td>
+<td>14.7</td>
+</tr>
+<tr>
+<td>California</td>
+<td>3.1</td>
+<td>15.0</td>
+</tr>
+<tr>
+<td>Kansas</td>
+<td>6.5</td>
+<td>11.8</td>
+</tr>
+<tr>
+<td>Michigan</td>
+<td>3.9</td>
+<td>12.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Of the sixteen questions, measured three ways, only personal experience fits all three clauses; it matches every state to the printed whole number. No state's estimate of personal harm rose by 12 points or more.</p>
+<p>The sentence before it says California and Connecticut showed the largest change in personal harm from 2008 to 2020, with 22 percent more residents saying they had been harmed. I could not reproduce the 22 percent from any question or period. On personal harm the two states rose by 13.2 and 13.0 points, fourth and fifth among the states; Table 2 gives Hawaii as the largest.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2022-ERL-Marlon-3">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The sample size of 27,075 counts the survey respondents who carry a survey weight; the model is fitted to 26,473.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The description of the sample. The paper's sample size and Table A-3 describe the survey files, not the respondents the model uses, of whom there are 1,306 fewer. No estimate changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 2.1</p>
+<blockquote>
+<p>Survey data from 23 nationally representative climate change opinion surveys of adults 18 years and older, conducted between 2008 and 2020, were merged into a single combined dataset (N = 27 075)</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The 23 surveys hold 27,779 respondents, and Table A-3 gives each survey's size correctly. Of these, 27,075 carry a survey weight; the 704 without one are 333 respondents in October 2008 and the 371 in a May 2014 oversample of Republicans. The model does not use the weights, and the file it is fitted to keeps most of those 704. It holds 26,473 respondents: between 0 and 123 fewer than Table A-3 in each survey, most of the gap in 2011 to 2018. They are not respondents missing any input the model uses.</p>
+<p>Table A-3 lists the June 2017 survey as a telephone survey. The survey file records all 1,266 of its respondents as online, as the methods section says of every survey.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2022-ERL-Marlon-5">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Table 1 prints three wrong values in its 2015–2020 column for all states.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Three cells. The values for support for Congress and for local officials doing more are swapped between rows, and the value for regulating carbon dioxide has its digits transposed. Two changes reverse sign; all three are under two points. Nothing in the text rests on them.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Printed</th>
+<th>Correct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regulate CO2</td>
+<td>−0.03</td>
+<td>−0.30</td>
+</tr>
+<tr>
+<td>Congress</td>
+<td>−1.73</td>
+<td>0.81</td>
+</tr>
+<tr>
+<td>Local officials</td>
+<td>0.81</td>
+<td>−1.73</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table's own columns show it. The all-states value should sit between the Blue-state and Red-state values, weighted by the 26 and 25 states in each. For these three rows the printed Blue and Red values imply −0.30, 0.81 and −1.72; for the other thirteen rows they agree with the printed all-states value to within 0.01.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2022-ERL-Marlon-6">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Six smaller slips, none of which changes a result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>Section 2.1 lists three beliefs, six risk perceptions, eight policy preferences and one behaviour as &quot;the 16 dependent variables&quot;. There are five, five, five and one, as section 1, figure 7 and Table A-1 give.</li>
+<li>The Climate Nexus comparison is described as covering nine states, and Table 3 lists nine. The printed errors, 6.4 points for the new model and 7.3 for the earlier estimates, include a tenth state, Washington. Without it they are 6.2 and 7.1.</li>
+<li>&quot;Beliefs and risk perceptions about global warming increased in every state except Wyoming and West Virginia (for the human-caused question).&quot; Belief that warming is human-caused also fell in Kentucky (−0.95 points) and North Dakota (−1.44), and the share saying warming is harming people now fell in Wyoming (−0.67). That last is the one exception to the abstract's increase in perceived harm in every state. All are small.</li>
+<li>Discussion of global warming with family and friends &quot;increased only 3 pp on average across all states during the past five years&quot;. The average across states is 2.15, as Table 1 gives; 3 is the national figure (2.86).</li>
+<li>Table A-2 gives the 2014 census tables and the 2012 election for the 2016 surveys. The model used the 2016 tables and the 2016 election for that year.</li>
+<li>The paper describes estimates &quot;over 13 years&quot; and &quot;for each year from 2008 to 2020&quot;. There was no survey in 2009, so there are estimates for 12 years, as Table A-2 shows.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2022-ERL-Marlon-4">
+<header>
+<span class="id"><a href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The ±6.87 points the paper calls a cross-validation error is the average width of the spread of state estimates across its 1,000 uncertainty runs.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The name of a number, not the number. Nothing was held out and predicted, so it is not a cross-validation error. It is the average half-width of the range holding the middle 95 percent of each state estimate across 1,000 runs of the model. The paper uses it as the size of change a map must show to be beyond uncertainty, and it should be read as the spread of those runs.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 2.3</p>
+<blockquote>
+<p>Cross-validation of our estimates with bootstrap confidence intervals (1000 iterations) produce a mean error range of +/−6.87 percentage points (supplementary figure 8).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Over all 9,792 estimates (51 states, 12 years, 16 questions), the half-width averages 6.87 points; for the human-caused question in 2014, the case in figure 8, it averages 7.21. No cross-validation of this model is among the study's code. The width is nearly the same in states with fewer than 100 respondents in all as in states with 1,000 or more (6.38 and 6.14 points).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_printed_numbers.R</code></td><td>Every number printed in the text, tables and captions, listed with the sentence around it</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_printed_vs_saved.R</code></td><td>Each printed number against the saved state estimates and validation tables</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_floor.R</code></td><td>Completeness of the saved estimates, and respondents by wave, year and state in the survey files</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
+<tr><td><code>05_estimates_forensics.R</code></td><td>Table 1's five-year column, the personal-harm sentences, the counts in the prose, the Climate Nexus comparison, and the spread of the uncertainty runs</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-2">2022-ERL-Marlon-2</a>, <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>, <a class="id" href="#2022-ERL-Marlon-5">2022-ERL-Marlon-5</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
+<tr><td><code>06_sample_forensics.R</code></td><td>Which respondents the printed sample size and Table A-3 count, against the respondents the model uses</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-3">2022-ERL-Marlon-3</a></td></tr>
+<tr><td><code>07_scripts_against_text.R</code></td><td>The model code against Table A-2, and the code for the uncertainty runs</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-4">2022-ERL-Marlon-4</a>, <a class="id" href="#2022-ERL-Marlon-6">2022-ERL-Marlon-6</a></td></tr>
+<tr><td><code>08_srbi_mode_shift.R</code></td><td>How the error against the 2013 state telephone surveys is computed, with and without the adjustment applied to the model's estimates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Marlon-1">2022-ERL-Marlon-1</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2023-GEP.html"><span class="dir">Previous</span>2023-GEP. Reply: The persistent absence of empirical evidence for free-riding in global climate politics</a><a class="next" href="2022-ERL-Fremstad.html"><span class="dir">Next</span>2022-ERL-Fremstad. The role of rebates in public support for carbon taxes</a></nav>
+</main>
+</body>
+</html>
+
