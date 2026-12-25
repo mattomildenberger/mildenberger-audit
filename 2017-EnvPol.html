@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2017-EnvPol · Public opinion on climate change: Is there an economy–environment tradeoff?</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2017-ClimChange.html" title="The spatial distribution of Republican and Democratic climate opinions at state and local scales">&larr; 2017-ClimChange</a><a href="index.html">All papers</a><a class="next" href="2015-NCC.html" title="Geographic variation in opinions on climate change at state and local scales in the USA">2015-NCC &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2017-EnvPol</p>
+<h1>Public opinion on climate change: Is there an economy–environment tradeoff?</h1>
+<p class="cite">Matto Mildenberger and Anthony Leiserowitz (2017). <em>Environmental Politics</em> 26(5): 801–824.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1080/09644016.2017.1322275">10.1080/09644016.2017.1322275</a></dd>
+<dt>Audited edition</dt><dd>Published article, with the online appendix as it stood in April 2017; 33 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>c7de1fea707a5479066ed7eb671e83653734ce85d80d63f5e7cd3da6d55ef160</code></dd>
+<dt>Data and code</dt><dd>The study's own panel data and analysis script</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper follows 1,043 Americans surveyed in October 2008 and again in spring 2011, a period in which the share who believe global warming is happening fell by 12 points in the sample. It asks whether people whose economic circumstances worsened, by state, county or neighbourhood measures or by their own report, became less likely to believe in climate change or to give it priority. Using within-person models, it finds no such association, and suggests that shifting political cues mattered instead.</p>
+<p>The main finding stands. State unemployment shows no association with belief or priority once the change common to everyone between the two waves is accounted for, and every coefficient in Table 3 but one, and all 18 in Table 8, reproduces exactly. The columns of Table 5 without controls reproduce apart from four typesetting slips <a class="id" href="#2017-EnvPol-6">2017-EnvPol-6</a>, and in them, as in the paper, no economic measure but one is associated with belief or priority. That one, priority rising where neighbourhood home values fell, runs opposite to the trade-off, and it reproduces <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>. The House scorecard result for priority reproduces exactly.</p>
+<p>What changes is how some numbers should be read. Table 7 prints p-values where its note says standard errors, which makes six precise null estimates look imprecise <a class="id" href="#2017-EnvPol-1">2017-EnvPol-1</a>. Appendix Table A1 prints the wrong standard errors in its two priority columns <a class="id" href="#2017-EnvPol-2">2017-EnvPol-2</a>. The abstract links political cues to belief, but the regressions show the link for priority, and only through the House score <a class="id" href="#2017-EnvPol-3">2017-EnvPol-3</a>. The models use 1,035 of the 1,043 respondents, and the sample sizes printed under the tables count different things <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>. The columns with controls in Tables 5 and 6 and in Table A3 come from a run that the study's files do not reproduce; the differences are small and leave every conclusion where it was <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>. Of 297 printed numbers, 183 reproduce to the printed digits or to rounding.</p>
+<p>Nothing substantive in the paper changes.</p>
+<p>This page lists 4 corrections (4 Minor); 1 clarity note; 1 on the replication materials.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the paper's analysis script, rerun on the study's saved two-wave panel, against every coefficient, standard error and sample size in Tables 2 to 8;</li>
+<li>Table 1's means against the first-half respondents of the 2008 survey and the panel;</li>
+<li>the sample and wave sizes in the text, notes and tables against the survey files;</li>
+<li>the online appendix, in its April 2017 manuscript form: Tables A1 and A3, the attrition model in Appendix 2, and the demographic rows of Table A4;</li>
+<li>the Hausman test in note 13, and the earlier versions of the analysis script and the saved data in the study's files, as candidates for numbers the rerun does not give.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the script that built the panel from the survey waves and the economic, weather, media and political series, which was not rerun; the saved panel was taken as given;</li>
+<li>how Table 1's p-values were computed, for which there is no script;</li>
+<li>Table A2 and the party and ideology rows of Table A4, for which no code was found;</li>
+<li>the fieldwork figures in the text and note 4;</li>
+<li>the results the paper describes as not shown, and the weather and media checks of Appendices 4 and 5;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2017-EnvPol-1">
+<header>
+<span class="id"><a href="#2017-EnvPol-1">2017-EnvPol-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Table 7 prints p-values in the parentheses its note calls standard errors. The six standard errors are 0.016 to 0.023.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How precise the six policy results look. Table 7 asks whether state unemployment moved support for six climate policies. The coefficients are right, and none is significant. The numbers beneath them, 0.165 to 0.814, read as standard errors would make the estimates look far too noisy to say anything. The standard errors are 0.016 to 0.023, so the null results are much more precise than the table makes them appear.</p>
+</div>
+<div class="part"><p class="lab">The paper says · note to Table 7</p>
+<blockquote>
+<p>Robust standard errors in parentheses.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>All six printed numbers are the two-sided p-values of the coefficients, computed from the robust standard errors, and agree with them to the digits printed: for the renewable standard, a coefficient of 0.027 with a standard error of 0.0233 and a p-value of 0.242; for the gas tax, 0.0049, 0.0208 and 0.814.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-EnvPol-2">
+<header>
+<span class="id"><a href="#2017-EnvPol-2">2017-EnvPol-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Appendix Table A1's priority columns print the belief models' standard errors. Corrected, income is associated with priority in both columns, as in Table 6.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Three standard errors in each of the two priority columns of Table A1, and with them one reading. Printed, income looks unrelated to priority under either set of weights. With the correct standard errors it is associated with priority at the 0.05 level under both, as it is in Table 6. The appendix's point stands: weighting for attrition leaves the results as they were.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The analysis script gives each priority model the standard errors of the matching belief model, so columns 3 and 4 repeat the standard errors of columns 1 and 2. The correct ones are:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Zip-code home value</th>
+<th>Income</th>
+<th>State unemployment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Column 3, survey weights</td>
+<td>−0.356 (0.085)</td>
+<td>−0.124 (0.048)</td>
+<td>−0.039 (0.033)</td>
+</tr>
+<tr>
+<td>Column 4, attrition weights</td>
+<td>−0.377 (0.096)</td>
+<td>−0.127 (0.053)</td>
+<td>−0.042 (0.037)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table prints 0.083, 0.082 and 0.033 in column 3, and 0.094, 0.090 and 0.035 in column 4. The coefficients are as printed.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-EnvPol-4">
+<header>
+<span class="id"><a href="#2017-EnvPol-4">2017-EnvPol-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The models use 1,035 of the 1,043 panel respondents, and the printed sample sizes count different things.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>What the reported sample sizes mean. No estimate depends on them.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>1,043 respondents completed both waves, as the paper says, but the data preparation drops 8 of them, whose first-wave economic and weather measures could not be attached. Every model uses at most 1,035.</li>
+<li>In Tables 3, 7 and 8, the N under each column is the number of rows in the model less 1,035, in all 14 cells. It is neither a count of respondents nor of observations. For Table 3, column 3, the model has 2,031 rows from 1,032 respondents, 999 of them in both waves; the table prints 996.</li>
+<li>The Ns in Tables 4 and 6 and in Appendix Tables A1 and A3 match no count tried. Table 6 prints 687; its models have 1,357 rows from 736 respondents, 621 of them in both waves.</li>
+<li>Table 1's first-wave column is headed 2,597. Taking the first wave as the 2,497 respondents who completed the first half of the 2008 survey, 36 of the table's 38 means reproduce to the printed digits or to rounding, and the other two, both ages, differ by 0.05 or less.</li>
+<li>Appendix 2 gives the first-wave baseline for the attrition model as 2,134. The model uses 2,478 of the 2,497 first-half respondents.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-EnvPol-6">
+<header>
+<span class="id"><a href="#2017-EnvPol-6">2017-EnvPol-6</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Slips in Tables 2, 5, 6 and A3 and in one sentence about Table 5 change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. In each case the stars printed beside the number, or the text, agree with the rerun.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>Table 5, gas price, belief column 1: printed 0.013 with a dagger, which the table's note does not define. The coefficient is 0.132 (0.076), with a p-value of 0.08, which is what the dagger marks.</li>
+<li>Table 5, gas price, belief column 2 and priority column 5: the standard errors are 0.107 and 0.135, printed as 0.011 and 0.013. No star is printed, which fits the correct values.</li>
+<li>Table 5, strong recession impact, priority column 5: the coefficient is −0.049, printed without its minus sign; it is far from significant either way.</li>
+<li>Table 6, column 5: the standard error on county employment change is 0.008, printed as 0.085, the standard error in the row above.</li>
+<li>Table 2: the standard deviations of the state home-value index are 83.0 and 70.8 thousand dollars, printed as 830 and 708.</li>
+<li>Table A3: the last three row labels are attached to the wrong rows. The row labelled Democratic vote share holds the indicator for respondents who moved; the row labelled Republican takeover holds Democratic vote share; the row labelled movedummy holds Republican takeover. Column 1 has no vote-share term. None of the three is significant.</li>
+<li>The sentence introducing Table 5 says columns (1) and (3) are unweighted without controls and columns (2) and (4) weighted without controls. They are columns (1) and (4), and (2) and (5), as the table's own rows show.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2017-EnvPol-3">
+<header>
+<span class="id"><a href="#2017-EnvPol-3">2017-EnvPol-3</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The abstract ties political cues to declining belief. The regressions show the link for priority, through the House score alone, and the Senate score moves the other way.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How far to take the paper's alternative explanation. The paper treats belief that global warming is happening and the priority given to it as separate measures. In the regressions, none of the three political measures is associated with belief. For priority, the House scorecard is associated in the expected direction, and the Senate scorecard, in the same model, in the opposite direction, with a coefficient of similar size and a p-value of 0.048. The evidence that political cues drove the fall in belief is the breakdown of belief change by party in the appendix, which is descriptive. The Analysis section describes the regression result accurately; the abstract and introduction speak of belief.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Abstract</p>
+<blockquote>
+<p>Instead, the evidence suggests that climate belief declines are associated with shifting political cues.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Table 8, as printed and reproduced:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Belief</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>House scorecard</td>
+<td>−0.014 (0.060), p 0.81</td>
+<td>0.210 (0.065), p 0.001</td>
+</tr>
+<tr>
+<td>Senate scorecard</td>
+<td>0.120 (0.092), p 0.20</td>
+<td>−0.276 (0.139), p 0.048</td>
+</tr>
+<tr>
+<td>Tea Party representative</td>
+<td>−0.011 (0.046), p 0.81</td>
+<td>0.078 (0.051), p 0.13</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>The text reports the House result and not the Senate one.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2017-EnvPol-5">
+<header>
+<span class="id"><a href="#2017-EnvPol-5">2017-EnvPol-5</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>The columns with controls in Tables 5 and 6 and Appendix Table A3 come from a run the study files do not reproduce. The differences are small and change no conclusion.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. The numbers in these columns differ slightly from what the files give, and the run that produced them is not among the study's files.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Of 48 cells in these columns, 10 reproduce and 38 differ. The largest difference is in the gas-price cell of Table 6, column 5, printed 0.050 and reproduced −0.058, both with a standard error of 0.156. In three cells the significance level would change: income in Table A3, column 1, from the 0.05 to the 0.01 level, and television exposure in both columns of Table A3, from not significant to the 0.10 level. The neighbourhood home-value result holds: in Table 5, column 6, it is −0.331 (0.092) against the printed −0.316 (0.093), and income in the Table 6 subset is −0.133 (0.054) against −0.126 (0.055).</p>
+<p>Sixteen candidates were estimated: the paper's controls as they are, with each one dropped in turn, with one of three others added, unweighted and with the attrition weights, an earlier saved copy of the analysis panel, and the panel in the study's saved 2016 workspace. None reproduces any cell beyond those that already match. Three older saved versions of the panel lack variables the models need. The same unidentified run may account for three other numbers. Table 3, column 8 prints −0.028 (0.019); the files give −0.033 (0.018), still not significant at the 0.05 level, so the paper's point that the sign changes once period effects are added holds. Table 4, column 4 prints 0.013 (0.061) against 0.011 (0.060). The Hausman statistics in note 13 are 53.74 and 18.94 as printed and 47.31 and 18.66 from the script, and both tests reject the random-effects model, as the note says.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's analysis script, changed only in its folder paths, two package calls and one missing plus sign in a model the article does not report</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step, logs any step that fails, and saves every fitted model's coefficients, standard errors and counts</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes and the completeness of each variable by survey wave</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Every number in the tables, text and online appendix beside the rerun</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>04_diagnose.R</code></td><td>What the printed sample sizes count, what Table 7's parentheses hold, the standard errors of Table A1, the labels of Table A3, the Hausman test, and cells whose stars contradict the printed numbers</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-1">2017-EnvPol-1</a>, <a class="id" href="#2017-EnvPol-2">2017-EnvPol-2</a>, <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>, <a class="id" href="#2017-EnvPol-6">2017-EnvPol-6</a></td></tr>
+<tr><td><code>05_versions.R</code></td><td>Candidate data versions and control sets for the columns with controls in Tables 5 and 6</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>06_samples_and_reading.R</code></td><td>Panel and wave counts, the attrition model's sample, a tally of the columns with controls, and the political rows of Table 8</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-3">2017-EnvPol-3</a>, <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>07_saved_workspace.R</code></td><td>One further candidate for the columns with controls, the panel in the study's saved 2016 workspace</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2017-ClimChange.html"><span class="dir">Previous</span>2017-ClimChange. The spatial distribution of Republican and Democratic climate opinions at state and local scales</a><a class="next" href="2015-NCC.html"><span class="dir">Next</span>2015-NCC. Geographic variation in opinions on climate change at state and local scales in the USA</a></nav>
+</main>
+</body>
+</html>
+
