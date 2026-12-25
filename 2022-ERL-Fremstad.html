@@ -198,12 +198,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the sample and group sizes against Table 1;</li>
 <li>whether random assignment produced comparable groups on income, age, gender and education;</li>
 <li>formal tests of the differences the paper compares by eye;</li>
-<li>the supplement's table of monthly cost and rebate estimates against the amounts each respondent was shown, and its survey instrument against the coding of the outcomes.</li>
+<li>the supplement's table of monthly cost and rebate estimates against the amounts each respondent was shown, and its survey instrument against the coding of the outcomes;</li>
+<li>the US survey's own programme: the cost and rebate it assigns to each kind of household, and the sentences that display them.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
 <li>the calculator that produced each respondent's personal cost and rebate figures, which was not rerun, and so the dollar figures of section 1 and Figure 1, which come from it;</li>
-<li>whether 19 US respondents whose rebate amount is stored under a different field name were shown an amount, which needs the survey's own display logic;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
@@ -239,15 +239,16 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Seven small slips: one amount shown to respondents, two dates, two figure notes and two descriptions. None changes a result.</h3>
+<h3>Eight small slips: two in the amounts shown to respondents, two dates, two figure notes and two descriptions. None changes a result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. Only the first item touches the data: 34 US respondents were shown a cost $50 lower than the supplement's table gives, and setting them aside moves the rebate's effect at the higher tax level by 0.01. The others are statements in the text or in a figure's note that differ slightly from the data or from what the paper says elsewhere.</p>
+<p>Nothing in the results. The first two items touch the data: 34 US respondents were shown a cost $50 lower than the supplement's table gives, and 19 were told of a rebate with no amount. Setting either group aside moves the rebate's effect at the higher tax level by 0.01. The others are statements in the text or in a figure's note that differ slightly from the data or from what the paper says elsewhere.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p><em>What respondents were shown, and when.</em></p>
 <ul>
-<li>One cost amount. The supplement's Table 1 lists the monthly cost and rebate shown to each kind of household. US households of four in the middle income group were shown $449 at the higher tax level, where the table gives $499; the $108 the same households were shown at the lower tax level corresponds to $499. Thirty-four respondents saw the $449 figure. Without them, the rebate's effect on support at the higher tax level is 0.193 in place of 0.203 without political messaging, and 0.107 in place of 0.100 with it. Swiss households of three in the fourth income group were shown CHF 146 where the table gives CHF 145.</li>
+<li>One cost amount. The supplement's Table 1 lists the monthly cost and rebate shown to each kind of household. The US survey's programme assigns households of four in the middle income group $449 at the higher tax level, where the table gives $499; the $108 it assigns the same households at the lower tax level corresponds to $499. Thirty-four respondents saw the $449 figure. Without them, the rebate's effect on support at the higher tax level is 0.193 in place of 0.203 without political messaging, and 0.107 in place of 0.100 with it. Swiss households of three in the fourth income group were shown CHF 146 where the table gives CHF 145.</li>
+<li>A rebate with no amount. For US households of three with an income of $140,000 or more, at the higher tax level, the survey's programme stores the rebate of $559 under a name that the rebate sentence does not use. The 19 such respondents in the rebate groups, 9 without political messaging and 10 with it, read that their household would &quot;receive a monthly rebate for $&quot; with no figure after it. Without them, the rebate's effect on support at the higher tax level is 0.194 in place of 0.203 without political messaging, and 0.097 in place of 0.100 with it; the difference the messaging makes and the trend across income groups are unchanged.</li>
 <li>The US fielding dates. The Methods give them as 24 February to 9 March 2021. Every US response was completed between 24 February and 1 March.</li>
 <li>The wording of the Swiss message. The Methods say that in the version of the message that named parties, Swiss respondents read &quot;environmental groups&quot; and &quot;economic associations&quot;. The supplement's instrument gives left-green parties and bourgeois parties for that version, and environmental and business groups for the other. The message text is not in the survey files, so which was shown cannot be checked.</li>
 </ul>
@@ -384,6 +385,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>08_lower_tax_adjustment_checks.R</code></td><td>Whether the income-adjusted effect at the lower tax depends on how the adjustment is done, and how unusual the random draw was</td><td><a href="#summary">Summary</a>, <a class="id" href="#2022-ERL-Fremstad-3">2022-ERL-Fremstad-3</a></td></tr>
 <tr><td><code>09_supplement.R</code></td><td>The supplement's table of cost and rebate estimates against the amounts respondents were shown, and its survey instrument and notes</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a></td></tr>
 <tr><td><code>10_second_pass.R</code></td><td>Fielding dates, the counts in the figure notes, support by income group with and without a rebate, the rebate's effect with messaging, and Swiss answers before and after the referendum</td><td><a class="id" href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a>, <a class="id" href="#2022-ERL-Fremstad-4">2022-ERL-Fremstad-4</a></td></tr>
+<tr><td><code>11_survey_flow.py</code></td><td>The cost and rebate the US survey's programme assigns to each kind of household, and the sentences that display them</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a></td></tr>
+<tr><td><code>12_blank_rebate_cell.R</code></td><td>The rebate's effect with the respondents who were told of a rebate with no amount set aside</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2022-ERL-Fremstad-2">2022-ERL-Fremstad-2</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

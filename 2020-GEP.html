@@ -235,22 +235,24 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-GEP-2">2020-GEP-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Small slips in two figures, dates, names and one reference entry.</h3>
+<h3>Six small slips: two in figures, three dates and one book title. None changes what a reader would conclude.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would conclude differently. The part of Figure 1 that carries the argument, the years around 2001, matches its sources; the point of Figure 2, that a majority of Americans support taking part regardless of other countries and that this share does not trend, stands. Each work can still be found from its entry, and no claim rests on the other details.</p>
+<p>Nothing a reader would conclude differently. Only the two figures touch the data: Figure 1's third panel shows a portfolio standard in years before 1999 where its source's data code none, and Figure 2's caption counts eleven surveys where each series has 15 points, with the plotted share below the text's &quot;over 60 percent&quot; in 5 of the 15 waves. The others are dates and a title that differ from the record or from the article's own reference list. The part of Figure 1 that carries the argument, the years around 2001, matches its sources; the point of Figure 2, that a majority of Americans support taking part regardless of other countries and that this share does not trend, stands. No claim rests on the other details.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
+<p><em>What the two figures show.</em></p>
 <ul>
-<li>Figure 1's third panel shows one country with a renewable portfolio standard in every year from 1989 to 1998. The replication data for its cited source code none before Italy's in 1999; from 1999 the panel agrees with the data. The text gives the figure's years as 1990 to 2010; the feed-in tariff and portfolio standard panels run to 2012.</li>
-<li>Figure 2's caption says the data come from eleven surveys. Each plotted series has 15 points, which matches the survey's schedule: one wave in 2008, none in 2009, and two a year from 2010 to 2016. The text's &quot;over 60 percent&quot; holds for most waves: the plotted unconditional share runs from 0.559 to 0.680 and is below 0.60 in 5 of the 15 waves, lowest in the first wave after the Copenhagen conference.</li>
-<li>The entry for Bayer and Aklin's 2020 article in the <em>Proceedings of the National Academy of Sciences</em> gives the volume as 177. It is volume 117. The title, pages and DOI lead to the right article.</li>
-<li>The article says the Byrd–Hagel resolution was &quot;introduced in July 1997.&quot; It was submitted on 12 June 1997 and agreed to on 25 July 1997.</li>
-<li>The article says the Bush administration's internal debates came &quot;five years later&quot; than the Clinton administration's of October 1997. They came in March 2001, about three and a half years later.</li>
-<li>Footnote 8 spells two officials' names &quot;Spirling&quot; and &quot;Sternberg.&quot; They are Gene Sperling and Jim Steinberg.</li>
-<li>The author note gives the subtitle of <em>Carbon Captured</em> as &quot;How Labor and Business Control Climate Politics.&quot; The book, and the article's own reference list, have &quot;How Business and Labor Control Climate Politics.&quot;</li>
-<li>The text and the reference list spell the first author of a 2017 article in <em>Cosmos</em> &quot;Tvinnerheim.&quot; The name is Tvinnereim.</li>
-<li>The article says the EU Emissions Trading Scheme &quot;was enacted in 2005.&quot; Its directive was adopted in October 2003, and the scheme began operating on 1 January 2005.</li>
+<li>Figure 1's early years. The third panel shows one country with a renewable portfolio standard in every year from 1989 to 1998. The replication data for its cited source code none before Italy's in 1999; from 1999 the panel agrees with the data.</li>
+<li>Figure 1's span. The text gives the figure's years as 1990 to 2010; the feed-in tariff and portfolio standard panels run to 2012.</li>
+<li>Figure 2's surveys. The caption says the data come from eleven surveys. Each plotted series has 15 points, which matches the survey's schedule: one wave in 2008, none in 2009, and two a year from 2010 to 2016. The text's &quot;over 60 percent&quot; holds for most waves: the plotted unconditional share runs from 0.559 to 0.680 and is below 0.60 in 5 of the 15 waves, lowest in the first wave after the Copenhagen conference.</li>
+</ul>
+<p><em>Dates and a title that differ from the record.</em></p>
+<ul>
+<li>The Byrd–Hagel resolution. The article says it was &quot;introduced in July 1997.&quot; It was submitted on 12 June 1997 and agreed to on 25 July 1997.</li>
+<li>The Bush administration's debates. The article says they came &quot;five years later&quot; than the Clinton administration's of October 1997. They came in March 2001, about three and a half years later.</li>
+<li>The EU Emissions Trading Scheme. The article says it &quot;was enacted in 2005.&quot; Its directive was adopted in October 2003, and the scheme began operating on 1 January 2005.</li>
+<li>The subtitle of <em>Carbon Captured</em>. The author note gives it as &quot;How Labor and Business Control Climate Politics.&quot; The book, and the article's own reference list, have &quot;How Business and Labor Control Climate Politics.&quot;</li>
 </ul>
 <p></p>
 </div>
@@ -369,7 +371,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
 <tr><td><code>01_references.py</code></td><td>The printed reference list, one row per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-GEP-2">2020-GEP-2</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_pairs.py</code></td><td>Every sentence, footnote and figure caption in the article that cites a source, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td><a href="#what-was-examined">What was examined</a></td></tr>
