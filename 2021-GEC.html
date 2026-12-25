@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021-GEC · Hot dry days increase perceived experience with global warming</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+.done { font-size: .45rem; color: var(--muted); vertical-align: middle; cursor: default; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2021-ClimChange.html" title="Unilateral climate policies can substantially reduce national carbon pollution">&larr; 2021-ClimChange</a><a href="index.html">All papers</a><a class="next" href="2020-GEP.html" title="Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change">2020-GEP &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2021-GEC</p>
+<h1>Hot dry days increase perceived experience with global warming</h1>
+<p class="cite">Jennifer R. Marlon, Xinran Wang, Matto Mildenberger, Parrish Bergquist, Sharmistha Swain, Katharine Hayhoe, Peter D. Howe, Edward Maibach and Anthony Leiserowitz (2021). <em>Global Environmental Change</em> Article 102247.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1016/j.gloenvcha.2021.102247">10.1016/j.gloenvcha.2021.102247</a></dd>
+<dt>Audited edition</dt><dd>Published article, without its online supplement; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>eef598f63b2c11ae0cee6176684315509fff052d11cb13f55ddb5c88bfa81720</code></dd>
+<dt>Data and code</dt><dd>The analysis script for Table 3 and the two survey-and-climate files it reads, with the script that matched climate data to respondents</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (4)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper matches respondents to twelve waves of a national survey, 2008 to early 2015, with local climate conditions at their address, and asks whether any of eleven climate measures predicts agreeing that &quot;I have personally experienced the effects of global warming.&quot; It finds that only the anomaly in hot, dry days does: about 0.04 points on the four-point scale for each standard deviation of the anomaly, in models with region, state, county and survey-wave fixed effects, with and without demographic and political controls.</p>
+<p>The main claim holds. Table 3's 45 coefficients, its three sample sizes and its fit statistics all reproduce. The hot-dry-day coefficient is 0.043, 0.046 and 0.039 in the three models, and it is statistically significant under the paper's state-clustered standard errors and under county clustering. It is about the same size with the survey weights <a class="id" href="#2021-GEC-4">2021-GEC-4</a> and in waves matched to either year of climate data <a class="id" href="#2021-GEC-1">2021-GEC-1</a>. Table 2 reproduces on every row the files can produce, and Figure 4's six estimates reproduce.</p>
+<p>What changes is how three parts of the method are described. The exposure measure is one year of climate data per survey wave, not the twelve months before each respondent's survey date <a class="id" href="#2021-GEC-1">2021-GEC-1</a>. The row labelled &quot;Dry days anomaly&quot; is the number of dry days in a single month <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, so the paper's null result for dry-day anomalies rests on a different measure than the one described. Eight of Table 3's 42 cells carry fewer significance stars than the stated standard errors give; for the hot-dry coefficient in Models 1 and 2, the evidence is stronger than the stars show <a class="id" href="#2021-GEC-3">2021-GEC-3</a>. No reported estimate changes.</p>
+<p>This page has five notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the authors' script for Table 3, rerun on the two model files: every coefficient, sample size, fit statistic and significance star;</li>
+<li>the sample against the text, and the completeness of every model variable by survey wave;</li>
+<li>Table 2's descriptive statistics, and the sample they come from;</li>
+<li>Figure 4's subgroup estimates and the statements in its caption, under the script's specification and under Table 3's;</li>
+<li>the numbers in the Results text;</li>
+<li>the article's account of its methods against the code: weights, the exposure window, the dry-days variable, the standard errors and the balance regressions;</li>
+<li>the hot-dry estimate with other standard errors, without the wave fixed effects, and with the survey weights;</li>
+<li>the script that matched climate data to respondents, read for which year and month of data each wave received.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the online supplement: the list of survey waves, the balance tables, the limited-dependent-variable models, the maps of the climate variables, and the section on the multilevel model and its validation;</li>
+<li>the logit models behind the supplement's Table A.3, which were not run;</li>
+<li>the climate data themselves, and the computation of the eleven indicators from the gridded data;</li>
+<li>the county maps of Figure 6 and the multilevel model behind them;</li>
+<li>the sensitivity analysis of Figure 5, whose script was not available;</li>
+<li>Table 2's two hot-days rows, whose raw values are not in the files;</li>
+<li>Figures 1 to 3, descriptive figures drawn from earlier work;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2021-GEC-1">
+<header>
+<span class="id"><a href="#2021-GEC-1">2021-GEC-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The exposure measure is one year of climate data per survey wave, not the twelve months before each respondent's survey date. The association holds in waves matched to either year.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The description of the main variable. No result changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 2.2</p>
+<blockquote>
+<p>We identify the grid cell closest to each respondent's location and the twelve-month period immediately preceding the date on which the respondent was surveyed.</p>
+</blockquote>
+<p>The next paragraph gives an example: for a survey in September 2012, data from September 2011 to August 2012.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Each survey wave is matched to a single year's file of hot-dry-day anomalies. Five pairs of waves, several months apart, share the same year: January and June 2010 (2009 data), November 2011 and April 2012 (2011), September 2012 and April 2013 (2012), December 2013 and April 2014 (2013), and October 2014 and March 2015 (2014). The September 2012 wave, the paper's own example, is matched to the 2012 file. Seven waves are matched to the previous year's file and five to their own year's. Whatever months a year's file covers, two waves months apart cannot both have the twelve months that end on their survey dates.</p>
+<p>Splitting the waves this way leaves the result in place. With hot dry days as the only climate variable, the coefficient is 0.037 in the waves matched to the previous year (P 0.016) and 0.055 in those matched to their own year (P 0.0008). Model 3 gives 0.037 (P 0.0006) and 0.055 (P 0.0009). In each of the three published models, allowing the coefficient to differ between the two groups of waves finds no significant difference (P 0.21, 0.35 and 0.57). Models 1 and 2 fitted separately on the seven previous-year waves give estimates near zero (−0.022, standard error 0.033, in Model 1); that comes from fitting all eleven climate variables within those waves, not from the controls, since Model 3 with the same ten climate variables added shows the same pattern.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-GEC-2">
+<header>
+<span class="id"><a href="#2021-GEC-2">2021-GEC-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The row labelled &quot;Dry days anomaly&quot; is the number of dry days in the month before the survey, not the prior year's dry-day anomaly.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>What one of the eleven climate variables measures, and so what the paper's null result for dry days covers. That result holds for dry days in the month before the survey. A dry-day anomaly over the previous year, as Table 1 defines it, was not tested. The hot-dry-day result does not depend on this variable.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Table 1 and Abstract</p>
+<p>Table 1 defines the variable as the &quot;prior year's # days with daily&quot; precipitation under 0.01 inch. The abstract says:</p>
+<blockquote>
+<p>We do not find robust evidence that other precipitation and temperature anomalies have had a similar effect.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The model term in that row is a count of dry days in a single month. Each wave labelled by month is matched to the month before it (February 2015 for the March 2015 wave, for example), and the fall 2008 wave to September 2008. Its raw values run from 0 to 31. Table 2's own figures for the row (minimum 0, maximum 31, median 17) are those of the monthly count. Dropping the variable moves the hot-dry coefficient in Model 1 from 0.0428 to 0.0440.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-GEC-3">
+<header>
+<span class="id"><a href="#2021-GEC-3">2021-GEC-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Eight cells of Table 3 carry fewer significance stars than the stated standard errors give. For hot dry days in Models 1 and 2 the evidence is stronger than the stars show.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How strong the evidence looks in two of the three models. Under the table's state-clustered standard errors, the hot-dry coefficient in Models 1 and 2 is significant at the 5 percent level, where the table marks it at 10 percent. The text's description of the coefficient as significant stands.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Table 3, note</p>
+<blockquote>
+<p>*, **, and *** indicate significance at the 10%, 5%, and 1% levels, respectively. Standard errors clustered at the state level.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>With the authors' state-clustered standard errors, the hot-dry coefficient has P 0.018 in Model 1, 0.012 in Model 2 and 0.0009 in Model 3. The table prints one star, one star and three. Six more cells, for education, income and Hispanic respondents, also print one star fewer than the script gives; no cell prints more.</p>
+<p>No combination of standard errors and thresholds tried reproduces all 42 stars: twelve kinds of standard error, with the legend's thresholds and with 5, 1 and 0.1 percent. The best match is 38 of 42. Education is starred at the 5 percent level in both models where it appears, but its P is below 0.001 under every kind tried.</p>
+<p>Other choices of cluster give, for the hot-dry coefficient in Models 1, 2 and 3: county, P 0.025, 0.008 and below 0.001; survey wave, with only twelve clusters, P 0.089, 0.047 and 0.012.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-GEC-5">
+<header>
+<span class="id"><a href="#2021-GEC-5">2021-GEC-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Eight small slips in the text, figure captions and descriptions of the sample, none of which changes a result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>The text gives the Model 1 coefficient as 0.0434. It is 0.0428; Table 3's 0.043 is correct.</li>
+<li>The text says one standard deviation of hot dry days equals a one-eighth standard deviation shift in partisanship, &quot;or 4.7 percentage points&quot;. Under the published Model 3 it is one-seventh (0.140), or 5.1 points. The 4.7 is a shift on the partisanship score's scale of 0 to 100, not a change in the share of people reporting experience. Both printed numbers match Model 3 fitted without the wave fixed effects (1/7.65 and 4.75 points).</li>
+<li>The abstract and methods give n = 13,607 as the size of the combined survey sample. It is the number of respondents in Model 1. The twelve waves hold 14,398 respondents, 13,762 of whom answered the question.</li>
+<li>The 30 respondents in Alaska and 45 in Hawaii have no climate values and are in no model, so every model covers 49 units: the contiguous states and the District of Columbia. The article does not say so.</li>
+<li>The balance regressions are described as using &quot;the same demographic covariates used in our main models&quot;. They leave out sex and education. Adding them moves the coefficients in the third decimal place or less.</li>
+<li>The text measures the sensitivity analysis against ideology (&quot;more than five times as predictive ... as ideology&quot;); the caption of Figure 5 measures it against party affiliation. The figure's script was not available, so I cannot say which is right.</li>
+<li>Figure 4 was estimated without the wave fixed effects and with ordinary standard errors, which the article does not say. With Table 3's specification its caption holds, except that the interval for Independents (0.002 to 0.144) no longer includes zero; the differences between Republicans and Democrats (P 0.30) and between conservatives and liberals (P 0.81) remain not significant.</li>
+<li>The caption of Figure 6 gives its period as &quot;September 2012 through March 2015&quot; and its years as &quot;2009–2014&quot;, where the maps are labelled 2008 and 2010 to 2014.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2021-GEC-4">
+<header>
+<span class="id"><a href="#2021-GEC-4">2021-GEC-4</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The models are unweighted. The paper's sentence on survey weights describes the survey, not the analysis.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With the weights, the hot-dry coefficient is about the same size.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 2.1</p>
+<blockquote>
+<p>Respondents were weighted, post survey, on the basis of key demographics (age, gender, race, education, income), to match US Census Bureau norms for US adults.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>No model in Table 3 uses the weights. On the respondents who have a weight, the hot-dry coefficient is 0.045, 0.044 and 0.050 in Models 1 to 3 with the weights, against 0.043, 0.047 and 0.039 without. In Model 2 the party coefficients move more: Republicans from −0.239 to −0.275, Democrats from 0.194 to 0.153. The 704 respondents without a weight are in two waves, fall 2008 and April 2014.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The authors' script for Table 3, changed only in its file paths, an unavailable package version, and steps that need files or memory not on hand</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes by survey wave and the completeness of every variable the models use</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-4">2021-GEC-4</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Every number in Tables 2 and 3, Figure 4 and the text, against the rerun</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_description_checks.R</code></td><td>The article's description of its methods against the code, with weights, other standard errors and other fixed effects</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, <a class="id" href="#2021-GEC-4">2021-GEC-4</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+<tr><td><code>05_stars_text_table2.R</code></td><td>Which standard errors and thresholds give Table 3's stars; the numbers in the Results text; the sample behind Table 2</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-3">2021-GEC-3</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+<tr><td><code>06_timing_subgroups_coverage.R</code></td><td>Which year of climate data each survey wave is matched to, and the estimate by group of waves; Figure 4 under Table 3's specification; Alaska and Hawaii; the dry-days variable</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-1">2021-GEC-1</a>, <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2021-ClimChange.html"><span class="dir">Previous</span>2021-ClimChange. Unilateral climate policies can substantially reduce national carbon pollution</a><a class="next" href="2020-GEP.html"><span class="dir">Next</span>2020-GEP. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
+</main>
+</body>
+</html>
+
