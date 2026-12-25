@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2017-ClimChange · The spatial distribution of Republican and Democratic climate opinions at state and local scales</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2018-BJPS.html" title="Convergence and Divergence in the Study of Ideology: A Critical Review">&larr; 2018-BJPS</a><a href="index.html">All papers</a><a class="next" href="2025-ClimateGovernance.html" title="The illusion of "apolitical" climate policy">2025-ClimateGovernance &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2017-ClimChange</p>
+<h1>The spatial distribution of Republican and Democratic climate opinions at state and local scales</h1>
+<p class="cite">Matto Mildenberger, Jennifer R. Marlon, Peter D. Howe and Anthony Leiserowitz (2017). <em>Climatic Change</em> 145: 539–548.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1007/s10584-017-2103-0">10.1007/s10584-017-2103-0</a></dd>
+<dt>Audited edition</dt><dd>Published article, read with its erratum of December 2017; 10 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>638f0a5d5b3e2692e598947281aab8d28b98afe763bcfbc6a9724c57b50128fd</code></dd>
+<dt>Data and code</dt><dd>The saved state and district estimates before and after the correction, the survey data and the 2017 model code</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper combines eight years of national climate opinion surveys with voter-file counts of Republicans and Democrats by age, sex, race and place, and uses multilevel regression and poststratification to estimate the opinions of each party's members in every state and congressional district. It finds wide variation among Republicans: a plurality in every state think global warming is happening, none think it is mostly human-caused, and majorities support regulating carbon dioxide everywhere but Wyoming. Democrats hold high levels of belief and support everywhere, with less variation on some policies. An erratum of December 2017 corrected the Democratic estimates, which had been built with Republican counts in the 32 states with party registration, and replaced Figs. 2, 3 and 4.</p>
+<p>The results stand. The state-level statements, the totals of Table 1 across all 435 districts, and the spread of district estimates given in the paper and in the erratum agree with the saved estimates. The erratum's account of the error, and its statements about how far the Democratic estimates moved, agree with the saved estimates before and after the fix. Three things do not hold as printed. One sentence says Republicans in every Democratic-held district think global warming will harm the United States; at most 28 of the 194 do (<a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>). The national Republican averages in the text and map legends, 53 percent for belief that global warming is happening and 61 percent for regulating carbon dioxide, are higher than any average of the published estimates, which is 50.8 and 58.6 weighted by party members (<a class="id" href="#2017-ClimChange-2">2017-ClimChange-2</a>). And the erratum did not replace Fig. 5, whose Democratic panel still shows the uncorrected estimates (<a class="id" href="#2017-ClimChange-3">2017-ClimChange-3</a>). None of these changes a finding about variation within either party.</p>
+<p>For anyone using the data: the &quot;National&quot; row of the released estimates is the unweighted mean of the 50 state estimates. Weighted by the number of party members in each state it differs by up to one point.</p>
+<p>This page has 3 notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every number and statement in the text, Table 1 and the legends of Figs. 1 to 5, against the saved state and district estimates before and after the correction;</li>
+<li>the erratum's own statements;</li>
+<li>the completeness of the saved estimates by state and district;</li>
+<li>the national averages, against every saved version of the estimates and against the code that drew the maps;</li>
+<li>the printed party samples, against definitions of party in the survey data and in the model code;</li>
+<li>the model code and the code that fixed the Democratic estimates, which were read.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the models themselves, which were not rerun; the estimates were checked against the saved tables only;</li>
+<li>the sample sizes of 5,696 Republicans and 6,383 Democrats, which depend on how respondents were assigned to the two samples;</li>
+<li>the split of Table 1, and of the counts of 50 and 11 districts in the text, by the party holding each seat; the totals across all districts were checked;</li>
+<li>the confidence intervals in Fig. 3, the uncertainty of the district estimates, and the erratum's statement about margins of error;</li>
+<li>the internal cross-validation and the comparison with the Cooperative Congressional Election Study;</li>
+<li>the online supplementary material, with the survey wording and the details of the model;</li>
+<li>the voter-file counts by area that the models used;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2017-ClimChange-1">
+<header>
+<span class="id"><a href="#2017-ClimChange-1">2017-ClimChange-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Republicans in at most 28 of the 194 Democratic-held districts think global warming will harm the United States, not in all of them.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One example in the Results. The paragraph's point, that Republicans in Democratic-held districts are somewhat more concerned than those in Republican-held ones, holds on the paper's own Table 1: in every row where the two kinds of district differ, the opinion is held by a plurality of Republicans in a larger share of Democratic-held districts. The sentence names the wrong opinion.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>By contrast, Republicans living in Democratic-held congressional districts tend to be somewhat more concerned with climate change. For example, Republican voters in all congressional districts currently held by Democrats show plurality belief that global warming will harm the USA.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Across all 435 districts, more Republicans think global warming will harm the United States than think it will not in 28. Table 1 gives the same total, 0 Republican-held and 28 Democratic-held. So at most 28 of the 194 Democratic-held districts fit the sentence. The opinions held by a plurality of Republicans in enough districts for the sentence to be true are that global warming is happening (all 435 districts), support for funding renewable energy research (435) and support for regulating carbon dioxide (427).</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-ClimChange-2">
+<header>
+<span class="id"><a href="#2017-ClimChange-2">2017-ClimChange-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The national Republican averages in the text and map legends, 53 and 61 percent, are not averages of the published estimates, which give 50.8 and 58.6.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The national reference figures, and nothing else. A reader who took 53 percent as the share of Republicans nationally who think global warming is happening would be 2 to 3 points high, and 61 percent for regulating carbon dioxide about 2 to 4 points high. The state and district estimates, the maps' patterns and every other result are unaffected.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results, and the legends of Figs. 4 and 5</p>
+<blockquote>
+<p>compared to the national average for all Republicans, which is 53%.</p>
+</blockquote>
+<p>The legend of Fig. 5 gives the Republican average for regulating carbon dioxide as 61 percent.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Weighted by the number of Republicans in each district, the published district estimates average 50.8 percent for belief that global warming is happening and 58.6 percent for regulating carbon dioxide; at state level, 50.7 and 58.2. No average of the state or district estimates, weighted or not, in any saved version of the estimates, reaches 53 or 61; the highest are 52.1 and 59.4, the unweighted means of the 435 district estimates.</p>
+<p>The code that drew the maps computes the legend figure from a table that, for the 18 states without party registration, holds the predictions of one of the two component models those states' estimates are built from, rather than the published estimates. These states hold 46 percent of Republicans. The printed figures cannot be recomputed from the published estimates. The Democratic legend figures, 82 and 84 percent, lie below the weighted averages of the uncorrected Democratic estimates, 82.9 and 84.8, which is the direction that calculation gives for Democrats; the difference is under a point.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-ClimChange-3">
+<header>
+<span class="id"><a href="#2017-ClimChange-3">2017-ClimChange-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The erratum did not replace Fig. 5, whose Democratic panel shows the estimates before the correction.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One map panel. The erratum replaced Figs. 2, 3 and 4 but not Fig. 5, which maps Democratic support for regulating carbon dioxide by district as a difference from the national average. The panel's point, that Democrats vary little on this policy, is unchanged, and the erratum's restated spread for this item already reflects the corrected estimates.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The correction lowers Democratic support for regulating carbon dioxide by 1.15 points on average across districts. The change ranges from −4.11 to +0.90 points and exceeds 2 points in 57 of the 435 districts. Weighted by the number of Democrats in each district, the average falls from 84.8 to 83.7 percent.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>03_printed_vs_saved.R</code></td><td>Every number and statement in the text, Table 1, the figure legends and the erratum, against the saved estimates before and after the correction</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_floor.R</code></td><td>Completeness of the saved tables, by state and district</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_sample_candidates.R</code></td><td>The printed party samples against 210 definitions of party in the survey data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_group_counts.R</code></td><td>Respondents in each party sample, from the counts written alongside the 2017 maps</td><td></td></tr>
+<tr><td><code>07_sample_by_registration.R</code></td><td>The printed party samples against definitions that switch between registration and modelled party by state</td><td></td></tr>
+<tr><td><code>08_national_and_legends.R</code></td><td>The national averages in the text and legends against every saved version of the estimates, and how the legends are built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-2">2017-ClimChange-2</a></td></tr>
+<tr><td><code>09_sample_code_definitions.R</code></td><td>The printed party samples against the three samples the model code defines</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>10_erratum_and_text.R</code></td><td>The erratum's own statements, the Democratic panel of Fig. 5, and the sentence on Republicans in Democratic-held districts</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>, <a class="id" href="#2017-ClimChange-3">2017-ClimChange-3</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2018-BJPS.html"><span class="dir">Previous</span>2018-BJPS. Convergence and Divergence in the Study of Ideology: A Critical Review</a><a class="next" href="2025-ClimateGovernance.html"><span class="dir">Next</span>2025-ClimateGovernance. The illusion of "apolitical" climate policy</a></nav>
+</main>
+</body>
+</html>
+
