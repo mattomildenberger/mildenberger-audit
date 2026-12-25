@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021-Science · National climate institutions complement targets and policies</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2022-NCC.html" title="Limited impacts of carbon tax rebate programmes on public support for carbon pricing">&larr; 2022-NCC</a><a href="index.html">All papers</a><a class="next" href="2021-EnvPol.html" title="The development of climate institutions in the United States">2021-EnvPol &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Policy essay · 2021-Science</p>
+<h1>National climate institutions complement targets and policies</h1>
+<p class="cite">Navroz K. Dubash, Aditya Valiathan Pillai, Christian Flachsland, Kathryn Harrison, Kathryn Hochstetler, Matthew Lockwood, Robert MacNeil, Matto Mildenberger, Matthew Paterson, Fei Teng and Emily Tyler (2021). <em>Science</em> 374(6568), 690-693, 5 November 2021.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1126/science.abm1157">10.1126/science.abm1157</a></dd>
+<dt>Audited edition</dt><dd>Published essay, as PDF; 5 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>4395f8c3833486cc8c3aa1f7077f0c28544445daabb3cdeeb75a604b4543cf85</code></dd>
+<dt>Data and code</dt><dd>The essay's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The essay argues that national climate institutions (laws, government bodies and coordination processes) matter alongside emission targets and climate policies. It sorts institutions into three types, purpose-built, layered and latent, and maps which kind a country builds by how polarised its climate politics are and how climate is framed there. It has no data of its own. Its statements about individual countries rest on case material in its supplementary table and on the authors' country studies, published together as a special issue.</p>
+<p>Nothing substantive in the essay changes. Nearly all of its statements of fact and its citations stand: of its 61 statements of fact, 56 are confirmed, 49 to the letter and 7 to the precision an essay uses; 4 differ from the record, and 1 was not checked. Of its 15 citations of 13 works, 14 were read and lead to a source that bears on the sentence; the other is a well-known book cited for a concept it introduced, and was not re-read.</p>
+<p>Four statements differ from the record, each in a name or in the wording of a quotation: the names of two Australian institutions and one South African body, and one word dropped from a quoted definition. The essay also says its supplementary table leaves out one of its three types of institution, which the table includes (<a class="id" href="#2021-Science-1">2021-Science-1</a>).</p>
+<p>The supplementary table lists about a hundred institutions in eight countries. Of the 110 statements in the supplement (102 entries of the table and 8 references), 97 are confirmed, 2 differ from the record, and 11 were not settled. The table's marking of which institutions no longer exist does not match the record for six entries (<a class="id" href="#2021-Science-2">2021-Science-2</a>). The table prints correctly the three names the essay gives differently.</p>
+<p>The essay offers a typology of how states institutionalise climate governance, and a few general claims about coordination, consensus and strategy. The typology is offered as a set of ideal types, and its three types are defined distinctly and applied to the essay's examples as defined. The general claims rest on the country cases in the special issue and the supplementary table, not on the essay's own pages. The essay's statements about India, Germany and the United States agree with the special issue's articles on those countries, and of the 53 sentences in the essay about a named country or institution, 37 agree with the supplementary table, 9 differ from it in emphasis, 4 disagree with it (all in <a class="id" href="#2021-Science-1">2021-Science-1</a>) and 3 concern things the table does not cover. I would take the claims as a synthesis of those cases by their authors, of whom I am one.</p>
+<p>This page has two notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every sentence in the essay that cites a source, matched to its reference entry, and each reference entry against the registered record for its work;</li>
+<li>each citation, read by AI readers under my review against the cited work, in the full text where it could be reached and otherwise in the abstract, including the citations of work by the essay's authors, me included; the two citations of my book <em>Carbon Captured</em> were read in the book's page proofs;</li>
+<li>for each citation, whether a reader who follows it finds a source that bears on the sentence;</li>
+<li>the special issue the essay calls &quot;the authors' recent study&quot;, in its registered contents, and the articles in it on the United States, India and Germany, against what the essay says of those countries;</li>
+<li>every statement of fact in the essay, meaning a number, a date, or a named event, law, agreement or institution with something said about it, against a source independent of the essay;</li>
+<li>the supplementary materials: every sentence in the essay about a named country or institution against Table S1, every entry of the table against a source independent of it, the table's eight references against the registered record, and which entries the table sets in italics;</li>
+<li>the essay's argument, claim by claim, against the evidence on its own pages.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>interpretations and characterisations, which are not statements of fact in this sense;</li>
+<li>whether each institution in the supplementary table is rightly classed as purpose-built, layered or latent, which is the authors' classification;</li>
+<li>eleven entries of the supplementary table: six not checked, three with no source found, and two left unsettled;</li>
+<li>five of the eight country articles the supplementary table rests on (Australia, Brazil, China, South Africa and the United Kingdom);</li>
+<li>the place shown in the essay's photograph;</li>
+<li>Mahoney and Thelen's book, cited for the concept of &quot;layering&quot; that it introduced, which was not re-read;</li>
+<li>the full text of four cited works, read from their abstracts or publishers' descriptions only.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2021-Science-1">
+<header>
+<span class="id"><a href="#2021-Science-1">2021-Science-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Two Australian institutions and one South African body are misnamed, a quoted definition drops a word, and the essay says its table omits a category that the table includes.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the essay's argument. In each case the law or body meant can be identified from the context, and the supplementary table prints all three names correctly. The quoted definition keeps its sense. A reader looking for latent institutions will find some in the table.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The essay says that in Australia &quot;the Climate Change Act was short-lived.&quot; The short-lived law was the Clean Energy Act 2011, which set the carbon price and was repealed with effect from 1 July 2014. Australia had no Climate Change Act until 2022, after the essay.</li>
+<li>Among institutions that came and went, the essay names &quot;the Australian Climate Change Commission.&quot; The body was the Climate Commission, created in 2011 and abolished in 2013.</li>
+<li>The essay names a South African body the &quot;National Economic Development and Labour Commission.&quot; That body, NEDLAC, is the National Economic Development and Labour Council.</li>
+<li>The essay quotes Hall and Taylor's definition of institutions as ending &quot;the polity or economy.&quot; The source reads &quot;the polity or political economy.&quot; The page reference, p. 938, is right.</li>
+<li>The essay says its third type, latent institutions, &quot;has a very wide scope and is consequently not included in table S1.&quot; The table lists eight entries under the heading &quot;Latent&quot;, in Brazil, India, South Africa and the United Kingdom.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-Science-2">
+<header>
+<span class="id"><a href="#2021-Science-2">2021-Science-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>In the supplementary table, two entries give a name or a date differently from the record, and the italics that mark defunct institutions do not match the record for six entries.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the essay. The table is a list of about a hundred institutions; a reader using it to tell which still exist should check the six entries below.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>South Africa's Inter-Ministerial Committee on Climate Change is dated 2009. A government statement of June 2007 already describes the committee at work.</li>
+<li>The United Kingdom's environment department is named the &quot;Department of Food, Environment and Rural Affairs (2000-2008)&quot;. It is the Department for Environment, Food and Rural Affairs, formed in June 2001.</li>
+<li>The table's note says italics mark &quot;institutions that are no longer functional or in existence&quot;. Three entries are in italics although they were at work when the essay appeared: the White House climate office and the Special Presidential Envoy for Climate, both created in 2021, and China's National Leading Group, which the table itself dates &quot;2007-present&quot;. Three are not in italics although the table gives each an end: the Australian Treasury's role (2007-2013), South Africa's Inter-Ministerial Committee (&quot;inactive post-2011&quot;) and the United Kingdom's Department of Energy and Climate Change (merged into another department in 2016).</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table, and each statement of fact, with the source it was checked against, is in another. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The essay's 13 numbered reference entries, parsed from its text</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record for its work</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence in the essay that cites a source, one row per citation</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>06_review.py</code></td><td>The second reading of the citations, the contents of the cited special issue, and the final tally</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>10_facts.py</code></td><td>Every statement of fact in the essay with the source it was checked against, the review of those that differ, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-Science-1">2021-Science-1</a></td></tr>
+<tr><td><code>11_pointer_classes.py</code></td><td>Whether each citation leads to a source that bears on its sentence, with the tally by class and by text read</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>15_supplement.py</code></td><td>The essay against its supplementary table, the table's entries against the record, and which entries the table sets in italics</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-Science-1">2021-Science-1</a>, <a class="id" href="#2021-Science-2">2021-Science-2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2022-NCC.html"><span class="dir">Previous</span>2022-NCC. Limited impacts of carbon tax rebate programmes on public support for carbon pricing</a><a class="next" href="2021-EnvPol.html"><span class="dir">Next</span>2021-EnvPol. The development of climate institutions in the United States</a></nav>
+</main>
+</body>
+</html>
+

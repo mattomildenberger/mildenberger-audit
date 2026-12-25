@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2008-HER · A snapshot of community-based research in Canada: Who? What? Why? How?</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2009-LocalEnv.html" title="How to facilitate (or discourage) community-based research: recommendations based on a Canadian survey">&larr; 2009-LocalEnv</a><a href="older.html">Older research</a><a class="next" href="2008-CDJ.html" title="'If you could change one thing...' What community-based researchers wish they could have done differently">2008-CDJ &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2008-HER</p>
+<h1>A snapshot of community-based research in Canada: Who? What? Why? How?</h1>
+<p class="cite">Sarah Flicker, Beth Savan, Brian Kolenda and Matto Mildenberger (2008). <em>Health Education Research</em> 23(1), 106-114; advance access 25 February 2007.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1093/her/cym007">10.1093/her/cym007</a></dd>
+<dt>Audited edition</dt><dd>Published article, as PDF; 9 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>610771e657f20b7fb19a4bf6e0b2b2799d49ee79bf87a7176968f11b0e2e6942</code></dd>
+<dt>Data and code</dt><dd>The published article; the study's data are no longer available</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article is the descriptive report of a web survey of people who had done community-based research in Canada, sent through mailing lists and to grant applicants. Of the 308 people who answered at least one of its 25 questions, the 265 who had done such research and said for how long are analysed. It describes who the respondents were, what their projects aimed at and how they were funded, how involved four partner groups were at each stage, how satisfied respondents were, and what outcomes they reported. It finds that academics were seen as the most involved partners and community members as the least, that satisfaction was high, and that respondents credited their projects with a range of outcomes, including changes in agency and government policy.</p>
+<p>The survey responses are no longer available, so no result could be recomputed. I checked instead whether the numbers the article prints agree with each other and with the two companion papers from the same survey, and how far the evidence it prints supports each main claim.</p>
+<p>No main finding of the article changes. Of 114 checks of its printed numbers, 80 find that the printed numbers agree, 21 that they agree only on a reading the article does not state, 9 that they cannot all be right as printed, and 4 need a count or base the article does not print. Tables II and III, the experience, organisation and role blocks of Table I, the text's repetition of Table I, and the satisfaction means agree throughout.</p>
+<p>The nine checks that cannot all be right as printed sit in two places: the province counts of Table I (<a class="id" href="#2008-HER-1">2008-HER-1</a>) and the sentences that describe Table IV or state the sample size (<a class="id" href="#2008-HER-4">2008-HER-4</a>). The outcome percentages in the text are on a different base from those in Figure 1 (<a class="id" href="#2008-HER-2">2008-HER-2</a>). The abstract says more about the outcomes than a survey of respondents' own reports can show (<a class="id" href="#2008-HER-3">2008-HER-3</a>).</p>
+<p>The description of who answered and what their projects looked like is well supported for this sample, apart from the province counts. That academics were the most involved partners and community members the least is well supported as respondents' perceptions; a majority of respondents worked in academic institutions or hospitals. Satisfaction was high among those who answered. The links the article reports between budget, duration and community participation or outcomes are printed without statistics, and are suggestive, not established. The respondents chose themselves, through mailing lists and grant lists, as the article says.</p>
+<p>This page has four notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>whether the numbers the article prints agree with each other, across the abstract, the Methods, Tables I to IV, Figure 1, the Results, the Discussion and the acknowledgements, and with the design of the survey as the two companion papers from the same study describe it;</li>
+<li>how far the evidence the article prints supports each of its main claims.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the analyses themselves, the coding of the open-ended answers, and anything else that needs the survey responses;</li>
+<li>the works the article cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2008-HER-1">
+<header>
+<span class="id"><a href="#2008-HER-1">2008-HER-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The province counts in Table I cannot all be right as printed, so Ontario's share of the sample is known only to lie between about two-thirds and three-quarters.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The regional make-up of the sample is known only to within a few points. Ontario's share lies between about two-thirds and three-quarters. The article's own statement that Ontario residents were overrepresented holds on any reading.</p>
+</div>
+<div class="part"><p class="lab">As printed · Table I</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Province (n = 264)</th>
+<th>n</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ontario</td>
+<td>199</td>
+<td>74</td>
+</tr>
+<tr>
+<td>Quebec</td>
+<td>19</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Maritimes</td>
+<td>10</td>
+<td>5</td>
+</tr>
+<tr>
+<td>British Columbia</td>
+<td>54</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Prairies</td>
+<td>12</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The five counts add to 294, against the stated base of 264.</li>
+<li>British Columbia's 54 is printed beside 9 percent. 54 of 264 is 20.5 percent. 24 of 264 is 9.1 percent, and with 24 in place of 54 the counts add to 264.</li>
+<li>Ontario's 199 is printed as 74 percent; 199 of 264 is 75.4. The Maritimes' 10 is printed as 5 percent; 10 of 264 is 3.8. No single base produces both percentages from their counts.</li>
+<li>The text says &quot;Two-thirds of respondents were from Ontario&quot;. That fits 199 of all 308 respondents, 64.6 percent, and not the table's 74 percent.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2008-HER-4">
+<header>
+<span class="id"><a href="#2008-HER-4">2008-HER-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Four sentences that describe Table IV, and two statements of sample size, differ from the tables.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Details of how Table IV is described. Its main pattern stands: respondents saw academics as the most involved partners and community members as the least.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The Results say community members were most involved in defining the research question, dissemination and advocacy, &quot;but were substantially less involved in all other areas of the research&quot;. Table IV gives using the findings to change policy or practice the same mean as two of those three stages, 2.1, and data collection and skill-building 2.0.</li>
+<li>The Discussion names a different three stages, defining the question, collecting data and advocacy, and says community members were least likely to be involved in analysis and interpretation. The lowest mean in their column is for supporting the project financially, 1.3; analysis, at 1.8, ties developing the methodology.</li>
+<li>The Results say academics were most involved &quot;at all stages of the research process until dissemination&quot;. For supporting the project financially, Table IV gives government and funders the higher mean, 2.5 against 2.1.</li>
+<li>The Results say service providers take the lead on advocacy and on changing policy and practice, and the Discussion says they lead on dissemination and advocacy. They lead on advocacy, 2.5; they tie academics on dissemination at 2.6, and are below government and funders on policy, 2.5 against 2.6.</li>
+<li>The Methods say the number of responses in each analysis ranged from 155 to 308. Table IV prints n = 133 to 177.</li>
+<li>The Methods give the five respondents who did not state their length of experience as 1.75 percent. Five is 1.6 percent of 308, and 1.9 percent of 270 or of 265.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2008-HER-2">
+<header>
+<span class="id"><a href="#2008-HER-2">2008-HER-2</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The outcome percentages in the text and in Figure 1 are on different bases, and the article states neither.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How common each reported outcome was depends on which base is meant, by a factor of about 1.3. The order of the outcomes, from most to least often reported, is the same on either base.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>In particular, increased community capacity (62%), plans for future projects (60%), cordial working relationships (51%), new coalitions (47%), changes in agency programming (38%) and changes in government policy (15%) were cited as concrete outcomes from the projects undertaken by our respondents. The frequency of reported negative outcomes (e.g. increased polarization, increased mistrust and alienation from funders, etc.) was low (under 2%).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Each percentage the text gives for an outcome is 1.25 to 1.31 times the bar for the same outcome in Figure 1: community capacity is 62 percent in the text and 47.8 in the figure, presentations 73 and 57.0, changes in government policy 15 and 11.5.</li>
+<li>Every bar in the figure is reproduced by a base of 270, and by no other base between 100 and 399. That is everyone who had done community-based research, including the five respondents the Methods say were excluded for not giving their length of experience.</li>
+<li>The text's nine percentages cannot all come from the figure's own counts on any single base. They are reproduced together by a base of 203 to 208 if the counts behind them fall short of the figure's by up to five, the excluded respondents. That would be the analysed respondents who answered the outcomes question.</li>
+<li>The three negative outcomes the text names are under 2 percent in the figure, at 1.5, 1.9 and 0.7. The figure shows three other negative outcomes above 2 percent: people being upset at 6.7, disillusionment at 3.0, and no change at 2.2.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2008-HER-3">
+<header>
+<span class="id"><a href="#2008-HER-3">2008-HER-3</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The abstract says the study shows research that is making a difference; what the survey has is respondents' own reports of outcomes, with no comparison.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How to read one sentence of the abstract and one of the Results. The outcomes are well supported as what these respondents reported about their own projects. That community-based research produced them, or produces them more often than other research, is not something this survey can show.</p>
+</div>
+<div class="part"><p class="lab">As printed · Abstract</p>
+<blockquote>
+<p>Respondents reported a number of positive outcomes as a result of their research endeavors, including changes in both agency and government policies and programs. Our study shows that CBR practitioners are engaged in research on a wide array of Canadian health and social issues that is making a difference.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>Most importantly, CBR was found to foster societal outcomes which are not often perceived as being associated with traditional research methods.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Each outcome is the respondent's own report about their own project, with no outside check. No one whose projects used other methods was asked, so the contrast with traditional research has no comparison in the survey. The article states both limits elsewhere. Its Limitations say the sample &quot;may have overrepresented individuals who had a relatively successful experience&quot;. Its Discussion says &quot;it is often difficult to directly link the impact of research on policy change&quot; and speaks of how many respondents &quot;felt that their work was impacting on the public arena&quot;. The abstract and the Results sentence carry neither.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script holds the numbers the article prints and recomputes what can be recomputed from them.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_internal_consistency.py</code></td><td>The numbers the article prints, checked against each other and against the two companion papers from the same survey</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2008-HER-1">2008-HER-1</a>, <a class="id" href="#2008-HER-2">2008-HER-2</a>, <a class="id" href="#2008-HER-4">2008-HER-4</a></td></tr>
+<tr><td><code>02_tally.py</code></td><td>The review of those checks, the note each belongs to, and the count of checks by result</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2008-HER-1">2008-HER-1</a>, <a class="id" href="#2008-HER-2">2008-HER-2</a>, <a class="id" href="#2008-HER-4">2008-HER-4</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2009-LocalEnv.html"><span class="dir">Previous</span>2009-LocalEnv. How to facilitate (or discourage) community-based research: recommendations based on a Canadian survey</a><a class="next" href="2008-CDJ.html"><span class="dir">Next</span>2008-CDJ. 'If you could change one thing...' What community-based researchers wish they could have done differently</a></nav>
+</main>
+</body>
+</html>
+

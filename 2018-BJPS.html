@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2018-BJPS · Convergence and Divergence in the Study of Ideology: A Critical Review</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2018-NCC.html" title="Experimental effects of climate messages vary geographically">&larr; 2018-NCC</a><a href="index.html">All papers</a><a class="next" href="2025-ClimateGovernance.html" title="The illusion of "apolitical" climate policy">2025-ClimateGovernance &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Review article · 2018-BJPS</p>
+<h1>Convergence and Divergence in the Study of Ideology: A Critical Review</h1>
+<p class="cite">Jonathan Leader Maynard and Matto Mildenberger (2018). <em>British Journal of Political Science</em> 48(2), 563-589, 2018. First published online 21 March 2016.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S0007123415000654">10.1017/S0007123415000654</a></dd>
+<dt>Audited edition</dt><dd>FirstView article, published online March 2016, pp. 1-27, as PDF; 28 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>e95ef06f41c1f6730653c7cb422aa2f2065d8726dcca56ff1313fb0c1f5266c8</code></dd>
+<dt>Data and code</dt><dd>The work's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article is a review of research on political ideology across disciplines. It argues that North American work, mostly in psychology and political science, and European work, mostly in political theory, discourse analysis and intellectual history, have drifted apart in how they define ideology, how they model what people believe, and how they explain why people hold the ideologies they do. It sets out where the two converge and proposes ways to connect them.</p>
+<p>Nothing substantive in the article changes. Of its 198 statements of fact, 153 are confirmed, 83 to the letter and 70 to the precision a review uses. Of its 327 citations, 161 lead to a source that bears on the sentence. The other 165, about half, could not be checked, 117 of them citations of books and book chapters.</p>
+<p>Two sentences give the number of dimensions in a model differently from the source they cite (<a class="id" href="#2018-BJPS-1">2018-BJPS-1</a>). One citation gives a name and year with no reference entry, for a study published in 2013; the rest are small slips in the citations and the reference list (<a class="id" href="#2018-BJPS-2">2018-BJPS-2</a>).</p>
+<p>The review's central description, that the study of ideology is split by discipline into literatures that rarely engage each other, is well supported by its reading of those literatures. Its claim that definitions have converged on a broad, non-pejorative concept holds for political theory, discourse analysis and political psychology, and, as the review itself says, not for American public-opinion research. Its argument that integration is weakest on the causes of ideology is supported by the integrative works it examines. The integrative model it sketches is a proposal, not a finding.</p>
+<p>This page has two notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every sentence in the article that carries a footnote, matched to the sources the footnote names and each source to its reference entry, and each reference entry against the registered record for the work;</li>
+<li>each citation, read by AI readers under my review against whatever text of the source could be reached without a login, most often an abstract, including the two citations of Homer-Dixon et al. 2013, an article both authors of this review co-wrote, which were read in that article's text;</li>
+<li>for each citation, whether a reader who follows it finds a source that bears on the sentence;</li>
+<li>every statement of fact in the article, meaning a specific position, concept, finding, date or work attributed to a named author or study, with the cited work as the source of record;</li>
+<li>the article's main claims, read against its own text and the literatures it reviews.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>interpretations and characterisations, which are not statements of fact in this sense;</li>
+<li>citations of books and book chapters of which no text was reached, so no page-specific citation of a book was checked against the page it names;</li>
+<li>statements of fact whose source could not be found, most of them passages in books and book chapters;</li>
+<li>quotations from books against their sources;</li>
+<li>the article's abstract, and the page ranges in the reference list.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2018-BJPS-1">
+<header>
+<span class="id"><a href="#2018-BJPS-1">2018-BJPS-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Two sentences give the number of dimensions in a model differently from the source they cite.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>A count in each of two sentences. The article's point in both, that these models classify beliefs or cultures on several dimensions rather than one, does not change.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Hofstede, in the section on spatial approaches. The article says that &quot;Hofstede proposes five dimensions to classify national cultures: power distance (which describes the degree of societal inequality), uncertainty avoidance, individualism vs. collectivism, masculinity vs. femininity, and long-term vs. short-term orientation.&quot; The cited source, Hofstede's 2011 overview &quot;Dimensionalizing Cultures: The Hofstede Model in Context&quot;, sets out six dimensions. The sixth is indulgence versus restraint. The five the sentence lists are those of Hofstede's earlier work.</li>
+<li>Haidt, in footnote 63. The main text lists six moral foundations, including liberty/oppression, and cites Haidt 2012 for them. The footnote then says that &quot;Haidt groups his six foundations into two overarching sets: individualizing norms and binding norms (Haidt, Graham, and Joseph 2009).&quot; The grouping in that paper is of five foundations; liberty/oppression was proposed as a sixth in 2012. This rests on Graham and co-authors' 2013 account of the theory and the abstract of their 2011 paper; the 2009 paper itself was not read.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2018-BJPS-2">
+<header>
+<span class="id"><a href="#2018-BJPS-2">2018-BJPS-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>One citation gives a name and year with no reference entry, for a study published later; other small slips in the citations and the reference list.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in what the article says. One cited work, &quot;Freeden 2010&quot;, cannot be identified from the article alone. The other works can be found from their entries, and the Schreiber study from the finding its sentence reports.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Footnote 110 cites &quot;Schrieber et al. 2005&quot; for the sentence &quot;Within the United States, amygdala activity is stronger in Republicans, while insula activations are stronger in Democrats.&quot; The reference list has no entry under that name or under Schreiber. The finding is in Schreiber and co-authors' article &quot;Red Brain, Blue Brain&quot; in <em>PLoS ONE</em> (2013). An earlier article that I co-wrote with Jonathan Leader Maynard and others cites that <em>PLoS ONE</em> article with the same year, 2005 (<a class="id" href="2013-JSPP.html#2013-JSPP-1">2013-JSPP-1</a>), which suggests the footnote means the same work.</li>
+<li>Footnotes 67 and 133 cite &quot;Freeden 2010&quot;, with pages 479–81 and 480. The reference list has no Freeden entry for 2010; its Freeden entries are dated 1996, 1998, 2005, 2007, 2008, 2009 and 2013. The pages match Freeden's 2010 review of an edited volume by Jost, Kay and Thorisdottir in <em>Political Psychology</em>, which is most likely the work meant.</li>
+<li>The entry for Jost, Federico and Napier, &quot;Political Ideology: Its Structure, Functions and Elective Affinities&quot;, prints the year 2006, and so do the six footnotes that cite it. The article appeared in <em>Annual Review of Psychology</em> volume 60, in 2009. The volume, pages and title lead to the right article. It is distinct from the separate entry for Jost 2006 in <em>American Psychologist</em>.</li>
+<li>The entry for Finlayson 2012, &quot;Rhetoric and the Political Theory of Ideologies&quot;, prints <em>Political Studies</em> 60(3); the article is in issue 4. Footnote 37 cites &quot;Finlayson 2012, 9&quot;, a page outside the article's pages, 751–67.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The article's footnotes and its printed reference list, one row per footnote and per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence that carries a footnote, with each source named in the footnote matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td></td></tr>
+<tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td></td></tr>
+<tr><td><code>06_merge_judgements.py</code></td><td>The first reading of each citation, combined into one table</td><td></td></tr>
+<tr><td><code>07_write_packet.py</code></td><td>A summary of the first reading, written from the tables</td><td></td></tr>
+<tr><td><code>08_review.py</code></td><td>The second reading of every citation marked as qualified, the well-known books marked as not re-read, the reference-list checks, and the final tally</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>12_facts.py</code></td><td>Every statement of fact in the article with the source it was checked against, the review of those that differ, the tally, and the slips in the reference list</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-BJPS-1">2018-BJPS-1</a>, <a class="id" href="#2018-BJPS-2">2018-BJPS-2</a></td></tr>
+<tr><td><code>13_pointer_classes.py</code></td><td>Each citation's class after review, the kind of work each citation not checked names, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-BJPS-2">2018-BJPS-2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2018-NCC.html"><span class="dir">Previous</span>2018-NCC. Experimental effects of climate messages vary geographically</a><a class="next" href="2025-ClimateGovernance.html"><span class="dir">Next</span>2025-ClimateGovernance. The illusion of "apolitical" climate policy</a></nav>
+</main>
+</body>
+</html>
+

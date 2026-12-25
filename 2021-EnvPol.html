@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021-EnvPol · The development of climate institutions in the United States</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2021-Science.html" title="National climate institutions complement targets and policies">&larr; 2021-Science</a><a href="index.html">All papers</a><a class="next" href="2020-GEP.html" title="Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change">2020-GEP &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2021-EnvPol</p>
+<h1>The development of climate institutions in the United States</h1>
+<p class="cite">Matto Mildenberger (2021). <em>Environmental Politics</em> 30(sup1), S71-S92, published online 30 June 2021.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1080/09644016.2021.1947445">10.1080/09644016.2021.1947445</a></dd>
+<dt>Audited edition</dt><dd>Published article, as PDF; 23 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>0eed9becd423bf022ed52695c52572d21f6e872d5aecca8ee3492d9d51b13cef</code></dd>
+<dt>Data and code</dt><dd>The work's text and reference list, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (2)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article traces how the United States built its capacity to govern climate change. It argues that the country created almost no new climate institutions and instead layered climate mandates onto existing ones, so that this capacity rises and falls with whoever holds power. It is a historical account with no data of its own.</p>
+<p>Nothing substantive in the article changes. Of its 203 statements of fact, 158 are confirmed, most to the letter and some to the precision a historical account uses; 18 differ from the record, and 27 could not be checked or settled. Of its 64 citations, 38 lead to a source that bears on the sentence, one does not lead to the point it is cited for, three are explanatory endnotes that name no source, and 22 could not be checked.</p>
+<p>The facts that differ are details of five passages (<a class="id" href="#2021-EnvPol-1">2021-EnvPol-1</a>) and smaller slips of names, dates and labels (<a class="id" href="#2021-EnvPol-3">2021-EnvPol-3</a>). None changes the account of layering or of how capacity has swung with the presidency. The article also classes the EPA's new climate role as layering, where its own definition of conversion fits that episode better (<a class="id" href="#2021-EnvPol-2">2021-EnvPol-2</a>).</p>
+<p>The article's main descriptive claims are well supported by its own account: the United States built climate capacity by adding mandates to existing bodies and created almost no standing new ones, and that capacity has risen and fallen with control of the presidency. Two parts rest on less. That US capacity matches that of countries with dedicated climate institutions is asserted, with the comparison left to the special issue the article belongs to. That the swings happen because no climate institution mediates the conflict is an inference the cases fit but do not test.</p>
+<p>This page has three notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every sentence, endnote mark and figure caption in the article that cites a source, matched to its reference entry or endnote, the 28 reference entries against the registered record for each work, and the 17 endnotes;</li>
+<li>each citation, read by AI readers under my review against the cited work, in the full text where it could be reached and in the abstract where it could not, including all eight citations of my book <em>Carbon Captured</em>, read in the book's page proofs;</li>
+<li>for each citation, whether a reader who follows it finds a source that bears on the sentence;</li>
+<li>every statement of fact in the article, meaning a number, a date, or a named event, law, bill, office or institution with something said about it, against a source independent of the article, and the article's account of the Global Change Research Act against the act;</li>
+<li>the article's five main claims, each weighed against the evidence the article gives for it and against the strongest rival account.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the statistics in the opening section (emissions in 2016, the per-person rank and figure, fuel exports and imports in 2011, and emissions intensity), which could not be reproduced from the public series tried; the article names no source series for them;</li>
+<li>22 citations that could not be checked: twelve of books and chapters with no text read, two read only in abstracts that do not address the point, an agency report, a memo and two news items that could not be reached, and the four data reports cited in the figure caption;</li>
+<li>statements that rest on my book <em>Carbon Captured</em> and for which no independent source was found;</li>
+<li>six statements of fact that were not reached and eleven for which no source was found either way.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2021-EnvPol-1">
+<header>
+<span class="id"><a href="#2021-EnvPol-1">2021-EnvPol-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Five passages state a date, a sequence or the terms of a law or bill differently from the record.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Details of five passages. None changes the article's account of layering or of oscillation. The McCain-Lieberman example still shows a climate role for the Commerce Department, less complete than stated.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The Global Change Research Act. The article says the act created a process &quot;to issue climate impact reports every 3 years&quot;, that the first report &quot;was only released in 2000, almost seven years late&quot;, and that the Bush administration's 21 briefs came &quot;In lieu of a single annual report, as mandated by the statute&quot;. The act requires a scientific assessment &quot;not less frequently than every 4 years&quot;. Counted from four years, the 2000 assessment was about six years late. The 21 reports were offered in place of that assessment, not of an annual report. The article also says that &quot;In April 2005, Senators Kerry and McCain appealed to&quot; the Government Accountability Office. April 2005 is the date of the office's reply to them; its work began in June 2004, so their request came before that.</li>
+<li>The article dates the Supreme Court's ruling in <em>Massachusetts v. EPA</em> to June 2007. It was decided on 2 April 2007.</li>
+<li>The article says that &quot;environmental advocates, clean energy businesses and some state governments petitioned the EPA in October 1999&quot;. The petition was filed by 19 private organisations, environmental groups and clean-energy businesses among them. State governments joined later, as parties to the court challenge.</li>
+<li>The article says that &quot;Beginning in 2008, the Obama administration issued biannual Climate Action Plans.&quot; The administration took office in January 2009 and issued one Climate Action Plan, in June 2013, followed by progress reports.</li>
+<li>The McCain-Lieberman bill. The article says it &quot;delegated all of its targets, timetables, and verification to the Commerce Department, only giving the EPA responsibility for a national emissions inventory&quot;, and that this let Senator McCain's Commerce Committee control the debate. In the Climate Stewardship Act of 2003 as introduced (S. 139), the caps and their dates are written into the bill. The EPA Administrator establishes the allowances, receives them from covered firms, runs the national greenhouse gas database and collects penalties. The Secretary of Commerce sets the standards for measurement and verification and the amount of allowances for each sector, and the Commerce Department's Under Secretary for Oceans and Atmosphere reviews the caps every two years. The bill was referred to the Committee on Environment and Public Works. Commerce had an unusually large role, as the article's argument needs, but not the whole of the design.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-EnvPol-3">
+<header>
+<span class="id"><a href="#2021-EnvPol-3">2021-EnvPol-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Smaller slips of names, dates and labels, and one endnote that points to a report of a different event.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. Each office and bill is plain from the name as printed, the article gives the right year for the Select Committee in its historical section, and the merger cited in endnote 8 is set out in my book <em>Carbon Captured</em>, which the passage also cites.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The article calls the agency the &quot;General Administration Office (GAO)&quot;. It is the Government Accountability Office, called the General Accounting Office before July 2004.</li>
+<li>The State Department office named as the &quot;Office of Global Affairs&quot; is the Office of Global Change.</li>
+<li>The House Select Committee on Energy Independence and Global Warming is dated to 2007 in the historical section, which is right, and to 2009 in the analysis section.</li>
+<li>Table 1 describes the failed climate bills of 2000-2006 as failing &quot;under divided party control of government&quot;. Republicans held the House, the Senate and the presidency from January 2003 to January 2007, when both Senate votes on the McCain-Lieberman bill took place.</li>
+<li>Table 1 lists the Carter to Clinton administrations for 1970-2000; the text's account of that period begins with Nixon.</li>
+<li>The article says that &quot;Nixon established an interagency group to coordinate climate research&quot;. Its source for the passage, Weart, describes the task being given to an interdepartmental committee that had existed since 1959.</li>
+<li>Figure 1's vertical axis is labelled &quot;million tonnes of carbon&quot;. The plotted values, like the caption, are in million tonnes of carbon dioxide.</li>
+<li>Endnote 4 gives the title of H.R. 5460 as the &quot;Global Warming Protection Act of 1988&quot;. It is the Global Warming Prevention Act of 1988.</li>
+<li>Endnote 17 dates the Harvard Law Today article 19 October 2020. It was published on 1 October 2019.</li>
+<li>Endnote 8 cites a Politico report of 20 November 2008 for the merger of two House subcommittees under Representative Markey. The report, read in a republished copy, covers the vote that made Representative Waxman chairman of the Energy and Commerce Committee and does not describe the merger.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2021-EnvPol-2">
+<header>
+<span class="id"><a href="#2021-EnvPol-2">2021-EnvPol-2</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The article says the United States has seen virtually no institutional conversion, and describes the EPA's new climate role in the terms it uses to define conversion.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The label for one episode, the most consequential one. The descriptive claim, that the United States built its capacity by reusing existing institutions and created almost no new ones, does not depend on which label is used.</p>
+</div>
+<div class="part"><p class="lab">As printed · the introduction, "Climate policy coordination without formal climate institutions, 2007–2016", and "Analyzing US efforts to address climate governance challenges"</p>
+<blockquote>
+<p>Compared to other countries, the US has seen virtually no institutional displacement or institutional conversion (cf. Mahoney and Thelen 2009), where new institutions completely replace old ones or old institutions are given new strategic purpose.</p>
+</blockquote>
+<blockquote>
+<p>This had the effect of repurposing an existing institution – the EPA, responsible for implementing the Clean Air Act – into a de facto climate institution.</p>
+</blockquote>
+<blockquote>
+<p>... as well as high-profile efforts to generate new authority for existing institutions, as with the new legal authority given to the EPA through the Clean Air Act as a result of Mass v. EPA.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The article defines conversion as old institutions being &quot;given new strategic purpose&quot;, and repeats in its analysis section that the United States has seen virtually none. It describes the court ruling as repurposing the EPA into a climate institution, and later classes the same episode as layering. On the article's own definition, the EPA episode reads as conversion.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_references.py</code></td><td>The printed reference list and endnotes, one row per entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>02_reference_check.py</code></td><td>Each reference entry against the registered record, by DOI or by title and first author</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_pairs.py</code></td><td>Every sentence, endnote mark and figure caption in the article that cites a source, with each citation matched to its entry</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>04_sources.py</code></td><td>Abstracts and open-access links for the cited works</td><td></td></tr>
+<tr><td><code>05_make_packets.py</code></td><td>Each citation joined to its reference entry and source text, for reading</td><td></td></tr>
+<tr><td><code>06_merge_judgements.py</code></td><td>The first reading of each citation, combined into one table</td><td></td></tr>
+<tr><td><code>07_review.py</code></td><td>The second reading of the qualified citations and of four sources read in full, the well-known books marked as not re-read, and the final tally</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_statute_text.py</code></td><td>The two sections of the Global Change Research Act that require a report, with the sentence in each that sets the interval</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-EnvPol-1">2021-EnvPol-1</a></td></tr>
+<tr><td><code>12_facts.py</code></td><td>Every statement of fact in the article with the source it was checked against, the review of those that differ, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-EnvPol-1">2021-EnvPol-1</a>, <a class="id" href="#2021-EnvPol-3">2021-EnvPol-3</a></td></tr>
+<tr><td><code>13_pointer_classes.py</code></td><td>Each citation classed by whether a reader who follows it finds a source that bears on the sentence, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-EnvPol-3">2021-EnvPol-3</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2021-Science.html"><span class="dir">Previous</span>2021-Science. National climate institutions complement targets and policies</a><a class="next" href="2020-GEP.html"><span class="dir">Next</span>2020-GEP. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
+</main>
+</body>
+</html>
+

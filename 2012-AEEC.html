@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2012-AEEC · Analyzing barriers to energy conservation in residences and offices: The Rewire program at the University of Toronto</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2013-EnvPractice.html" title="Beyond the information campaign: Community-based energy behavioral change at the University of Toronto">&larr; 2013-EnvPractice</a><a href="older.html">Older research</a><a class="next" href="2009-LocalEnv.html" title="How to facilitate (or discourage) community-based research: recommendations based on a Canadian survey">2009-LocalEnv &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2012-AEEC</p>
+<h1>Analyzing barriers to energy conservation in residences and offices: The Rewire program at the University of Toronto</h1>
+<p class="cite">Leah C. Stokes, Matto Mildenberger, Beth Savan and Brian Kolenda (2012). <em>Applied Environmental Education and Communication</em> 11(2), 88-98.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1080/1533015X.2012.751282">10.1080/1533015X.2012.751282</a></dd>
+<dt>Audited edition</dt><dd>Publisher's proof of 7 December 2012 (pages numbered 1 to 11); 11 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>b4f252d177945418f609723988cb08dd68da4dfa07cbf704fa5d12f4f33e3c42</code></dd>
+<dt>Data and code</dt><dd>The published article; the study's data are no longer available</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (1)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The article reports two surveys from the University of Toronto's Rewire energy conservation programme. Students in one residence (74 replies, about 18 percent) and staff in one office (24 replies, from around 40) wrote down why people might not take fourteen energy-saving actions, and their answers were coded under the theory of planned behaviour. Students most often named attitudes, such as laziness and forgetfulness; office staff, the article says, named fewer attitudes and more norms and lack of control.</p>
+<p>The study's data are no longer available, so no result could be recomputed. What was checked instead is whether the numbers the article prints agree with each other, and how far the printed evidence supports each main claim.</p>
+<p>Most of the printed numbers agree. Of 88 checks, 72 agree, 10 agree only under a reading the article does not state, 4 cannot both be right as printed, and 2 could not be checked. All 55 checks of the percentages, sums and chart values in Figure 1, which holds the residence results, agree.</p>
+<p>Nothing substantive changes for the residence findings. The contrast between residences and offices is stated in the Discussion and Conclusion as a finding, and the office evidence printed makes it suggestive, not established (<a class="id" href="#2012-AEEC-1">2012-AEEC-1</a>). Three sentences of the Conclusion summarise Figure 1 differently from what it shows, and there are a few small slips in labels and descriptions (<a class="id" href="#2012-AEEC-2">2012-AEEC-2</a>).</p>
+<p>The residence findings describe the barriers students in one residence named, on an 18 percent response, and are well supported as that. They are perceived barriers. The article's own Discussion asks whether self-reported barriers are the real ones, a caution the abstract's &quot;most important barriers&quot; does not carry. The office findings rest on 24 people and a table without counts. That the analysis informed the programme's design is the authors' first-hand account.</p>
+<p>This page has two notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>whether the numbers the article prints agree with each other: Figure 1, Tables 1 and 2, the text, the Conclusion and the abstract, and the design facts against the companion paper on the same programme;</li>
+<li>how far the printed evidence supports each main claim.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the analyses themselves, the coding of the open-ended answers, and anything else that needs the data, including the statements that rest on the answers themselves;</li>
+<li>the works the article cites.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2012-AEEC-2">
+<header>
+<span class="id"><a href="#2012-AEEC-2">2012-AEEC-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Three sentences of the Conclusion, and a few labels and descriptions, do not match Figure 1 and the tables.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How the Conclusion summarises three behaviours, and a few labels and descriptions. Figure 1 itself is unaffected.</p>
+</div>
+<div class="part"><p class="lab">As printed · Conclusion</p>
+<blockquote>
+<p>student respondents reported complex combinations of forgetfulness, laziness, and discomfort in describing the barriers to such tasks as turning off ceiling fans and shutting down computers when not in use. Some behaviors had clear nonattitudinal barriers. The major barriers to computer energy efficiency settings all related to lack of perceived control, while barriers to turning off bathroom lights were all linked towards subjective norms of courtesy.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The Conclusion says barriers to turning off bathroom lights &quot;were all linked towards subjective norms of courtesy&quot;. In Figure 1, courtesy and safety, both subjective norms in Table 1, account for 54 percent; forgetfulness and futility are also listed, at 12 percent each.</li>
+<li>The Conclusion names forgetfulness, laziness and discomfort for ceiling fans and for shutting down computers. The ceiling-fan panel lists all three. The computer panel lists inconvenience (33 percent), laziness (22) and futility (20). The three named match the panel for televisions, stereos and other peripherals.</li>
+<li>The Conclusion says the major barriers to computer energy-efficiency settings &quot;all&quot; related to perceived control. The panel gives lack of knowledge, a perceived-control barrier, 61 percent, and two attitudinal barriers, inconvenience and laziness, 11 percent each.</li>
+<li>Futility is labelled an attitude in the panel of Figure 1 for shutting down computers. Table 1 and the bathroom-lights panel place it under perceived control.</li>
+<li>The Results refer readers to &quot;Table 2&quot; for the residence results, twice. Those results are in Figure 1; Table 2 is the office table.</li>
+<li>The Results count 21 attitudinal, 3 normative and 4 control barriers among the 28 listed. The count is reproduced only if structural barriers and futility are both counted as perceived control, neither of which the article states. As labelled in Figure 1 the count is 22, 3 and 2, with one structural barrier.</li>
+<li>The Results give the office response as &quot;a little over 50%&quot;, from around 40 staff with 24 responding. 24 of 40 is 60 percent.</li>
+<li>The Methods tie the residence survey's prize draw to responses &quot;within a 2-week period&quot;; the Results give a &quot;3-week survey period&quot;. The two agree only if the survey stayed open a week after the prize window, which the article does not state.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2012-AEEC-1">
+<header>
+<span class="id"><a href="#2012-AEEC-1">2012-AEEC-1</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The Discussion and Conclusion state the contrast between residences and offices as a finding. The Results call the office evidence suggestive, and the office table prints no counts.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The contrast between students and office staff is suggestive, not established. The residence results themselves are internally sound: in Figure 1, every percentage can be produced from a whole number of respondents, and the counts in each panel add to its sample size.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>Results from the offices survey were much more difficult to analyze systematically owing to the lack of a large, consistent dataset. Nevertheless, results are suggestive in a number of areas.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">As printed · Discussion</p>
+<blockquote>
+<p>In contrast, offices respondents were much less likely to use terms such as &quot;laziness&quot; or &quot;forgetfulness&quot; to describe the reasons why they or their coworkers may not be engaging in a given energy conservation behavior. Office respondents generally reported fewer attitudinal barriers, instead attributing barriers to a lack of perceived control and the presence of subjective norms.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">As printed · Conclusion</p>
+<blockquote>
+<p>In office settings, self-reported barriers were more diverse, and respondents described more barriers rooted in subjective norms and lack of perceived control over the behavior.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The office survey had 24 respondents. Table 2 lists, for each of five office behaviours, the categories of barrier respondents named and a rating of how far they agreed. It prints no counts.</li>
+<li>Attitudes appear in Table 2 for three of the five behaviours. Counted as entries, attitudes are 3 of the 10 in Table 2 and 21 of the 28 in Figure 1, so the printed tables point the same way as the text. Entries in a listing are not shares of answers, though, and Table 2 shows nothing about how often &quot;laziness&quot; or &quot;forgetfulness&quot; were used.</li>
+<li>The two surveys were coded at different levels of detail: the residence answers into ten subcategories, the office answers only into the broad categories. Even with counts, the two would be hard to compare.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script holds the numbers the article prints and recomputes what can be recomputed from them.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>01_internal_consistency.py</code></td><td>The numbers the article prints, each checked against the others; Figure 1's percentages and sums, the text and Conclusion against Figure 1 and the tables, the office survey, and the design against the companion paper on the same programme</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2012-AEEC-1">2012-AEEC-1</a>, <a class="id" href="#2012-AEEC-2">2012-AEEC-2</a></td></tr>
+<tr><td><code>02_tally.py</code></td><td>The decision on each check that does not plainly agree, where each is reported, and the counts by status</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2012-AEEC-1">2012-AEEC-1</a>, <a class="id" href="#2012-AEEC-2">2012-AEEC-2</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2013-EnvPractice.html"><span class="dir">Previous</span>2013-EnvPractice. Beyond the information campaign: Community-based energy behavioral change at the University of Toronto</a><a class="next" href="2009-LocalEnv.html"><span class="dir">Next</span>2009-LocalEnv. How to facilitate (or discourage) community-based research: recommendations based on a Canadian survey</a></nav>
+</main>
+</body>
+</html>
+

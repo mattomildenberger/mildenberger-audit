@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2011-UTP · Dependent America? How Canada and Mexico Construct US Power</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2008-CDJ.html" title="'If you could change one thing...' What community-based researchers wish they could have done differently">&larr; 2008-CDJ</a><a href="older.html">Older research</a><span class="next"></span></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Book · 2011-UTP</p>
+<h1>Dependent America? How Canada and Mexico Construct US Power</h1>
+<p class="cite"></p>
+<dl class="meta">
+<dt>Audited edition</dt><dd>Page proofs of 29 August 2011; 376 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>43c70ba2a96ab6cef0273448d4582b5516d6a9ad00d7242a87fa668c10572211</code></dd>
+<dt>Data and code</dt><dd>The book's text, notes, tables and figures, and the public record</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the book, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the book is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The book asks how far the power of the United States depends on its two neighbours. It traces what Canada and Mexico contribute to the US economy, to its security and to its standing in the world, whether those contributions make the United States dependent on them, and how Washington has acted to neutralise that dependence.</p>
+<p>This page reports a check of the book's statements of fact, passage by passage, and an assessment of its argument. Of the 2,218 statements that could be checked against a source, 1,946 are confirmed and 174 differ from the record, about one in thirteen. Eleven more are right on one reading of the sentence and 87 are unsettled. Of the 174, 14 make a claim, about what happened or what a source says, that does not survive the record (<a class="id" href="#2011-UTP-1">2011-UTP-1</a>). Another 127 need a correction to a number, a date, a name, the scope or the strength of the wording, with the passage's claim standing (<a class="id" href="#2011-UTP-2">2011-UTP-2</a>).</p>
+<p>The differences are not spread evenly. The Introduction, the Conclusion, the Epilogue and chapter 1 run at 3 to 4 percent; chapters 2 to 9 at 6 to 12 percent.</p>
+<p>How far to rely on the book: the 14 passages in <a class="id" href="#2011-UTP-1">2011-UTP-1</a> should not be relied on as written, and a figure or date from chapters 2 to 9 should be checked against its source before it is used. None of the 14 is the book's thesis, and no central claim rests on one of them. Three touch a claim. Canada's supply of skilled workers is large but does not rival that of all other countries together, so the neighbours are the largest source of unskilled labour, not of skilled. Mexico's part in creating the International Criminal Court is smaller than written. The Conclusion's example of US interests reversing between Clinton and Bush is a change of degree.</p>
+<p>How far to believe the argument. The book answers its title with yes and no: the United States draws a noteworthy part of its wealth, security and influence from its neighbours, and is not politically dependent on them. The trade, energy and Mexican labour figures hold. The estimate that this adds 2 to 3 percent to US GDP is gross, not net of trade found elsewhere, so the gain is real and its size is suggestive. The security cooperation is well documented, more for Canada than for Mexico; whether it made the United States safer is open, as chapter 5 says. That the neighbours constrain US power less than they add to it, and that the United States is not politically dependent on them, are supported within the nine cases. That Washington removed their leverage is shown for Canadian energy and the trade agreements; elsewhere their far greater dependence on the United States could explain as much.</p>
+<p>One sentence about Mexico and the Rio Treaty does not hold (<a class="id" href="#2011-UTP-3">2011-UTP-3</a>), and ten summary sentences say more than the chapters behind them (<a class="id" href="#2011-UTP-4">2011-UTP-4</a>).</p>
+<p>The text read is the page proofs of 29 August 2011. The printed book may have corrected some of these differences; that was not checked.</p>
+<p>This page has four notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every statement of fact in the book's text, notes, tables and figures, meaning a number, a date, or a named event, law, agreement, institution or source with something said about it: 2,416 statements, or 2,402 when the same slip printed in several places is counted once;</li>
+<li>each statement against a source independent of the book: the text of a law or treaty, an official record or data series, the work the note cites where it could be reached, or a news account where nothing better could be reached;</li>
+<li>the reading, by AI readers under my review: a first reading of each part of each chapter; a second reading, made without sight of the first, of the 82 statements where a difference would change what a passage says; then, for statements first left unsettled or without a source, a search for the work the book cites;</li>
+<li>statements about what a law, an agreement or a government did, against how it worked in practice as well as against its text;</li>
+<li>the class of each passage in the first note, by a reader shown only the sentence and the evidence;</li>
+<li>the book's tables, against the series they name;</li>
+<li>the citations, in part. For chapter 3, the 112 notes that its statements of fact cite: 55 were followed to the cited work, 37 of them in the fact check and 18 in a sample of 22 drawn from the rest, and in none does the cited work lack the point. Across the book, the 175 cited statements that differ from the record or are unsettled: where the cited work was read, 57 report it inexactly, which the fact check already records, and five do not lead to the point, four because the note names the wrong work or edition and one because the work says otherwise. Those five are already among the passages in <a class="id" href="#2011-UTP-1">2011-UTP-1</a>, <a class="id" href="#2011-UTP-2">2011-UTP-2</a> and the list of slips;</li>
+<li>the book's argument: each chapter's claims and evidence, then the central claims of the Introduction, Conclusion and Epilogue, argued for and against and judged by two readers, one of whom wrote a view before seeing anyone else's.</li>
+</ul>
+<p>Misspellings, misprinted titles, quotations off by a word and slips in the notes' citations, 33 of them, are kept in a separate list. They are not entries here.</p>
+<p>Not examined:</p>
+<ul>
+<li>the printed book against these proofs;</li>
+<li>most of the book's citations: outside chapter 3, a note was followed to the work it cites only where the fact check happened to read that work;</li>
+<li>statements resting on the authors' interviews;</li>
+<li>184 statements for which no source could be found or which cannot be checked, and 87 left unsettled;</li>
+<li>the index.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2011-UTP-1">
+<header>
+<span class="id"><a href="#2011-UTP-1">2011-UTP-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>Fourteen passages make a claim, about what happened or what a source says, that does not survive the record.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Each of these passages should not be relied on as written. They fall in chapters 1 to 5 and 7 to 9 and in the Conclusion, one to three to a chapter, and none is the book's thesis. Whether any chapter's argument depends on its passages was not assessed.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+</div>
+<div class="part"><p class="lab">Chapter 1, the economy</p>
+<ul>
+<li>The book reads one estimate as showing that up to 14 percent of US GDP is &quot;attributable to trade&quot;, and derives $500 billion a year from Canada and Mexico. The cited report gives 14 percent as trade's size relative to GDP, not as a gain.</li>
+<li>The book says Canadian steel mills invested $1.2 to $1.4 in the United States for every dollar of steel they exported there. The cited association page says they spend that amount there, on raw materials bought from shared suppliers.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 2, energy</p>
+<ul>
+<li>The book says the 2001 National Energy Policy report identified Mexico's licensing practices as a potential bottleneck to cross-border pipelines. The report calls for streamlining US permitting of cross-border infrastructure and, on Mexico, defers to Mexico's sovereign decisions.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 3, labour</p>
+<ul>
+<li>The book says a major study commissioned by Congress showed that immigrants have &quot;no fiscal impact&quot;. The National Research Council study found sizeable state and local costs in high-immigration states, gains at the federal level, and a positive long-run balance.</li>
+<li>The book says Canada's roughly 100,000 skilled workers a year rival the temporary skilled labour from all other countries combined. The Canadian figure is about right; on the government's admissions data for 2009, other countries' skilled temporary admissions were four to five times larger.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 4, the military perimeter</p>
+<ul>
+<li>The book says Canadian defence spending &quot;rose steadily throughout the past half-century&quot; in response to US pressure. It fell from 4.2 percent of GDP in 1960 to 1.1 percent in 2000–2005, and fell in dollars in the 1990s, before rising after 2001.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 5, homeland security</p>
+<ul>
+<li>The book says that since 9/11 &quot;no terrorist attack has occurred at any scale.&quot; The FBI's own report counts 24 terrorist incidents in the United States in 2002–05, among them the shooting at Los Angeles airport in 2002, and the Fort Hood shooting followed in 2009. No attack on the scale of 9/11 occurred.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 7, international economic power</p>
+<ul>
+<li>The book calls NAFTA's 'minimum standard of treatment' tougher than 'fair and equitable treatment' and untempered by customary international law. Article 1105 includes fair and equitable treatment within the minimum standard, the parties' binding interpretation of 2001 ties it to customary law, and the investment treaty Mexico signed with the United Kingdom in 2006 copies that wording.</li>
+<li>The book says NAFTA's Chapter 11 was the model for investment protection in Canada's free-trade agreements with Israel, El Salvador and Costa Rica. The Canada–Israel agreement has no investment chapter, and there is no free-trade agreement with El Salvador. Rules of the NAFTA kind reached Costa Rica through a separate investment treaty of 1999, not through the free-trade agreement.</li>
+<li>The book says the IIE scored five Central American countries 2 or below on overall free-trade readiness in 1994 and past its threshold by 2001. The figures are one of eight indicators; overall, only Nicaragua scored 2 or below, and the study defines no threshold.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 8, international criminal law</p>
+<ul>
+<li>The book says the bureau of the Rome conference's Committee of the Whole had several vice-presidents, one representing the United States. Its officers were a chairman, vice-chairmen from Argentina, Romania and Lesotho, and a rapporteur; the United States was a vice-president of the conference itself.</li>
+<li>The book says &quot;Mexico did vote for the Rome Statute in its final form&quot;. At the closing plenary in July 1998 Mexico's delegate said it had abstained, giving the objections the book itself lists.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Chapter 9, Cuba</p>
+<ul>
+<li>The book says Helms and Burton proposed the Helms-Burton Act &quot;soon after&quot; the Wal-Mart Canada pyjamas episode. The Act was introduced in February 1995 and signed in March 1996; the Wal-Mart episode came in early 1997. Burton was a representative, not a senator.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Conclusion</p>
+<ul>
+<li>The book says the Clinton administration believed a strong International Criminal Court &quot;with universal jurisdiction&quot; would serve US interests. The administration opposed universal jurisdiction; its chief negotiator told the Senate the delegation had defeated proposals for it.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2011-UTP-2">
+<header>
+<span class="id"><a href="#2011-UTP-2">2011-UTP-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>127 statements need a correction to a number, a date, a name, the scope or the strength of the wording, with the passage's claim standing.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>A reader should check a figure or date from chapters 2 to 9 against its source before using it. The tables checked against the series they name match them: Table 1.1 (US trade, 2010) and Table 2.1 (US oil imports, 2010) in every value checked, Table 2.2 (oil reserves) to within rounding, Table 2.3 (foreign investment in US oil and gas) in all but one misprinted cell, and Table 3.1 (the foreign-born US labour force) in all but two. Table 2.2 matches the 2010 edition of its source; its note cites the 2006 edition. The source of Table 2.3's column of shares of world GDP is not stated, and that column was not checked. Table 9.1 was checked at one value in each panel.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Checked</th>
+<th>Confirmed</th>
+<th>Claim does not survive</th>
+<th>Needs a correction</th>
+<th>Share that differ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduction</td>
+<td>117</td>
+<td>108</td>
+<td>0</td>
+<td>2</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>1 Economy</td>
+<td>221</td>
+<td>201</td>
+<td>2</td>
+<td>5</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>2 Energy</td>
+<td>266</td>
+<td>231</td>
+<td>1</td>
+<td>23</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>3 Labour</td>
+<td>187</td>
+<td>156</td>
+<td>2</td>
+<td>15</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>4 Military perimeter</td>
+<td>170</td>
+<td>148</td>
+<td>1</td>
+<td>9</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>5 Homeland security</td>
+<td>186</td>
+<td>163</td>
+<td>1</td>
+<td>9</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>6 Narcotics</td>
+<td>227</td>
+<td>207</td>
+<td>0</td>
+<td>13</td>
+<td>6%</td>
+</tr>
+<tr>
+<td>7 International economic power</td>
+<td>163</td>
+<td>129</td>
+<td>3</td>
+<td>13</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>8 International criminal law</td>
+<td>219</td>
+<td>182</td>
+<td>2</td>
+<td>16</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>9 Cuba</td>
+<td>232</td>
+<td>204</td>
+<td>1</td>
+<td>18</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>Conclusion</td>
+<td>92</td>
+<td>87</td>
+<td>1</td>
+<td>2</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>Epilogue</td>
+<td>138</td>
+<td>130</td>
+<td>0</td>
+<td>2</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Whole book</td>
+<td>2,218</td>
+<td>1,946</td>
+<td>14</td>
+<td>127</td>
+<td>7.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The share counts every statement that differs, including the 33 slips kept off this page.</p>
+<p>Twenty-one of the 127 overstate, or name the wrong actor, instrument or source, in a passage whose claim still stands:</p>
+<ul>
+<li>Introduction: the book lists the two federal governments among the negotiators of the Great Lakes protocol on diverting water. Eight governors and two premiers negotiated and signed it. Both federal governments shaped the talks from outside: Congress had prompted them by statute, and Ottawa made a formal submission on the drafts.</li>
+<li>Chapter 1: the book says Mexico passed a new law promoting foreign investment in 1989. It was a set of regulations issued under the 1973 law, which did open a new regime; the new law came in December 1993.</li>
+<li>Chapter 1: the book says that in the 2008–09 recession US Steel shut its Canadian capacity while keeping near full employment in its US operations. The company's report for the first quarter of 2009 has its flat-rolled division, the US and Canadian plants together, running at 38 percent of capacity, with layoff benefits set aside for about 9,400 employees. The Canadian plants were shut outright in March 2009, so the asymmetry is real; near full employment in the United States is not.</li>
+<li>Chapter 1: the book says NAFTA eliminated Canada's and Mexico's ability to require foreign subsidiaries to transfer technology, train and employ local labour, carry out research, buy locally or export. The treaty bars the first, fourth and fifth outright, and a 2012 tribunal read it to reach research and training spending. But the ability was narrowed, not eliminated: Canada took commitments on research and production from US Steel in 2007 and went to court in 2009 to enforce them.</li>
+<li>Chapter 2: the book says a US government study estimated that domestic shale reserves could meet 110 years of gas demand. The cited brief gives that span for all US gas resources; shale is about a third of them, some 35 years.</li>
+<li>Chapter 2: the book says Congress characterised Alberta tar-sands oil as 'dirty oil' and so subject to import sanctions. What Congress enacted in 2007 bars federal agencies from buying high-emission fuels. Its author said it applied to tar sands and Ottawa lobbied against it, but it is a purchasing rule, not an import sanction.</li>
+<li>Chapter 3: the book gives a range from a $43 billion drain to a $30 billion gain as the net annual effect of Mexican immigrants on the US economy. The cited chapter gives those figures for immigrants generally, as costs and gains to taxpayers.</li>
+<li>Chapter 3: the book gives undocumented Mexican workers' shares of farm, cleaning, construction and other jobs. The cited report gives these shares for all unauthorised workers, and its share for farming is 24 percent, not 17.</li>
+<li>Chapter 3: the words the book attributes to the Institute of Electrical and Electronics Engineers, that attracting &quot;talented international students and professionals is crucial&quot;, are the National Science Board's.</li>
+<li>Chapter 4: the book says that in 1938 Roosevelt &quot;proposed a formal military understanding with Canada&quot;. His Kingston address gave a one-sided assurance; secret staff talks did begin that January, and the first formal arrangement came at Ogdensburg in 1940.</li>
+<li>Chapter 4: the book says NATO's force took over combat operations in Afghanistan in 2003. NATO took command of the force that year, when its task was security around Kabul; it took over the south in 2006.</li>
+<li>Chapter 5: the book says Washington unilaterally deployed border enforcement teams &quot;established solely by American agencies&quot;. A US agency created, led and funded them; its own fact sheet names Mexican and Canadian agencies as taking part.</li>
+<li>Chapter 5: the book says Canadian military aircraft escorted an Air China flight to Vancouver on 9/11. US fighters flew the escort, under the joint air-defence command, and the decision to divert the flight was Canadian.</li>
+<li>Chapter 6: the book says the CIA reported in 2008 that Mexico was poised to become the main heroin producer for the United States. The cited entry calls Mexico a major supplier; Justice Department data of the time show its share rising.</li>
+<li>Chapter 6: the book says Ottawa passed legislation to increase mandatory prison sentences for major drug offences. The bill had passed both chambers in differing forms in 2009 but was not law when the book went to press; it was enacted in March 2012.</li>
+<li>Chapter 7: the book says that when Salinas began negotiating with Washington he stopped negotiating other agreements. Mexico signed an agreement with Chile in 1991 and kept talking to Central American partners; its agreements on the NAFTA pattern came after the US deal.</li>
+<li>Chapter 7: the book lists a free-trade agreement with El Salvador, ratified in 1999. There is none; an investment treaty was signed that year and never came into force.</li>
+<li>Chapter 8: the book presents John Bolton's &quot;Three Noes&quot; testimony as the new Bush administration's stance. He gave it in July 1998 as a former official; the compilation the book cites labels him with his later office.</li>
+<li>Chapter 8: the book says that in 2004 some permanent members of the Security Council threatened to veto renewing peacekeepers' immunity. They signalled abstention, which left the United States short of nine votes and forced it to withdraw the resolution.</li>
+<li>Chapter 9: the book says the 1994 Clinton–Castro agreement set an annual limit on Cuban immigrants. It set a floor of at least 20,000 a year, which the government's auditors later called the 20,000-person requirement.</li>
+<li>Chapter 9: the book says the planes shot down in February 1996 were attempting to drop anti-Castro leaflets. Nothing places leaflets on those flights; one of the same aircraft had dropped leaflets over Havana six weeks earlier.</li>
+</ul>
+<p>Examples of the rest:</p>
+<ul>
+<li>Introduction: eight American Great Lakes states, not ten, were party to the protocol on diverting water from the lakes.</li>
+<li>Chapter 1: the cited page gives 16.4 and 9.8 percent as Mexico's trade-weighted average tariff in 1982 and 1989, not its minimum tariff.</li>
+<li>Chapter 1: the 1994 Agreement on Textiles and Clothing set a timetable for phasing out quotas on textile and apparel imports, not tariffs.</li>
+<li>Chapter 2: Canada holds 12.9 percent of the world's proven oil reserves, as the book's own Table 2.2 has it, not 19 percent.</li>
+<li>Chapter 2: Texas was annexed in 1845, before the Mexican War, not in 1848. California was acquired in 1848.</li>
+<li>Chapter 3: the cited table gives about 185,000 Mexicans admitted legally in 1910–19 and 499,000 in the 1920s. The 700,000 and 950,000 printed match the table's figures for Canada.</li>
+<li>Chapter 4: by 1945 the Royal Canadian Air Force was the world's fourth-largest air force, not the third.</li>
+<li>Chapter 5: Maher Arar was returning to Canada from a holiday in Tunisia, not from Egypt.</li>
+<li>Chapter 6: the cited report puts the economic cost of drug abuse in 2002 at $180.9 billion, not $190 billion.</li>
+<li>Chapter 7: the cited source puts Mexico's fall in GDP in 2009 at 6.5 percent, not 7.5.</li>
+<li>Chapter 8: David Scheffer, called a &quot;trade negotiator&quot;, was the US Ambassador-at-Large for War Crimes Issues.</li>
+<li>Chapter 9: Mexico abstained on the resolution excluding Cuba at Punta del Este in 1962; it did not vote against it.</li>
+<li>Conclusion: the Rio Grande boundary of Texas was fixed by the treaty of 1848, not that of 1853.</li>
+<li>Epilogue: NAFTA was signed in December 1992 under President George H. W. Bush, with Salinas and Mulroney, not under Clinton.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2011-UTP-3">
+<header>
+<span class="id"><a href="#2011-UTP-3">2011-UTP-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Mexico's reading of the Rio Treaty did not neuter its collective-defence mechanism; the treaty was applied over Mexico's objection.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One example in chapter 4 of Mexico constraining US power. Mexico's dissent was real and lasting: it denied Washington a unanimous front and it did not comply. The mechanism itself worked without Mexico.</p>
+</div>
+<div class="part"><p class="lab">As printed · Chapter 4</p>
+<blockquote>
+<p>By articulating an interpretation of the Rio Treaty that was diametrically opposed to the US view, Mexico effectively neutered the collective-defence mechanism that the United States sought to establish.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>In July 1964 the American foreign ministers met as the treaty's Organ of Consultation and applied measures against Cuba &quot;in accordance with the provisions of Articles 6 and 8&quot; of the treaty: no diplomatic relations, no trade other than food and medicine, no sea transport. Mexico voted against, &quot;firmly convinced that the measures agreed to are not appropriate&quot;. The resolution passed 15 to 4.</li>
+<li>The book's own chapter 9 reports this, and reports that in 1962 Mexico &quot;failed to prevail&quot; against Cuba's exclusion from the Organization of American States.</li>
+<li>What stands is the rest of chapter 9's account: Mexico refused to honour the 1964 resolution and was the only member state to keep relations with Cuba.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2011-UTP-4">
+<header>
+<span class="id"><a href="#2011-UTP-4">2011-UTP-4</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>Ten summary sentences say more than the chapters behind them.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How firmly to hold ten sentences, most of them in the Conclusion or at the opening of a chapter. In each the direction is right, and in most the book gives the more careful version itself, in the chapter. A reader should take the chapter's version. No central claim changes.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Each sentence is given first, then what the book says elsewhere.</p>
+<ul>
+<li>Conclusion: the United States &quot;has systematically laid down markers&quot; that prevent its neighbours from turning its dependence into influence. The same Conclusion says this is so &quot;in good part&quot; and that Washington &quot;has not always succeeded in constraining its constrainers&quot;.</li>
+<li>Conclusion: without the neighbours' cooperation in NAFTA the United States &quot;would not have managed&quot; to create the World Trade Organization. Chapter 7 says its analysis &quot;suggests&quot; this would have been &quot;almost impossible&quot;, and Part Three opens by saying the neighbours' role &quot;should not be overstated&quot;.</li>
+<li>Chapter 8, opening: the International Criminal Court's survival was &quot;very largely due to the two countries&quot;. The chapter calls Mexico's role in the negotiation &quot;far more modest&quot; and says both countries' effect on the later campaign is &quot;difficult to pin down precisely&quot;.</li>
+<li>Chapter 8, closing: the two countries had &quot;some success in moving the United States from a false to a truer understanding of its best interests&quot;. The chapter's own account of why the US position changed names other causes: lost legitimacy and the pressure to act on Darfur.</li>
+<li>Conclusion: Canada and Mexico gave Cuba &quot;moderate but regime-saving levels&quot; of support. Chapter 9 says neither &quot;had the capability to alter US policy&quot; and that their support became &quot;less important than Spain's and Venezuela's after the mid-1990s&quot;.</li>
+<li>Conclusion: the neighbours' territories and criminal underworlds &quot;present the main foreign threats facing the United States&quot;, and without their cooperation US exposure &quot;would increase markedly&quot;. This holds for narcotics. For terrorism, chapter 5 calls the threat &quot;largely speculative&quot; and the Conclusion itself calls the constraints &quot;largely hypothetical&quot;.</li>
+<li>Conclusion: returning migrants &quot;bolster the United States' legitimacy&quot;. Chapter 3 says the United States is &quot;probably the soft-power winner&quot;.</li>
+<li>Chapter 4: in the Second World War Canada &quot;contributed more than any other country to augmenting US defensive capacity&quot;. No other ally is compared.</li>
+<li>Chapter 5: Canada's governance capability &quot;made it the United States' strongest security partner&quot;. The chapter compares Canada with Mexico only.</li>
+<li>Chapter 1: Canadian and Mexican markets &quot;respond faster and more flexibly&quot; to US needs than those of other partners. No other partner's response is shown.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>04_tally.py</code></td><td>Every statement of fact in the book, by chapter and by the result of the first check</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_review.py</code></td><td>The second, independent reading of the statements that would change a passage, and the sorting of every statement that differs</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2011-UTP-1">2011-UTP-1</a>, <a class="id" href="#2011-UTP-2">2011-UTP-2</a></td></tr>
+<tr><td><code>11_argument_passages.py</code></td><td>The summary sentences the argument notes quote, beside the book's own qualifying passages, and the record of the 1964 meeting of American foreign ministers</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2011-UTP-3">2011-UTP-3</a>, <a class="id" href="#2011-UTP-4">2011-UTP-4</a></td></tr>
+<tr><td><code>12_citations_ch3.py</code></td><td>For chapter 3, how many notes were followed to the work they cite, in the fact check and in a sample, and what was found</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>13_pointer_review.py</code></td><td>Across the book, the cited statements that differ from the record, sorted by what the cited work says</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2008-CDJ.html"><span class="dir">Previous</span>2008-CDJ. 'If you could change one thing...' What community-based researchers wish they could have done differently</a><span class="next"></span></nav>
+</main>
+</body>
+</html>
+

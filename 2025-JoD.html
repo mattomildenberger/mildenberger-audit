@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2025-JoD · Confronting our common enemy</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2025-PSRM.html" title="Survey sampling in the Global South using Facebook advertisements">&larr; 2025-PSRM</a><a href="index.html">All papers</a><a class="next" href="2024-NatSust.html" title="Unintended consequences of using maps to communicate sea-level rise">2024-NatSust &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Essay · 2025-JoD</p>
+<h1>Confronting our common enemy</h1>
+<p class="cite">Emilie Hafner-Burton, Matto Mildenberger, Michael Ross and Christina Schneider (2025). <em>Journal of Democracy</em> Volume 36, number 1, January 2025, pages 175-181.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1353/jod.2025.a947893">10.1353/jod.2025.a947893</a></dd>
+<dt>Audited edition</dt><dd>Published essay, as printed from Project MUSE; 8 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>d5253e51429bfd0174d7851c45cd47a3218b714eccfc8d4b8a24be4ce8b7c0c0</code></dd>
+<dt>Data and code</dt><dd>The work's text and notes, and the works it cites</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The essay is a reply, for a general readership, to Nomi Lazar and Jeremy Wallace on climate change and regime type. It argues that fossil-fuel interests threaten both climate policy and democracy: they can capture policy in democracies and autocracies alike, they are bound up with autocratic rule in the large producing states, and climate shocks can push democracies toward repression. It has no data of its own.</p>
+<p>Nothing substantive in the essay changes. Of its 52 statements of fact, 41 are confirmed, 19 to the letter and 22 to the precision an essay uses. Of its 19 citations, in 15 notes, 14 lead to a source that bears on the sentence, three do not lead to the point they are cited for, one says less than the essay, and one could not be checked.</p>
+<p>Three statements give a count or an actor differently from the record (<a class="id" href="#2025-JoD-1">2025-JoD-1</a>). Four notes do not lead to the point they are cited for (<a class="id" href="#2025-JoD-2">2025-JoD-2</a>); for one of them, note 10, the source the sentence rests on exists and is named there. The rest are small slips in the notes (<a class="id" href="#2025-JoD-3">2025-JoD-3</a>). For two statements no source was found, and three are left unsettled.</p>
+<p>That pro-carbon interests can capture policy in democracies and autocracies alike is well supported. So is the link between oil wealth and autocracy, though its causal reading is still debated. That &quot;most&quot; of the industry's global influence runs through autocracies is open: the evidence the essay gives counts producers, not influence. The chain from climate shocks to unrest to democratic rollback is suggestive, link by link. The IPCC's assessment finds the first link conditional, and weaker than social and economic drivers.</p>
+<p>This page has three notes.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>every note in the essay, matched to the sentence it supports, and each of its 19 reference entries against the registered record for the work;</li>
+<li>each citation, read by AI readers under my review against the cited work: the full text where it could be reached, and otherwise the abstract or a description of the work;</li>
+<li>the citation of my book <em>Carbon Captured</em>, against the book's page proofs;</li>
+<li>the registered record of the article whose finding the sentence of note 10 matches;</li>
+<li>every statement of fact in the essay, meaning a number, a date, or a named event, law, agreement or institution with something said about it, against a source independent of the essay;</li>
+<li>the essay's main claims, each against the evidence the essay gives for it and the strongest rival reading.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>interpretations, characterisations and forecasts, which are not statements of fact in this sense, beyond the main claims above;</li>
+<li>one citation with no text read, Burnell 2012 in note 9;</li>
+<li>the full text of the twelve citations read in their abstract or a description of the work only;</li>
+<li>two statements of fact for which no source was found, and three left unsettled.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2025-JoD-1">
+<header>
+<span class="id"><a href="#2025-JoD-1">2025-JoD-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Three statements give a count or an actor differently from the record.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the argument. The point of the two counts, that nearly all members of OPEC and of OPEC Plus are autocracies, is unaffected. Curfews were imposed after Hurricane Katrina; only the actor is misnamed.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The essay says twelve of the thirteen members of OPEC are autocracies. From 1 January 2024, when Angola left, OPEC had twelve members.</li>
+<li>The essay gives OPEC Plus 23 members. In 2024 it had 22. Both counts are those of 2023; the essay appeared in January 2025.</li>
+<li>The essay says that &quot;after Hurricane Katrina in 2005, the U.S. National Guard instituted curfews&quot;. The curfews were ordered by civil authorities, the mayor of New Orleans and parish officials. The Guard was deployed to restore order.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2025-JoD-2">
+<header>
+<span class="id"><a href="#2025-JoD-2">2025-JoD-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Four notes do not lead to the point they are cited for.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The points may well hold; a reader following these four notes will not find them there. For note 10 the source exists and is named below.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Note 10 cites James W. Carey's 2006 essay on globalization and communication for the statement that democracies facing unrest are &quot;just as likely as other types of regimes to respond with repressive measures&quot;. The statement matches a different 2006 article, by Sabine C. Carey, &quot;The Dynamic Relationship Between Protest and Repression&quot;, in <em>Political Research Quarterly</em> 59(1): 1-11. Its abstract says democracies were &quot;just as likely to respond with negative sanctions as other regime types&quot;. That study covers nine countries in Latin America and Africa from the late 1970s to the early 1990s, and also finds democracies the most likely to accommodate the opposition. The essay states the result as known of democracies in general.</li>
+<li>Note 7 (Beacham, Hafner-Burton and Schneider 2024) is cited for climate crises weakening institutions within democracies. The paper is about internet access and democratic backsliding and does not discuss climate.</li>
+<li>Note 11 (Aytaç, Schiumerini and Stokes 2018) is cited for repression being especially likely in democracies facing antipluralist or populist backlash movements. The article, read in its abstract, studies why people join protests after police repression in Turkey; there a &quot;backlash protest&quot; is one provoked by repression.</li>
+<li>Note 6 (<em>Coal Cost Crossover 3.0</em>) is cited for utilities being able to &quot;switch to new renewable-energy generation tomorrow and save ratepayers money&quot;. The report compares existing coal plants with new local wind and solar, finds that 209 of 210 cost more to run than their replacement, and says coal will still be relied on for reliability until enough clean capacity is added.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2025-JoD-3">
+<header>
+<span class="id"><a href="#2025-JoD-3">2025-JoD-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Small slips in the notes.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. Each work can still be found from its note.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>Three first authors' given names: note 1 gives Michael for Matthew (Goldberg); note 6, Michael for Michelle (Solomon); note 7, Andrew for Austin (Beacham).</li>
+<li>Note 3 gives the publisher as the &quot;Natural Resource and Governance Institute&quot;. It is the Natural Resource Governance Institute.</li>
+<li>Note 8 quotes the &quot;U.S. Global Climate Change Research Program&quot;. It is the U.S. Global Change Research Program, as the same note names it a line earlier.</li>
+</ul>
+<p></p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes its output to a table or log. The reading of each citation, with the line of the source it rests on, is in one table. The cited works are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>07_note10.py</code></td><td>The registered record of the 2006 article whose finding the sentence of note 10 matches, with the sentences of its abstract that bear on it</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-JoD-2">2025-JoD-2</a></td></tr>
+<tr><td><code>08_facts.py</code></td><td>Every statement of fact in the essay with the source it was checked against, the review of those that differ, and the tally</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-JoD-1">2025-JoD-1</a>, <a class="id" href="#2025-JoD-2">2025-JoD-2</a></td></tr>
+<tr><td><code>09_pointer_classes.py</code></td><td>The classes of the citations, with that of my book Carbon Captured read in its page proofs, the tally, and the reference entries that differ from the record</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2025-JoD-2">2025-JoD-2</a>, <a class="id" href="#2025-JoD-3">2025-JoD-3</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2025-PSRM.html"><span class="dir">Previous</span>2025-PSRM. Survey sampling in the Global South using Facebook advertisements</a><a class="next" href="2024-NatSust.html"><span class="dir">Next</span>2024-NatSust. Unintended consequences of using maps to communicate sea-level rise</a></nav>
+</main>
+</body>
+</html>
+
