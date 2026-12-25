@@ -1,0 +1,1654 @@
+Output of J25_1_synthetic_control_analysis.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the paper's posted data files (Data/ and Results/).
+Run as: Rscript J25_1_synthetic_control_analysis.R  (exit status 0). Run again in a second such folder from a different working folder with the script's full path: exit status 0, identical output.
+Package start-up messages are omitted. The country-level series and result matrices the posted script prints are kept.
+
+===== Rscript J25_1_synthetic_control_analysis.R =====
+Warning message:
+There was 1 warning in `mutate()`.
+ℹ In argument: `countryid = group_indices(., countrycode)`.
+Caused by warning:
+! The `...` argument of `group_indices()` is deprecated as of dplyr 1.0.0.
+ℹ Please `group_by()` first 
+  [1] "Aruba"                        "Albania"                     
+  [3] "Andorra"                      "United Arab Emirates"        
+  [5] "Argentina"                    "Armenia"                     
+  [7] "American Samoa"               "Antigua & Barbuda"           
+  [9] "Australia"                    "Austria"                     
+ [11] "Azerbaijan"                   "Belgium"                     
+ [13] "Bangladesh"                   "Bulgaria"                    
+ [15] "Bahrain"                      "Bahamas"                     
+ [17] "Bosnia & Herzegovina"         "Belarus"                     
+ [19] "Belize"                       "Bermuda"                     
+ [21] "Brazil"                       "Barbados"                    
+ [23] "Brunei"                       "Botswana"                    
+ [25] "Canada"                       "Switzerland"                 
+ [27] "Chile"                        "China"                       
+ [29] "Cameroon"                     "Colombia"                    
+ [31] "Costa Rica"                   "Cuba"                        
+ [33] "Cura<e7>ao"                   "Cayman Islands"              
+ [35] "Cyprus"                       "Czech Republic"              
+ [37] "Germany"                      "Dominica"                    
+ [39] "Dominican Republic"           "Algeria"                     
+ [41] "Ecuador"                      "Spain"                       
+ [43] "Fiji"                         "France"                      
+ [45] "Faroe Islands"                "Gabon"                       
+ [47] "United Kingdom"               "Ghana"                       
+ [49] "Gibraltar"                    "Gambia"                      
+ [51] "Equatorial Guinea"            "Greece"                      
+ [53] "Grenada"                      "Greenland"                   
+ [55] "Guatemala"                    "Guam"                        
+ [57] "Guyana"                       "Hong Kong"                   
+ [59] "Croatia"                      "Hungary"                     
+ [61] "Isle of Man"                  "India"                       
+ [63] "Ireland"                      "Iran"                        
+ [65] "Iraq"                         "Iceland"                     
+ [67] "Israel"                       "Italy"                       
+ [69] "Jamaica"                      "Jordan"                      
+ [71] "Japan"                        "Kazakhstan"                  
+ [73] "Kenya"                        "Kiribati"                    
+ [75] "St. Kitts & Nevis"            "South Korea"                 
+ [77] "Kuwait"                       "Lebanon"                     
+ [79] "Libya"                        "St. Lucia"                   
+ [81] "Liechtenstein"                "Sri Lanka"                   
+ [83] "Lesotho"                      "Lithuania"                   
+ [85] "Luxembourg"                   "Latvia"                      
+ [87] "Macao"                        "Saint Martin"                
+ [89] "Monaco"                       "Maldives"                    
+ [91] "Mexico"                       "Marshall Islands"            
+ [93] "Macedonia"                    "Malta"                       
+ [95] "Montenegro"                   "Northern Mariana Isl"        
+ [97] "Mozambique"                   "Mauritius"                   
+ [99] "Malawi"                       "Malaysia"                    
+[101] "Namibia"                      "New Caledonia"               
+[103] "Nigeria"                      "Nauru"                       
+[105] "New Zealand"                  "Oman"                        
+[107] "Pakistan"                     "Panama"                      
+[109] "Peru"                         "Palau"                       
+[111] "Papua New Guinea"             "Poland"                      
+[113] "Puerto Rico"                  "Portugal"                    
+[115] "Paraguay"                     "French Polynesia"            
+[117] "Qatar"                        "Romania"                     
+[119] "Russia"                       "Rwanda"                      
+[121] "Saudi Arabia"                 "Singapore"                   
+[123] "Solomon Islands"              "Sierra Leone"                
+[125] "San Marino"                   "Serbia"                      
+[127] "Suriname"                     "Slovak Republic"             
+[129] "Eswatini"                     "Saint Maarten (Dutch part)"  
+[131] "Seychelles"                   "Turks and Caicos Isds"       
+[133] "Thailand"                     "Turkmenistan"                
+[135] "Tonga"                        "Trinidad & Tobago"           
+[137] "Turkey"                       "Tuvalu"                      
+[139] "Tanzania"                     "Uganda"                      
+[141] "Uruguay"                      "United States"               
+[143] "Grenadines"                   "Venezuela"                   
+[145] "British Virgin Islands"       "United States Virgin Islands"
+[147] "Vanuatu"                      "Samoa"                       
+[149] "South Africa"                 "Zambia"                      
+[1] 1960 2018
+ countrycode         co2.missing     co2pc.missing    gdppc.missing  
+ Length:150         Min.   : 0.000   Min.   : 0.000   Min.   : 0.00  
+ Class :character   1st Qu.: 0.000   1st Qu.: 0.000   1st Qu.: 0.00  
+ Mode  :character   Median : 0.000   Median : 0.000   Median : 0.00  
+                    Mean   : 3.793   Mean   : 3.793   Mean   : 5.24  
+                    3rd Qu.: 0.000   3rd Qu.: 0.000   3rd Qu.:10.00  
+                    Max.   :26.000   Max.   :26.000   Max.   :26.00  
+ gdppcgrowth.missing gdpgrowth.missing energyimports.missing
+ Min.   : 0.00       Min.   : 0.00     Min.   : 0.00        
+ 1st Qu.: 0.00       1st Qu.: 0.00     1st Qu.: 0.00        
+ Median : 0.00       Median : 0.00     Median : 0.00        
+ Mean   : 4.92       Mean   : 4.90     Mean   :10.37        
+ 3rd Qu.: 9.75       3rd Qu.: 9.75     3rd Qu.:26.00        
+ Max.   :26.00       Max.   :26.00     Max.   :26.00        
+ renewablecons.missing FFconsumption.missing taxrevenuegdp.missing
+ Min.   :10.00         Min.   : 0.00         Min.   : 0.00        
+ 1st Qu.:10.00         1st Qu.: 0.00         1st Qu.:10.00        
+ Median :10.00         Median : 6.50         Median :19.50        
+ Mean   :10.83         Mean   :10.76         Mean   :16.22        
+ 3rd Qu.:10.00         3rd Qu.:23.00         3rd Qu.:26.00        
+ Max.   :26.00         Max.   :26.00         Max.   :26.00        
+ gdpperenergyu.missing naturresrents.missing gvtexpendeduc.missing
+ Min.   :10.00         Min.   : 0.000        Min.   : 1.00        
+ 1st Qu.:10.00         1st Qu.: 0.000        1st Qu.:11.00        
+ Median :10.00         Median : 0.000        Median :17.00        
+ Mean   :16.07         Mean   : 4.273        Mean   :16.52        
+ 3rd Qu.:23.75         3rd Qu.: 7.750        3rd Qu.:23.00        
+ Max.   :26.00         Max.   :26.000        Max.   :26.00        
+ renewableelec.missing energyuseinkg.missing fuelexportspc.missing
+ Min.   :10            Min.   : 0.00         Min.   : 0.00        
+ 1st Qu.:10            1st Qu.: 0.00         1st Qu.: 0.00        
+ Median :10            Median : 0.00         Median :10.50        
+ Mean   :10            Mean   : 9.94         Mean   :10.90        
+ 3rd Qu.:10            3rd Qu.:23.00         3rd Qu.:19.75        
+ Max.   :10            Max.   :26.00         Max.   :26.00        
+ exportsgdp.missing importsgdp.missing
+ Min.   : 0.000     Min.   : 0.000    
+ 1st Qu.: 0.000     1st Qu.: 0.000    
+ Median : 0.000     Median : 0.000    
+ Mean   : 7.027     Mean   : 7.027    
+ 3rd Qu.:14.750     3rd Qu.:14.750    
+ Max.   :26.000     Max.   :26.000    
+ [1] "Armenia"                      "American Samoa"              
+ [3] "Azerbaijan"                   "Bosnia & Herzegovina"        
+ [5] "Belarus"                      "Cura<e7>ao"                  
+ [7] "Czech Republic"               "Guam"                        
+ [9] "Croatia"                      "Isle of Man"                 
+[11] "Kazakhstan"                   "Lithuania"                   
+[13] "Latvia"                       "Saint Martin"                
+[15] "Monaco"                       "Macedonia"                   
+[17] "Montenegro"                   "Northern Mariana Isl"        
+[19] "Puerto Rico"                  "Russia"                      
+[21] "San Marino"                   "Serbia"                      
+[23] "Slovak Republic"              "Saint Maarten (Dutch part)"  
+[25] "Turkmenistan"                 "United States Virgin Islands"
+  [1] "Aruba"                  "Albania"                "Andorra"               
+  [4] "United Arab Emirates"   "Argentina"              "Antigua & Barbuda"     
+  [7] "Australia"              "Austria"                "Belgium"               
+ [10] "Bangladesh"             "Bulgaria"               "Bahrain"               
+ [13] "Bahamas"                "Belize"                 "Bermuda"               
+ [16] "Brazil"                 "Barbados"               "Brunei"                
+ [19] "Botswana"               "Canada"                 "Switzerland"           
+ [22] "Chile"                  "China"                  "Cameroon"              
+ [25] "Colombia"               "Costa Rica"             "Cuba"                  
+ [28] "Cayman Islands"         "Cyprus"                 "Germany"               
+ [31] "Dominica"               "Dominican Republic"     "Algeria"               
+ [34] "Ecuador"                "Spain"                  "Fiji"                  
+ [37] "France"                 "Faroe Islands"          "Gabon"                 
+ [40] "United Kingdom"         "Ghana"                  "Gibraltar"             
+ [43] "Gambia"                 "Equatorial Guinea"      "Greece"                
+ [46] "Grenada"                "Greenland"              "Guatemala"             
+ [49] "Guyana"                 "Hong Kong"              "Hungary"               
+ [52] "India"                  "Ireland"                "Iran"                  
+ [55] "Iraq"                   "Iceland"                "Israel"                
+ [58] "Italy"                  "Jamaica"                "Jordan"                
+ [61] "Japan"                  "Kenya"                  "Kiribati"              
+ [64] "St. Kitts & Nevis"      "South Korea"            "Kuwait"                
+ [67] "Lebanon"                "Libya"                  "St. Lucia"             
+ [70] "Liechtenstein"          "Sri Lanka"              "Lesotho"               
+ [73] "Luxembourg"             "Macao"                  "Maldives"              
+ [76] "Mexico"                 "Marshall Islands"       "Malta"                 
+ [79] "Mozambique"             "Mauritius"              "Malawi"                
+ [82] "Malaysia"               "Namibia"                "New Caledonia"         
+ [85] "Nigeria"                "Nauru"                  "New Zealand"           
+ [88] "Oman"                   "Pakistan"               "Panama"                
+ [91] "Peru"                   "Palau"                  "Papua New Guinea"      
+ [94] "Poland"                 "Portugal"               "Paraguay"              
+ [97] "French Polynesia"       "Qatar"                  "Romania"               
+[100] "Rwanda"                 "Saudi Arabia"           "Singapore"             
+[103] "Solomon Islands"        "Sierra Leone"           "Suriname"              
+[106] "Eswatini"               "Seychelles"             "Turks and Caicos Isds" 
+[109] "Thailand"               "Tonga"                  "Trinidad & Tobago"     
+[112] "Turkey"                 "Tuvalu"                 "Tanzania"              
+[115] "Uganda"                 "Uruguay"                "United States"         
+[118] "Grenadines"             "Venezuela"              "British Virgin Islands"
+[121] "Vanuatu"                "Samoa"                  "South Africa"          
+[124] "Zambia"                
+  [1] "Aruba"                  "Albania"                "Andorra"               
+  [4] "United Arab Emirates"   "Argentina"              "Antigua & Barbuda"     
+  [7] "Australia"              "Austria"                "Belgium"               
+ [10] "Bangladesh"             "Bulgaria"               "Bahrain"               
+ [13] "Bahamas"                "Belize"                 "Bermuda"               
+ [16] "Brazil"                 "Barbados"               "Brunei"                
+ [19] "Botswana"               "Canada"                 "Switzerland"           
+ [22] "Chile"                  "China"                  "Cameroon"              
+ [25] "Colombia"               "Costa Rica"             "Cuba"                  
+ [28] "Cayman Islands"         "Cyprus"                 "Germany"               
+ [31] "Dominica"               "Dominican Republic"     "Algeria"               
+ [34] "Ecuador"                "Spain"                  "Fiji"                  
+ [37] "France"                 "Faroe Islands"          "Gabon"                 
+ [40] "United Kingdom"         "Ghana"                  "Gibraltar"             
+ [43] "Gambia"                 "Equatorial Guinea"      "Greece"                
+ [46] "Grenada"                "Greenland"              "Guatemala"             
+ [49] "Guyana"                 "Hong Kong"              "Hungary"               
+ [52] "India"                  "Ireland"                "Iran"                  
+ [55] "Iraq"                   "Iceland"                "Israel"                
+ [58] "Italy"                  "Jamaica"                "Jordan"                
+ [61] "Japan"                  "Kenya"                  "Kiribati"              
+ [64] "St. Kitts & Nevis"      "South Korea"            "Kuwait"                
+ [67] "Lebanon"                "Libya"                  "St. Lucia"             
+ [70] "Liechtenstein"          "Sri Lanka"              "Lesotho"               
+ [73] "Luxembourg"             "Macao"                  "Maldives"              
+ [76] "Mexico"                 "Marshall Islands"       "Malta"                 
+ [79] "Mozambique"             "Mauritius"              "Malawi"                
+ [82] "Malaysia"               "Namibia"                "New Caledonia"         
+ [85] "Nigeria"                "Nauru"                  "New Zealand"           
+ [88] "Oman"                   "Pakistan"               "Panama"                
+ [91] "Peru"                   "Palau"                  "Papua New Guinea"      
+ [94] "Poland"                 "Portugal"               "Paraguay"              
+ [97] "French Polynesia"       "Qatar"                  "Romania"               
+[100] "Rwanda"                 "Saudi Arabia"           "Singapore"             
+[103] "Solomon Islands"        "Sierra Leone"           "Suriname"              
+[106] "Eswatini"               "Seychelles"             "Turks and Caicos Isds" 
+[109] "Thailand"               "Tonga"                  "Trinidad & Tobago"     
+[112] "Turkey"                 "Tuvalu"                 "Tanzania"              
+[115] "Uganda"                 "Uruguay"                "United States"         
+[118] "Grenadines"             "Venezuela"              "British Virgin Islands"
+[121] "Vanuatu"                "Samoa"                  "South Africa"          
+[124] "Zambia"                
+ [1] "Australia"      "Austria"        "Belgium"        "Canada"        
+ [5] "Switzerland"    "Germany"        "Spain"          "France"        
+ [9] "United Kingdom" "Greece"         "Hungary"        "Ireland"       
+[13] "Iceland"        "Italy"          "Japan"          "South Korea"   
+[17] "Luxembourg"     "Mexico"         "New Zealand"    "Poland"        
+[21] "Portugal"       "Turkey"         "United States" 
+Results written: Data/data_OECD.Rdata 
+ [1] "United Arab Emirates" "Australia"            "Austria"             
+ [4] "Belgium"              "Bahamas"              "Brunei"              
+ [7] "Canada"               "Switzerland"          "Cyprus"              
+[10] "Germany"              "Spain"                "France"              
+[13] "United Kingdom"       "Greece"               "Hong Kong"           
+[16] "Hungary"              "Ireland"              "Iceland"             
+[19] "Israel"               "Italy"                "Japan"               
+[22] "South Korea"          "Kuwait"               "Luxembourg"          
+[25] "Macao"                "Mexico"               "New Zealand"         
+[28] "Poland"               "Portugal"             "Qatar"               
+[31] "Singapore"            "Turkey"               "United States"       
+Results written: Data/data_OECD_HIC.Rdata 
+ [1] "United Arab Emirates" "Argentina"            "Australia"           
+ [4] "Austria"              "Belgium"              "Bahrain"             
+ [7] "Bahamas"              "Brazil"               "Barbados"            
+[10] "Brunei"               "Botswana"             "Canada"              
+[13] "Switzerland"          "Chile"                "Cyprus"              
+[16] "Germany"              "Spain"                "France"              
+[19] "Gabon"                "United Kingdom"       "Greece"              
+[22] "Hong Kong"            "Hungary"              "Ireland"             
+[25] "Iceland"              "Israel"               "Italy"               
+[28] "Japan"                "South Korea"          "Kuwait"              
+[31] "Lebanon"              "Libya"                "Luxembourg"          
+[34] "Macao"                "Mexico"               "Malta"               
+[37] "Mauritius"            "Malaysia"             "New Zealand"         
+[40] "Oman"                 "Panama"               "Poland"              
+[43] "Portugal"             "Qatar"                "Saudi Arabia"        
+[46] "Singapore"            "Trinidad & Tobago"    "Turkey"              
+[49] "Uruguay"              "United States"        "Venezuela"           
+[52] "South Africa"        
+Results written: Data/data_OECD_HIC_UMC.Rdata 
+  var(EN.ATM.CO2E.KT)
+1        538267234910
+  var(EN.ATM.CO2E.PC)
+1            86.35207
+  var(rescaled1990)
+1         0.1224106
+  var(rescaled2000)
+1        0.02599876
+Warning messages:
+1: In geom_label(aes(x = 1990, y = 6 * 10^6, label = paste0("Var %~~% 5.4",  :
+  All aesthetics have length 1, but the data has 1352 rows.
+ℹ Please consider using `annotate()` or provide this layer with data containing
+  a single row.
+2: In geom_label(aes(x = 1990, y = 70, label = paste0("Var %~~% 8.6",  :
+  All aesthetics have length 1, but the data has 1352 rows.
+ℹ Please consider using `annotate()` or provide this layer with data containing
+  a single row.
+3: In geom_label(aes(x = 1990, y = 3.5, label = paste0("Var %~~% 1.2",  :
+  All aesthetics have length 1, but the data has 1352 rows.
+ℹ Please consider using `annotate()` or provide this layer with data containing
+  a single row.
+4: In geom_label(aes(x = 1990, y = 1.5, label = paste0("Var %~~% 2.6",  :
+  All aesthetics have length 1, but the data has 1352 rows.
+ℹ Please consider using `annotate()` or provide this layer with data containing
+  a single row.
+Figure written: Figures/Comparing differences in levels.pdf 
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+Figure written: Figures/Emissions trends in UK and donor pool.pdf 
+Figure written: Figures/Emissions trends in UK and donor pool_1990 baseline.pdf 
+Figure written: Figures/CO2 emissions in effective sample_OECD_HIC_UMC.pdf 
+Figure written: Figures/Population in effective sample_OECD_HIC_UMC.pdf 
+Figure written: Figures/CO2 emissions levels in effective sample_OECD_HIC_UMC.pdf 
+Figure written: Figures/CO2 emissions in effective sample_OECD_HIC.pdf 
+
+\begin{tabular}{l|l|l|l|l|l|l}
+\hline
+Country & ISO code & World Bank classification (2001) & OECD (2001) & Annex I party & Carbon pricing policy first passed in & Treated in 2001\\
+\hline
+Argentina & ARG & Upper middle income & No & No & 2018 & No\\
+\hline
+Australia & AUS & High income & Yes & Yes & 2012 & No\\
+\hline
+Austria & AUT & High income & Yes & Yes & 2005 & No\\
+\hline
+Bahamas & BHS & High income & No & No & - & No\\
+\hline
+Bahrain & BHR & Upper middle income & No & No & - & No\\
+\hline
+Barbados & BRB & Upper middle income & No & No & - & No\\
+\hline
+Belgium & BEL & High income & Yes & Yes & 2005 & No\\
+\hline
+Botswana & BWA & Upper middle income & No & No & - & No\\
+\hline
+Brazil & BRA & Upper middle income & No & No & - & No\\
+\hline
+Brunei & BRN & High income & No & No & - & No\\
+\hline
+Canada & CAN & High income & Yes & Yes & 2019 & No\\
+\hline
+Chile & CHL & Upper middle income & No & No & 2017 & No\\
+\hline
+Cyprus & CYP & High income & No & Yes & - & No\\
+\hline
+France & FRA & High income & Yes & Yes & 2005 & No\\
+\hline
+Gabon & GAB & Upper middle income & No & No & - & No\\
+\hline
+Germany & DEU & High income & Yes & Yes & 2005 & No\\
+\hline
+Greece & GRC & High income & Yes & Yes & 2005 & No\\
+\hline
+Hong Kong & HKG & High income & No & No & - & No\\
+\hline
+Hungary & HUN & Upper middle income & Yes & Yes & 2005 & No\\
+\hline
+Iceland & ISL & High income & Yes & Yes & 2010 & No\\
+\hline
+Ireland & IRL & High income & Yes & Yes & 2005 & No\\
+\hline
+Israel & ISR & High income & No & No & - & No\\
+\hline
+Italy & ITA & High income & Yes & Yes & 2005 & No\\
+\hline
+Japan & JPN & High income & Yes & Yes & 2012 & No\\
+\hline
+Kuwait & KWT & High income & No & No & - & No\\
+\hline
+Lebanon & LBN & Upper middle income & No & No & - & No\\
+\hline
+Libya & LBY & Upper middle income & No & No & - & No\\
+\hline
+Luxembourg & LUX & High income & Yes & Yes & 2005 & No\\
+\hline
+Macao & MAC & High income & No & No & - & No\\
+\hline
+Malaysia & MYS & Upper middle income & No & No & - & No\\
+\hline
+Malta & MLT & Upper middle income & No & Yes & 2005 & No\\
+\hline
+Mauritius & MUS & Upper middle income & No & No & - & No\\
+\hline
+Mexico & MEX & Upper middle income & Yes & No & 2014 & No\\
+\hline
+New Zealand & NZL & High income & Yes & Yes & 2008 & No\\
+\hline
+Oman & OMN & Upper middle income & No & No & - & No\\
+\hline
+Panama & PAN & Upper middle income & No & No & - & No\\
+\hline
+Poland & POL & Upper middle income & Yes & Yes & 2005 & No\\
+\hline
+Portugal & PRT & High income & Yes & Yes & 2005 & No\\
+\hline
+Qatar & QAT & High income & No & No & - & No\\
+\hline
+Saudi Arabia & SAU & Upper middle income & No & No & - & No\\
+\hline
+Singapore & SGP & High income & No & No & 2019 & No\\
+\hline
+South Africa & ZAF & Upper middle income & No & No & - & No\\
+\hline
+South Korea & KOR & Upper middle income & Yes & No & 2015 & No\\
+\hline
+Spain & ESP & High income & Yes & Yes & 2005 & No\\
+\hline
+Switzerland & CHE & High income & Yes & Yes & 2008 & No\\
+\hline
+Trinidad and Tobago & TTO & Upper middle income & No & No & - & No\\
+\hline
+Turkey & TUR & Lower middle income & Yes & Yes & - & No\\
+\hline
+United Arab Emirates & ARE & High income & No & No & - & No\\
+\hline
+United Kingdom & GBR & High income & Yes & Yes & 2001 & Yes\\
+\hline
+United States & USA & High income & Yes & Yes & - & No\\
+\hline
+Uruguay & URY & Upper middle income & No & No & - & No\\
+\hline
+Venezuela & VEN & Upper middle income & No & No & - & No\\
+\hline
+\end{tabular}
+ [1] "United Arab Emirates" "Argentina"            "Australia"           
+ [4] "Austria"              "Belgium"              "Bahrain"             
+ [7] "Bahamas"              "Brazil"               "Barbados"            
+[10] "Brunei"               "Botswana"             "Canada"              
+[13] "Switzerland"          "Chile"                "Cyprus"              
+[16] "Germany"              "Spain"                "France"              
+[19] "Gabon"                "United Kingdom"       "Greece"              
+[22] "Hong Kong"            "Hungary"              "Ireland"             
+[25] "Iceland"              "Israel"               "Italy"               
+[28] "Japan"                "South Korea"          "Kuwait"              
+[31] "Lebanon"              "Libya"                "Luxembourg"          
+[34] "Macao"                "Mexico"               "Malta"               
+[37] "Mauritius"            "Malaysia"             "New Zealand"         
+[40] "Oman"                 "Panama"               "Poland"              
+[43] "Portugal"             "Qatar"                "Saudi Arabia"        
+[46] "Singapore"            "Trinidad & Tobago"    "Turkey"              
+[49] "Uruguay"              "United States"        "Venezuela"           
+[52] "South Africa"        
+ [1] "United Arab Emirates" "Argentina"            "Australia"           
+ [4] "Austria"              "Belgium"              "Bahrain"             
+ [7] "Bahamas"              "Brazil"               "Barbados"            
+[10] "Brunei"               "Botswana"             "Canada"              
+[13] "Switzerland"          "Chile"                "Cyprus"              
+[16] "Germany"              "Spain"                "France"              
+[19] "Gabon"                "Greece"               "Hong Kong"           
+[22] "Hungary"              "Ireland"              "Iceland"             
+[25] "Israel"               "Italy"                "Japan"               
+[28] "South Korea"          "Kuwait"               "Lebanon"             
+[31] "Libya"                "Luxembourg"           "Macao"               
+[34] "Mexico"               "Malta"                "Mauritius"           
+[37] "Malaysia"             "New Zealand"          "Oman"                
+[40] "Panama"               "Poland"               "Portugal"            
+[43] "Qatar"                "Saudi Arabia"         "Singapore"           
+[46] "Trinidad & Tobago"    "Turkey"               "Uruguay"             
+[49] "United States"        "Venezuela"            "South Africa"        
+                                  50
+special.EN.ATM.CO2E.PC.1990 9.710882
+special.EN.ATM.CO2E.PC.1991 9.870809
+special.EN.ATM.CO2E.PC.1992 9.660930
+special.EN.ATM.CO2E.PC.1993 9.454696
+special.EN.ATM.CO2E.PC.1994 9.448400
+special.EN.ATM.CO2E.PC.1995 9.274846
+special.EN.ATM.CO2E.PC.1996 9.480231
+special.EN.ATM.CO2E.PC.1997 9.042721
+special.EN.ATM.CO2E.PC.1998 9.094404
+special.EN.ATM.CO2E.PC.1999 9.047636
+special.EN.ATM.CO2E.PC.2000 9.199549
+           50
+1990 9.710882
+1991 9.870809
+1992 9.660930
+1993 9.454696
+1994 9.448400
+1995 9.274846
+1996 9.480231
+1997 9.042721
+1998 9.094404
+1999 9.047636
+2000 9.199549
+2001 9.233175
+Results written: Results/Specification.txt 
+                            Treated Synthetic Sample Mean
+special.EN.ATM.CO2E.PC.1990   9.711     9.714       9.101
+special.EN.ATM.CO2E.PC.1991   9.871     9.861       8.940
+special.EN.ATM.CO2E.PC.1992   9.661     9.654       9.353
+special.EN.ATM.CO2E.PC.1993   9.455     9.469       9.905
+special.EN.ATM.CO2E.PC.1994   9.448     9.451       9.949
+special.EN.ATM.CO2E.PC.1995   9.275     9.268       9.897
+special.EN.ATM.CO2E.PC.1996   9.480     9.477       9.818
+special.EN.ATM.CO2E.PC.1997   9.043     9.042      10.041
+special.EN.ATM.CO2E.PC.1998   9.094     9.101      10.022
+special.EN.ATM.CO2E.PC.1999   9.048     9.049       9.910
+special.EN.ATM.CO2E.PC.2000   9.200     9.199      10.297
+                            v.weights
+special.EN.ATM.CO2E.PC.1990 0.061    
+special.EN.ATM.CO2E.PC.1991 0.022    
+special.EN.ATM.CO2E.PC.1992 0.153    
+special.EN.ATM.CO2E.PC.1993 0.101    
+special.EN.ATM.CO2E.PC.1994 0.095    
+special.EN.ATM.CO2E.PC.1995 0.099    
+special.EN.ATM.CO2E.PC.1996 0.079    
+special.EN.ATM.CO2E.PC.1997 0.082    
+special.EN.ATM.CO2E.PC.1998 0.096    
+special.EN.ATM.CO2E.PC.1999 0.092    
+special.EN.ATM.CO2E.PC.2000 0.122    
+    w.weights           unit.names unit.numbers
+4       0.001 United Arab Emirates            4
+5       0.005            Argentina            5
+9       0.002            Australia            9
+10      0.004              Austria           10
+12      0.164              Belgium           12
+15      0.001              Bahrain           15
+16      0.181              Bahamas           16
+21      0.002               Brazil           21
+22      0.001             Barbados           22
+23      0.014               Brunei           23
+24      0.001             Botswana           24
+25      0.003               Canada           25
+26      0.004          Switzerland           26
+27      0.002                Chile           27
+35      0.002               Cyprus           35
+37      0.003              Germany           37
+43      0.007                Spain           43
+47      0.001               France           47
+49      0.003                Gabon           49
+55      0.003               Greece           55
+61      0.001            Hong Kong           61
+63      0.002              Hungary           63
+66      0.002              Ireland           66
+69      0.001              Iceland           69
+70      0.003               Israel           70
+71      0.006                Italy           71
+74      0.009                Japan           74
+79      0.003          South Korea           79
+80      0.001               Kuwait           80
+81      0.002              Lebanon           81
+82      0.187                Libya           82
+88      0.042           Luxembourg           88
+90      0.002                Macao           90
+94      0.002               Mexico           94
+97      0.001                Malta           97
+101     0.002            Mauritius          101
+103     0.005             Malaysia          103
+110     0.002          New Zealand          110
+111     0.002                 Oman          111
+113     0.002               Panama          113
+117     0.192               Poland          117
+119     0.003             Portugal          119
+122     0.001                Qatar          122
+126     0.010         Saudi Arabia          126
+127     0.001            Singapore          127
+143     0.058    Trinidad & Tobago          143
+144     0.003               Turkey          144
+148     0.045              Uruguay          148
+149     0.002        United States          149
+151     0.001            Venezuela          151
+156     0.003         South Africa          156
+Results written: Results/Results Specification.txt 
+
+\begin{tabular}{l|l|r}
+\hline
+  & Donor.country & Donor.weight\\
+\hline
+117 & Poland & 0.1917\\
+\hline
+82 & Libya & 0.1874\\
+\hline
+16 & Bahamas & 0.1811\\
+\hline
+12 & Belgium & 0.1641\\
+\hline
+143 & Trinidad \& Tobago & 0.0577\\
+\hline
+148 & Uruguay & 0.0452\\
+\hline
+88 & Luxembourg & 0.0419\\
+\hline
+23 & Brunei & 0.0143\\
+\hline
+126 & Saudi Arabia & 0.0096\\
+\hline
+74 & Japan & 0.0092\\
+\hline
+43 & Spain & 0.0070\\
+\hline
+71 & Italy & 0.0060\\
+\hline
+103 & Malaysia & 0.0052\\
+\hline
+5 & Argentina & 0.0050\\
+\hline
+10 & Austria & 0.0044\\
+\hline
+26 & Switzerland & 0.0043\\
+\hline
+119 & Portugal & 0.0034\\
+\hline
+79 & South Korea & 0.0034\\
+\hline
+49 & Gabon & 0.0030\\
+\hline
+37 & Germany & 0.0030\\
+\hline
+156 & South Africa & 0.0029\\
+\hline
+55 & Greece & 0.0026\\
+\hline
+25 & Canada & 0.0026\\
+\hline
+70 & Israel & 0.0025\\
+\hline
+144 & Turkey & 0.0025\\
+\hline
+149 & United States & 0.0025\\
+\hline
+66 & Ireland & 0.0023\\
+\hline
+35 & Cyprus & 0.0022\\
+\hline
+111 & Oman & 0.0022\\
+\hline
+101 & Mauritius & 0.0021\\
+\hline
+94 & Mexico & 0.0021\\
+\hline
+21 & Brazil & 0.0020\\
+\hline
+110 & New Zealand & 0.0020\\
+\hline
+63 & Hungary & 0.0020\\
+\hline
+9 & Australia & 0.0018\\
+\hline
+90 & Macao & 0.0017\\
+\hline
+27 & Chile & 0.0017\\
+\hline
+113 & Panama & 0.0016\\
+\hline
+81 & Lebanon & 0.0016\\
+\hline
+69 & Iceland & 0.0014\\
+\hline
+61 & Hong Kong & 0.0014\\
+\hline
+24 & Botswana & 0.0013\\
+\hline
+122 & Qatar & 0.0013\\
+\hline
+127 & Singapore & 0.0012\\
+\hline
+47 & France & 0.0011\\
+\hline
+22 & Barbados & 0.0009\\
+\hline
+151 & Venezuela & 0.0009\\
+\hline
+97 & Malta & 0.0008\\
+\hline
+80 & Kuwait & 0.0006\\
+\hline
+4 & United Arab Emirates & 0.0006\\
+\hline
+15 & Bahrain & 0.0005\\
+\hline
+\end{tabular}
+
+\begin{tabular}{l|l|l|l|l}
+\hline
+  & Treated & Synthetic & Sample Mean & v.weights\\
+\hline
+1990 & 9.711 & 9.714 & 9.101 & 0.061\\
+\hline
+1991 & 9.871 & 9.861 & 8.94 & 0.022\\
+\hline
+1992 & 9.661 & 9.654 & 9.353 & 0.153\\
+\hline
+1993 & 9.455 & 9.469 & 9.905 & 0.101\\
+\hline
+1994 & 9.448 & 9.451 & 9.949 & 0.095\\
+\hline
+1995 & 9.275 & 9.268 & 9.897 & 0.099\\
+\hline
+1996 & 9.48 & 9.477 & 9.818 & 0.079\\
+\hline
+1997 & 9.043 & 9.042 & 10.041 & 0.082\\
+\hline
+1998 & 9.094 & 9.101 & 10.022 & 0.096\\
+\hline
+1999 & 9.048 & 9.049 & 9.91 & 0.092\\
+\hline
+2000 & 9.2 & 9.199 & 10.297 & 0.122\\
+\hline
+\end{tabular}
+Figure written: Figures/Donor weights.pdf 
+[1] "X0"                "X1"                "Z0"               
+[4] "Z1"                "Y0plot"            "Y1plot"           
+[7] "names.and.numbers" "tag"              
+[1] 0.0001239377
+
+	Welch Two Sample t-test
+
+data:  preT.UK and preT.synth
+t = -0.023601, df = 21.997, p-value = 0.9814
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.2324471  0.2272161
+sample estimates:
+mean of x mean of y 
+ 9.376523  9.379139 
+
+
+	Exact two-sample Kolmogorov-Smirnov test
+
+data:  preT.UK and preT.synth
+D = 0.083333, p-value = 1
+alternative hypothesis: two-sided
+
+Results written: Results/Balance Specification.txt 
+
+\begin{tabular}{r|r|r|r|r}
+\hline
+p.val.t & p.val.KS & meandiff & mediandiff & maxdiff\\
+\hline
+0.9813836 & 1 & 0.0416667 & 0.0416667 & 0.0833333\\
+\hline
+\end{tabular}
+  mean.UK
+1 9.74754
+  mean.sample
+1    9.131185
+  mean.sample
+1 -0.06323183
+  mean.UK
+1 9.25531
+  mean.sample
+1    9.979805
+  mean.sample
+1  0.07827883
+Figure written: Figures/Balance in weighted and unweighted samples.pdf 
+[1] 0.9996069
+[1] 0.03201298
+Figure written: Figures/Emissions paths in treated and synth.pdf 
+   gaps.Mt
+1 -148.331
+    gaps.Mt
+1 -37.08274
+     gaps.PC
+1 -0.6178388
+     gaps.pct
+1 -0.09751784
+    gaps.Mt
+1 -17.08163
+     UK.Mt
+1 2150.468
+    gaps.Mt
+1 -6.897613
+      ARE ARG AUS AUT BEL BHR BHS BRA BRN BWA CAN CHE CHL CYP DEU ESP FRA GAB
+ [1,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [2,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [3,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [4,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [5,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [6,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [7,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [8,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [9,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[10,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[11,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[12,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[13,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[14,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[15,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[16,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+      GRC HKG HUN IRL ISL ISR ITA JPN KOR KWT LBN LBY LUX MAC MEX MLT MUS MYS
+ [1,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [2,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [3,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [4,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [5,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [6,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [7,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [8,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [9,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[10,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[11,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[12,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[13,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[14,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[15,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[16,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+      NZL OMN PAN POL PRT QAT SAU SGP TTO TUR URY USA VEN ZAF
+ [1,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [2,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [3,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [4,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [5,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [6,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [7,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [8,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+ [9,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[10,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[11,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[12,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[13,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[14,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[15,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+[16,]  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA  NA
+Results written: Results/Placebo countries/store.obs.Rdata 
+Results written: Results/Placebo countries/store.synth.Rdata 
+Results written: Results/Placebo countries/store.gaps.Rdata 
+Figure written: Figures/Emissions paths in placebo and synth_United Arab Emirates.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Argentina.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Australia.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Austria.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Belgium.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Bahrain.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Bahamas.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Brazil.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Brunei.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Botswana.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Canada.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Switzerland.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Chile.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Cyprus.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Germany.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Spain.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_France.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Gabon.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Greece.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Hong Kong.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Hungary.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Ireland.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Iceland.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Israel.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Italy.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Japan.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_South Korea.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Kuwait.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Lebanon.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Libya.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Luxembourg.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Macao.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Mexico.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Malta.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Mauritius.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Malaysia.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_New Zealand.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Oman.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Panama.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Poland.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Portugal.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Qatar.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Saudi Arabia.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Singapore.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Trinidad & Tobago.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Turkey.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Uruguay.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_United States.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_Venezuela.pdf 
+Figure written: Figures/Emissions paths in placebo and synth_South Africa.pdf 
+ [1] "ARE" "ARG" "AUS" "AUT" "BEL" "BHR" "BHS" "BRA" "BRN" "BWA" "CAN" "CHE"
+[13] "CHL" "CYP" "DEU" "ESP" "FRA" "GAB" "HKG" "HUN" "IRL" "ISL" "ISR" "ITA"
+[25] "JPN" "KOR" "KWT" "LBN" "LBY" "LUX" "MAC" "MLT" "MUS" "MYS" "NZL" "OMN"
+[37] "PAN" "POL" "PRT" "QAT" "SAU" "SGP" "TTO" "TUR" "URY" "USA" "VEN" "ZAF"
+Figure written: Figures/Gaps in emissions_placebo_all.pdf 
+Figure written: Figures/Gaps in emissions_placebo_MSPE5.pdf 
+Figure written: Figures/Gaps in emissions_placebo_MSPE30.pdf 
+Figure written: Figures/Gaps in emissions_placebo_MSPE50.pdf 
+Figure written: Figures/Gaps in emissions_placebo_MSPE100.pdf 
+  Country
+1     ARG
+2     GRC
+3     ISR
+4     ITA
+5     MAC
+6     MEX
+7     NZL
+8     GBR
+         BWA          ARE          KWT          CHL          SAU          QAT 
+8.916804e-02 1.194126e-01 6.002688e-01 9.678210e-01 1.257949e+00 1.266334e+00 
+         TUR          PAN          BHS          LUX          CHE          ESP 
+1.576442e+00 1.646956e+00 1.767102e+00 1.976904e+00 2.010498e+00 2.192461e+00 
+         BHR          URY          BRA          BRN          POL          HUN 
+2.275374e+00 2.785190e+00 2.790554e+00 3.082115e+00 3.927606e+00 5.001625e+00 
+         MLT          HKG          LBY          JPN          VEN          ISL 
+5.272928e+00 5.279726e+00 5.634022e+00 6.494188e+00 7.346999e+00 1.006914e+01 
+         MUS          MYS          LBN          CYP          CAN          ARG 
+1.103708e+01 1.198989e+01 1.304854e+01 1.311255e+01 1.396707e+01 1.414318e+01 
+         MAC          KOR          BEL          ITA          FRA          TTO 
+1.824836e+01 1.860703e+01 1.868912e+01 2.036439e+01 2.168779e+01 2.794794e+01 
+         SGP          USA          GAB          AUT          OMN          IRL 
+3.300046e+01 3.413136e+01 3.458153e+01 4.186421e+01 4.634820e+01 5.748851e+01 
+         AUS          ZAF          PRT          DEU          MEX          NZL 
+8.469453e+01 9.717855e+01 1.154869e+02 1.275925e+02 2.871921e+02 4.563620e+02 
+         GRC          ISR          GBR 
+7.104721e+02 1.078664e+03 3.687218e+03 
+     GBR 
+3687.218 
+       GBR 
+0.01960784 
+    country      pre.MSE    post.MSE        ratio      TE2005        col
+ARE     ARE 3.451509e+01  4.12153773    0.1194126 -2.71730618       grey
+CHL     CHL 5.055818e-02  0.04893127    0.9678210 -0.09696611       grey
+PAN     PAN 4.344776e-02  0.07155656    1.6469562 -0.22759768       grey
+BHS     BHS 9.119190e-02  0.16114540    1.7671021 -0.44048922       grey
+CHE     CHE 1.326056e-02  0.02666033    2.0104982 -0.22834563       grey
+BHR     BHR 8.651063e+00 19.68440501    2.2753740 -4.52353772       grey
+URY     URY 3.471560e-02  0.09668955    2.7851898 -0.12144769       grey
+BRA     BRA 8.572388e-03  0.02392171    2.7905537 -0.24288930       grey
+BRN     BRN 3.442371e+00 10.60978160    3.0821148 -3.55835644       grey
+POL     POL 4.249082e-02  0.16688720    3.9276062 -0.49133283       grey
+LBY     LBY 6.604093e-02  0.37207606    5.6340225 -0.15789923       grey
+VEN     VEN 1.297647e-01  0.95338094    7.3469990 -0.59482369       grey
+ISL     ISL 2.618943e-02  0.26370511   10.0691424 -0.94713753       grey
+LBN     LBN 2.067341e-02  0.26975773   13.0485377 -0.89194969       grey
+CYP     CYP 7.482250e-03  0.09811138   13.1125505 -0.46127752       grey
+MAC     MAC 2.615800e-03  0.04773407   18.2483625 -0.02566976       grey
+KOR     KOR 6.276427e-02  1.16785675   18.6070305 -1.69313838       grey
+BEL     BEL 3.032465e-02  0.56674110   18.6891215 -0.98864202       grey
+ITA     ITA 8.845577e-04  0.01801348   20.3643882 -0.21407083       grey
+FRA     FRA 7.421485e-03  0.16095559   21.6877893 -0.58979174       grey
+SGP     SGP 1.183533e+00 39.05713694   33.0004603 -7.61964647       grey
+USA     USA 6.171043e-02  2.10626105   34.1313647 -2.25722767       grey
+GAB     GAB 1.392655e-02  0.48160148   34.5815318 -0.92064114       grey
+IRL     IRL 4.380784e-02  2.51844733   57.4885075 -2.45181025       grey
+AUS     AUS 9.961774e-03  0.84370774   84.6945268 -1.34544687       grey
+PRT     PRT 6.517174e-03  0.75264849  115.4869427 -0.78871144       grey
+DEU     DEU 1.193563e-02  1.52289656  127.5925183 -1.89890203       grey
+NZL     NZL 3.429454e-03  1.56507261  456.3620436 -1.87017205       grey
+ISR     ISR 8.146967e-04  0.87878430 1078.6644239 -1.62323560       grey
+GBR     GBR 1.239377e-04  0.45698545 3687.2184958 -0.97065272 darkorchid
+Results written: Results/Placebo countries/RMSPE.Rdata 
+Warning message:
+The `<scale>` argument of `guides()` cannot be `FALSE`. Use "none" instead as
+of ggplot2 3.3.4. 
+Figure written: Figures/Log MSPE ratio_Two-sided.pdf 
+Figure written: Figures/MSPE ratio_Two-sided.pdf 
+Figure written: Figures/MSPE ratio_One-sided.pdf 
+Figure written: Figures/Empirical distribution_Two-sided.pdf 
+Figure written: Figures/Empirical distribution_One-sided.pdf 
+ [1] "ARE"     "ARG"     "AUS"     "AUT"     "BEL"     "BHR"     "BHS"    
+ [8] "BRA"     "BRB"     "BRN"     "BWA"     "CAN"     "CHE"     "CHL"    
+[15] "CYP"     "DEU"     "ESP"     "FRA"     "GAB"     "GRC"     "HKG"    
+[22] "HUN"     "IRL"     "ISL"     "ISR"     "ITA"     "JPN"     "KOR"    
+[29] "KWT"     "LBN"     "LBY"     "LUX"     "MAC"     "MEX"     "MLT"    
+[36] "MUS"     "MYS"     "NZL"     "OMN"     "PAN"     "POL"     "PRT"    
+[43] "QAT"     "SAU"     "SGP"     "TTO"     "TUR"     "URY"     "USA"    
+[50] "VEN"     "ZAF"     "Dropped"
+      No_ARE No_ARG No_AUS No_AUT No_BEL No_BHR No_BHS No_BRA No_BRB No_BRN
+ [1,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [2,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [3,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [4,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [5,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [6,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [7,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [8,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [9,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[10,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[11,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[12,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[13,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[14,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[15,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[16,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+      No_BWA No_CAN No_CHE No_CHL No_CYP No_DEU No_ESP No_FRA No_GAB No_GRC
+ [1,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [2,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [3,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [4,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [5,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [6,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [7,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [8,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [9,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[10,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[11,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[12,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[13,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[14,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[15,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[16,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+      No_HKG No_HUN No_IRL No_ISL No_ISR No_ITA No_JPN No_KOR No_KWT No_LBN
+ [1,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [2,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [3,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [4,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [5,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [6,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [7,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [8,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [9,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[10,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[11,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[12,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[13,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[14,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[15,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[16,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+      No_LBY No_LUX No_MAC No_MEX No_MLT No_MUS No_MYS No_NZL No_OMN No_PAN
+ [1,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [2,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [3,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [4,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [5,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [6,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [7,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [8,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [9,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[10,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[11,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[12,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[13,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[14,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[15,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[16,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+      No_POL No_PRT No_QAT No_SAU No_SGP No_TTO No_TUR No_URY No_USA No_VEN
+ [1,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [2,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [3,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [4,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [5,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [6,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [7,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [8,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+ [9,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[10,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[11,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[12,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[13,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[14,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[15,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+[16,]     NA     NA     NA     NA     NA     NA     NA     NA     NA     NA
+      No_ZAF No_Dropped
+ [1,]     NA         NA
+ [2,]     NA         NA
+ [3,]     NA         NA
+ [4,]     NA         NA
+ [5,]     NA         NA
+ [6,]     NA         NA
+ [7,]     NA         NA
+ [8,]     NA         NA
+ [9,]     NA         NA
+[10,]     NA         NA
+[11,]     NA         NA
+[12,]     NA         NA
+[13,]     NA         NA
+[14,]     NA         NA
+[15,]     NA         NA
+[16,]     NA         NA
+Results written: Results/Leave-one-out/store.synth.Rdata 
+Results written: Results/Leave-one-out/store.gaps.Rdata 
+Figure written: Figures/Gaps in emissions_leave one out.pdf 
+Figure written: Figures/Gaps in emissions_leave one out_highlight.pdf 
+     gaps.pct
+1 -0.09751784
+  Country   gaps.pct
+1  No_BEL -0.1114671
+  Country    gaps.pct
+1  No_BHS -0.04133786
+     gaps.pct
+1 -0.08487441
+     gaps.pct
+1 -0.07021534
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+No_POL  No_POL 7.648337e-04 2.744716e-01 3.588644e+02 -0.711691016
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+[1] 0.07843137
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+No_LBY  No_LBY 4.354977e-04 3.925979e-01 9.014925e+02 -0.778109311
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+[1] 0.03921569
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+No_BHS  No_BHS 1.143108e-03 9.626200e-02 8.421079e+01 -0.387347530
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+[1] 0.1764706
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+No_BEL  No_BEL 1.488373e-03 5.887733e-01 3.955819e+02 -1.126916610
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+[1] 0.07843137
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+No_TTO  No_TTO 4.293557e-04 3.159653e-01 7.359055e+02 -0.678372177
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+[1] 0.03921569
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+No_URY  No_URY 1.004294e-04 4.436642e-01 4.417672e+03 -0.960038169
+[1] 0.01960784
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+No_LUX  No_LUX 1.924902e-04 3.152445e-01 1.637717e+03 -0.833133288
+[1] 0.01960784
+       country      pre.MSE     post.MSE        ratio       TE2005
+BWA        BWA 3.243839e-02 2.892468e-03 8.916804e-02  0.003777833
+ARE        ARE 3.451509e+01 4.121538e+00 1.194126e-01 -2.717306176
+KWT        KWT 4.247975e+01 2.549927e+01 6.002688e-01  7.482718075
+CHL        CHL 5.055818e-02 4.893127e-02 9.678210e-01 -0.096966110
+SAU        SAU 1.655699e+00 2.082785e+00 1.257949e+00  1.540489449
+QAT        QAT 1.016913e+03 1.287751e+03 1.266334e+00 35.316179413
+TUR        TUR 5.288624e-03 8.337210e-03 1.576442e+00  0.085805292
+PAN        PAN 4.344776e-02 7.155656e-02 1.646956e+00 -0.227597682
+BHS        BHS 9.119190e-02 1.611454e-01 1.767102e+00 -0.440489220
+LUX        LUX 7.821004e+00 1.546137e+01 1.976904e+00  5.392247775
+CHE        CHE 1.326056e-02 2.666033e-02 2.010498e+00 -0.228345627
+ESP        ESP 1.235791e-02 2.709425e-02 2.192461e+00  0.060524821
+BHR        BHR 8.651063e+00 1.968441e+01 2.275374e+00 -4.523537716
+URY        URY 3.471560e-02 9.668955e-02 2.785190e+00 -0.121447687
+BRA        BRA 8.572388e-03 2.392171e-02 2.790554e+00 -0.242889295
+BRN        BRN 3.442371e+00 1.060978e+01 3.082115e+00 -3.558356437
+POL        POL 4.249082e-02 1.668872e-01 3.927606e+00 -0.491332826
+HUN        HUN 8.772952e-03 4.387902e-02 5.001625e+00  0.122320052
+MLT        MLT 1.292388e-01 6.814671e-01 5.272928e+00  0.893085412
+HKG        HKG 8.333451e-02 4.399834e-01 5.279726e+00  0.822317197
+LBY        LBY 6.604093e-02 3.720761e-01 5.634022e+00 -0.157899229
+JPN        JPN 6.220319e-03 4.039592e-02 6.494188e+00  0.056694961
+VEN        VEN 1.297647e-01 9.533809e-01 7.346999e+00 -0.594823685
+ISL        ISL 2.618943e-02 2.637051e-01 1.006914e+01 -0.947137534
+MUS        MUS 1.987102e-02 2.193180e-01 1.103708e+01  0.544298944
+MYS        MYS 8.282710e-02 9.930878e-01 1.198989e+01  1.271436515
+LBN        LBN 2.067341e-02 2.697577e-01 1.304854e+01 -0.891949689
+CYP        CYP 7.482250e-03 9.811138e-02 1.311255e+01 -0.461277519
+CAN        CAN 9.824699e-03 1.372222e-01 1.396707e+01  0.029611388
+ARG        ARG 3.184573e-03 4.504000e-02 1.414318e+01  0.162730118
+MAC        MAC 2.615800e-03 4.773407e-02 1.824836e+01 -0.025669756
+KOR        KOR 6.276427e-02 1.167857e+00 1.860703e+01 -1.693138383
+BEL        BEL 3.032465e-02 5.667411e-01 1.868912e+01 -0.988642021
+ITA        ITA 8.845577e-04 1.801348e-02 2.036439e+01 -0.214070830
+FRA        FRA 7.421485e-03 1.609556e-01 2.168779e+01 -0.589791740
+TTO        TTO 2.317498e+00 6.476928e+01 2.794794e+01 11.503403165
+SGP        SGP 1.183533e+00 3.905714e+01 3.300046e+01 -7.619646468
+USA        USA 6.171043e-02 2.106261e+00 3.413136e+01 -2.257227673
+GAB        GAB 1.392655e-02 4.816015e-01 3.458153e+01 -0.920641139
+AUT        AUT 1.202271e-02 5.033214e-01 4.186421e+01  0.907733279
+OMN        OMN 1.543897e-01 7.155685e+00 4.634820e+01  1.707623070
+IRL        IRL 4.380784e-02 2.518447e+00 5.748851e+01 -2.451810253
+AUS        AUS 9.961774e-03 8.437077e-01 8.469453e+01 -1.345446869
+ZAF        ZAF 4.027950e-03 3.914303e-01 9.717855e+01  0.194155686
+PRT        PRT 6.517174e-03 7.526485e-01 1.154869e+02 -0.788711441
+DEU        DEU 1.193563e-02 1.522897e+00 1.275925e+02 -1.898902032
+MEX        MEX 2.340806e-04 6.722610e-02 2.871921e+02  0.311985468
+NZL        NZL 3.429454e-03 1.565073e+00 4.563620e+02 -1.870172052
+GRC        GRC 1.944429e-04 1.381462e-01 7.104721e+02  0.479584369
+ISR        ISR 8.146967e-04 8.787843e-01 1.078664e+03 -1.623235597
+No_BRN  No_BRN 1.679208e-04 3.484515e-01 2.075094e+03 -0.827383635
+[1] 0.01960784
+ [1] "United Arab Emirates" "Argentina"            "Australia"           
+ [4] "Austria"              "Belgium"              "Bahrain"             
+ [7] "Bahamas"              "Brazil"               "Barbados"            
+[10] "Brunei"               "Botswana"             "Canada"              
+[13] "Switzerland"          "Chile"                "Cyprus"              
+[16] "Germany"              "Spain"                "France"              
+[19] "Gabon"                "Greece"               "Hong Kong"           
+[22] "Hungary"              "Ireland"              "Iceland"             
+[25] "Israel"               "Italy"                "Japan"               
+[28] "South Korea"          "Kuwait"               "Lebanon"             
+[31] "Libya"                "Luxembourg"           "Macao"               
+[34] "Mexico"               "Malta"                "Mauritius"           
+[37] "Malaysia"             "New Zealand"          "Oman"                
+[40] "Panama"               "Poland"               "Portugal"            
+[43] "Qatar"                "Saudi Arabia"         "Singapore"           
+[46] "Trinidad & Tobago"    "Turkey"               "Uruguay"             
+[49] "United States"        "Venezuela"            "South Africa"        
+      Tx_1991 Tx_1992 Tx_1993 Tx_1994 Tx_1995 Tx_1996 Tx_1997 Tx_1998 Tx_1999
+ [1,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [2,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [3,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [4,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [5,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [6,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [7,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [8,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+ [9,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[10,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[11,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[12,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[13,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[14,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[15,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+[16,]      NA      NA      NA      NA      NA      NA      NA      NA      NA
+      Tx_2000 Tx_2001
+ [1,]      NA      NA
+ [2,]      NA      NA
+ [3,]      NA      NA
+ [4,]      NA      NA
+ [5,]      NA      NA
+ [6,]      NA      NA
+ [7,]      NA      NA
+ [8,]      NA      NA
+ [9,]      NA      NA
+[10,]      NA      NA
+[11,]      NA      NA
+[12,]      NA      NA
+[13,]      NA      NA
+[14,]      NA      NA
+[15,]      NA      NA
+[16,]      NA      NA
+Results written: Results/Placebo years/store.synth.Rdata 
+Figure written: Figures/Emissions paths in placebo year 1991.pdf 
+Figure written: Figures/Emissions paths in placebo year 1992.pdf 
+Figure written: Figures/Emissions paths in placebo year 1993.pdf 
+Figure written: Figures/Emissions paths in placebo year 1994.pdf 
+Figure written: Figures/Emissions paths in placebo year 1995.pdf 
+Figure written: Figures/Emissions paths in placebo year 1996.pdf 
+Figure written: Figures/Emissions paths in placebo year 1997.pdf 
+Figure written: Figures/Emissions paths in placebo year 1998.pdf 
+Figure written: Figures/Emissions paths in placebo year 1999.pdf 
+Figure written: Figures/Emissions paths in placebo year 2000.pdf 
+Warning messages:
+1: Removed 1 row containing missing values or values outside the scale range
+(`geom_line()`). 
+2: Removed 6 rows containing missing values or values outside the scale range
+(`geom_line()`). 
+3: Removed 1 row containing missing values or values outside the scale range
+(`geom_line()`). 
+4: Removed 2 rows containing missing values or values outside the scale range
+(`geom_line()`). 
+
+===== Files written (in J25_output/; Data/ is the working copy of the posted Data/ folder) =====
+./Data/Codes_Masterlist.xlsx
+./Data/Countries and climate policies.xlsx
+./Data/LIE.1990_2015.csv
+./Data/OGHIST.xls
+./Data/WPP2019_POP_F01_1_TOTAL_POPULATION_BOTH_SEXES.xlsx
+./Data/data.Rdata
+./Data/data_OECD.Rdata
+./Data/data_OECD_HIC.Rdata
+./Data/data_OECD_HIC_UMC.Rdata
+./Data/nation.1751_2014.csv
+./Figures/Balance in weighted and unweighted samples.pdf
+./Figures/CO2 emissions in effective sample_OECD_HIC.pdf
+./Figures/CO2 emissions in effective sample_OECD_HIC_UMC.pdf
+./Figures/CO2 emissions levels in effective sample_OECD_HIC_UMC.pdf
+./Figures/Comparing differences in levels.pdf
+./Figures/Donor weights.pdf
+./Figures/Emissions paths in placebo and synth_Argentina.pdf
+./Figures/Emissions paths in placebo and synth_Australia.pdf
+./Figures/Emissions paths in placebo and synth_Austria.pdf
+./Figures/Emissions paths in placebo and synth_Bahamas.pdf
+./Figures/Emissions paths in placebo and synth_Bahrain.pdf
+./Figures/Emissions paths in placebo and synth_Belgium.pdf
+./Figures/Emissions paths in placebo and synth_Botswana.pdf
+./Figures/Emissions paths in placebo and synth_Brazil.pdf
+./Figures/Emissions paths in placebo and synth_Brunei.pdf
+./Figures/Emissions paths in placebo and synth_Canada.pdf
+./Figures/Emissions paths in placebo and synth_Chile.pdf
+./Figures/Emissions paths in placebo and synth_Cyprus.pdf
+./Figures/Emissions paths in placebo and synth_France.pdf
+./Figures/Emissions paths in placebo and synth_Gabon.pdf
+./Figures/Emissions paths in placebo and synth_Germany.pdf
+./Figures/Emissions paths in placebo and synth_Greece.pdf
+./Figures/Emissions paths in placebo and synth_Hong Kong.pdf
+./Figures/Emissions paths in placebo and synth_Hungary.pdf
+./Figures/Emissions paths in placebo and synth_Iceland.pdf
+./Figures/Emissions paths in placebo and synth_Ireland.pdf
+./Figures/Emissions paths in placebo and synth_Israel.pdf
+./Figures/Emissions paths in placebo and synth_Italy.pdf
+./Figures/Emissions paths in placebo and synth_Japan.pdf
+./Figures/Emissions paths in placebo and synth_Kuwait.pdf
+./Figures/Emissions paths in placebo and synth_Lebanon.pdf
+./Figures/Emissions paths in placebo and synth_Libya.pdf
+./Figures/Emissions paths in placebo and synth_Luxembourg.pdf
+./Figures/Emissions paths in placebo and synth_Macao.pdf
+./Figures/Emissions paths in placebo and synth_Malaysia.pdf
+./Figures/Emissions paths in placebo and synth_Malta.pdf
+./Figures/Emissions paths in placebo and synth_Mauritius.pdf
+./Figures/Emissions paths in placebo and synth_Mexico.pdf
+./Figures/Emissions paths in placebo and synth_New Zealand.pdf
+./Figures/Emissions paths in placebo and synth_Oman.pdf
+./Figures/Emissions paths in placebo and synth_Panama.pdf
+./Figures/Emissions paths in placebo and synth_Poland.pdf
+./Figures/Emissions paths in placebo and synth_Portugal.pdf
+./Figures/Emissions paths in placebo and synth_Qatar.pdf
+./Figures/Emissions paths in placebo and synth_Saudi Arabia.pdf
+./Figures/Emissions paths in placebo and synth_Singapore.pdf
+./Figures/Emissions paths in placebo and synth_South Africa.pdf
+./Figures/Emissions paths in placebo and synth_South Korea.pdf
+./Figures/Emissions paths in placebo and synth_Spain.pdf
+./Figures/Emissions paths in placebo and synth_Switzerland.pdf
+./Figures/Emissions paths in placebo and synth_Trinidad & Tobago.pdf
+./Figures/Emissions paths in placebo and synth_Turkey.pdf
+./Figures/Emissions paths in placebo and synth_United Arab Emirates.pdf
+./Figures/Emissions paths in placebo and synth_United States.pdf
+./Figures/Emissions paths in placebo and synth_Uruguay.pdf
+./Figures/Emissions paths in placebo and synth_Venezuela.pdf
+./Figures/Emissions paths in placebo year 1991.pdf
+./Figures/Emissions paths in placebo year 1992.pdf
+./Figures/Emissions paths in placebo year 1993.pdf
+./Figures/Emissions paths in placebo year 1994.pdf
+./Figures/Emissions paths in placebo year 1995.pdf
+./Figures/Emissions paths in placebo year 1996.pdf
+./Figures/Emissions paths in placebo year 1997.pdf
+./Figures/Emissions paths in placebo year 1998.pdf
+./Figures/Emissions paths in placebo year 1999.pdf
+./Figures/Emissions paths in placebo year 2000.pdf
+./Figures/Emissions paths in treated and synth.pdf
+./Figures/Emissions trends in UK and donor pool.pdf
+./Figures/Emissions trends in UK and donor pool_1990 baseline.pdf
+./Figures/Empirical distribution_One-sided.pdf
+./Figures/Empirical distribution_Two-sided.pdf
+./Figures/Gaps in emissions_leave one out.pdf
+./Figures/Gaps in emissions_leave one out_highlight.pdf
+./Figures/Gaps in emissions_placebo_MSPE100.pdf
+./Figures/Gaps in emissions_placebo_MSPE30.pdf
+./Figures/Gaps in emissions_placebo_MSPE5.pdf
+./Figures/Gaps in emissions_placebo_MSPE50.pdf
+./Figures/Gaps in emissions_placebo_all.pdf
+./Figures/Log MSPE ratio_Two-sided.pdf
+./Figures/MSPE ratio_One-sided.pdf
+./Figures/MSPE ratio_Two-sided.pdf
+./Figures/Population in effective sample_OECD_HIC_UMC.pdf
+./Results/Balance Specification.txt
+./Results/Leave-one-out/store.gaps.Rdata
+./Results/Leave-one-out/store.synth.Rdata
+./Results/Placebo countries/RMSPE.Rdata
+./Results/Placebo countries/store.gaps.Rdata
+./Results/Placebo countries/store.obs.Rdata
+./Results/Placebo countries/store.synth.Rdata
+./Results/Placebo years/store.synth.Rdata
+./Results/Results Specification.txt
+./Results/Specification.txt
+./Rplots.pdf

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021-ClimChange · Unilateral climate policies can substantially reduce national carbon pollution</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2021-PoP.html" title="Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress">&larr; 2021-PoP</a><a href="index.html">All papers</a><a class="next" href="2020-GEP.html" title="Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change">2020-GEP &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2021-ClimChange</p>
+<h1>Unilateral climate policies can substantially reduce national carbon pollution</h1>
+<p class="cite">Alice Lépissier and Matto Mildenberger (2021). <em>Climatic Change</em> 166: 31.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1007/s10584-021-03111-2">10.1007/s10584-021-03111-2</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its supplementary information; 21 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>3ddc45536d29659f3ba4d0215b9a7e4a252b6a4e13927f5366af581f5c29ef56</code></dd>
+<dt>Data and code</dt><dd>The paper's posted replication data, and its code</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper estimates what the United Kingdom's carbon emissions per person would have been without its 2001 Climate Change Programme, using a synthetic control: a weighted blend of 51 countries without a carbon price whose emissions tracked the UK's from 1990 to 2001. It finds UK emissions per person 9.8 percent below the blend's by 2005, a gap that adds up to 148 Mt of CO2 over 2002 to 2005, and no placebo country with a break as large.</p>
+<p>Nothing substantive in the paper changes. Its conclusion that the programme lowered UK emissions stands: every specification and every leave-one-out run puts UK emissions below the comparison, and the UK ranks first of 51 in the placebo test.</p>
+<p>What changes is the context in which some of its numbers are interpreted. The 9.8 percent is the gap in 2005, the last year of a gap that widened year by year, and it comes from the best-fitting specification; the paper's other per-capita specifications give 4.4 to 7.7 percent (<a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>). An illustration of scale in the Discussion is about four times too large (<a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>).</p>
+<p>For anyone rerunning the code: current software can reach a slightly different optimiser solution for a few specifications, and no conclusion depends on which is used (<a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a>).</p>
+<p>This page lists 3 corrections (3 Minor); 1 clarity note; 1 on the replication materials.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the paper's two analysis scripts, rerun in full on the posted replication files;</li>
+<li>every number in the main text, and the results the supplement prints for each specification;</li>
+<li>the placebo and leave-one-out tests, against the results the original run stored;</li>
+<li>the figures in the main text and the supplement, against the figures the scripts draw;</li>
+<li>the supplement's tables, including the donor weights;</li>
+<li>the posted data, against the sources the paper names, and the values the paper fills in itself;</li>
+<li>the choice of comparison countries and of treatment year;</li>
+<li>the statements of fact in the supplement's history of UK climate policy, read by an AI reader under my review against the sources that could be reached.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the paper's argument that its estimate is a lower bound, because some comparison countries had climate commitments of their own; it is stated and not tested;</li>
+<li>the statements in the policy history that rest on books and archives;</li>
+<li>the works the paper cites.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2021-ClimChange-1">
+<header>
+<span class="id"><a href="#2021-ClimChange-1">2021-ClimChange-1</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The Discussion sets four years of avoided emissions against one year's global budget. Year for year, the share is about 0.1 percent, not 0.5.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One illustration of scale in the Discussion. No estimate changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Discussion</p>
+<blockquote>
+<p>Our results suggest that the UK was able to mitigate emissions on the order of magnitude of 0.5% of the global annual carbon budget remaining in 2030.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper's 148 Mt is the total over four years, and it is about 0.5 percent of the 25 to 30 Gt a year the paper cites for 2030. The comparison is with one year's budget, and one year's avoided emissions, 37 Mt, are 0.12 to 0.15 percent of it.</p>
+</div>
+<div class="part"><p class="lab">Corrected passage</p>
+<blockquote class="fixed">
+<p>Our results suggest that the UK was able to mitigate emissions each year on the order of 0.1% of the global annual carbon budget remaining in 2030.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-ClimChange-2">
+<header>
+<span class="id"><a href="#2021-ClimChange-2">2021-ClimChange-2</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Figure 3 cuts off two comparison countries whose gaps are larger than the UK's. The test the paper relies on is unaffected.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How Figure 3 looks. The paper's placebo test, on which the UK ranks first of 51, is unchanged.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 3.2</p>
+<blockquote>
+<p>The causal effect of the CCP in the UK lies at the edge of this null distribution.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Figure 3 draws the UK's gap beside the gaps of seven placebo countries, and its axis stops at −1 t per person. Two of the seven, Israel and New Zealand, end 2005 at −1.62 and −1.87 t, beyond the UK's −0.97, and their lines leave the bottom of the frame. On the raw gap, then, the UK is not at the edge of the countries shown. The paper's test does not use the raw gap. It compares each country's gap after 2001 with how closely the country was tracked before, and on that measure the UK is well ahead of both.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-ClimChange-3">
+<header>
+<span class="id"><a href="#2021-ClimChange-3">2021-ClimChange-3</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Small slips in the text and the supplement change no result.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The text counts 47 high-income and 38 upper-middle-income countries in 2001. The World Bank's list for that year has 50 and 38, and the study's own table of countries, from which the comparison countries are drawn, has 47 and 37.</li>
+<li>The supplement's Section D says placebo countries with a &quot;pre-treatment MSPE larger than 30&quot; are dropped. The rule, as the main text states it, is 30 times the UK's.</li>
+<li>The paper treats 2001 both as the year of treatment and as the last year before it. Ending the earlier period in 2000 gives a 2005 gap of 10.0 percent in place of 9.8.</li>
+<li>In Figure 5, one line runs slightly below the axis.</li>
+<li>The supplement's history of UK climate policy gives two dates a year or two out: the programme's report, dated 2001, was published in November 2000, and the business task force dated 2005 was set up in 2007.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2021-ClimChange-4">
+<header>
+<span class="id"><a href="#2021-ClimChange-4">2021-ClimChange-4</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The paper's other per-capita specifications give 2005 gaps of 4.4 to 7.7 percent against the headline 9.8, which the main text describes as similar.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How the robustness checks are described, not which estimate to prefer. The 9.8 percent is the gap in 2005 from the best-fitting specification, and it remains the estimate to use. The direction holds in every specification.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 3.1</p>
+<blockquote>
+<p>The treatment effect attenuates slightly from -9.8% per capita emissions in 2005 to -5.3% per capita emissions, but retains statistical significance (p &lt; 0.05).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The paper's four other specifications with emissions per person as the outcome give 2005 gaps of 4.4, 5.3, 6.8 and 7.7 percent. The main text describes them as similar, and the drop from 9.8 to 5.3 as slight. The supplement prints each.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2021-ClimChange-5">
+<header>
+<span class="id"><a href="#2021-ClimChange-5">2021-ClimChange-5</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>Where the rerun differs from the paper, it is the same specification with a different optimiser solution, and no conclusion depends on which is used.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. The printed numbers are the ones the paper's own weights give. A rerun on current software finds slightly different weights in a few places, and the results move a little in both directions.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>A synthetic control's weights come from a numerical optimiser (the paper uses the Synth package's defaults, footnote 2). Two runs of the same specification can stop at different solutions, especially when several blends of countries fit almost equally well. The rerun used Synth 1.1.10 on R 4.5.1. The main specification is identical in the rerun: same weights, same fit, same estimates, same placebo rank. So are specifications 2, 4 and 5 and the run without Luxembourg (−8.49 percent, P 0.0196). A full rerun of the paper's script for specifications 2 to 14 gives the posted weights to six decimals, and the same fit, in every specification but the third. Elsewhere:</p>
+<ul>
+<li>Specification 3. The paper's posted weights give the printed results: pre-treatment error 7.864e-3, a 2005 gap of −6.83 percent, and P 3/52 = 0.0577. The rerun finds a solution that fits slightly better before treatment, 7.757e-3. Its weights differ by at most 0.085 (Macao), and it gives −6.05 percent and P 4/52 = 0.0769.</li>
+<li>Leave-one-out. Neither the text nor the supplement prints the range; Figure 5 draws it. Figure 5 matches the original run's stored results, whose 2005 gaps run from −10.82 to −5.36 percent. The rerun gives −11.15 to −4.13. The two differ by up to 0.12 t in any year, and by more than 0.01 t in 14 of 52 runs.</li>
+<li>Trinidad and Tobago. The supplement's −6.3 percent (P 0.059) matches the stored results (−6.34, P 0.0588). The rerun gives −7.02 percent, P 0.0392.</li>
+<li>Placebo countries. Their gaps differ by up to 0.27 t between solutions; the UK ranks first in both. Two of the placebo-year runs in the supplement, 1996 and 1997, also differ between solutions.</li>
+</ul>
+<p>The paper's statement that every specification rejects no effect at 10 percent holds under both solutions for specification 3. No sentence in the paper turns on which solution is used.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None for these differences. The paper's two scripts are posted here in a form that runs on any computer, to be run in this order: <a href="J25/J25_1_synthetic_control_analysis.R">J25_1_synthetic_control_analysis.R</a> and <a href="J25/J25_2_alternative_specifications.R">J25_2_alternative_specifications.R</a>, each with the output it prints (<a href="J25/J25_1_synthetic_control_analysis_output.txt">1</a>, <a href="J25/J25_2_alternative_specifications_output.txt">2</a>). They are the paper's scripts with the changes needed for them to run from the posted data files, each marked in the file, and instructions at the top. No analysis is changed: the donor pool, the predictors, the optimisation window and the optimiser settings are as posted. The first was run to the end twice. The second takes an hour or more, and in checking it was run through its first alternative specification only. Donor weights, and results that depend on them, may differ in the second or third significant digit on another machine. They read the posted data files, which are not posted here.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's main analysis script, with the changes needed to run it here listed at its head (a working folder, and a stand-in for one spreadsheet-reading package); no analysis line is changed</td><td></td></tr>
+<tr><td><code>00b_alternative_specifications_patched.R</code></td><td>The paper's script for the alternative specifications 2 to 14, with the changes needed to run it here listed at its head; run here in full</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the main analysis script step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>The counts printed in the paper against the data, the completeness of each variable by country, the rebuilt data against the posted data, and arithmetic on the paper's own numbers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text against the rerun, with specifications 2 to 5 of Table 1 rerun and their placebo tests</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a></td></tr>
+<tr><td><code>03b_loo_and_stored.R</code></td><td>The leave-one-out and placebo results of the rerun against the stored results of the original run, the run without Luxembourg, and candidates for footnote 4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>The donor pool's make-up, the headline quantities, the placebo tests and leave-one-out runs under both optimiser solutions, the treatment-timing check, specification 3, the supplement's tables and results for specifications 2 to 11, the omnibus P values, and the Discussion's comparison with the 2030 budget</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>, <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a>, <a class="id" href="#2021-ClimChange-3">2021-ClimChange-3</a>, <a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>06_alternative_specifications_rerun.R</code></td><td>The full rerun of specifications 2 to 14 against the posted weights, fit and placebo ranks</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>07_germany_imputation.R</code></td><td>The paper's block that rebuilds Germany's emissions before 1991, run on the posted files, and the leave-one-out runs without Germany</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_table_s3_typeset_cells.py</code></td><td>Every printed cell of Table S3 against the posted weights</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2021-PoP.html"><span class="dir">Previous</span>2021-PoP. Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress</a><a class="next" href="2020-GEP.html"><span class="dir">Next</span>2020-GEP. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
+</main>
+</body>
+</html>
+
