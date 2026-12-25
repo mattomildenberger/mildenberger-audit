@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2021-PoP · Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2021-EnvPol.html" title="The development of climate institutions in the United States">&larr; 2021-EnvPol</a><a href="index.html">All papers</a><a class="next" href="2020-GEP.html" title="Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change">2020-GEP &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2021-PoP</p>
+<h1>Conducting the heavenly chorus: Constituent contact and provoked petitioning in Congress</h1>
+<p class="cite">Geoffrey Henderson, Alexander Hertel-Fernandez, Matto Mildenberger and Leah C. Stokes (2021). <em>Perspectives on Politics</em> Online edition, pages 1–18.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1017/S1537592721000980">10.1017/S1537592721000980</a></dd>
+<dt>Audited edition</dt><dd>Published open-access article, as first published online; 18 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>da184bb97f4e908826db114dbc966025d8fac1efea0104dd5dfcc3a3bdd42738</code></dd>
+<dt>Data and code</dt><dd>The paper's replication data and script</dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
+<li><a href="#replication-materials">Replication materials</a> (1)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper combines interviews with eighteen senior congressional staffers and a 2016 survey of 101 senior staffers. It asks how congressional offices learn what their constituents think. The survey included an experiment: staffers read about a hypothetical batch of letters on a bill, with the number of letters, their position, their wording and the identity of the writers varied at random, and said how they would treat them.</p>
+<p>Nothing substantive in the paper changes. The survey results in the main text, including those of the experiment, stand, and the bars of Figures 1 and 2 match the shares recomputed from the survey file.</p>
+<p>The paper does not say how many staffers the experiment rests on. Note 18 gives the numbers assigned to each condition; the results rest on the 82 who answered the questions (81 for representativeness), and the printed standard errors and P values were already computed on those 82 (<a class="id" href="#2021-PoP-1">2021-PoP-1</a>).</p>
+<p>For anyone using the replication files: the posted script stops at its first step, because it loads a data file under a different name from the one posted (<a class="id" href="#2021-PoP-2">2021-PoP-2</a>).</p>
+<p>The paper argues that congressional offices learn what constituents think in two directions: they tally incoming mail and rarely poll on policy, and they reach out to stakeholders, which the paper calls provoked petitioning. Eighteen senior staffers in both parties describe their own offices' routines, and I think a reader can believe that description; how often the office and not the group starts the contact is open. The experiment supports that more letters raise, and identical wording lowers, the weight staffers say they would give them. That these practices amplify a bias toward the affluent and organised is suggestive: the paper shows whom offices consult, not who those people are or how much influence they have (<a class="id" href="#2021-PoP-3">2021-PoP-3</a>).</p>
+<p>This page lists 2 clarity notes; 1 on the replication materials.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the paper's replication script, run on its survey file;</li>
+<li>every number in the main text that comes from the survey: the sample size, the shares of staffers by party who rated each consideration important, every mean and standard deviation in Table 2, and every difference, standard error and P value reported for the experiment;</li>
+<li>the experimental group sizes in note 18, and how many respondents answered each question;</li>
+<li>the bars of Figures 1 and 2, measured from the published file's drawing;</li>
+<li>the paper's main claims, each against the evidence the paper gives for it. Statements resting on interviews were weighed as the testimony of participants.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the interviews themselves, which carry most of the paper's argument, and Table 1, which summarises them;</li>
+<li>the number of offices, the response rate and the statement that respondents' offices are representative of Congress in ideology, because the replication files do not contain what would be needed to check them;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
+
+<h2 id="clarity-notes">Clarity notes</h2>
+<p class="lede">Wording that is looser or stronger than the evidence, or a reading that a fuller analysis or later evidence changes, where no printed statement is false.</p>
+<article class="entry" id="2021-PoP-1">
+<header>
+<span class="id"><a href="#2021-PoP-1">2021-PoP-1</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>In the survey experiment on letters to congressional offices, the results rest on the 82 staffers who answered the questions (81 for representativeness), not the 101 counted in note 18.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The number of staffers the experiment rests on: 82 who answered the questions (81 for representativeness), not the 101 counted in note 18, which are the numbers assigned. The printed standard errors and P values were already computed on those 82, so no reported result changes.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Note 18</p>
+<blockquote>
+<p>Sample sizes for each treatment condition as follows. Number of letters: 2 (n = 29), 20 (n = 35), 200 (n = 37).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Note 18 gives the number of staffers assigned to each condition, and those numbers are right. Of the 101 assigned, 19 answered none of the three questions about the letters. Table 2 and every test in the text therefore rest on 82 respondents, and on 81 for how representative the letters were. In the smallest condition, letters from members of a citizens group, 17 of the 21 assigned answered. Skipping was somewhat more common in two of the conditions: 26 percent of staffers shown opposing letters skipped the questions against 10 percent of those shown supporting letters, and 26 percent against 12 for similar against different wording. These differences are suggestive, not established (P 0.07 and 0.12). The paper does not state these numbers. The shares in the text are shares of those who answered: &quot;nearly two-thirds&quot; likely to mention the letters is 62 percent of 82.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2021-PoP-3">
+<header>
+<span class="id"><a href="#2021-PoP-3">2021-PoP-3</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The paper states as shown that these practices favour the affluent and organised; it shows whom offices consult, not who those people are or how much influence they have.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How firmly to hold one conclusion. That offices consult organised stakeholders, and that staffers discount letters with identical wording, is what the interviews and the experiment show. That this gives stakeholders more influence than other constituents, and that it tilts representation toward the affluent, is a plausible inference from that, not something the paper observes. No reported result changes.</p>
+</div>
+<div class="part"><p class="lab">As printed</p>
+<blockquote>
+<p>Thus, the process of gathering constituent opinion information gives stakeholders disproportionate influence relative to the average constituent.</p>
+</blockquote>
+<p>The same conclusion is stated in the abstract (&quot;its modern practices still reinforce existing biases&quot;) and in the closing section (&quot;provoked petitioning amplifies this bias by handing interest groups a megaphone&quot;). This is one note.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<ul>
+<li>The interviews record which groups offices reach out to. The paper does not report the income or resources of the people consulted, and it does not measure anyone's influence on what a member does. Its own examples of groups consulted include unions and civic groups.</li>
+<li>The closing section is more guarded about effects on policy than these sentences are: this &quot;may contribute to representatives' disproportionate responsiveness to the wealthy&quot;.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+
+<h2 id="replication-materials">Replication materials</h2>
+<p class="lede">About the posted replication files, not about a statement in the paper.</p>
+<article class="entry" id="2021-PoP-2">
+<header>
+<span class="id"><a href="#2021-PoP-2">2021-PoP-2</a></span>
+<span class="sev sev-reproduction">Replication materials</span>
+<h3>The replication script posted with the paper stops at its first step, because it loads a data file under a different name from the one posted.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing in the results. With the file name corrected and the figure-saving lines adapted, the script runs from start to finish. It reproduces every mean and standard deviation in Table 2 and every difference and P value reported for the experiment; seven of the nine standard errors in the text match its output, and the other two match the equal-variance version of the same test.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The script loads a file named <code>replication.rda</code>. The data file posted with it is named <code>replication_POP.Rda</code>. Run as posted, in a folder holding the posted files, the script stops at that line. Two further points stop it on most computers: it opens its graphics windows with a command that exists only on a Mac, and it saves the figures into a folder it does not create.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00_original_patched.R</code></td><td>The paper's replication script, changed only so that it runs, each change listed at the top</td><td><a class="id" href="#2021-PoP-2">2021-PoP-2</a></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs it step by step and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-PoP-2">2021-PoP-2</a></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, and how many respondents answered each question, by party and by experimental condition</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-PoP-1">2021-PoP-1</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text and Table 2, recomputed from the survey file</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-PoP-1">2021-PoP-1</a>, <a class="id" href="#2021-PoP-2">2021-PoP-2</a></td></tr>
+<tr><td><code>04_review_checks.R</code></td><td>The posted script run unchanged; respondents assigned against respondents answering in the experiment; the printed standard errors under two versions of the same test</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-PoP-1">2021-PoP-1</a>, <a class="id" href="#2021-PoP-2">2021-PoP-2</a></td></tr>
+<tr><td><code>05_figures_vector.py</code></td><td>The bars of Figures 1 and 2, measured from the published file's drawing, against the shares recomputed from the survey file</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2021-EnvPol.html"><span class="dir">Previous</span>2021-EnvPol. The development of climate institutions in the United States</a><a class="next" href="2020-GEP.html"><span class="dir">Next</span>2020-GEP. Prisoners of the wrong dilemma: Why distributive conflict, not collective action, characterizes the politics of climate change</a></nav>
+</main>
+</body>
+</html>
+
