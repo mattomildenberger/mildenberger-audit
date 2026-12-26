@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2016-PLOSONE · The distribution of climate change public opinion in Canada</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+.done { font-size: .45rem; color: var(--muted); vertical-align: middle; cursor: default; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a class="prev" href="2017-EnvPol.html" title="Public opinion on climate change: Is there an economy–environment tradeoff?">&larr; 2017-EnvPol</a><a href="index.html">All papers</a><a class="next" href="2015-NCC.html" title="Geographic variation in opinions on climate change at state and local scales in the USA">2015-NCC &rarr;</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Journal article · 2016-PLOSONE</p>
+<h1>The distribution of climate change public opinion in Canada</h1>
+<p class="cite">Matto Mildenberger, Peter Howe, Erick Lachapelle, Leah Stokes, Jennifer Marlon and Timothy Gravelle (2016). <em>PLoS ONE</em> 11(8): e0159774.</p>
+<dl class="meta">
+<dt>DOI</dt><dd><a href="https://doi.org/10.1371/journal.pone.0159774">10.1371/journal.pone.0159774</a></dd>
+<dt>Audited edition</dt><dd>Published article, with its supporting information; 14 pages in the audited file</dd>
+<dt>SHA-256 of the audited file</dt><dd><code>68819e83e8e4d3b23375bfb84bbae9964e3687d507dbac18ebbdbc2840861124</code></dd>
+<dt>Data and code</dt><dd>The posted table of estimates, and the study's own files and code</dd>
+<dt>Companion</dt><dd><a href="2016-PLOSONE_update2019.html">The 2019 update of these estimates, and corrected values</a></dd>
+<dt>Status of this page</dt><dd>In progress. Not yet reviewed in full.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#summary">Summary</a></li>
+<li><a href="#corrected-estimates">Corrected estimates</a></li>
+<li><a href="#what-was-examined">What was examined</a></li>
+<li><a href="#corrections">Corrections</a> (7)</li>
+<li><a href="#reproduce">Reproduce this page</a></li>
+</ol>
+</div>
+<h2 id="summary">Summary</h2>
+<p>The paper estimates Canadian opinion on climate change and on carbon pricing in the 10 provinces and 334 of the 338 federal ridings, from four national telephone surveys with 5,131 respondents. It reports majority belief that the Earth is getting warmer in every province and riding, majority support for cap and trade in every riding, more varied support for a carbon tax, and higher belief than in the United States.</p>
+<p>The main conclusions stand under every correction on this page. The estimates reproduce from the study's own code and files (<a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>), which is not evidence that they are accurate: the paper's one test of accuracy compares subsample estimates with full-sample ones, at riding level on far smaller samples than stated (<a class="id" href="#2016-PLOSONE-1">2016-PLOSONE-1</a>), and there is no comparison with an outside measure.</p>
+<p>Three other things do not stand as printed. Whether support for cap and trade exceeds 66 percent in over half of ridings depends on how don't-know answers are counted (<a class="id" href="#2016-PLOSONE-2">2016-PLOSONE-2</a>). The Methods describe the province party covariate differently from how it is computed, and as described it changes three province statements (<a class="id" href="#2016-PLOSONE-3">2016-PLOSONE-3</a>). Three province maps in the supporting information show a different set of estimates (<a class="id" href="#2016-PLOSONE-4">2016-PLOSONE-4</a>).</p>
+<p>Two errors change printed numbers but no conclusion: repeated respondents (<a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>) and two wrong cells in the census frame to which the estimates are weighted (<a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a>). With both corrected, eleven printed numbers change. Counts of ridings near a threshold move most: majority support for a carbon tax, printed as 141 ridings, is 158 (47.3 percent) with both corrected, and national support becomes 50.1 percent. Such counts are suggestive, not exact.</p>
+<p>Apart from the small slips gathered in <a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a>, the rest of what I checked agrees with the paper. The rebuilt predictor tables equal those saved in 2016. The validation section's province sample sizes are those of respondents with education recorded. Figures 2 to 4 show the posted estimates, and Figures S7 to S11 the posted estimate's band in every riding that can be read, 304 to 307 of 334 on each.</p>
+<p>For anyone using the data: the posted table carries both errors. <a href="#corrected-estimates">Corrected 2016 estimates</a> are given below. Support for cap and trade sits on a different base for don't-know answers from the other measures (<a class="id" href="#2016-PLOSONE-2">2016-PLOSONE-2</a>). The 2019 release, which most users will have, has <a href="2016-PLOSONE_update2019.html">its own page</a>, with corrected values.</p>
+
+<h2 id="corrected-estimates">Corrected estimates</h2>
+<p>Two files give corrected 2016 estimates: <a href="J08/estimates2016_corrected_provinces.csv">by province</a>, with the national figure for the ten provinces, and <a href="J08/estimates2016_corrected_ridings.csv">by riding</a>. Each row is one place and one measure, under the posted table's own name for the measure, with a plain description, the estimate as posted, the corrected estimate and the difference in percentage points; each file also gives each place's adults in the census frame.</p>
+<p>The corrected values are the paper's models, unchanged, with each respondent counted once (<a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>) and the two cells of the census frame as the census table gives them (<a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a>). Riding estimates move by a median of 0.36 points (86.3 percent of them by under one point) and at most 6.78, and province estimates by a median of 0.33 and at most 3.23; ridings with a majority go from 141 to 158 on support for a carbon tax, from 71 to 58 on opposition to it, from 113 to 101 on warming mostly caused by human activity and from 301 to 299 on partly or mostly, and no riding crosses 50 percent on belief that the Earth is getting warmer or on cap and trade. One province crosses: Quebec's support for a carbon tax goes from 49.0 to 50.5 percent, so three provinces have a majority, not two. Two choices that could be the ones intended are not folded in. Which base for don't-know answers was meant for support of cap and trade is open (<a class="id" href="#2016-PLOSONE-2">2016-PLOSONE-2</a>), so on its rows the corrected column keeps the published base, and two further columns give the estimate on each of the item's own bases with both corrections applied: 62.5 percent nationally with don't-know answers counted as not supporting, 70.0 with them left out. The province party covariate stays as computed (<a class="id" href="#2016-PLOSONE-3">2016-PLOSONE-3</a>); with the share of votes cast in its place, province estimates would move from the corrected values by a median of 0.25 points and at most 7.45 (belief in Nova Scotia), no province would cross 50 percent on any measure, and Prince Edward Island would be highest for cap and trade. In the five ridings whose respondents are repeated, the posted table's population column is two to four times the count in the frame as coded; the corrected files give the count in the corrected frame. These are point estimates: I have not computed margins of error for them.</p>
+<p>More recent estimates that address the issues on this page are in preparation, and I will link them here when they are available. Until then, the corrected values above are the ones I refer to.</p>
+
+<h2 id="what-was-examined">What was examined</h2>
+<p>Examined:</p>
+<ul>
+<li>the study's own code, run on the study's own files (the census frame, the respondent file, the covariates and the models), changed only so that it runs on current software, with each change listed at the top of the changed file;</li>
+<li>two reruns throughout, one with each respondent counted once and one with the repeated respondents of <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>;</li>
+<li>the rebuilt covariate tables and frame against those saved in 2016, and the reruns' samples and fitted models against the model summaries saved in 2016;</li>
+<li>every sample size the paper prints, and the completeness of every model variable by survey wave and by province;</li>
+<li>the numbers and statements in the main text against the posted table, and every one that either correction touches under each correction and under both;</li>
+<li>the corrected estimates, with both corrections, against the posted table and against the numbers this page prints for both corrections;</li>
+<li>Figures 2 to 4 against the posted table, Figure 1 against the saved cross-validation summaries, and Figure 5 against the US estimates it uses;</li>
+<li>the coding of every outcome against the survey items, with support for cap and trade refitted under each way of counting don't-know answers;</li>
+<li>the province-level party covariate against its description, refitted as described, against every printed province statement;</li>
+<li>the printed margins of error against the margin sheet saved in 2016, with a seeded rerun of two variables, and each province's simulated margin against the size of each correction;</li>
+<li>the supporting information: the S1 Appendix's survey items and its description of how answers were combined, read against the coding of each variable, Figure S1 against the saved summaries, and Figures S2 to S6 against the posted table;</li>
+<li>the riding maps, Figures S7 to S11, riding by riding against the posted table, by the colour each riding is drawn in.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the geocoding of respondents and its match rates, and the response rate, which no file among the study's own produces;</li>
+<li>the two national figures the paper cites from other work;</li>
+<li>a rerun of the cross-validation (Figure 1 and Figure S1 were checked against the saved summaries only);</li>
+<li>the ridings too small to read from the images of Figures S7 to S11, 27 to 30 of the 334 on each map;</li>
+<li>the model that produced the saved province tables drawn in Figures S2 to S4, which I have not identified;</li>
+<li>the computation of each riding's carbon emissions from gridded emissions data, which no model uses; the riding table it produced was taken as saved, and its repeated rows are examined in <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>;</li>
+<li>the 2019 update of these estimates, which is not this paper's; it has <a href="2016-PLOSONE_update2019.html">its own page</a>;</li>
+<li>whether the works the paper cites support the sentences that cite them.</li>
+</ul>
+
+<h2 id="corrections">Corrections</h2>
+<p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2016-PLOSONE-1">
+<header>
+<span class="id"><a href="#2016-PLOSONE-1">2016-PLOSONE-1</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>Three of the five districts used to validate the riding estimates hold 15 to 34 respondents each when each is counted once, not the 45 to 68 the stated range implies. The province-level validation rests on samples of several hundred.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The stated size of the samples behind Figure 1. Figure 1 reproduces from the saved cross-validation summaries, and in those summaries the model's error is below that of simple disaggregation (the plain average of the respondents in each district) in every one of the 25 comparisons. In three of the five districts, the benchmark and the pool the subsamples were drawn from are samples of 15 to 34 people, entered two to four times. I have not tested whether the model's advantage at riding level holds with each respondent counted once. For two of the districts it cannot be tested at the stated subsample sizes of 20 and 25, because those districts hold 16 and 15 people. The province-level validation, which the paper reports separately, reproduces from its saved summaries.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Model Validation</p>
+<blockquote>
+<p>At the district level we use five districts ranging from n = 29 to n = 68 respondents (Courtenay–Alberni, BC; Selkirk–Interlake–Eastman, MB; Manicouagan, QC; Sherbrooke, QC; and Eglinton–Lawrence, ON). We randomly reduce the number of respondents in each district to 25, 20, 15, 10, and 5 respondents.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Counting respondents with education recorded, as the validation does, and each respondent once, the five districts hold 34, 16, 15, 29 and 41 respondents. In the respondent file of <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a> they hold 68, 64, 45, 29 and 41 rows, which is the printed range of 29 to 68. No riding holds more than 41 respondents counted once. The paper describes the five as districts that &quot;were slightly oversampled in the original surveys&quot;.</p>
+<p>In Selkirk–Interlake–Eastman, for example, 64 rows stand for 16 people, so a subsample of 25 rows contains several copies of the same people, and the full-sample estimate it is compared with is built from the same 16. The saved summaries reproduce Figure 1 to within 0.001 in all 25 cells. The validation script among the study's files, as it stands, runs a single variable (concern about climate change), uses the logarithm of the mining-employment share where the models use its square root, and has no survey-year term. I did not rerun it.</p>
+<p>The province-level validation (Figure S1) draws subsamples from the four largest provinces. Ontario and Alberta hold no repeated respondents. The province sample sizes printed in the validation section (Ontario 1,642, Alberta 750, Prince Edward Island 21) are those of respondents with education recorded. Quebec and British Columbia each contain one of the districts above; their repeated respondents are a small part of samples of 1,250 and 811 with education recorded, and I have not tested the effect on Figure S1. Figure S1 reproduces from the saved summaries to within 0.004, and the model's error is below disaggregation's in 15 of 25 comparisons, which fits the paper's statement that the two &quot;perform similarly&quot; at province level.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-2">
+<header>
+<span class="id"><a href="#2016-PLOSONE-2">2016-PLOSONE-2</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The variable for support of cap and trade takes its rule for don't-know answers from the carbon tax question, so that 84 supporters are counted as not supporting. Whether support exceeds 66 percent in over half of ridings depends on how don't-know answers are counted.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One sentence and the level of one variable. Coded from the item's own answers, support for cap and trade is 62.6 percent nationally with don't-know answers counted as not supporting, as for every other variable, and 69.9 with all of them left out, against 65.9 as published. The sentence &quot;Support exceeds 66% in over half of Canadian districts&quot; holds as published (55.7 percent of ridings) and with every don't-know answer left out (88.0 percent), and not with don't-know answers counted as not supporting (16.5 percent). Under all three, support is a majority in every province and riding, Quebec is the highest province, and the paper's comparison of the two policies keeps its direction: support for a carbon tax, with don't-know answers counted as not supporting, is 49.5 percent. Province changes are inside the stated margin of error; riding changes reach 6.20 points.</p>
+</div>
+<div class="part"><p class="lab">As printed · Results</p>
+<blockquote>
+<p>The lowest support is 56% in the Alberta district of Battle-River-Crowfoot. Support exceeds 66% in over half of Canadian districts, reaching a high of 75% in the Montreal-area Laurier-Sainte-Marie district.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>Each outcome is the share of respondents in the variable's base who hold the view, and the coding of don't-know answers decides who is in the base. For belief that the Earth is getting warmer, for the two items on human causes, for support and opposition to a carbon tax, and for opposition to cap and trade, a don't-know or refused answer is coded as not holding the view, so it stays in the base: 299, 195, 226 and 689 respondents respectively. For support of cap and trade, the rule is taken from the carbon tax question. Of the 689 respondents who answered don't-know or refused on cap and trade, 599 are left out of the variable and 90 are coded as not supporting; 84 respondents who support cap and trade are coded as not supporting because their answer on the carbon tax was don't-know. The S1 Appendix says &quot;we do not estimate non-opinions&quot;, which fits either a base that counts don't-know answers as not holding the view or one that leaves them out.</p>
+<p>With the model otherwise as published, it has 4,573 observations on the published base, 5,189 with don't-know answers counted as not supporting, and 4,488 with all of them left out.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>As published</th>
+<th>Don't-know counted as not supporting</th>
+<th>Don't-know left out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>National</td>
+<td>65.9</td>
+<td>62.6</td>
+<td>69.9</td>
+</tr>
+<tr>
+<td>Quebec (highest province)</td>
+<td>71.0</td>
+<td>66.3</td>
+<td>74.8</td>
+</tr>
+<tr>
+<td>Prince Edward Island</td>
+<td>70.4</td>
+<td>65.6</td>
+<td>74.1</td>
+</tr>
+<tr>
+<td>Alberta</td>
+<td>62.2</td>
+<td>61.5</td>
+<td>65.9</td>
+</tr>
+<tr>
+<td>Lowest riding</td>
+<td>55.7</td>
+<td>55.2</td>
+<td>59.8</td>
+</tr>
+<tr>
+<td>Ridings above 66%</td>
+<td>55.7%</td>
+<td>16.5%</td>
+<td>88.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p> Riding estimates change from the published ones by a median of 3.39 points with don't-know answers counted as not supporting and 3.99 with them left out. Under the first, five of the ten names in Table 2's top list and nine in its bottom list are in the top and bottom ten.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-3">
+<header>
+<span class="id"><a href="#2016-PLOSONE-3">2016-PLOSONE-3</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The province-level party covariate is described as the Conservative share of votes cast and computed as Conservative votes per resident. With the described definition, belief in Nova Scotia is estimated at 78.8 percent, not 87, and Quebec is no longer the province most supportive of cap and trade.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Whether the Methods describe the model that produced the province estimates. Nothing was miscomputed: the published estimates are those of the covariate as computed. With the described definition and otherwise as published, three printed province statements change. Nova Scotia's 87 percent and Saskatchewan's 66 percent belief, the Introduction's example of the difference between provinces, become 78.8 and 68.6. Quebec, at 70.9, is no longer the province most supportive of cap and trade. Manitoba moves one five-point band in Figure 3 and in Supplement Figures S5 and S6. Majority belief and majority support for cap and trade in every province, British Columbia's place as highest for a carbon tax (57.1), and the national figures for a carbon tax (49.5 and 44.0) hold. Belief that the Earth is getting warmer moves by more than 2 points in five provinces, and by 8.26 in Nova Scotia; the other seven posted variables move by at most 0.58 to 2.86. With ten provinces, the province estimates depend heavily on the choice of province-level covariates. The riding-level covariate is computed as described, and riding estimates do not use the province covariate.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Methods, Model Specification</p>
+<blockquote>
+<p>convote is the fraction of votes for the Conservative Party during the 2011 federal election.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The province covariate is Conservative votes divided by population, which ranges from 0.081 to 0.256 across provinces; the share of votes cast ranges from 0.169 to 0.668. The riding covariate equals the Conservative share of votes cast to three decimals.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-4">
+<header>
+<span class="id"><a href="#2016-PLOSONE-4">2016-PLOSONE-4</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>Supplement Figures S2 to S4, the province maps of belief and of human causes, show a different set of estimates from the paper's, 11 to 27 points lower on average.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How a reader of the supporting information sees three province maps. The paper's own estimates for these variables, in the text and the posted table, are those of <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>; the maps show something else. In Figure S2, Manitoba is drawn at 30 to 35 percent belief and Nova Scotia at 60 to 65, where the paper's estimates are 67.8 and 87.0. Figures S5 to S7 match the posted table, and so do Figures 2 to 4 of the main text: in Figure 2, belief that warming is partly or mostly human-caused is below 45 percent in 18 of the 48 ridings of Alberta and Saskatchewan; in Figure 4, support for a carbon tax is 50 to 55 percent in 4 of Manitoba's 14 ridings and below 45 in 8 of Saskatchewan's 14.</p>
+</div>
+<div class="part"><p class="lab">As printed · S1 File, section 3</p>
+<blockquote>
+<p>Figures S2 through S6 provide full results at the province level.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The legend bins of Figures S2 to S4 match three province tables saved among the study's own files: belief from 31.9 to 64.4 percent, partly or mostly human causes from 34.1 to 42.4, and mostly human causes from 22.7 to 38.2. The posted table gives 66.2 to 87.0, 47.4 to 67.9 and 28.0 to 52.6. The saved tables are on average 26.9, 20.0 and 11.4 points below the posted values. No rerun produces them, and I have not identified the model behind them. The other six saved province tables equal the posted table.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-5">
+<header>
+<span class="id"><a href="#2016-PLOSONE-5">2016-PLOSONE-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The respondent file used for the published estimates holds 90 respondents more than once. Counted once, every estimate moves by less than the paper's margin of error, and eleven printed numbers change, among them several counts of ridings and two rankings.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Some printed numbers, and none of the paper's conclusions. With each respondent counted once, a majority still believes the Earth is getting warmer in every province and riding (lowest riding 55.2 percent) and a majority still supports cap and trade in every riding (lowest 55.6). The extremes the paper names for belief are unchanged, and so are the highest province for a carbon tax and the highest and lowest ridings for cap and trade. Every change in an estimate is inside the paper's stated margins of error. Those margins average ±6 points by province and ±7 by riding but cover a wide range: for belief, from 2.5 points in Quebec to 17.5 in Newfoundland and Labrador, and from 5.1 to 16.4 by riding; no correction moves a province estimate of belief or of support for a carbon tax by a third of that province's own margin. Of the twelve printed statements in the first twelve rows of the table below, eleven change, among them the counts of ridings above several thresholds and two rankings, the lowest riding for a carbon tax and the province most supportive of cap and trade; the twelfth, that support for cap and trade exceeds 66 percent in over half of ridings, still holds at 50.9 percent.</p>
+<p>The last column corrects this and the census frame of <a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a> together. There, majority support for a carbon tax is in 158 ridings, not 149; national support for a carbon tax is 50.1 percent, just over a majority where the paper has just below; and Quebec is again the province most supportive of cap and trade.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Methods, Data</p>
+<blockquote>
+<p>Four separate waves of the Canadian Surveys on Energy and the Environment were undertaken in 2011 (n = 1214), 2013 (n = 1502), 2014 (n = 1401) and 2015 (n = 1014).</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The four waves hold 5,131 respondents, as printed. In building the respondent file, a riding-level table of carbon emissions is joined to respondents by riding, and that table holds some ridings more than once, so respondents in those ridings are copied. In the file that reproduces the published estimates, respondents in five ridings appear two to four times: 90 respondents, and 5,269 rows in place of 5,131. The emissions variable itself enters no model. In the same five ridings the posted table's population column is two to four times the count in the frame as coded, so weighting ridings by it weights those five wrongly.</p>
+<p>The model summaries saved in 2016 for support for a carbon tax have 4,674 observations, with log-likelihoods (a measure of how well a model fits) of −3196.0 for the province model and −3161.0 for the riding model. The file with the repeated respondents gives the same 4,674, the same log-likelihoods and the same fixed effects (the model's coefficients) to within 0.0031; the file with each respondent once gives 4,553. With the repeated respondents, the rerun reproduces every posted estimate of all eight variables, to within 0.04 points by province and 0.00 by riding.</p>
+<p>With each respondent counted once, the estimates differ from the posted ones by a median of 0.31 points by province (90th percentile 0.82, largest 3.22) and 0.36 by riding (90th percentile 0.95, largest 5.43). The printed numbers that move:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Printed</th>
+<th>Where</th>
+<th>Posted table</th>
+<th>Each respondent once</th>
+<th>Both corrected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nova Scotia, belief that the Earth is getting warmer, 87%</td>
+<td>Introduction</td>
+<td>87.0</td>
+<td>86.3</td>
+<td>86.3</td>
+</tr>
+<tr>
+<td>Halifax, belief, 91%</td>
+<td>Introduction</td>
+<td>90.9</td>
+<td>90.2</td>
+<td>90.2</td>
+</tr>
+<tr>
+<td>Fort McMurray–Cold Lake, lowest support for a carbon tax, 35%</td>
+<td>Introduction</td>
+<td>35.1, lowest</td>
+<td>36.0, not lowest</td>
+<td>36.0, not lowest</td>
+</tr>
+<tr>
+<td>Ridings where belief is over 60%: 324</td>
+<td>Results</td>
+<td>324</td>
+<td>326</td>
+<td>326</td>
+</tr>
+<tr>
+<td>The three ridings named as exceeding 90% belief</td>
+<td>Results</td>
+<td>3 of 3</td>
+<td>2 of 3</td>
+<td>2 of 3</td>
+</tr>
+<tr>
+<td>Ridings where support for cap and trade exceeds 66%: &quot;over half&quot;</td>
+<td>Results</td>
+<td>55.7%</td>
+<td>50.9%</td>
+<td>52.1%</td>
+</tr>
+<tr>
+<td>National support for a carbon tax, 49%, &quot;just below a majority&quot;</td>
+<td>Results</td>
+<td>49.5</td>
+<td>49.8</td>
+<td>50.1</td>
+</tr>
+<tr>
+<td>Ridings where support for a carbon tax is above 40%: 308</td>
+<td>Results</td>
+<td>308</td>
+<td>312</td>
+<td>313</td>
+</tr>
+<tr>
+<td>Ridings with majority support for a carbon tax: 141</td>
+<td>Results</td>
+<td>141</td>
+<td>149</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Ridings where support for a carbon tax exceeds opposition: &quot;just under 60%&quot;</td>
+<td>Results</td>
+<td>59.3%</td>
+<td>61.7%</td>
+<td>64.1%</td>
+</tr>
+<tr>
+<td>Quebec highest for cap and trade, 71%</td>
+<td>Results</td>
+<td>71.0, highest</td>
+<td>70.5, Prince Edward Island highest</td>
+<td>71.4, highest</td>
+</tr>
+<tr>
+<td>Table 1, the ten ridings with the highest belief</td>
+<td>Table 1</td>
+<td>10 of 10</td>
+<td>8 of 10</td>
+<td>9 of 10</td>
+</tr>
+<tr>
+<td>Quebec ridings among the ten highest for cap and trade: 8</td>
+<td>Results</td>
+<td>8</td>
+<td>8</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p> With both corrected, eleven of the thirteen statements in the table change; support for cap and trade above 66 percent in over half of ridings and Quebec's 71 percent and first place hold.</p>
+<p>Unchanged with each respondent counted once: Souris–Moose Mountain lowest and Halifax highest for belief; British Columbia highest for a carbon tax (57.2); Laurier–Sainte-Marie highest and Battle River–Crowfoot lowest for cap and trade; Outremont highest for a carbon tax; the bottom ten of Table 1; the overlap of Table 2 with the estimates (see <a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a>); and 8 of the top ten ridings for cap and trade in Quebec. In Figure 3, Quebec and Prince Edward Island are drawn in the same band.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-6">
+<header>
+<span class="id"><a href="#2016-PLOSONE-6">2016-PLOSONE-6</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Two cells of the census frame are built wrongly, which leaves about a million people in Quebec out of the frame. Rebuilt as intended, Quebec estimates move by up to 1.5 points and estimates elsewhere hardly move.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Quebec's estimates, slightly, and a few printed counts. Province estimates for Quebec move by up to 0.96 points, and Quebec ridings by a median of 0.75 (largest 1.52); ridings outside Quebec move by a median of 0.01. All of these are inside the stated margins of error, and no conclusion of the paper changes.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p>The frame weights each combination of language, sex and education by its census count. In the step that builds it, two cells for people with some college or technical schooling are wrong, at both province and riding level. The cell for women whose first language is French is assigned from the columns for women of another first language: as coded it holds 0.20 percent of the national frame, as the surrounding lines intend 4.48 percent, and it is short by 1,167,050 people nationally, 1,064,435 of them in Quebec. The cell for men of another first language holds one of the three census columns it is meant to combine, 7,975 people nationally in place of 23,005, and is short by 15,030, 800 of them in Quebec. Quebec's frame totals 5,409,365 in place of 6,474,600, and the national frame is short by 1,182,080: 1,181,725 in the ten provinces the estimates cover, which is the shortfall in the national row of the corrected files, and 355 in the territories. The frame saved in 2016 equals the frame as coded in all ten provinces.</p>
+<p>With the frame as intended and the respondent file as published, ridings with majority support for a carbon tax are 146 in place of 141, ridings above 40 percent 310 in place of 308, the share where support exceeds opposition 61.4 percent in place of 59.3, Quebec's support for cap and trade 71.7 in place of 71.0, and Quebec holds all ten of the top ten ridings for cap and trade in place of eight. With both this and <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a> corrected, majority support for a carbon tax is in 158 ridings, support exceeds opposition in 64.1 percent of ridings, and support for cap and trade exceeds 66 percent in 52.1 percent.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2016-PLOSONE-7">
+<header>
+<span class="id"><a href="#2016-PLOSONE-7">2016-PLOSONE-7</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Eight small slips, none of which changes a result: three in the description of the sample and the margins of error, three in statements about the estimates, and two in the text's arithmetic.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would act on. Three items touch the data. Half of the 2015 sample is left out of the carbon tax variables without mention; this is how the published estimates were made, and changes none of them. The average margins of error include a measure the paper does not report; without it the province average is 6.6 points, which rounds to 7, not the printed 6, and the riding average is unchanged at 7. The stated reason for leaving out Labrador does not match the respondent file. The rest are statements that differ slightly from the estimates, and arithmetic in the text.</p>
+</div>
+<div class="part"><p class="lab">The problem</p>
+<p><em>The sample and the margins of error.</em></p>
+<ul>
+<li>The 2015 carbon tax questions. In the 2015 wave, half the sample (one arm of an experiment) is left out of the carbon tax variables; neither the paper nor the supporting information says so.</li>
+<li>The average margins of error. The Methods give the margins as averaging ±6 points by province and ±7 by riding. These are the averages of a sheet saved in 2016, 6.3 and 7.5, over six measures, one of which, concern about climate change, the paper does not report; over the five measures it reports, they are 6.6 and 7.2.</li>
+<li>Labrador. The paper excludes Labrador because it has &quot;only one respondent from Labrador&quot;. No respondent is placed in Labrador. The four excluded ridings hold none.</li>
+</ul>
+<p><em>Statements about the estimates.</em></p>
+<ul>
+<li>Figure 5. The paper says &quot;the low end of variation in Canadian climate beliefs maps onto the middle end of US variation&quot;. The lowest Canadian riding, 55.6 percent, sits at the 8th percentile of US districts; the Canadian median, 80.9, is above the highest US district, 80.8; and 169 of 334 ridings are above it. The paper's point, that belief is higher in Canada, holds. The map shades Labrador, which the paper excludes.</li>
+<li>Table 2. Eight of the ten names in each list are in the posted table's top and bottom ten. Of the printed names, Hochelaga ranks 12th and University–Rosedale 16th; from the bottom, Cypress Hills–Grasslands ranks 14th and Portage–Lisgar 13th. No ranking I tried reproduces both lists. Table 1 matches the posted table in all twenty names.</li>
+<li>Laurier–Sainte-Marie. Its support for cap and trade is 78 percent in the Introduction and 75 percent in the Results; the posted value is 74.54.</li>
+</ul>
+<p><em>Arithmetic in the text.</em></p>
+<ul>
+<li>The number of ridings. The Methods say &quot;10 provinces at 335 districts&quot;; the paper estimates 334.</li>
+<li>Rounding. 308 of 334 ridings is 92.2 percent, printed &quot;90%&quot;; 141 of 334 is 42.2 percent, printed &quot;40%&quot; in the Results and &quot;over 42%&quot; in the Conclusion.</li>
+</ul>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<h2 id="reproduce">Reproduce this page</h2>
+<p>Each script writes a log of its output. The data are not in the repository.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td><code>00a_MegapollConstruction_patched.R</code></td><td>The study's script that builds the respondent file, changed only so that it runs here (file paths, and the placing of respondents in ridings redone with current mapping software)</td><td></td></tr>
+<tr><td><code>00b_ExternalDataProcessing_patched.R</code></td><td>The study's script that prepares outside data, changed for file paths; not run, because it needs software that can no longer be installed and its emissions output enters no model</td><td></td></tr>
+<tr><td><code>00c_CrosstabProcessing_patched.R</code></td><td>The study's script that builds the census post-stratification frame, changed for file paths only</td><td></td></tr>
+<tr><td><code>00d_Functions_patched.R</code></td><td>The study's function definitions, with the map-drawing code replaced by stubs that keep the steps that are not graphical</td><td></td></tr>
+<tr><td><code>00e_ModelRuns_patched.R</code></td><td>The study's model runs, changed for file paths, with fewer simulations at riding level to save time</td><td></td></tr>
+<tr><td><code>00f_Validation_patched.R</code></td><td>The study's cross-validation script, changed for file paths; not run</td><td></td></tr>
+<tr><td><code>01_run_original.R</code></td><td>Runs the changed scripts in order, step by step, and logs every step that fails</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>01_run_stage.R</code></td><td>Runs one changed script step by step and logs every step that fails</td><td></td></tr>
+<tr><td><code>02_floor.R</code></td><td>Sample sizes against the text, completeness of each variable by wave and province, the post-stratification frame, and arithmetic inside the paper</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2016-PLOSONE-1">2016-PLOSONE-1</a>, <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>, <a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a></td></tr>
+<tr><td><code>03_key_numbers.R</code></td><td>Each number in the main text, recomputed from the rerun and from the posted table of estimates</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2016-PLOSONE-4">2016-PLOSONE-4</a></td></tr>
+<tr><td><code>04_forensics.R</code></td><td>Candidate explanations for the differences between the rerun and the posted table, and for the printed sample sizes</td><td><a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>Both reruns against the posted table and the saved model summaries, the frame, the coding of don't-know answers, the covariates, the saved cross-validation summaries, margins of error, the figures, and every part of the supporting information</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2016-PLOSONE-1">2016-PLOSONE-1</a>, <a class="id" href="#2016-PLOSONE-2">2016-PLOSONE-2</a>, <a class="id" href="#2016-PLOSONE-3">2016-PLOSONE-3</a>, <a class="id" href="#2016-PLOSONE-4">2016-PLOSONE-4</a>, <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>, <a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a>, <a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a></td></tr>
+<tr><td><code>06_riding_maps.R</code></td><td>The riding maps of Supplement Figures S7 to S11, read riding by riding from the images, against the posted table</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>07_settled_points.R</code></td><td>Every printed statement either correction touches, under each and under both; the party covariate as described; support for cap and trade with every don't-know answer left out; margins of error by province against each correction; and the two wrong cells of the census frame</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2016-PLOSONE-2">2016-PLOSONE-2</a>, <a class="id" href="#2016-PLOSONE-3">2016-PLOSONE-3</a>, <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>, <a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a>, <a class="id" href="#2016-PLOSONE-7">2016-PLOSONE-7</a></td></tr>
+<tr><td><code>08_corrected_2016.R</code></td><td>Corrected 2016 estimates by province and riding, with both corrections, against the posted table; support for cap and trade on each of its two bases for don't-know answers; the party covariate as described, on top of the corrected values; the frame's shortfall over the ten provinces and the territories; and ridings above 90 percent belief, from the riding file</td><td><a href="#summary">Summary</a>, <a href="#corrected-estimates">Corrected estimates</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2016-PLOSONE-5">2016-PLOSONE-5</a>, <a class="id" href="#2016-PLOSONE-6">2016-PLOSONE-6</a></td></tr>
+</tbody>
+</table></div>
+<footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="2017-EnvPol.html"><span class="dir">Previous</span>2017-EnvPol. Public opinion on climate change: Is there an economy–environment tradeoff?</a><a class="next" href="2015-NCC.html"><span class="dir">Next</span>2015-NCC. Geographic variation in opinions on climate change at state and local scales in the USA</a></nav>
+</main>
+</body>
+</html>
+

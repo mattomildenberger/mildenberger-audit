@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2016-PLOSONE · The 2019 update of these estimates, and corrected values</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Built by scripts/build_pages.R. Do not edit; edit the source in pages/. -->
+<style>
+  /* ---------- colour tokens: light, then dark ---------- */
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1b19;
+    --muted: #6b675f;
+    --rule: #dcd8cf;
+    --panel: #f1eee7;
+    --accent: #7a3b12;        /* used for links and the "for the journal" mark */
+    --accent-soft: #f3e6da;
+    --quiet: #e9e6df;
+    --code: #45413a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+      --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+      --quiet: #2a2823; --code: #cfc9bc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #171614; --ink: #ece8e0; --muted: #a09a8e; --rule: #3a372f;
+    --panel: #211f1b; --accent: #e0a070; --accent-soft: #3a2a1c;
+    --quiet: #2a2823; --code: #cfc9bc;
+  }
+
+  /* ---------- base ---------- */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code, .id { font: 0.86em/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--code); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px 80px; }
+
+  /* ---------- top bar ---------- */
+  .bar { border-bottom: 1px solid var(--rule); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline;
+               justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+  .bar .site { font-weight: 650; }
+  .bar nav { display: flex; gap: 20px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bar nav span { color: var(--muted); }
+  .bar nav .here { color: var(--ink); border-bottom: 2px solid var(--ink); }
+
+  .mock { background: var(--accent-soft); border-bottom: 1px solid var(--rule); font-size: 0.86rem; }
+  .mock .wrap { padding-top: 8px; padding-bottom: 8px; }
+
+  /* ---------- header ---------- */
+  .kicker { margin: 40px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; letter-spacing: -0.01em; }
+  .cite { color: var(--muted); margin: 0 0 22px; }
+  dl.meta { display: grid; grid-template-columns: 11.5rem 1fr; gap: 6px 16px; margin: 0 0 26px;
+            padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: 0.9rem; }
+  dl.meta dt { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  dl.meta dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 560px) { dl.meta { grid-template-columns: 1fr; gap: 0 0; } dl.meta dd { margin-bottom: 8px; } }
+
+  .note { background: var(--panel); border-left: 3px solid var(--muted); padding: 14px 18px; font-size: 0.92rem; margin: 0 0 28px; }
+  .note strong { font-weight: 650; }
+
+  /* ---------- contents ---------- */
+  .toc { font-size: 0.92rem; margin: 0 0 8px; }
+  .toc h2 { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+            margin: 0 0 6px; border: 0; padding: 0; }
+  .toc ol { margin: 0; padding-left: 1.2rem; columns: 2; column-gap: 32px; }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+
+  /* ---------- sections ---------- */
+  h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1rem; margin: 0 0 6px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 1.2rem; }
+  li { margin-bottom: 6px; }
+  .src { color: var(--muted); font-size: 0.86rem; }
+  .lede { color: var(--muted); margin-bottom: 18px; }
+
+  /* ---------- claims ---------- */
+  .claim { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .claim:first-of-type { border-top: 1px solid var(--rule); }
+  .claim .n { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .claim p { margin: 0 0 4px; }
+  .claim .where { color: var(--muted); font-size: 0.84rem; }
+  .claim .stands { margin-top: 6px; }
+  .claim .stands b { font-weight: 650; }
+
+  /* ---------- entries (record, checks) ---------- */
+  .entry { border: 1px solid var(--rule); background: var(--bg); padding: 18px 20px 6px; margin: 0 0 18px; }
+  .entry header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; margin-bottom: 8px; }
+  .entry .id a { color: var(--code); text-decoration: none; }
+  .entry .id a:hover { text-decoration: underline; }
+  .disp { font-size: 0.7rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 2px 8px; border: 1px solid var(--rule);
+          background: var(--quiet); color: var(--muted); white-space: nowrap; }
+  .disp.journal { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  .entry h3 { flex-basis: 100%; font-size: 1.02rem; line-height: 1.4; margin: 2px 0 0; }
+  .part { margin: 0 0 12px; }
+  .part .lab { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .part p:last-child { margin-bottom: 0; }
+  blockquote { margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid var(--rule); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  blockquote.fixed { border-left-color: var(--accent); }
+
+  /* ---------- tables ---------- */
+  .tw { overflow-x: auto; margin: 0 0 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .empty { color: var(--muted); font-style: italic; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.84rem; }
+  .bar nav a { color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--ink); }
+  td.num, td[align="right"] { font-variant-numeric: tabular-nums; }
+  main > h1:first-child { margin-top: 40px; }
+
+  /* Previous and next page, at the foot of each page. */
+  .pager { display: flex; justify-content: space-between; gap: 24px; margin-top: 28px; font-size: 0.9rem; }
+  .pager a { flex: 1 1 0; color: var(--ink); text-decoration: none; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 4px; }
+  .pager a:hover { border-color: var(--ink); }
+  .pager .next { text-align: right; }
+  .pager .dir { display: block; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
+  .pager span.prev, .pager span.next { flex: 1 1 0; }
+
+  /* Group headings in the list of works. */
+  tr.grp th { text-align: left; padding: 22px 0 6px; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); }
+
+  /* The opening line of every note: what it changes for a reader. */
+  .part.changes { border-left: 3px solid var(--accent); padding-left: 14px; margin-bottom: 18px; }
+  .part.changes p:not(.lab) { font-size: 1.04rem; }
+
+/* severity labels (8 December 2026) */
+.sev { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 600;
+       padding: .1rem .45rem; border-radius: 3px; border: 1px solid currentColor; margin: 0 0 .35rem .5rem; vertical-align: middle; }
+.sev-critical { color: #742a2a; border-width: 2px; }
+.sev-major { color: #9b2c2c; }
+.sev-moderate { color: #975a16; }
+.sev-minor { color: #4a5568; }
+.sev-undetermined { color: #4a5568; border-style: dashed; }
+.sev-clarity-note { color: #2c5282; }
+.sev-reproduction { color: #276749; }
+.cnt { font-size: .85rem; color: #4a5568; }
+.done { font-size: .45rem; color: var(--muted); vertical-align: middle; cursor: default; }
+table.nums { width: auto; }
+table.nums td { padding: .15rem 1.25rem .15rem 0; border: 0; }
+table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<span class="site">LLM-generated corrections to the published research of Matto Mildenberger</span>
+<nav aria-label="Site"><a href="index.html">Papers</a></nav>
+</div></div>
+<main class="wrap">
+<p class="kicker">Companion page · 2016-PLOSONE</p>
+<h1>The 2019 update of these estimates, and corrected values</h1>
+<p class="cite">Companion to <a href="2016-PLOSONE.html">2016-PLOSONE. The distribution of climate change public opinion in Canada</a></p>
+<dl class="meta">
+<dt>Status of this page</dt><dd>Draft.</dd>
+</dl>
+<div class="note"><p><strong>About this page.</strong> It was generated by large language models at my request and under my supervision. I am solely responsible for this page, and nothing on it speaks for my co-authors. Nothing on it is a retraction. An entry describes what is wrong, not whose hands it came from, and a severity describes how much an entry changes what a reader takes from the paper, not anyone's conduct. Every number is produced by a script, listed at the foot of the page with the entries it supports. The audit may have missed errors and may contain mistakes of its own; where nothing is listed, that is not a finding that the paper is right.</p>
+</div>
+<div class="toc">
+<h2>On this page</h2>
+<ol>
+<li><a href="#what-the-2019-update-is">What the 2019 update is</a></li>
+<li><a href="#what-is-wrong-in-it">What is wrong in it</a></li>
+<li><a href="#what-does-and-does-not-change">What does and does not change</a></li>
+<li><a href="#the-corrected-values">The corrected values</a></li>
+<li><a href="#what-was-not-checked">What was not checked</a></li>
+</ol>
+</div>
+<h2 id="what-the-2019-update-is">What the 2019 update is</h2>
+<p>In 2019 the province and riding estimates were updated with three more national surveys and released as a data product: estimates for seventeen measures of opinion in 10 provinces and 335 federal ridings, from seven surveys fielded between 2011 and 2018 with 9,738 respondents. It uses the paper's method and much of its code, but it is not the paper, and nothing on this page changes the paper's page. I describe it here because it carries some of the paper's problems and adds two of its own, and because it is the version of these estimates most people will use.</p>
+<p>The released estimates reproduce from the saved 2019 files to within 0.02 points at province and riding level, so the problems below are in the released numbers.</p>
+
+<h2 id="what-is-wrong-in-it">What is wrong in it</h2>
+<p>Four things, heaviest first. The figures for each are its effect alone, against the release.</p>
+<p><strong>Sex and education labels in the census frame.</strong> The frame gives each combination of sex, education and first language its census count of adults. In the 2019 build the frame's codes for sex and education are named in the order the respondent file uses, while the counts are in the order of the census table. So the cells named female hold counts of men and those named male hold counts of women, and the cells named high school and university degree hold each other's counts. As released, the frame puts 26.7 percent of adults in the university-degree group and 21.8 percent in the high-school group; the census table gives 20.9 and 25.6. The paper's own build names them in the matching order. Corrected alone, riding estimates move by a median of 0.91 points and up to 6.35, and province estimates by up to 2.14. Most of this is the education labels (median 0.65, up to 6.31); the sex labels alone move ridings by a median of 0.17, up to 3.17. Ridings with majority support for a carbon tax go from 262 to 238 of 335.</p>
+<p><strong>Respondents counted more than once.</strong> As in the paper's file <a class="id" href="2016-PLOSONE.html#2016-PLOSONE-5">2016-PLOSONE-5</a>, a riding-level table of emissions is joined to respondents by riding, and that table holds five ridings on two to four rows, so every respondent in those ridings is copied. In the 2019 file 141 respondents appear more than once: 9,952 rows for 9,738 people. Counted once, riding estimates move by a median of 0.33 points and up to 6.12, and province estimates by up to 3.94 (belief that the Earth is getting warmer, in Manitoba). Ridings with majority support for a carbon tax go from 262 to 265.</p>
+<p><strong>Two cells of the census frame.</strong> The same two cells as in the paper's frame <a class="id" href="2016-PLOSONE.html#2016-PLOSONE-6">2016-PLOSONE-6</a> are built wrongly. The cell for women whose first language is French and who have some college or technical schooling is filled from another language group's columns, and the cell for men of another first language with that schooling holds 7,975 adults where the census table gives 23,005. Quebec's frame holds 5,409,365 adults in place of 6,474,600. Corrected alone, province estimates move by up to 1.04 points, the largest of them in Quebec, and riding estimates by up to 1.65, with a median of 0.01 across all ridings.</p>
+<p><strong>The riding population column.</strong> The released riding table's population column is not the riding's adult population: it is the frame's count multiplied by 24 to 96, because the riding frame repeats each cell. The estimates are not affected, since every cell of a riding is repeated equally, but anyone who weights ridings by that column weights them wrongly. The province column and the national total are the frame's counts, and so are short by the two cells above.</p>
+<p>One question of definition is not in the corrected values. The province model's Conservative covariate, one of its predictors, is Conservative votes in 2011 divided by population, as in the paper's code; the paper describes it as the share of votes cast <a class="id" href="2016-PLOSONE.html#2016-PLOSONE-3">2016-PLOSONE-3</a>. Three things point to the share of votes cast as the definition intended: the paper's description, the paper's riding covariate, which is computed that way, and the 2015 Conservative covariate the 2019 province model also carries, which is a share of votes cast. I leave it out of the corrected values all the same, because a covariate is a modelling choice and not a fact the estimates can be wrong against: either version gives a valid model. With the share of votes cast, province estimates move by a median of 0.18 points and up to 1.98, and by up to 1.79 on top of the corrected values, and no province crosses 50 percent on any measure. Riding estimates do not use this covariate.</p>
+<p>The coding of support for cap and trade described in <a class="id" href="2016-PLOSONE.html#2016-PLOSONE-2">2016-PLOSONE-2</a> is not in the update: the 2019 variable uses its own question's don't-know answers.</p>
+
+<h2 id="what-does-and-does-not-change">What does and does not change</h2>
+<p>With all three corrections together, the broad pattern of the release stands. Every national figure moves by less than one point. Belief that the Earth is getting warmer is still a majority in every province and every riding, and the same ridings are lowest and highest; the lowest is 57.5 percent, where the release has 60.3, and the highest 93.9, where it has 93.5. Seven provinces still have majority support for a carbon tax, with Prince Edward Island highest and Saskatchewan lowest, and all ten still have majority support for cap and trade, as do 327 of the 335 ridings, where the release has 334. No province estimate moves by more than the release's stated average margin of 6 points, and no riding estimate by more than its 7.</p>
+<p>What changes is riding detail and the counts that rest on it. Riding estimates move by a median of 0.74 points. Over the 335 ridings and seventeen measures, 37.6 percent of estimates move by more than one point, 11.5 percent by more than two, 2.9 percent by more than three and 0.4 percent by more than five. Measured against the release as posted, which is the base of the riding file, at least one measure moves by more than three points in 60 ridings, and by more than five in 13. The largest changes, up to 7.00 points, are on whether we should focus on adapting to climate change instead of trying to stop it, in ridings in British Columbia; on the other measures the largest riding changes are 2.0 to 4.5 points.</p>
+<p>The counts of ridings that move, for every measure where the count changes:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ridings, of 335, where a majority</th>
+<th>Released</th>
+<th>Corrected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>supports a carbon tax</td>
+<td>262</td>
+<td>248</td>
+</tr>
+<tr>
+<td>opposes a carbon tax</td>
+<td>21</td>
+<td>22</td>
+</tr>
+<tr>
+<td>supports cap and trade</td>
+<td>334</td>
+<td>327</td>
+</tr>
+<tr>
+<td>thinks warming is mostly caused by human activity</td>
+<td>125</td>
+<td>122</td>
+</tr>
+<tr>
+<td>thinks warming is partly or mostly caused by human activity</td>
+<td>300</td>
+<td>297</td>
+</tr>
+<tr>
+<td>thinks warming is not caused by human activity, or is not happening</td>
+<td>29</td>
+<td>34</td>
+</tr>
+<tr>
+<td>thinks climate change is harming people in Canada now or will within 10 years</td>
+<td>328</td>
+<td>326</td>
+</tr>
+<tr>
+<td>agrees we should focus on adapting instead of stopping climate change</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>disagrees with that</td>
+<td>315</td>
+<td>314</td>
+</tr>
+<tr>
+<td>agrees on the measure the release calls &quot;threaten&quot;</td>
+<td>120</td>
+<td>125</td>
+</tr>
+<tr>
+<td>disagrees on it</td>
+<td>148</td>
+<td>152</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<p>Ridings move in both directions, so the number that cross 50 percent is larger than the change in each count: 20 cross on support for a carbon tax, 21 on mostly human causes and 11 on adaptation. The order of ridings is largely kept: the rank correlation between released and corrected riding estimates has a median of 0.987 across the seventeen measures and is lowest, 0.858, for adaptation. Among provinces, three estimates cross 50 percent: on mostly human causes one province falls below a majority, and on &quot;not caused by human activity, or not happening&quot; and on disagreeing on the &quot;threaten&quot; measure one province each rises above one.</p>
+
+<h2 id="the-corrected-values">The corrected values</h2>
+<p>Two files give the corrected values: <a href="J08/update2019_corrected_provinces.csv">by province</a>, with the ten-province national figure, and <a href="J08/update2019_corrected_ridings.csv">by riding</a>. Each row is one place and one measure, with the estimate as released, the corrected estimate and the difference, in percentage points, under the release's own names for the measures and a plain description of each. Each file also has the number of adults in the corrected frame for each place; in the riding file the released value of that row is the release's own column, described above.</p>
+<p>The corrected values are the release's model, unchanged, with each respondent counted once, the two frame cells as the census table gives them, and every frame count under its census label for sex and education. The models are refitted on the corrected respondent file and the estimates are made, as in the release, for 2018. The Conservative covariate is as released, for the reason given above. They are point estimates: I have not computed margins of error for them, and the release's stated margins are averages.</p>
+<p>Three further points for anyone using these values, or the release. I have not confirmed the wording of the question behind the measures the release calls &quot;threaten&quot;, so those two measures are named by the release's label only. Don't-know answers on cap and trade are counted as not supporting, so they stay in the base, where the paper's variable left most of them out <a class="id" href="2016-PLOSONE.html#2016-PLOSONE-2">2016-PLOSONE-2</a>; I have not checked the base of the other measures. And the measures rest on very different numbers of respondents, each counted once: 8,434 for belief that the Earth is getting warmer, 7,946 for the three measures of causes, 5,666 for cap and trade, 5,448 for the timing of harm, 5,217 for a carbon tax, 4,717 for &quot;threaten&quot;, 3,419 for felt effects and 2,211 for adaptation.</p>
+<p>Corrected values of the paper's own 2016 estimates, made the same way, are on <a href="2016-PLOSONE.html">the paper's page</a>.</p>
+<p>More recent estimates that address the issues on this page are in preparation, and I will link them here when they are available. Until then, the corrected values above are the ones I refer to.</p>
+
+<h2 id="what-was-not-checked">What was not checked</h2>
+<ul>
+<li>margins of error, for the release or for the corrected values;</li>
+<li>the coding of the sixteen measures other than support for cap and trade from the survey answers;</li>
+<li>the placing of the 2016 to 2018 respondents in ridings;</li>
+<li>the province and riding covariates other than the Conservative share, against their sources;</li>
+<li>the maps and charts published with the release, against its table;</li>
+<li>whether the paper's model, estimated for the last survey year, suits seven waves, and any cross-validation of the 2019 estimates.</li>
+</ul>
+<h2 id="reproduce">Scripts behind this page</h2>
+<p>Each script writes a log of its output. The scripts are not yet posted here.</p>
+<div class="tw"><table>
+<thead><tr><th>Script</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>extend/01_update2019_checks.R</code></td><td>The 2019 estimates reproduced from their saved files, and what they carry of the problems found in the paper's files</td></tr>
+<tr><td><code>extend/02_update2019_corrected.R</code></td><td>Corrected 2019 estimates, the effect of each correction alone and together, the effect of the party covariate, and the counts of ridings that move, against the reproduction of the release and against the release as posted</td></tr>
+</tbody>
+</table></div>
+</main>
+</body>
+</html>
+

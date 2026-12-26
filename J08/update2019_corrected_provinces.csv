@@ -1,0 +1,199 @@
+"geography","name","variable","label","released","corrected","difference"
+"AB","Alberta","happening","Earth is getting warmer",70.43,69.152,-1.278
+"BC","British Columbia","happening","Earth is getting warmer",85.572,85.302,-0.27
+"MB","Manitoba","happening","Earth is getting warmer",77.204,80.467,3.263
+"NB","New Brunswick","happening","Earth is getting warmer",85.966,85.362,-0.604
+"NL","Newfoundland and Labrador","happening","Earth is getting warmer",82.604,80.81,-1.794
+"NS","Nova Scotia","happening","Earth is getting warmer",89.896,87.953,-1.943
+"ON","Ontario","happening","Earth is getting warmer",83.445,82.987,-0.458
+"PE","Prince Edward Island","happening","Earth is getting warmer",91.498,91.05,-0.448
+"QC","Quebec","happening","Earth is getting warmer",89.168,88.729,-0.439
+"SK","Saskatchewan","happening","Earth is getting warmer",71.386,71.843,0.457
+"CA10","Canada, ten provinces","happening","Earth is getting warmer",83.158,82.968,-0.19
+"AB","Alberta","NOThappening","Earth is not getting warmer",22.832,23.682,0.85
+"BC","British Columbia","NOThappening","Earth is not getting warmer",9.553,9.526,-0.027
+"MB","Manitoba","NOThappening","Earth is not getting warmer",18.676,16.003,-2.673
+"NB","New Brunswick","NOThappening","Earth is not getting warmer",9.151,9.672,0.521
+"NL","Newfoundland and Labrador","NOThappening","Earth is not getting warmer",12.424,13.281,0.857
+"NS","Nova Scotia","NOThappening","Earth is not getting warmer",6.003,6.924,0.921
+"ON","Ontario","NOThappening","Earth is not getting warmer",11.18,11.398,0.218
+"PE","Prince Edward Island","NOThappening","Earth is not getting warmer",6.265,5.834,-0.431
+"QC","Quebec","NOThappening","Earth is not getting warmer",7.445,7.855,0.41
+"SK","Saskatchewan","NOThappening","Earth is not getting warmer",23.102,23.306,0.204
+"CA10","Canada, ten provinces","NOThappening","Earth is not getting warmer",11.91,11.966,0.056
+"AB","Alberta","human","Warming is mostly caused by human activity",27.469,26.647,-0.822
+"BC","British Columbia","human","Warming is mostly caused by human activity",43.282,41.975,-1.307
+"MB","Manitoba","human","Warming is mostly caused by human activity",43.031,41.82,-1.211
+"NB","New Brunswick","human","Warming is mostly caused by human activity",47.567,46.508,-1.059
+"NL","Newfoundland and Labrador","human","Warming is mostly caused by human activity",52.32,50.993,-1.327
+"NS","Nova Scotia","human","Warming is mostly caused by human activity",51.374,50.572,-0.802
+"ON","Ontario","human","Warming is mostly caused by human activity",46.451,46.06,-0.391
+"PE","Prince Edward Island","human","Warming is mostly caused by human activity",51.043,49.708,-1.335
+"QC","Quebec","human","Warming is mostly caused by human activity",55.589,55.036,-0.553
+"SK","Saskatchewan","human","Warming is mostly caused by human activity",33.803,32.336,-1.467
+"CA10","Canada, ten provinces","human","Warming is mostly caused by human activity",45.573,45.26,-0.313
+"AB","Alberta","NOThuman","Warming is not caused by human activity, or is not happening",54.151,55.567,1.416
+"BC","British Columbia","NOThuman","Warming is not caused by human activity, or is not happening",33.854,34.729,0.875
+"MB","Manitoba","NOThuman","Warming is not caused by human activity, or is not happening",41.957,39.544,-2.413
+"NB","New Brunswick","NOThuman","Warming is not caused by human activity, or is not happening",30.694,32.062,1.368
+"NL","Newfoundland and Labrador","NOThuman","Warming is not caused by human activity, or is not happening",35.877,38.19,2.313
+"NS","Nova Scotia","NOThuman","Warming is not caused by human activity, or is not happening",26.505,28.577,2.072
+"ON","Ontario","NOThuman","Warming is not caused by human activity, or is not happening",35.289,35.926,0.637
+"PE","Prince Edward Island","NOThuman","Warming is not caused by human activity, or is not happening",22.053,23.241,1.188
+"QC","Quebec","NOThuman","Warming is not caused by human activity, or is not happening",30.376,30.315,-0.061
+"SK","Saskatchewan","NOThuman","Warming is not caused by human activity, or is not happening",49.842,50.618,0.776
+"CA10","Canada, ten provinces","NOThuman","Warming is not caused by human activity, or is not happening",36.441,36.768,0.327
+"AB","Alberta","PARThuman","Warming is partly or mostly caused by human activity",42.158,41.126,-1.032
+"BC","British Columbia","PARThuman","Warming is partly or mostly caused by human activity",61.252,60.171,-1.081
+"MB","Manitoba","PARThuman","Warming is partly or mostly caused by human activity",56.917,55.57,-1.347
+"NB","New Brunswick","PARThuman","Warming is partly or mostly caused by human activity",63.806,62.79,-1.016
+"NL","Newfoundland and Labrador","PARThuman","Warming is partly or mostly caused by human activity",56.202,54.816,-1.386
+"NS","Nova Scotia","PARThuman","Warming is partly or mostly caused by human activity",66.887,66.218,-0.669
+"ON","Ontario","PARThuman","Warming is partly or mostly caused by human activity",60.153,59.772,-0.381
+"PE","Prince Edward Island","PARThuman","Warming is partly or mostly caused by human activity",73.457,72.388,-1.069
+"QC","Quebec","PARThuman","Warming is partly or mostly caused by human activity",67.157,67.248,0.091
+"SK","Saskatchewan","PARThuman","Warming is partly or mostly caused by human activity",46.626,44.752,-1.874
+"CA10","Canada, ten provinces","PARThuman","Warming is partly or mostly caused by human activity",59.505,59.255,-0.25
+"AB","Alberta","carbon_tax_bin","Support a carbon tax",45.513,44.735,-0.778
+"BC","British Columbia","carbon_tax_bin","Support a carbon tax",60.513,59.491,-1.022
+"MB","Manitoba","carbon_tax_bin","Support a carbon tax",51.762,50.443,-1.319
+"NB","New Brunswick","carbon_tax_bin","Support a carbon tax",54.571,53.097,-1.474
+"NL","Newfoundland and Labrador","carbon_tax_bin","Support a carbon tax",46.535,45.567,-0.968
+"NS","Nova Scotia","carbon_tax_bin","Support a carbon tax",57.848,57.334,-0.514
+"ON","Ontario","carbon_tax_bin","Support a carbon tax",53.944,53.635,-0.309
+"PE","Prince Edward Island","carbon_tax_bin","Support a carbon tax",62.393,61.412,-0.981
+"QC","Quebec","carbon_tax_bin","Support a carbon tax",57.704,57.6,-0.104
+"SK","Saskatchewan","carbon_tax_bin","Support a carbon tax",45.294,43.626,-1.668
+"CA10","Canada, ten provinces","carbon_tax_bin","Support a carbon tax",54.408,54.006,-0.402
+"AB","Alberta","NOTcarbon_tax_bin","Oppose a carbon tax",48.474,48.762,0.288
+"BC","British Columbia","NOTcarbon_tax_bin","Oppose a carbon tax",33.684,34.008,0.324
+"MB","Manitoba","NOTcarbon_tax_bin","Oppose a carbon tax",41.712,42.545,0.833
+"NB","New Brunswick","NOTcarbon_tax_bin","Oppose a carbon tax",39.68,40.87,1.19
+"NL","Newfoundland and Labrador","NOTcarbon_tax_bin","Oppose a carbon tax",45.368,46.017,0.649
+"NS","Nova Scotia","NOTcarbon_tax_bin","Oppose a carbon tax",36.552,36.661,0.109
+"ON","Ontario","NOTcarbon_tax_bin","Oppose a carbon tax",39.717,39.534,-0.183
+"PE","Prince Edward Island","NOTcarbon_tax_bin","Oppose a carbon tax",33.904,34.586,0.682
+"QC","Quebec","NOTcarbon_tax_bin","Oppose a carbon tax",36.48,36.385,-0.095
+"SK","Saskatchewan","NOTcarbon_tax_bin","Oppose a carbon tax",48.105,49.357,1.252
+"CA10","Canada, ten provinces","NOTcarbon_tax_bin","Oppose a carbon tax",39.476,39.453,-0.023
+"AB","Alberta","captrade_bin","Support cap and trade",54.904,54.689,-0.215
+"BC","British Columbia","captrade_bin","Support cap and trade",56.301,55.591,-0.71
+"MB","Manitoba","captrade_bin","Support cap and trade",56.912,56.498,-0.414
+"NB","New Brunswick","captrade_bin","Support cap and trade",61.648,61.083,-0.565
+"NL","Newfoundland and Labrador","captrade_bin","Support cap and trade",56.523,56.276,-0.247
+"NS","Nova Scotia","captrade_bin","Support cap and trade",61.136,61.072,-0.064
+"ON","Ontario","captrade_bin","Support cap and trade",57.115,57.308,0.193
+"PE","Prince Edward Island","captrade_bin","Support cap and trade",66.965,66.558,-0.407
+"QC","Quebec","captrade_bin","Support cap and trade",64.517,64.588,0.071
+"SK","Saskatchewan","captrade_bin","Support cap and trade",55.444,54.769,-0.675
+"CA10","Canada, ten provinces","captrade_bin","Support cap and trade",58.491,58.645,0.154
+"AB","Alberta","NOTcaptrade_bin","Oppose cap and trade",38.76,38.891,0.131
+"BC","British Columbia","NOTcaptrade_bin","Oppose cap and trade",34.912,35.371,0.459
+"MB","Manitoba","NOTcaptrade_bin","Oppose cap and trade",33.033,32.796,-0.237
+"NB","New Brunswick","NOTcaptrade_bin","Oppose cap and trade",29.845,29.768,-0.077
+"NL","Newfoundland and Labrador","NOTcaptrade_bin","Oppose cap and trade",36.778,36.207,-0.571
+"NS","Nova Scotia","NOTcaptrade_bin","Oppose cap and trade",29.869,29.41,-0.459
+"ON","Ontario","NOTcaptrade_bin","Oppose cap and trade",31.494,30.949,-0.545
+"PE","Prince Edward Island","NOTcaptrade_bin","Oppose cap and trade",24.792,24.465,-0.327
+"QC","Quebec","NOTcaptrade_bin","Oppose cap and trade",23.812,24.501,0.689
+"SK","Saskatchewan","NOTcaptrade_bin","Oppose cap and trade",37.592,37.552,-0.04
+"CA10","Canada, ten provinces","NOTcaptrade_bin","Oppose cap and trade",31.4,31.097,-0.303
+"AB","Alberta","timing10","Climate change is harming people in Canada now or will within 10 years",53.297,53.588,0.291
+"BC","British Columbia","timing10","Climate change is harming people in Canada now or will within 10 years",68.303,68.34,0.037
+"MB","Manitoba","timing10","Climate change is harming people in Canada now or will within 10 years",64.539,65.039,0.5
+"NB","New Brunswick","timing10","Climate change is harming people in Canada now or will within 10 years",69.332,69.408,0.076
+"NL","Newfoundland and Labrador","timing10","Climate change is harming people in Canada now or will within 10 years",60.466,61.114,0.648
+"NS","Nova Scotia","timing10","Climate change is harming people in Canada now or will within 10 years",70.344,71.072,0.728
+"ON","Ontario","timing10","Climate change is harming people in Canada now or will within 10 years",65.474,66.496,1.022
+"PE","Prince Edward Island","timing10","Climate change is harming people in Canada now or will within 10 years",75.481,75.953,0.472
+"QC","Quebec","timing10","Climate change is harming people in Canada now or will within 10 years",65.478,64.995,-0.483
+"SK","Saskatchewan","timing10","Climate change is harming people in Canada now or will within 10 years",57.095,57.308,0.213
+"CA10","Canada, ten provinces","timing10","Climate change is harming people in Canada now or will within 10 years",64.419,64.839,0.42
+"AB","Alberta","NOTtiming","Climate change will harm people in Canada only in 100 years or never",22.175,21.874,-0.301
+"BC","British Columbia","NOTtiming","Climate change will harm people in Canada only in 100 years or never",11.094,11.199,0.105
+"MB","Manitoba","NOTtiming","Climate change will harm people in Canada only in 100 years or never",12.109,11.554,-0.555
+"NB","New Brunswick","NOTtiming","Climate change will harm people in Canada only in 100 years or never",9.534,9.221,-0.313
+"NL","Newfoundland and Labrador","NOTtiming","Climate change will harm people in Canada only in 100 years or never",16.565,15.984,-0.581
+"NS","Nova Scotia","NOTtiming","Climate change will harm people in Canada only in 100 years or never",8.47,8.093,-0.377
+"ON","Ontario","NOTtiming","Climate change will harm people in Canada only in 100 years or never",10.414,9.721,-0.693
+"PE","Prince Edward Island","NOTtiming","Climate change will harm people in Canada only in 100 years or never",5.532,5.304,-0.228
+"QC","Quebec","NOTtiming","Climate change will harm people in Canada only in 100 years or never",7.023,7.293,0.27
+"SK","Saskatchewan","NOTtiming","Climate change will harm people in Canada only in 100 years or never",19.465,18.915,-0.55
+"CA10","Canada, ten provinces","NOTtiming","Climate change will harm people in Canada only in 100 years or never",11.454,10.995,-0.459
+"AB","Alberta","experience","Agree my province has already felt negative effects",55.645,56.022,0.377
+"BC","British Columbia","experience","Agree my province has already felt negative effects",68.47,69.114,0.644
+"MB","Manitoba","experience","Agree my province has already felt negative effects",68.036,68.038,0.002
+"NB","New Brunswick","experience","Agree my province has already felt negative effects",78.722,78.425,-0.297
+"NL","Newfoundland and Labrador","experience","Agree my province has already felt negative effects",67.258,67.21,-0.048
+"NS","Nova Scotia","experience","Agree my province has already felt negative effects",78.393,78.675,0.282
+"ON","Ontario","experience","Agree my province has already felt negative effects",68.547,68.949,0.402
+"PE","Prince Edward Island","experience","Agree my province has already felt negative effects",87.067,87.148,0.081
+"QC","Quebec","experience","Agree my province has already felt negative effects",78.561,78.512,-0.049
+"SK","Saskatchewan","experience","Agree my province has already felt negative effects",60.557,60.391,-0.166
+"CA10","Canada, ten provinces","experience","Agree my province has already felt negative effects",69.502,70.128,0.626
+"AB","Alberta","NOTexperience","Disagree my province has already felt negative effects",41.714,41.127,-0.587
+"BC","British Columbia","NOTexperience","Disagree my province has already felt negative effects",27.622,26.943,-0.679
+"MB","Manitoba","NOTexperience","Disagree my province has already felt negative effects",27.468,27.127,-0.341
+"NB","New Brunswick","NOTexperience","Disagree my province has already felt negative effects",16.05,16.095,0.045
+"NL","Newfoundland and Labrador","NOTexperience","Disagree my province has already felt negative effects",33.822,33.294,-0.528
+"NS","Nova Scotia","NOTexperience","Disagree my province has already felt negative effects",16.889,16.441,-0.448
+"ON","Ontario","NOTexperience","Disagree my province has already felt negative effects",26.957,26.249,-0.708
+"PE","Prince Edward Island","NOTexperience","Disagree my province has already felt negative effects",7.652,7.501,-0.151
+"QC","Quebec","NOTexperience","Disagree my province has already felt negative effects",16.863,16.72,-0.143
+"SK","Saskatchewan","NOTexperience","Disagree my province has already felt negative effects",36.702,36.486,-0.216
+"CA10","Canada, ten provinces","NOTexperience","Disagree my province has already felt negative effects",26.394,25.513,-0.881
+"AB","Alberta","justadapt","Agree we should focus on adapting instead of stopping climate change",47.156,46.756,-0.4
+"BC","British Columbia","justadapt","Agree we should focus on adapting instead of stopping climate change",38.92,38.179,-0.741
+"MB","Manitoba","justadapt","Agree we should focus on adapting instead of stopping climate change",35.74,35.754,0.014
+"NB","New Brunswick","justadapt","Agree we should focus on adapting instead of stopping climate change",31.448,32.27,0.822
+"NL","Newfoundland and Labrador","justadapt","Agree we should focus on adapting instead of stopping climate change",35.748,35.583,-0.165
+"NS","Nova Scotia","justadapt","Agree we should focus on adapting instead of stopping climate change",31.598,30.656,-0.942
+"ON","Ontario","justadapt","Agree we should focus on adapting instead of stopping climate change",35.697,34.407,-1.29
+"PE","Prince Edward Island","justadapt","Agree we should focus on adapting instead of stopping climate change",26.619,26.463,-0.156
+"QC","Quebec","justadapt","Agree we should focus on adapting instead of stopping climate change",38.749,37.463,-1.286
+"SK","Saskatchewan","justadapt","Agree we should focus on adapting instead of stopping climate change",40.975,41.788,0.813
+"CA10","Canada, ten provinces","justadapt","Agree we should focus on adapting instead of stopping climate change",37.965,37.051,-0.914
+"AB","Alberta","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",48.661,48.658,-0.003
+"BC","British Columbia","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",55.177,55.886,0.709
+"MB","Manitoba","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",59.769,59.396,-0.373
+"NB","New Brunswick","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",65.565,64.796,-0.769
+"NL","Newfoundland and Labrador","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",61.307,61.114,-0.193
+"NS","Nova Scotia","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",63.762,64.364,0.602
+"ON","Ontario","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",59.366,60.291,0.925
+"PE","Prince Edward Island","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",68.845,68.459,-0.386
+"QC","Quebec","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",57.862,59.203,1.341
+"SK","Saskatchewan","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",55.441,54.258,-1.183
+"CA10","Canada, ten provinces","NOTjustadapt","Disagree we should focus on adapting instead of stopping climate change",57.515,58.258,0.743
+"AB","Alberta","threaten","Agree on the item the release calls threaten (wording not confirmed here)",33.734,33.575,-0.159
+"BC","British Columbia","threaten","Agree on the item the release calls threaten (wording not confirmed here)",44.981,44.568,-0.413
+"MB","Manitoba","threaten","Agree on the item the release calls threaten (wording not confirmed here)",42.948,42.96,0.012
+"NB","New Brunswick","threaten","Agree on the item the release calls threaten (wording not confirmed here)",51.249,51.307,0.058
+"NL","Newfoundland and Labrador","threaten","Agree on the item the release calls threaten (wording not confirmed here)",41.628,41.824,0.196
+"NS","Nova Scotia","threaten","Agree on the item the release calls threaten (wording not confirmed here)",50.962,51.368,0.406
+"ON","Ontario","threaten","Agree on the item the release calls threaten (wording not confirmed here)",44.981,45.382,0.401
+"PE","Prince Edward Island","threaten","Agree on the item the release calls threaten (wording not confirmed here)",58.42,58.847,0.427
+"QC","Quebec","threaten","Agree on the item the release calls threaten (wording not confirmed here)",59.832,59.532,-0.3
+"SK","Saskatchewan","threaten","Agree on the item the release calls threaten (wording not confirmed here)",36.102,35.916,-0.186
+"CA10","Canada, ten provinces","threaten","Agree on the item the release calls threaten (wording not confirmed here)",46.795,47.326,0.531
+"AB","Alberta","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",63.144,63.558,0.414
+"BC","British Columbia","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",49.879,50.862,0.983
+"MB","Manitoba","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",54.176,54.355,0.179
+"NB","New Brunswick","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",46.991,47.096,0.105
+"NL","Newfoundland and Labrador","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",55.586,55.646,0.06
+"NS","Nova Scotia","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",46.064,45.926,-0.138
+"ON","Ontario","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",51.887,51.727,-0.16
+"PE","Prince Edward Island","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",39.815,39.451,-0.364
+"QC","Quebec","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",37.391,38.271,0.88
+"SK","Saskatchewan","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",61.424,61.748,0.324
+"CA10","Canada, ten provinces","NOTthreaten","Disagree on the item the release calls threaten (wording not confirmed here)",49.943,49.795,-0.148
+"AB","Alberta","adults","Adults in the census frame (count, not percent)",2880655,2888740,8085
+"BC","British Columbia","adults","Adults in the census frame (count, not percent)",3647375,3646810,-565
+"MB","Manitoba","adults","Adults in the census frame (count, not percent)",941640,946945,5305
+"NB","New Brunswick","adults","Adults in the census frame (count, not percent)",589435,622390,32955
+"NL","Newfoundland and Labrador","adults","Adults in the census frame (count, not percent)",430840,431015,175
+"NS","Nova Scotia","adults","Adults in the census frame (count, not percent)",762980,768035,5055
+"ON","Ontario","adults","Adults in the census frame (count, not percent)",10410965,10473655,62690
+"PE","Prince Edward Island","adults","Adults in the census frame (count, not percent)",113350,114115,765
+"QC","Quebec","adults","Adults in the census frame (count, not percent)",5409365,6474600,1065235
+"SK","Saskatchewan","adults","Adults in the census frame (count, not percent)",810455,812480,2025
+"CA10","Canada, ten provinces","adults","Adults in the census frame (count, not percent)",25997060,27178785,1181725
