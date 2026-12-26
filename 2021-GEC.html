@@ -183,7 +183,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper matches respondents to twelve waves of a national survey, 2008 to early 2015, with local climate conditions at their address, and asks whether any of eleven climate measures predicts agreeing that &quot;I have personally experienced the effects of global warming.&quot; It finds that only the anomaly in hot, dry days does: about 0.04 points on the four-point scale for each standard deviation of the anomaly, in models with region, state, county and survey-wave fixed effects, with and without demographic and political controls.</p>
-<p>The main claim holds. Table 3's 45 coefficients, its three sample sizes and its fit statistics all reproduce. The hot-dry-day coefficient is 0.043, 0.046 and 0.039 in the three models, and it is statistically significant under the paper's state-clustered standard errors and under county clustering. It is about the same size with the survey weights <a class="id" href="#2021-GEC-4">2021-GEC-4</a> and in waves matched to either year of climate data <a class="id" href="#2021-GEC-1">2021-GEC-1</a>. Table 2 reproduces on every row the files can produce, and Figure 4's six estimates reproduce.</p>
+<p>The main claim holds. Table 3's 45 coefficients, its three sample sizes and its fit statistics all reproduce. The hot-dry-day coefficient is 0.043, 0.046 and 0.039 in the three models, and it is statistically significant under the paper's state-clustered standard errors and under county clustering. It is about the same size with the survey weights <a class="id" href="#2021-GEC-4">2021-GEC-4</a> and in waves matched to either year of climate data <a class="id" href="#2021-GEC-1">2021-GEC-1</a>, and it holds in logit models of the yes-or-no answer with Table 3's fixed effects (P 0.02, 0.008 and 0.001, ordinary standard errors). Rerun from the article's description, the sensitivity analysis of Figure 5 gives the four estimates printed on the figure. Table 2 reproduces on every row, Figure 2's 24 percentages match the weighted survey data, and Figure 4's six estimates reproduce.</p>
+<p>In a manuscript-stage copy of the supplement, from August 2020, the list of survey waves and their sizes agrees with the files and the balance regressions reproduce. Its logit table was estimated with state and region fixed effects but without the county fixed effects of the models it re-estimates; with them, the hot-dry coefficients are larger and the conclusion is the same. The code of the multilevel model behind Figure 6 matches the supplement's description of it, and each climate variable in the models is its raw value standardised within survey wave.</p>
 <p>What changes is how three parts of the method are described. The exposure measure is one year of climate data per survey wave, not the twelve months before each respondent's survey date <a class="id" href="#2021-GEC-1">2021-GEC-1</a>. The row labelled &quot;Dry days anomaly&quot; is the number of dry days in a single month <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, so the paper's null result for dry-day anomalies rests on a different measure than the one described. Eight of Table 3's 42 cells carry fewer significance stars than the stated standard errors give; for the hot-dry coefficient in Models 1 and 2, the evidence is stronger than the stars show <a class="id" href="#2021-GEC-3">2021-GEC-3</a>. No reported estimate changes.</p>
 <p>This page has five notes.</p>
 
@@ -197,17 +198,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the numbers in the Results text;</li>
 <li>the article's account of its methods against the code: weights, the exposure window, the dry-days variable, the standard errors and the balance regressions;</li>
 <li>the hot-dry estimate with other standard errors, without the wave fixed effects, and with the survey weights;</li>
-<li>the script that matched climate data to respondents, read for which year and month of data each wave received.</li>
+<li>the script that matched climate data to respondents, read for which year and month of data each wave received;</li>
+<li>a manuscript-stage copy of the supplement: its list of survey waves against the data, its balance regressions rerun, and its logit models rerun with the fixed effects that reproduce them and with those of the models they re-estimate;</li>
+<li>the sensitivity analysis of Figure 5, rerun from the article's description;</li>
+<li>Table 2's two hot-days rows, from a companion file of the same respondents; the standardisation of the eleven climate variables within each wave; Figure 2's percentages against the weighted survey data; the code of the multilevel model behind Figure 6 against the supplement's description of it.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the online supplement: the list of survey waves, the balance tables, the limited-dependent-variable models, the maps of the climate variables, and the section on the multilevel model and its validation;</li>
-<li>the logit models behind the supplement's Table A.3, which were not run;</li>
-<li>the climate data themselves, and the computation of the eleven indicators from the gridded data;</li>
-<li>the county maps of Figure 6 and the multilevel model behind them;</li>
-<li>the sensitivity analysis of Figure 5, whose script was not available;</li>
-<li>Table 2's two hot-days rows, whose raw values are not in the files;</li>
-<li>Figures 1 to 3, descriptive figures drawn from earlier work;</li>
+<li>the online supplement as published, which is not among the files, and the manuscript-stage copy's maps of the climate variables and validation of the multilevel model, whose inputs are not among the files;</li>
+<li>the climate data themselves, and the computation of the eleven indicators from the gridded data, which are not among the files;</li>
+<li>the county maps of Figure 6, whose poststratification files and saved county estimates are not among the files;</li>
+<li>Figures 1 and 3, drawn from the district model of <a href="2017-ClimChange.html">2017-ClimChange</a> and the county model of <a href="2015-NCC.html">2015-NCC</a>, which have their own pages; the 2018 and 2015 estimates they show are not among the files;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
@@ -294,10 +295,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p><em>Estimates as the text states them.</em></p>
 <ul>
 <li>
-<p>The Model 1 coefficient. The text gives it as 0.0434. It is 0.0428; Table 3's 0.043 is correct.</p>
+<p>The Model 1 coefficient. The text gives it as 0.0434. It is 0.0428; Table 3's 0.043 is correct. 0.0434 is the figure the manuscript-stage table printed for Model 1, before the wave fixed effects were added.</p>
 </li>
 <li>
-<p>The comparison with partisanship. The text says one standard deviation of hot dry days equals a one-eighth standard deviation shift in partisanship, &quot;or 4.7 percentage points&quot;. Under the published Model 3 it is one-seventh (0.140), or 5.1 points. The 4.7 is a shift on the partisanship score's scale of 0 to 100, not a change in the share of people reporting experience. Both printed numbers match Model 3 fitted without the wave fixed effects (1/7.65 and 4.75 points).
+<p>The comparison with partisanship. The text says one standard deviation of hot dry days equals a one-eighth standard deviation shift in partisanship, &quot;or 4.7 percentage points&quot;. Under the published Model 3 it is one-seventh (0.140), or 5.1 points. The 4.7 is a shift on the partisanship score's scale of 0 to 100, not a change in the share of people reporting experience. Both printed numbers match Model 3 fitted without the wave fixed effects (1/7.65 and 4.75 points), and both stand in the manuscript-stage text.
 <em>How the sample and the models were set up.</em></p>
 </li>
 <li>
@@ -315,7 +316,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </ul>
 <p><em>Figure captions.</em></p>
 <ul>
-<li>Figure 5's benchmark. The text measures the sensitivity analysis against ideology (&quot;more than five times as predictive ... as ideology&quot;); the caption of Figure 5 measures it against party affiliation. The figure's script was not available, so I cannot say which is right.</li>
+<li>Figure 5's benchmark and dashed line. The text measures the sensitivity analysis against ideology (&quot;more than five times as predictive ... as ideology&quot;); the figure and its caption use the Catalist partisanship score, in Model 3. Rerun on that basis, the analysis gives the figure's four printed estimates: 0.039 unadjusted, and 0.038, 0.036 and 0.034 for a confounder one, three and five times as strong as the score. The text's wording is that of the manuscript-stage version, whose figure used ideology; with ideology as the benchmark in Model 2, the estimate at five times is 0.042. The caption reads the dashed red line as the boundary of statistical significance; it is the line on which the adjusted estimate is zero. The caption's conclusion holds all the same: at five times the score the adjusted t is 4.6, with ordinary standard errors. A confounder explaining 3.8 percent of the remaining variance in both hot dry days and the answer would bring the estimate to zero, and one explaining 2.0 percent would leave it not significant; the Catalist score explains 7.7 percent of the answer's remaining variance and almost none of hot dry days'.</li>
 <li>Figure 6's dates. The caption of Figure 6 gives its period as &quot;September 2012 through March 2015&quot; and its years as &quot;2009–2014&quot;, where the maps are labelled 2008 and 2010 to 2014.</li>
 </ul>
 </div>
@@ -358,6 +359,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>04_description_checks.R</code></td><td>The article's description of its methods against the code, with weights, other standard errors and other fixed effects</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, <a class="id" href="#2021-GEC-4">2021-GEC-4</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
 <tr><td><code>05_stars_text_table2.R</code></td><td>Which standard errors and thresholds give Table 3's stars; the numbers in the Results text; the sample behind Table 2</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-3">2021-GEC-3</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
 <tr><td><code>06_timing_subgroups_coverage.R</code></td><td>Which year of climate data each survey wave is matched to, and the estimate by group of waves; Figure 4 under Table 3's specification; Alaska and Hawaii; the dry-days variable</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-1">2021-GEC-1</a>, <a class="id" href="#2021-GEC-2">2021-GEC-2</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+<tr><td><code>07_supplement_tables.R</code></td><td>The supplement's Tables A.1 to A.3, from a manuscript-stage copy, against the data and the authors' models; where three numbers in the Results text come from</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_figure5_sensitivity.R</code></td><td>Figure 5's sensitivity analysis, rerun from the article's description with the sensemakr package</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-GEC-5">2021-GEC-5</a></td></tr>
+<tr><td><code>09_table2_figures_mrp.R</code></td><td>Table 2's two hot-days rows; the standardisation of the climate variables; Figure 2 against the weighted survey data; the multilevel model's code against the supplement's description</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
