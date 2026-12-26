@@ -184,7 +184,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper uses satellite imagery to find US homes with rooftop solar panels and pairs each with a randomly chosen neighbouring home without solar. It links both to voter file data and compares the two groups on partisanship, voting and demographics.</p>
-<p>The paper's two main findings stand. Solar households are only slightly more Democratic than their neighbours, as the paper says. They vote more often, especially in primaries, and the primary-voting gap holds with demographics held constant. The abstract's further statement, that the overall Democratic lean of solar households comes mainly from where solar neighbourhoods are, is an inference: every comparison in the paper is with a neighbour, and the design does not test differences between neighbourhoods, as the Discussion says. Table 2 reproduces on the study's own files, as do the state policy tests and Figures 1 and 3.</p>
+<p>The paper's two main findings stand. Solar households are only slightly more Democratic than their neighbours, as the paper says. They vote more often, especially in primaries, and the primary-voting gap holds with demographics held constant. The abstract's further statement, that the overall Democratic lean of solar households comes mainly from where solar neighbourhoods are, is an inference: every comparison in the paper is with a neighbour, and the design does not test differences between neighbourhoods, as the Discussion says. Table 2 reproduces on the study's own files, as do the state policy tests and Figures 1 and 3; the supplement's spatial model matches on its coefficients and comes out close on its two spatial statistics, which cannot be matched exactly because the paper does not say how its spatial weights were built.</p>
 <p>One secondary result changes: the shares of solar-household Democrats and Republicans who made political donations are about 7 and 4 percent, not the printed 0.9 and 0.3 (<a class="id" href="#2019-NatEnergy-1">2019-NatEnergy-1</a>). One Discussion sentence should be read as corrected: its 13 and 10 points for homeownership and White residents are regression coefficients, and the differences between solar homes and their neighbours are about 5 points, as the Results say (<a class="id" href="#2019-NatEnergy-2">2019-NatEnergy-2</a>). Four small slips in printed figures change no result (<a class="id" href="#2019-NatEnergy-3">2019-NatEnergy-3</a>). Compared pair by pair, solar homes get slightly more sunlight and projected savings, though the two still differ little in solar potential (<a class="id" href="#2019-NatEnergy-4">2019-NatEnergy-4</a>).</p>
 <p>For anyone using the replication files: they are de-identified by design, as the paper's supplement explains, so the results that need a household's location cannot be run from them. Separately, the posted script needs six changes to run, and its regression is a version of Table 2 on a smaller sample (<a class="id" href="#2019-NatEnergy-5">2019-NatEnergy-5</a>).</p>
 
@@ -195,7 +195,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the completeness of each variable by household type, by solar-density group and by state;</li>
 <li>on the study's own files, the results the posted files do not cover: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the political donation figures, the statement about the metropolitan location of the sample, and the sample counts the Methods give at each stage of construction;</li>
 <li>the supplementary information, its note and seven tables: Supplementary Tables 1 to 4 and 6, Supplementary Tables 5 and 7, and Supplementary Note 1 against the posted files;</li>
-<li>the two spatial statistics in the supplement, recomputed on the study's own files. The spatial model's coefficients match the printed ones, and its log likelihood (−2,944.2 against the printed −2,942.6) and Moran's I (−0.169 against −0.186) come out close. The paper does not say how its spatial weights were built, so the last digits cannot be matched;</li>
+<li>the spatial model and the two spatial statistics in the supplement, recomputed on the study's own files;</li>
 <li>the figures against the published figures, by eye.</li>
 </ul>
 <p>Not examined:</p>
@@ -267,11 +267,11 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h3>Four small slips in printed figures change no result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on. One item is an estimate: the income comparison's t statistic is −3.77, not the printed −1.47, and the printed P value is the one −3.77 gives. The others are a description of the sample and two sample sizes, in a table and a caption, that differ slightly from the data.</p>
+<p>Nothing a reader would act on. One item is an estimate: the income comparison's test value is −3.77, not the printed −1.47, and the printed P value is the one −3.77 gives. The others are a description of the sample and two sample sizes, in a table and a caption, that differ slightly from the data.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>The income comparison is printed as t(6,309) = −1.47 with P = 0.0002. The t statistic is −3.77, which gives the printed P value.</li>
+<li>The income comparison prints its test value as −1.47. It is −3.77, and the printed P value is the one −3.77 gives.</li>
 <li>The text says more than 99 percent of the sample is in counties containing a metro area of more than 250,000 residents. It is 94.3 percent; 99.25 percent is in metropolitan counties of any size. The printed figure is the second, under the description of the first. The sample is overwhelmingly metropolitan either way.</li>
 <li>Table 1 gives 2,951 neighbouring households for its three voting rows. Those means are computed on 2,968.</li>
 <li>The caption of Figure 5 gives n = 4,502. The figure uses the 4,432 households of Figure 2b.</li>
@@ -288,7 +288,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2019-NatEnergy-4">2019-NatEnergy-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, the small differences in sunlight and projected savings are distinguishable from zero.</h3>
+<h3>Solar homes and their neighbours differ little in solar potential, as the paper says. Compared pair by pair, the small differences in sunlight and projected savings are unlikely to be chance.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>How to read &quot;no significant differences&quot; in solar potential. Solar homes get slightly more sunlight and have slightly higher projected savings than their neighbours. Each difference is about a tenth of a standard deviation, as the paper's own effect sizes show, so its conclusion stands: solar homes are not chosen for markedly better solar potential.</p>
@@ -299,7 +299,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The printed tests reproduce. They compare the solar and neighbouring households without pairing them, where the Methods describe paired tests for comparisons of this kind. Compared pair by pair, solar homes get 31.1 more hours of usable sunlight a year (P 0.003) and their projected savings over 20 years are US$703 higher (P 0.001); they have 176 square feet less roof area (P 0.100).</p>
+<p>The printed tests reproduce. They compare the solar and neighbouring households without pairing them, where the Methods describe paired tests for comparisons of this kind. Compared pair by pair, solar homes get 31.1 more hours of usable sunlight a year and their projected savings over 20 years are US$703 higher, and neither difference is likely to be chance; they also have 176 square feet less roof area, a less certain difference.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -319,7 +319,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p>The paper's Supplementary Note 1 and the readme posted with the files explain that the files are de-identified to protect the privacy of the households sampled. The results that depend on where a household is therefore cannot be produced from them: Table 2, Figures 1 and 3, the Project Sunroof comparisons, the state policy tests, the donation figures, the metropolitan statement and Supplementary Tables 5 and 7. That is the deposit working as designed, and the supplement invites researchers to ask the authors for anything not included.</p>
-<p>On the study's own files these reproduce. Table 2 matches the printed table on every coefficient, every standard error, the R², the residual standard error and the F statistic, apart from a minus sign missing from one coefficient of 0.002. The state policy tests match exactly, the coefficients of Supplementary Table 5 reproduce, and Figures 1 and 3 match the published figures by eye.</p>
+<p>On the study's own files these reproduce. Table 2 matches the printed table on every coefficient, every standard error and every measure of fit, apart from a minus sign missing from one coefficient of 0.002. The state policy tests match exactly, the coefficients of Supplementary Table 5 reproduce, and Figures 1 and 3 match the published figures by eye.</p>
 <p>Two things do not work as the deposit intends. The script does not run as posted. With six changes it runs from start to finish: three to the script itself, which does not load its data files, opens a window that exists only on a Mac, and creates one variable on a different file from the one its model uses; two for changes in R and its packages since 2019; and the removal of a call to a package that no later line uses. And the readme says the files allow replication of Table 2. The script's regression is a substitute, with state fixed effects on 3,943 paired households where the printed table uses county fixed effects on 4,916.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
