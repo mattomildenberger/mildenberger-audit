@@ -176,8 +176,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (4)</li>
-<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#corrections">Corrections</a> (5)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
 <li><a href="#replication-materials">Replication materials</a> (1)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
@@ -185,9 +185,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h2 id="summary">Summary</h2>
 <p>The paper follows 1,043 Americans surveyed in October 2008 and again in spring 2011, a period in which the share who believe global warming is happening fell by 12 points in the sample. It asks whether people whose economic circumstances worsened, by state, county or neighbourhood measures or by their own report, became less likely to believe in climate change or to give it priority. Using within-person models, it finds no such association, and suggests that shifting political cues mattered instead.</p>
 <p>The main finding stands. State unemployment shows no association with belief or priority once the change common to everyone between the two waves is accounted for, and every coefficient in Table 3 but one, and all 18 in Table 8, reproduces exactly. The columns of Table 5 without controls reproduce apart from four typesetting slips <a class="id" href="#2017-EnvPol-6">2017-EnvPol-6</a>, and in them, as in the paper, no economic measure but one is associated with belief or priority. That one, priority rising where neighbourhood home values fell, runs opposite to the trade-off, and it reproduces <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>. The House scorecard result for priority reproduces exactly.</p>
-<p>What changes is how some numbers should be read. Table 7 prints p-values where its note says standard errors, which makes six precise null estimates look imprecise <a class="id" href="#2017-EnvPol-1">2017-EnvPol-1</a>. Appendix Table A1 prints the wrong standard errors in its two priority columns <a class="id" href="#2017-EnvPol-2">2017-EnvPol-2</a>. The abstract links political cues to belief, but the regressions show the link for priority, and only through the House score <a class="id" href="#2017-EnvPol-3">2017-EnvPol-3</a>. The models use 1,035 of the 1,043 respondents, and the sample sizes printed under the tables count different things <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>. The columns with controls in Tables 5 and 6 and in Table A3 come from a run that the study's files do not reproduce; the differences are small and leave every conclusion where it was <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>. Of 297 printed numbers, 183 reproduce to the printed digits or to rounding.</p>
-<p>Nothing substantive in the paper changes.</p>
-<p>This page lists 4 corrections (4 Minor); 1 clarity note; 1 on the replication materials.</p>
+<p>What changes is how some numbers should be read. Table 7 prints p-values where its note says standard errors, which makes six precise null estimates look imprecise <a class="id" href="#2017-EnvPol-1">2017-EnvPol-1</a>. Appendix Table A1 prints the wrong standard errors in its two priority columns <a class="id" href="#2017-EnvPol-2">2017-EnvPol-2</a>. The abstract links political cues to belief, but the regressions show the link for priority, and only through the House score <a class="id" href="#2017-EnvPol-3">2017-EnvPol-3</a>. The models use 1,035 of the 1,043 respondents, and the sample sizes printed under the tables count different things <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>. Table A2 prints the row for frequent Fox News viewers as a copy of another row; in the files, frequent viewers were more likely to lower belief and priority, the first mostly along party lines <a class="id" href="#2017-EnvPol-7">2017-EnvPol-7</a>. The weather and media checks in the appendices are less uniformly null than described <a class="id" href="#2017-EnvPol-8">2017-EnvPol-8</a>. The columns with controls in Tables 5 and 6 come mostly from a later build of the panel with a different television control, and Table A3's from a run not identified; the differences are small and leave every conclusion where it was <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>. Of 297 printed numbers, 183 reproduce to the printed digits or to rounding.</p>
+<p>Nothing substantive in the paper's findings on economic conditions changes. The study's build script, rerun from its inputs, gives the saved panel in every variable the models use except the television index, which the saved panel carries as an earlier version of the script built it; the saved panel is the one to use.</p>
+<p>This page lists 5 corrections (1 Moderate, 4 Minor); 2 clarity notes; 1 on the replication materials.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -196,20 +196,85 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>Table 1's means against the first-half respondents of the 2008 survey and the panel;</li>
 <li>the sample and wave sizes in the text, notes and tables against the survey files;</li>
 <li>the online appendix, in its April 2017 manuscript form: Tables A1 and A3, the attrition model in Appendix 2, and the demographic rows of Table A4;</li>
-<li>the Hausman test in note 13, and the earlier versions of the analysis script and the saved data in the study's files, as candidates for numbers the rerun does not give.</li>
+<li>the Hausman test in note 13, and the earlier versions of the analysis script and the saved data in the study's files, as candidates for numbers the rerun does not give;</li>
+<li>the script that builds the panel from the survey waves and the economic, weather, media and political series, rerun from the study's inputs and compared with the saved panel stage by stage and for every variable the models use;</li>
+<li>the weather checks of Appendix 4, including the snowfall indicators, and the media checks of Appendix 5, including the three-month indices;</li>
+<li>the results the paper describes as not shown or not reported, and Table 1's p-values against candidate tests;</li>
+<li>Table A2, the party and ideology rows of Table A4, and the text built on them;</li>
+<li>the fieldwork figures in the text and note 4, against the survey files and the survey's methods record.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the script that built the panel from the survey waves and the economic, weather, media and political series, which was not rerun; the saved panel was taken as given;</li>
-<li>how Table 1's p-values were computed, for which there is no script;</li>
-<li>Table A2 and the party and ideology rows of Table A4, for which no code was found;</li>
-<li>the fieldwork figures in the text and note 4;</li>
-<li>the results the paper describes as not shown, and the weather and media checks of Appendices 4 and 5;</li>
+<li>the stage of the panel build that placed respondents in census geography, which ran through an outside service that no longer exists; its output was taken from the study's saved interim file;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2017-EnvPol-7">
+<header>
+<span class="id"><a href="#2017-EnvPol-7">2017-EnvPol-7</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>Table A2 prints the row for frequent Fox News viewers as a copy of the row for those who never watch. In the files, frequent viewers were more likely to lower both belief and priority.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>What the paper's descriptive evidence on conservative news shows. The paper says respondents who watch more conservative news were not more likely to shift their climate beliefs, and cites Table A2. In that table the row for respondents who watched Fox News often repeats, cell for cell, the row for those who never watched it. In the study's files, 31% of frequent Fox viewers became less sure that climate change is happening, against 21% of those who never watched, a gap of 9 points with a p-value of 0.02. Most of that gap is partisanship: with party identification held fixed it is 4 points, with a p-value of 0.36. For priority, the measure the table's numbers come from, the gap is 8 points (p 0.10), and 9 points (p 0.046) with party held fixed. Fox viewing goes with a fall in belief that party largely accounts for, and with a fall in priority beyond party. This sits alongside the paper's argument that political cues mattered rather than against it; the main findings on economic conditions are untouched.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>descriptive evidence that respondents who self-report higher consumption of conservative news are not more likely to shift climate beliefs.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Shares who raised, lowered or kept their answer between the waves, by how often respondents watched Fox News in 2008, in per cent:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Fox News</th>
+<th>Table A2 as printed</th>
+<th>Priority, from the files</th>
+<th>Belief, from the files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Often</td>
+<td>8 / 35 / 56</td>
+<td>9 / 42 / 46</td>
+<td>7 / 31 / 63</td>
+</tr>
+<tr>
+<td>Sometimes</td>
+<td>12 / 41 / 47</td>
+<td>12 / 40 / 47</td>
+<td>9 / 25 / 67</td>
+</tr>
+<tr>
+<td>Hardly ever</td>
+<td>10 / 39 / 50</td>
+<td>10 / 37 / 50</td>
+<td>6 / 21 / 73</td>
+</tr>
+<tr>
+<td>Never</td>
+<td>8 / 35 / 56</td>
+<td>8 / 34 / 56</td>
+<td>5 / 21 / 73</td>
+</tr>
+</tbody>
+</table></div>
+<p></p>
+<ul>
+<li>The printed numbers are closest to the change in priority as the analysis script tabulates it: apart from the Fox &quot;often&quot; row, every cell is within 2 points, and no version in the files reproduces them exactly. The rows for the nightly network news are within 2 points as well. The caption names climate policy preferences; the sentence introducing the table, and the main text, describe it as belief.</li>
+<li>Lowering belief, frequent against never: 9.4 points (95% interval 1.1 to 17.7), p 0.020; across the four viewing groups, p 0.065. With party identification held fixed: 3.8 points (standard error 4.2), p 0.36.</li>
+<li>Lowering priority, frequent against never: 7.6 points (95% interval −1.4 to 16.6), p 0.097. With party identification held fixed: 9.2 points (standard error 4.6), p 0.046.</li>
+</ul>
+<p>The comparisons are unweighted, as the table is.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 <article class="entry" id="2017-EnvPol-1">
 <header>
 <span class="id"><a href="#2017-EnvPol-1">2017-EnvPol-1</a></span>
@@ -298,10 +363,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2017-EnvPol-6">2017-EnvPol-6</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Seven small slips in Tables 2, 5, 6 and A3: five sets of numbers printed wrongly, one sentence about Table 5's columns and one set of misplaced row labels. None changes a result.</h3>
+<h3>Nine small slips in Tables 2, 5, 6 and A3 and in the appendix text: five sets of numbers printed wrongly, one sentence about Table 5's columns, one set of misplaced row labels, one state left out of a snowfall indicator and one ratio. None changes a result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on. Five items touch printed estimates: two coefficients and three standard errors in Tables 5 and 6, and two standard deviations in Table 2, are printed wrongly. In each case the stars printed beside the number, or the text, agree with the rerun. The other two are a sentence that names the wrong columns of Table 5, which the table's own rows show correctly, and three row labels in Table A3 attached to the wrong rows.</p>
+<p>Nothing a reader would act on. One item touches the data: the 2011 snowfall indicator of Appendix 4 leaves out a state its footnote lists, and coding it as listed moves no estimate across a threshold. The rest are printing. Five touch printed estimates: two coefficients and three standard errors in Tables 5 and 6, and two standard deviations in Table 2, are printed wrongly. In each case the stars printed beside the number, or the text, agree with the rerun. The other three are a sentence that names the wrong columns of Table 5, which the table's own rows show correctly, three row labels in Table A3 attached to the wrong rows, and a ratio in the appendix text taken from rounded shares.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <p><em>Numbers printed wrongly in the tables.</em></p>
@@ -316,6 +381,11 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ul>
 <li>Which columns of Table 5 are weighted. The sentence introducing Table 5 says columns (1) and (3) are unweighted without controls and columns (2) and (4) weighted without controls. They are columns (1) and (4), and (2) and (5), as the table's own rows show.</li>
 <li>Table A3: the last three row labels are attached to the wrong rows. The row labelled Democratic vote share holds the indicator for respondents who moved; the row labelled Republican takeover holds Democratic vote share; the last row, labelled with a variable name for having moved, holds Republican takeover. Column 1 has no vote-share term. None of the three is significant.</li>
+</ul>
+<p><em>In the appendices.</em></p>
+<ul>
+<li>The 2011 snowfall indicator. Footnote 3 of Appendix 4 lists Iowa among the states coded for 2011; the analysis panel codes it under a state code that matches no state, so respondents in Iowa are coded 0. Coded as listed, the four snowfall coefficients move by 0.007 or less, and none crosses a threshold.</li>
+<li>The text beside Table A4 says independents were 8 times more likely to lower their belief than to raise it. The shares are 23.6% and 3.5%, a ratio of 6.8; 8 is the ratio of the rounded 24% and 3%.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -374,6 +444,33 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
+<article class="entry" id="2017-EnvPol-8">
+<header>
+<span class="id"><a href="#2017-EnvPol-8">2017-EnvPol-8</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>Appendices 4 and 5 count two estimates as null that are suggestive, describe one weather result against the wrong model, and leave out that warm weather moves belief the same way as cold.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How firmly the weather and media explanations are set aside. The main-text estimates for weather and media in Table 8 are null, and nothing here reverses that. But the robustness checks in the appendices are less uniform than described, and two of the estimates described as null point, at p-values near 0.1, in the direction the rejected explanation predicts. Nothing was miscomputed.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Appendix 4</p>
+<blockquote>
+<p>Neither indicator was significantly associated with shifts in climate attitudes.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<ul>
+<li>Snowfall. The 2010 indicator, for respondents in the Mid-Atlantic states, lowers belief: −0.108 (0.065), p 0.095; with the 2011 indicator coded as footnote 3 lists, −0.111 (0.064), p 0.085. The same appendix calls an estimate at p 0.057 significant. Suggestive, not established. The 2011 indicator and both priority estimates are not distinguishable from zero (p 0.21 to 0.40).</li>
+<li>Three-month media indices. Appendix 5 says the null holds with them. For priority, the television index is 0.113 (0.070), p 0.108, in the direction the media explanation predicts: suggestive, not established. The other three coefficients are not distinguishable from zero, with p-values of 0.34 to 0.81. The three-month indices exist only in a later version of the build script, whose television constants differ from those of the saved panel.</li>
+<li>Counts of extreme months. Appendix 4 says each weather construction was run without controls. For the count of extreme-temperature months and priority, the estimate without controls is 0.018 (0.013), p 0.16, and with economic and political controls 0.029 (0.014), p 0.038; the result the appendix reports holds only with controls. The count of extreme-precipitation months holds either way: −0.033 (0.017), p 0.056, and −0.038 (0.017), p 0.028.</li>
+<li>Cold and warm months. The cold-anomaly result holds as described: −0.053 (0.028), p 0.057 without controls, and −0.060 (0.029), p 0.038 with them. In the model with controls, warm anomalies also go with lower belief, −0.041 (0.020), p 0.038 (without controls −0.030 (0.022), p 0.17). The weather explanation predicts that warm months raise belief; the pattern is closer to any departure from normal weather going with lower belief.</li>
+</ul>
+<p>Of the 42 weather coefficients fitted for Appendix 4, four have p-values below 0.05, about twice the number expected by chance; the appendix itself asks that the results be read with caution.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 
 <h2 id="replication-materials">Replication materials</h2>
 <p class="lede">About the posted replication files, not about a statement in the paper.</p>
@@ -381,14 +478,17 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2017-EnvPol-5">2017-EnvPol-5</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>The columns with controls in Tables 5 and 6 and Appendix Table A3 come from a run the study files do not reproduce. The differences are small and change no conclusion.</h3>
+<h3>The columns with controls in Tables 5 and 6 were run on a later build of the panel, whose television control differs from the saved panel's. The differences are small and change no conclusion.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. The numbers in these columns differ slightly from what the files give, and the run that produced them is not among the study's files.</p>
+<p>Nothing in the results. The numbers in these columns differ slightly from what the saved panel gives because they come from a later version of the build script. That version changes two of the television constants and, in a block added for the three-month media indices, replaces the second-wave one-month television values with three-month ones, leaving a few rows without a value. The panel it produces is not among the saved files; the build script, rerun, produces it. Tables 3 and 8 come from the saved panel.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Of 48 cells in these columns, 10 reproduce and 38 differ. The largest difference is in the gas-price cell of Table 6, column 5, printed 0.050 and reproduced −0.058, both with a standard error of 0.156. In three cells the significance level would change: income in Table A3, column 1, from the 0.05 to the 0.01 level, and television exposure in both columns of Table A3, from not significant to the 0.10 level. The neighbourhood home-value result holds: in Table 5, column 6, it is −0.331 (0.092) against the printed −0.316 (0.093), and income in the Table 6 subset is −0.133 (0.054) against −0.126 (0.055).</p>
-<p>Sixteen candidates were estimated: the paper's controls as they are, with each one dropped in turn, with one of three others added, unweighted and with the attrition weights, an earlier saved copy of the analysis panel, and the panel in the study's saved 2016 workspace. None reproduces any cell beyond those that already match. Three older saved versions of the panel lack variables the models need. The same unidentified run may account for three other numbers. Table 3, column 8 prints −0.028 (0.019); the files give −0.033 (0.018), still not significant at the 0.05 level, so the paper's point that the sign changes once period effects are added holds. Table 4, column 4 prints 0.013 (0.061) against 0.011 (0.060). The Hausman statistics in note 13 are 53.74 and 18.94 as printed and 47.31 and 18.66 from the script, and both tests reject the random-effects model, as the note says.</p>
+<p>Of 48 cells in these columns and in Appendix Table A3, 10 reproduce on the saved panel and 38 differ. The largest difference is in the gas-price cell of Table 6, column 5, printed 0.050 and reproduced −0.058, both with a standard error of 0.156. In three cells the significance level would change: income in Table A3, column 1, from the 0.05 to the 0.01 level, and television exposure in both columns of Table A3, from not significant to the 0.10 level. The neighbourhood home-value result holds: in Table 5, column 6, it is −0.331 (0.092) against the printed −0.316 (0.093), and income in the Table 6 subset is −0.133 (0.054) against −0.126 (0.055).</p>
+<p>Sixteen candidates were estimated on the saved data: the paper's controls as they are, with each one dropped in turn, with one of three others added, unweighted and with the attrition weights, an earlier saved copy of the analysis panel, and the panel in the study's saved 2016 workspace. None reproduces any cell beyond those that already match. Three older saved versions of the panel lack variables the models need. With the television control as the later build script produces it, 22 of the 27 cells of Tables 5 and 6 tested reproduce exactly, against 3 on the saved panel; the other 5 are within 0.002 of the printed coefficient and 0.001 of the printed standard error. The same control moves the three Table 3 and Table 8 cells tested away from their printed values, which the saved panel gives exactly. Table A3 and the remaining cells of Table 6, including the gas-price cell, were not tested against the later build.</p>
+<p>Online Appendix 1 describes the television index as counts of network news segments in the month of response, averaged over the three networks. The saved panel's constants and the later build's are both consistent with that for the networks. The later build's CNN value for October 2008 is annotated in the script as one mention in three months, a three-month figure in a one-month slot, and its second-wave values are the three-month index. The segment counts themselves are not among the files, so the text does not settle which one-month constants are right.</p>
+<p>Three other numbers differ in the same small way and were not tested against the later build. Table 3, column 8 prints −0.028 (0.019); the saved panel gives −0.033 (0.018), still not significant at the 0.05 level, so the paper's point that the sign changes once period effects are added holds. Table 4, column 4 prints 0.013 (0.061) against 0.011 (0.060). The Hausman statistics in note 13 are 53.74 and 18.94 as printed and 47.31 and 18.66 from the script, and both tests reject the random-effects model, as the note says.</p>
+<p>Two other results are not producible from the files. Note 18 says the null holds for six-month employment growth; no model of it is in the analysis script, and the build script's growth variable comes out empty. Of Table 1's nineteen p-values, twelve are those of a t-test of the two printed columns; no single test tried gives the other seven, and none of the seven falls on the other side of 0.05 under any test tried.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -407,6 +507,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>05_versions.R</code></td><td>Candidate data versions and control sets for the columns with controls in Tables 5 and 6</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
 <tr><td><code>06_samples_and_reading.R</code></td><td>Panel and wave counts, the attrition model's sample, a tally of the columns with controls, and the political rows of Table 8</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-3">2017-EnvPol-3</a>, <a class="id" href="#2017-EnvPol-4">2017-EnvPol-4</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
 <tr><td><code>07_saved_workspace.R</code></td><td>One further candidate for the columns with controls, the panel in the study's saved 2016 workspace</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>08_build_panel.R</code></td><td>The study's script that builds the analysis panel from the survey waves and the economic, weather, media and political series, rerun from the study's inputs, with the census-geography stage taken from the study's saved interim file</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>09_build_compare.R</code></td><td>The rebuilt panel against the saved one, stage by stage and for every variable the models use, with candidate constants for the television index</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-8">2017-EnvPol-8</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>10_appendices_4_5.R</code></td><td>The weather checks of online Appendix 4 and the three-month media indices of Appendix 5, statement by statement</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-8">2017-EnvPol-8</a>, <a class="id" href="#2017-EnvPol-6">2017-EnvPol-6</a></td></tr>
+<tr><td><code>11_not_shown_and_table1_p.R</code></td><td>The results the paper describes as not shown or not reported, and Table 1's p-values against candidate tests</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a></td></tr>
+<tr><td><code>12_table_A2_A4_fieldwork.R</code></td><td>Appendix Table A2, the party and ideology rows of Table A4 and the text built on them, and the fieldwork figures</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-7">2017-EnvPol-7</a></td></tr>
+<tr><td><code>13_review.R</code></td><td>The television index under each set of constants, the snowfall indicator with Iowa coded, change in belief and priority by Fox News viewing, the ratios in the Table A4 text, and the columns with controls with the later television index</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-EnvPol-7">2017-EnvPol-7</a>, <a class="id" href="#2017-EnvPol-8">2017-EnvPol-8</a>, <a class="id" href="#2017-EnvPol-5">2017-EnvPol-5</a>, <a class="id" href="#2017-EnvPol-6">2017-EnvPol-6</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
