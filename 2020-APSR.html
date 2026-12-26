@@ -178,19 +178,42 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
 <li><a href="#corrections">Corrections</a> (3)</li>
-<li><a href="#clarity-notes">Clarity notes</a> (1)</li>
+<li><a href="#clarity-notes">Clarity notes</a> (2)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper reports an analysis of California census block groups across the 2006, 2008 and 2010 elections. Each election included a costly, climate-related ballot measure. The paper asks whether a wildfire of at least 5,000 acres in the two years before an election changed how nearby block groups voted on that measure. It reports that a recent fire raised support by 5 to 6 points for those living within 5 kilometres, and that the effect was concentrated in Democratic areas and nearly zero in Republican ones.</p>
-<p>The average of 5 to 6 points does not hold. Most of it comes from the 2008 election. That year's two measures divided voters far less along party lines than the measures of 2006 and 2010, most likely because major environmental organisations opposed both (<a class="id" href="#2020-APSR-2">2020-APSR-2</a>). Places that burn lean Republican, so in 2008 they gained ground on the rest of the state whether or not they had burned, and the paper's model, which has no way to allow for this, counts the gain as an effect of fire (<a class="id" href="#2020-APSR-1">2020-APSR-1</a>). My best estimate of the average effect is about a point; it is probably positive, an effect of zero is not ruled out, and it is probably under 3 points: no adjusted estimate on the paper's data reaches 3, though several of their intervals do. The claim in the title holds. Republican-leaning areas show no response to a nearby fire, and mixed and Democratic-leaning areas show a response of a few points in the paper's data. I hold firmly that Republican-leaning areas show about zero response in the primary analyses. The response in mixed and Democratic-leaning areas is supported in the paper's own data and by a check written in advance, in two of the three groups; its size is uncertain, and it is smaller in later data.</p>
-<p>A companion page weighs the evidence on the three questions the paper raises, piece by piece: <a href="2020-APSR_learning.html">What the evidence favours: wildfire exposure and environmental voting as a learning exercise</a>.</p>
-<p>This page lists 3 corrections (1 Major, 1 Moderate, 1 Minor); 1 clarity note.</p>
+<p>The paper studies California census block groups at the 2006, 2008 and 2010 elections, asking whether a wildfire of at least 5,000 acres in the two years before an election changed how nearby block groups voted on environmental ballot measures. It reports that a recent fire raised support by 5 to 6 points within 5 kilometres, concentrated in Democratic areas and nearly zero in Republican ones.</p>
+<p>The paper's printed numbers reproduce from its files. Its models, run as it specifies, give the estimates it prints, and the other numbers and statements compared, listed below, agree with its replication files, with the exceptions in <a class="id" href="#2020-APSR-3">2020-APSR-3</a> and <a class="id" href="#2020-APSR-5">2020-APSR-5</a>. The panel, rebuilt from the study's own build script and inputs, matches the replication file wherever the build could be rerun.</p>
+<p>The main finding on this page is of a different kind from an error in the paper: its specifications do not account for a confounder identified here. The two measures on the 2008 ballot, opposed by major environmental organisations, divided voters far less along party lines than those of 2006 and 2010, and the places that burn lean Republican; with one coefficient on partisanship for all three elections, the paper's model counts that change, in the places that burned, as an effect of fire (<a class="id" href="#2020-APSR-1">2020-APSR-1</a>).</p>
+<p>With it accounted for, the paper's average of 5 to 6 points does not hold, and what replaces it depends on the adjustment. For a fire inside the block group (the paper's 6.0 points), election-by-decile terms that let partisanship matter differently in each election give 1.75 to 2.05 (county-clustered s.e. 0.53 to 0.57) on the paper's 61,863 observations and on the 59,059 of block groups present in 2006; adding such terms for density, a second adjustment because the places that burn are rural, gives 1.1 to 1.2 (s.e. 0.6). For a fire within 5 km (the paper's 5.5), the two give 2.2 (s.e. 0.9, on the 61,863) and 2.2 to 2.4 (s.e. 0.8). What remains on the paper's own data is positive and small.</p>
+<p>The claim in the title holds in direction on the paper's group models. Tested directly, which the paper does not do, the difference between the most Democratic and most Republican groups it fits (60 to 80 and 20 to 40 percent Democratic) for a fire within 5 km is 4.3 points (county-clustered t 1.5), suggestive, not established. A check written down before it was run, setting fires that had happened against fires still to come within each group, came out as the paper's reading predicts in the two groups where the paper finds a response, and could not separate the readings in the third. Together they support the claim in direction more firmly than the direct test alone; the size of the gap is imprecise (<a class="id" href="#2020-APSR-4">2020-APSR-4</a>).</p>
+<p>The paper's conclusion that the effect does not come through turnout is open: its sentence on turnout reports a fall of about one point, where the model it cites estimates a rise about as large as the effect on support at 5 to 15 km (<a class="id" href="#2020-APSR-3">2020-APSR-3</a>).</p>
+<p>A fuller analysis, including checks that cut both ways and evidence from rebuilt and later data, is on a companion page: <a href="2020-APSR_learning.html">What the evidence favours</a>. A formal note with my co-author is planned.</p>
+<p>Anyone using the replication data should let partisanship and density matter differently in each election, and use standard errors that allow for the votes of nearby block groups to move together, such as those grouped by county or those that allow for distance between block groups (<a class="id" href="#2020-APSR-6">2020-APSR-6</a>).</p>
+<p>This page has five notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
-<p>I reran the paper's replication code and compared its output with every number in the text: the panel's size, the main effect and its interval, the effect by distance, the placebo test and the number of fires in each year. I then re-estimated the main effect election by election, with standard errors grouped by county, and under comparisons that let areas of different density or partisanship change differently between elections. I measured how closely the outcome follows partisanship in each election. I re-estimated the paper's group results with county-by-election effects, election by election, and with each fire and each county left out, and I tested the difference between Democratic and Republican areas directly. A companion page sets out further analyses that go beyond the paper's files: a check on block groups that had not yet burned, within the pooled model and within the paper's own partisan groups, and new data for the elections from 2012 to 2024: <a href="2020-APSR_learning.html">What the evidence favours</a>.</p>
-<p>Not examined. How the panel was assembled from election and fire records, which the replication files do not cover. Standard errors that account for distance between block groups. The works the paper cites were not read against the sentences that cite them.</p>
+<p>Examined:</p>
+<ul>
+<li>the paper's replication code, rerun, and its output against these numbers in the text and appendix: the panel's size, the main effect and its interval, the variants in footnote 3, the effect by distance, the placebo test, the number of fires in each year, the sensitivity analysis, the effect on turnout and the correlations of Appendix A.8;</li>
+<li>the main effect election by election, and with and without the paper's controls;</li>
+<li>how closely the outcome follows partisanship in each election, the public record of the 2008 measures, and where fire-affected block groups sit by density and partisanship;</li>
+<li>the main effect with election-by-decile terms for partisanship, and for partisanship and density;</li>
+<li>the paper's model with a term for a fire in the next cycle, and the elections the paper's placebo covers;</li>
+<li>the main effect with standard errors grouped by county and allowing for correlation between nearby block groups;</li>
+<li>the effect on turnout and on support at each distance, in the paper's models, and support at each distance with election-by-decile terms or county-by-election effects;</li>
+<li>the paper's group models, the difference between Democratic and Republican areas tested directly, and, within each group, a fire that had happened against a fire still to come, in a check written down before it was run;</li>
+<li>how the panel was built: the votes, the outcome, the partisanship control, precipitation and block-group area rebuilt from the study's own build script and inputs, and the fire measures set against the build's own saved results for each year;</li>
+<li>the paper's models with precipitation summed over the window the article describes;</li>
+<li>the supplement's other tables, figures and descriptive numbers against their printed values: the descriptive figures under Treatment Measurement, Appendix Table 2, the 293 block groups of Appendix A.6, and Figures 6 and 8.</li>
+</ul>
+<p>Not examined:</p>
+<ul>
+<li>the fire perimeters placed against block groups, a step of the build that cannot be rerun because the perimeter shapes are not among the study's surviving inputs;</li>
+<li>Figure 2 against its printed image, which is redrawn in print and so could not be compared by script;</li>
+<li>the works the paper cites, against the sentences that cite them.</li>
+</ul>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
@@ -198,10 +221,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-APSR-1">2020-APSR-1</a></span>
 <span class="sev sev-major">Major</span>
-<h3>Most of the pooled estimate of 5 to 6 points comes from the 2008 election, where the paper's model credits fire with a shift in support that followed partisanship.</h3>
+<h3>Most of the paper's headline estimates, 6.0 points for a fire inside the block group and 5.5 for a fire within 5 km, come from the 2008 election, where the paper's model credits fire with a shift in support that followed partisanship.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How large the average effect of a nearby fire should be read to be. The published estimate is correct for the model the paper specifies. Most of it comes from the 2008 election, and from a control for partisanship that cannot absorb how differently the 2008 measures divided voters. Fitted to 2006 and 2010 alone, the model gives +1.0 (s.e. 0.5) for a fire inside the block group and −0.2 (s.e. 0.7) for a fire within 5 km. When partisanship and density are allowed to matter differently in each election, the estimate falls to about a point for a fire inside the block group and to 2.4 (s.e. 0.8) for a fire within 5 km. Across all the evidence, set out on the companion page, my best estimate of the average is about a point, probably positive and probably under 3. The finding in the paper's title does not depend on this; see <a class="id" href="#2020-APSR-4">2020-APSR-4</a>.</p>
+<p>How large to read the average effect of a nearby fire. Nothing here is miscomputed: the paper's model, run as specified, gives its headline estimates, but its control for partisanship cannot absorb how differently the 2008 measures divided voters. With partisanship allowed to matter differently in each election, a fire inside the block group gives about 2 points and a fire within 5 km 2.2; with density allowed to as well, 1.1 to 1.2 and 2.2 to 2.4.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Abstract</p>
 <blockquote>
@@ -209,56 +232,68 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>In one model that gives each election its own coefficient, a fire inside the block group is worth +10.6 points in 2008, −1.6 in 2006 and −2.8 in 2010. These are not three separate estimates. Each compares a burned block group's vote in that election with the same block group's votes in the other two. So the 2006 and 2010 figures are measured partly against 2008, when fire-prone places ran high, and that pulls them below zero. With 2008 left out altogether, and the model fitted to 2006 and 2010 alone, a fire inside the block group gives +1.0 (county-clustered s.e. 0.5) and a fire within 5 km gives −0.2 (s.e. 0.7).</p>
-<p>The 2008 measures divided voters differently from the measures in the other two years. Support for them rose by 1.4 points for every 10 points of Democratic vote share, against 4.3 in 2006 and 3.7 in 2010. Across block groups, support in 2008 correlates at 0.32 with support in 2006, while support in 2006 and 2010 correlate at 0.93. The most likely reason is the one in <a class="id" href="#2020-APSR-2">2020-APSR-2</a>: major environmental organisations urged a no vote on both 2008 measures. The data show the changed pattern; they do not show what caused it. Large fires burn sparse, Republican-leaning places: 339 of the 418 fire-affected observations are in the least dense fifth of block groups, and 221 of 397 are in the most Republican fifth by 2002 Democratic share. So between 2006 and 2008 the places that burned gained ground on the rest of the state whether or not fire played a part.</p>
-<p>The paper's control for partisanship is Democratic vote share in the Congressional election four years earlier, with one coefficient for all three elections. It cannot absorb a change in how the outcome follows partisanship from one election to the next, and the model counts that change, in the places that burned, as an effect of fire. When election-by-decile terms for Democratic share and for density are added, with the deciles fixed at 2006, the estimate falls from 5.9 to 1.1 (county-clustered s.e. 0.6). With the Democratic-share terms alone it is 1.8; with the density terms alone it is 2.9. With election-by-decile terms for both, taken in each election rather than fixed at 2006, the fire-inside estimate is 1.2 (s.e. 0.6) and the within-5-km estimate is 2.4 (s.e. 0.8). The companion page shows that the paper's model gives block groups that had not yet burned the same 2008 jump as block groups that had, and that the Congressional share is exactly 0 or 1 for a share of observations where a seat was uncontested.</p>
-<p>The paper's sensitivity analysis asks how strong an omitted variable would have to be to remove the estimate. The answer is one that explains about 6 percent of the remaining variation in both fire exposure and the vote. The paper judges a variable of that strength unlikely by comparison with precipitation and Democratic vote share, which enter its model as levels: in my recomputation, an omitted variable as strong as precipitation over the two prior years would remove 38 percent of the estimate, one as strong as the deviation in precipitation 17 percent, and one ten times as strong as Democratic vote share 5 percent. Measured the same way, the election-by-partisanship terms are stronger. An omitted variable as strongly related to fire exposure and to the vote as they are would be enough to remove the whole estimate, and one as strong as the election-by-density terms would remove 84 percent of it. A sensitivity analysis cannot show that such a variable exists, and it does not show that the estimate is wrong. What this shows is narrower: an omitted variable of the strength needed is plausible in this setting, because variables of that strength are in the data. Whether those particular variables do confound the estimate is a separate question, answered directly in the paragraph above: when they are added to the model, the estimate falls to 1.1.</p>
+<p>In one model that gives each election its own coefficient, a fire inside the block group is worth +10.6 points in 2008, −1.6 in 2006 and −2.8 in 2010. These are not three separate estimates. Each compares a burned block group's vote in that election with the same block group's votes in the other two. With 2008 left out, a fire inside the block group gives +1.0 (county-clustered s.e. 0.5) and a fire within 5 km gives −0.2 (s.e. 0.7).</p>
+<p>The 2008 measures divided voters differently from the measures in the other two years. Support for them rose by 1.4 points for every 10 points of Democratic vote share, against 4.3 in 2006 and 3.7 in 2010. A possible reason is on the public record. The paper describes its four ballot measures as &quot;all the measures that clearly reflect support for costly climate-related policies&quot; (Methods, Measure of Environmental Support). In a joint statement of 16 October 2008, the Natural Resources Defense Council, the California League of Conservation Voters, the Union of Concerned Scientists and the Sierra Club urged voters to vote no on Propositions 7 and 10. Neither the paper nor its Appendix A.1, which describes the opposition to each measure in terms of cost, considers this statement; I did not know of it when the paper was written. So a yes vote on the two measures was, as the paper codes it, a vote for costly climate-related policies, and also a vote against the position major environmental organisations took that year. The data show the changed pattern; they do not show what caused it. Large fires burn sparse, Republican-leaning places: 339 of the 418 fire-affected observations are in the least dense fifth of block groups, and 221 of 397 are in the most Republican fifth by 2002 Democratic share. So between 2006 and 2008 Republican-leaning places as a whole gained ground on the rest of the state, and most places that burned are among them.</p>
+<p>The paper's control for partisanship is Democratic vote share in the block group's previous Congressional election, two years earlier for nearly all block groups (<a class="id" href="#2020-APSR-5">2020-APSR-5</a>), with one coefficient for all three elections. The paper also allows &quot;an arbitrary intercept shift&quot; in support between measures. Neither can absorb a change in how the outcome follows partisanship from one election to the next, so the model counts that change, in the places that burned, as an effect of fire. With election-by-decile terms that let partisanship matter differently in each election, a fire inside the block group gives 2.05 points (county-clustered s.e. 0.55) on the paper's 61,863 observations and a fire within 5 km 2.2 (s.e. 0.9); on the 59,059 observations of block groups present in 2006, where the paper's model gives 5.9, a fire inside gives 1.75 (s.e. 0.57) with the deciles fixed at 2006. Density is a second adjustment: the places that burn are rural, so a change in how support follows density would be credited to fire in the same way; the evidence on whether it changed in 2008 is on the companion page. With density terms as well, a fire inside gives 1.2 (s.e. 0.6) on the 61,863 and 1.1 (s.e. 0.6) on the 59,059, and a fire within 5 km 2.4 (s.e. 0.8) and 2.2 (s.e. 0.8). These terms assume that block groups in the same tenth of partisanship and density would have moved alike without a fire.</p>
+<p>One check on the paper's file bears the other way. Added to the paper's model, a term for a fire inside the block group in the next cycle, which had not happened when the vote was held, is −0.1 (county-clustered s.e. 1.1), so places about to burn show no steady drift; it pools the three elections into one term, so it bears little on a shift confined to 2008. On the paper's own data, then, the average of 5 to 6 points does not hold, and what remains is positive and small, in the range above.</p>
+<p>The decline with distance in the abstract depends on the adjustment: with election-by-decile terms for partisanship and density, a fire 0 to 5, 5 to 10, 10 to 15 and 15 to 20 km away is worth 2.4, 2.1, 2.6 and 1.2 points against block groups 35 to 40 km away, no decline within 15 km; with county-by-election effects in their place, 3.1, 1.4, 1.0 and 0.0, a decline.</p>
+<p>The paper's placebo, support for housing bonds, covers the 2002 and 2006 elections (Appendix A.7), so it could not have shown a shift confined to 2008. Its sensitivity analysis judged a confounder strong enough to remove the estimate unlikely, by comparison with precipitation and Democratic vote share, and for those variables the judgement stands. A variable as strongly related to fire exposure and to the vote as the election-by-partisanship terms would remove the whole estimate: those terms account for 33 percent of the remaining variation in the vote and 1.3 percent of that in fire exposure, against 19 and 0.3 percent for the stronger precipitation term.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
-<p>An expanded analysis of the three questions the paper raises, the average effect, a small average effect, and the difference between partisan areas, with each piece of evidence weighed by its design: <a href="2020-APSR_learning.html">What the evidence favours</a>.</p>
-</div>
-</article>
-<article class="entry" id="2020-APSR-2">
-<header>
-<span class="id"><a href="#2020-APSR-2">2020-APSR-2</a></span>
-<span class="sev sev-moderate">Moderate</span>
-<h3>The two 2008 ballot measures that the paper codes as pro-environment were opposed by major environmental organisations.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>How to read the 2008 vote, from which most of the pooled effect comes. A yes vote on Propositions 7 and 10 was a vote for costly spending on alternative energy, as the paper codes it, and also a vote against the position major environmental organisations took that year; the data cannot say which of these the 2008 vote reflects in fire-affected areas. A third costly measure on the same ballot, Proposition 1A, a bond for high-speed rail, might help separate the two; that analysis has not been run, and whether environmental organisations supported that measure has not been checked against the public record.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Data</p>
-<blockquote>
-<p>We create a single measure of pro-environment voting behavior for 2008 by averaging support for Proposition 10 and Proposition 7.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>In a joint statement of 16 October 2008, the Natural Resources Defense Council, the California League of Conservation Voters, the Union of Concerned Scientists and the Sierra Club urged voters to vote no on Propositions 7 and 10. The paper does not mention this.</p>
-<p>As <a class="id" href="#2020-APSR-1">2020-APSR-1</a> shows, most of the pooled effect of 5 to 6 points comes from the 2008 election.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
+<p>A formal note with my co-author, reporting this confounder and the adjusted estimates, is planned. Further checks on the paper's file, including those that favour it, are on the companion page: <a href="2020-APSR_learning.html">What the evidence favours</a>.</p>
 </div>
 </article>
 <article class="entry" id="2020-APSR-3">
 <header>
 <span class="id"><a href="#2020-APSR-3">2020-APSR-3</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>The main text says wildfires within 15 kilometres reduce turnout by about one point. The appendix it cites, and the replication code, show turnout rising.</h3>
+<span class="sev sev-moderate">Moderate</span>
+<h3>The main text says wildfires within 15 kilometres reduce turnout by about one point. The appendix it cites, and the replication code, estimate turnout about three points higher.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>One sentence of the Discussion, on turnout. The model the sentence cites, which is the one in the replication code, estimates turnout about 3 points higher near a fire, not about one point lower, and neither estimate is precise. The conclusion the sentence supports stands: under either estimate, a change in turnout is too small to account for the effect on the vote.</p>
+<p>One sentence of the Conclusion, on turnout, and the conclusion it supports: that the effect is not through a change in turnout. The model the sentence cites estimates turnout higher near fires, not about one point lower, and at 5 to 15 km about as much higher as support, so that conclusion is open.</p>
 </div>
-<div class="part"><p class="lab">As printed · Discussion</p>
+<div class="part"><p class="lab">As printed · Conclusion</p>
 <blockquote>
 <p>Appendix A.9 shows the estimated effect of wildfire on voter turnout at varying distances. Wildfires within 15 kilometers appear to reduce turnout, but only by approximately 1 percentage point.</p>
 </blockquote>
 </div>
 <div class="part"><p class="lab">The problem</p>
-<p>The model in Appendix A.9, which is the one in the replication code, estimates that turnout is about 3 points higher near a fire. A different model, with a fire inside the block group as the measure of exposure in place of distance bands and with Democratic vote share as a control, gives a decrease of 1.5 points. That may be where the sentence's figure comes from, but that model is not the one the sentence cites and is not in the replication code. Neither estimate is precise.</p>
+<p>The model in Appendix A.9, which is the one in the replication code, estimates turnout 2.7, 3.0 and 2.6 points higher at 0 to 5, 5 to 10 and 10 to 15 km, against block groups 35 to 40 km away. The appendix itself reports an increase of approximately 3 points, and allows that the effect may come partly through a change in who votes. It also says that the effect on support exceeds the effect on turnout several-fold at each distance. The paper's support estimates at 5 to 10 and 10 to 15 km are 3.1 and 2.4 points (county-clustered s.e. 1.2 and 1.1), against turnout estimates there of 3.0 and 2.6 (s.e. 2.2 and 2.0). A different model gives a decrease of 1.5 points. It has a fire inside the block group as the measure of exposure in place of distance bands, and Democratic vote share as a control. That may be where the sentence's figure comes from, but that model is not the one the sentence cites and is not in the replication code.</p>
+<p>Whether turnout in fact rose near fires is not settled. With the paper's standard errors, grouped by block group, the rise in the appendix's model is far from zero (t 11.7, 14.5 and 13.2 for the three bands), and so is the fall in the other model (t −3.1). Grouped by county, none of the four can be told apart from zero (t 1.5, 1.3, 1.3 and −1.4).</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None yet.</p>
+</div>
+</article>
+<article class="entry" id="2020-APSR-5">
+<header>
+<span class="id"><a href="#2020-APSR-5">2020-APSR-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Six small items: a statement that the controls do not change the estimates, which holds for one headline estimate and not the other; one sensitivity figure; two of the paper's controls described differently from how they are computed; one descriptive figure computed on fires of every size; and one share that cannot be produced from the files. None changes a conclusion.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>Nothing a reader would conclude differently. One item touches the data: computed as the article describes it, the precipitation control moves the paper's fire-inside estimate from 6.0 to 5.6 points and its within-5-km estimate from 5.5 to 6.1.</p>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p><em>Statements about the estimates.</em></p>
+<ul>
+<li>The controls. The Introduction says that observed covariates such as rainfall and Democratic vote share &quot;have no effect on our estimates&quot;, and the Results say that including Democratic vote share and the two precipitation measures &quot;did not appreciably alter the estimates&quot;. On the same observations, for a fire within 5 km that holds: 5.4 points (county-clustered s.e. 2.2) with no controls and 5.5 with all three. For a fire inside the block group it does not: 3.6 (s.e. 1.4) with no controls, 6.1 with the two precipitation terms alone and 6.0 with all three. Both estimates are positive and well above zero with or without the controls, so the conclusion does not change.</li>
+<li>A sensitivity figure. The Results say that confounding as strong as either precipitation term would bring the estimate down to approximately 5 points. The paper's own code gives 5.0 for the deviation in precipitation and 3.8 for precipitation over the two prior years, so the sentence fits the first and not the second.</li>
+</ul>
+<p><em>How two controls are described.</em></p>
+<ul>
+<li>Precipitation over the two prior years. The article sums precipitation &quot;over the two years leading up to the election&quot;, and footnote 2 takes the deviation from the rainfall &quot;in the prior two years&quot;. The code sums January of the year before the election through December of the election year, so the total includes November and December after election day; on average across block groups those two months are 5 percent of the total in 2006, 21 percent in 2008 and 27 percent in 2010. With both terms computed over the 24 months before election day, on the paper's 61,863 observations, Model 1 gives 5.6 points for a fire inside the block group (county-clustered s.e. 1.31), against 6.0 as coded (1.45), and the distance model 6.1 for a fire within 5 km (s.e. 1.47), against 5.5 (1.73).</li>
+<li>The lag of the partisanship control. The note to Figure 1 describes the control as Democratic vote share &quot;in Congressional elections four years prior&quot;, and Appendix A.3 says the share is lagged &quot;by two elections&quot;. The code takes each block group's previous election in the panel: two years earlier for 60,540 of the 62,436 block-group elections with an outcome, four years earlier for 1,406 and six years earlier for 9; 481 have none. Either lag falls before the two years in which fires are counted.</li>
+</ul>
+<p><em>Two descriptive figures under Treatment Measurement.</em></p>
+<ul>
+<li>The density of burned block groups. Treatment Measurement says that block groups with wildfires, defined there as fires of at least 5,000 acres, have &quot;only one-eighth the population density&quot; of those without (t = 83). That figure comes from fires of any size: on the paper's 61,863 observations the ratio is one to 8.4 (t 83.3) for a fire of any size inside the block group, and one to 6.7 (t 58.8) for a fire of over 5,000 acres. The next sentence, mean Democratic vote share of 42 against 63 percent (t = 23), reproduces with fires of over 5,000 acres.</li>
+<li>The share of burned area. Treatment Measurement says the 5,000-acre threshold &quot;covers 94% of the state's total burned area over this period&quot;. In the fire records the study used, fires of over 5,000 acres are 86.6 percent of California's burned area for 2001 to 2010, and between 83.1 and 88.4 percent for the other periods compared. The same sentence says the threshold was chosen after examining separate satellite data, which are not among the files, so the printed share cannot be produced from them.</li>
+</ul>
+<p>The rest of what the panel and supplement show matches the files. The fire measures cannot be recomputed from the perimeters, which are not among the study's surviving inputs; the build's own saved results for each year match the file. In them a fire is &quot;inside&quot; a block group when its perimeter overlaps or touches it, and &quot;within 5 km&quot; includes those block groups.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
 </div>
 </article>
 
@@ -268,21 +303,48 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2020-APSR-4">2020-APSR-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The title claim holds. Republican-leaning areas show no response to a nearby fire; mixed and Democratic-leaning areas show a response of a few points in the paper's data.</h3>
+<h3>The title claim holds in direction on the paper's own data. Tested directly, the gap between Democratic and Republican areas is imprecise; a check fixed in advance ties the response in mixed and Democratic areas to fires that had happened.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How firmly to hold the paper's title claim, and how large to read the effect in Democratic-leaning areas. That Republican-leaning areas show about zero response in the primary analyses can be held firmly. The response in mixed and Democratic-leaning areas is supported in the paper's own data and by a check written in advance, in two of the three groups; its size is uncertain, and it is smaller in later data. The paper's group analysis fits each partisan group separately, with its own election effects, so it removes most of the problem that affects the pooled estimate in <a class="id" href="#2020-APSR-1">2020-APSR-1</a>: the difference in the 2008 swing between groups. Differences within a group remain, and the not-yet-burned check on the companion page shows they can reach about 2 points. The size of the effect in the most Democratic areas should be held loosely: it ranges from about 0 to about 6 points depending on the measure of exposure, the adjustment and which counties are included, and most estimates other than the within-5-km one are under 2.</p>
+<p>How to read the title claim. The paper describes its own group estimates accurately, and nothing printed is wrong. This note carries an extension: two analyses of the paper's file, designed for this audit, one weakening the claim and one strengthening it. Together they leave it holding in direction, with the size of the gap imprecise.</p>
 </div>
-<div class="part"><p class="lab">The paper says · Abstract</p>
+<div class="part"><p class="lab">The paper says · Title, Abstract and Results</p>
+<blockquote>
+<p>Wildfire Exposure Increases Pro-Environment Voting within Democratic but Not Republican Areas</p>
+</blockquote>
 <blockquote>
 <p>This effect is concentrated in Democratic-voting areas, and it is nearly zero in Republican-dominated areas.</p>
 </blockquote>
+<blockquote>
+<p>The effect of wildfire is heavily concentrated in the most Democratic group and near zero in the most Republican group, with the less extreme areas falling in between.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>In the paper's group models, a fire within 5 km changes support by −0.7 points (county-clustered s.e. 1.1) in block groups 20 to 40 percent Democratic, +2.6 (s.e. 1.0) in those 40 to 60 percent Democratic, and +5.1 (s.e. 2.5) in those 60 to 80 percent Democratic. With county-by-election effects, so that each block group is compared only with others in its county at the same election, the three estimates are −1.1, +1.9 and +5.5. With election-by-density terms added as well, they are −1.2, +2.1 and +5.4.</p>
-<p>The ordering appears in each election. In one model per group that gives each election its own coefficient, a fire within 5 km is worth 0.0, −1.0 and −0.8 in 2006, 2008 and 2010 in the 20 to 40 percent group; +5.8, +2.5 and +1.4 in the 40 to 60 percent group; and +3.9, +7.3 and +2.4 in the 60 to 80 percent group, with county-clustered t statistics of 2.0, 2.1 and 1.5. These are not separate estimates: each compares a block group's vote with its own votes in the other two elections.</p>
-<p>Tested directly, in models where every term is allowed to differ by group, the difference between the 60 to 80 and the 20 to 40 percent groups at 0 to 5 km is between 3.7 and 5.2 points, depending on how block groups are assigned to groups, with county-clustered t statistics between 1.4 and 1.8. That contrast is in the paper's direction and suggestive by itself. The claim rests on the pattern across groups, specifications and elections, and on a check of the group estimates against block groups that had not yet burned, on the companion page, which came out as the paper's reading predicts in the 40 to 60 and 60 to 80 percent groups and could not separate the readings in the 20 to 40 percent group.</p>
-<p>The size in the most Democratic group is less certain than the direction. With a fire inside the block group as the measure, rather than a fire within 5 km, the estimate in that group is 1.9 (s.e. 1.4), and with election-by-density terms it falls to between 0.1 and 1.1. With one county left out at a time, the within-5-km estimate ranges from 2.65 to 6.35; 262 of the group's near-fire observations are in Los Angeles County.</p>
+<p>The paper's group models fit each group with its own election effects, so the 2008 shift that differed between partisan groups does not carry into them as it does into the pooled estimate (<a class="id" href="#2020-APSR-1">2020-APSR-1</a>). For a fire within 5 km they give −0.7 points (county-clustered s.e. 1.1), +2.6 (s.e. 1.0) and +5.1 (s.e. 2.5) in block groups 20 to 40, 40 to 60 and 60 to 80 percent Democratic, and −0.5, +3.1 and +4.8 with election-by-density terms inside each group.</p>
+<p>What weakens the claim. The paper does not test the difference between groups. Tested directly, in a model where every term may differ by group, the difference between the 60 to 80 and the 20 to 40 percent groups, the most Democratic and most Republican the paper fits and the two its Results contrast, is 4.3 points for a fire within 5 km. With standard errors grouped by county, which allow neighbouring block groups to vote alike, its t is 1.5: suggestive, not established.</p>
+<p>What strengthens it. A check designed for this audit, its predictions and reading rule written down before it was run, adds to each group model a term for a fire within 5 km in the next cycle, which had not happened when the vote was held. A fire before the vote against one not yet burned gives +5.61 (s.e. 2.39) against +0.61 (s.e. 1.73) in the 60 to 80 percent group, a difference of +5.00 (s.e. 2.21), and +2.50 (s.e. 1.12) against −0.11 (s.e. 0.94) in the 40 to 60 percent group, a difference of +2.61 (s.e. 0.88); by the rule, the check separates the readings in both, and the result is what the paper's reading predicted. In the 20 to 40 percent group it gives +0.02 (s.e. 1.00), as the title says, against +2.14 (s.e. 0.81), which neither reading predicted; the rule finds the check unable to separate the readings there, and a term that should be zero reaching that size is a reason to hold the other two groups' estimates loosely.</p>
+<p>Taken together, the paper's own data support the claim in direction more firmly than the direct test alone: in mixed and Democratic-leaning areas the response is tied to fires that had happened, not to places about to burn, and in Republican-leaning areas it is about zero; how much larger it is in Democratic areas is imprecise. The rest, including the size of the response in the most Democratic group, is on the companion page: <a href="2020-APSR_learning.html">What the evidence favours</a>.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2020-APSR-6">
+<header>
+<span class="id"><a href="#2020-APSR-6">2020-APSR-6</a></span>
+<span class="sev sev-clarity-note">Clarity note</span>
+<h3>The paper's intervals treat each block group's vote as independent of its neighbours'. On the paper's own data it is not: grouped by county, the standard errors of the two headline estimates are 1.45 and 1.73 points, against 0.53 and 0.22.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>How wide to read the paper's intervals. This is not a misreported number: the paper says it groups its standard errors by block group, and its figures are right for that choice. Grouped by county, the paper's two headline estimates are 4.2 and 3.2 standard errors from zero. What changes is the precision a reader attaches to the estimates, which matters most where they are small, as for turnout (<a class="id" href="#2020-APSR-3">2020-APSR-3</a>) and for the adjusted estimates in <a class="id" href="#2020-APSR-1">2020-APSR-1</a>.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Figure 2, note</p>
+<blockquote>
+<p>Error bars show 95% confidence intervals, using standard errors clustered on block group.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Standard errors grouped by block group treat each block group's vote as moving independently of its neighbours'. Neighbouring block groups are usually exposed to the same fire, so if their votes also move together for other reasons, such errors are too small. Grouped by county, the standard error of the paper's 6.0 points for a fire inside the block group is 1.45, against 0.53 grouped by block group, and that of its 5.5 points for a fire within 5 km is 1.73, against 0.22. Standard errors that allow for correlation between block groups within a fixed distance of each other, at four distances fixed before they were computed, range from 1.24 to 1.58 for a fire inside the block group and from 1.43 to 1.91 for a fire within 5 km.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -293,25 +355,31 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <div class="tw"><table>
 <thead><tr><th>Script</th><th>What it produces</th><th>Used for</th></tr></thead>
 <tbody>
-<tr><td><code>00_original_purled.R</code></td><td>The paper's replication code</td><td></td></tr>
+<tr><td><code>00_original_purled.R</code></td><td>The paper's replication code</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>01_run_original.R</code></td><td>Runs it and logs the output</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>02_compare_key_numbers.R</code></td><td>The paper's headline numbers, recomputed</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>03_inference.R</code></td><td>Standard errors with observations grouped at larger geographic units</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>04_pretrends.R</code></td><td>Whether a fire in the next election cycle predicts the vote in this one</td><td></td></tr>
-<tr><td><code>05_outcomes.R</code></td><td>The effect election by election, and under other codings of the 2008 outcome</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
-<tr><td><code>06_turnout.R</code></td><td>The effect on turnout under each model</td><td><a class="id" href="#2020-APSR-3">2020-APSR-3</a></td></tr>
+<tr><td><code>03_inference.R</code></td><td>Standard errors with observations grouped at larger geographic units</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-6">2020-APSR-6</a></td></tr>
+<tr><td><code>04_pretrends.R</code></td><td>The paper's model with a term for a fire in the next cycle, which had not happened when the vote was held</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>05_outcomes.R</code></td><td>The effect election by election, and under other codings of the 2008 outcome</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>06_turnout.R</code></td><td>The effect on turnout under each model</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-3">2020-APSR-3</a></td></tr>
 <tr><td><code>07_heterogeneity.R</code></td><td>The difference between Democratic and Republican areas, tested directly</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
-<tr><td><code>08_heterogeneity_fix.R</code></td><td>The same test with the groups defined as in the paper</td><td><a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
-<tr><td><code>09_trends.R</code></td><td>The pooled effect when areas of different density or partisanship have their own changes between elections</td><td></td></tr>
-<tr><td><code>10_trends_nonparam.R</code></td><td>The same, without assuming those changes are linear</td><td><a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
-<tr><td><code>11_sensitivity.R</code></td><td>The paper's sensitivity analysis with other benchmarks</td><td><a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
-<tr><td><code>12_swing_far_from_fire.R</code></td><td>Changes between elections in block groups never near a large fire</td><td></td></tr>
-<tr><td><code>13_group_effects_trend_adjusted.R</code></td><td>The effect within Democratic, mixed and Republican areas under the adjusted comparisons</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
-<tr><td><code>15_public_record_2008_measures.py</code></td><td>The 2008 statement by four environmental organisations against Propositions 7 and 10</td><td><a class="id" href="#2020-APSR-2">2020-APSR-2</a></td></tr>
-<tr><td><code>18_fire_by_fire.R</code></td><td>The main estimates with each fire, and each county, left out in turn</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
-<tr><td><code>19_deciles_fixed_at_2006.R</code></td><td>The main estimate against block groups of similar density or partisanship, with the deciles fixed at 2006</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>09_trends.R</code></td><td>The effect by distance in the paper's model and with county-by-election effects, and the pooled effect when areas of different density or partisanship have their own changes between elections</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a>, <a class="id" href="#2020-APSR-3">2020-APSR-3</a></td></tr>
+<tr><td><code>10_trends_nonparam.R</code></td><td>The pooled effect, on each measure of exposure, with election-by-decile terms for partisanship alone and for density and partisanship together</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>11_sensitivity.R</code></td><td>The paper's sensitivity analysis with other benchmarks</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>13_group_effects_trend_adjusted.R</code></td><td>The effect within Democratic, mixed and Republican areas under the paper's group models and under adjusted comparisons</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
+<tr><td><code>14_fire_counts_all_years.R</code></td><td>The number of block groups with a fire in each election cycle</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>15_public_record_2008_measures.py</code></td><td>The 2008 statement by four environmental organisations against Propositions 7 and 10</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>19_deciles_fixed_at_2006.R</code></td><td>The main estimate against block groups of similar density or partisanship, with the deciles fixed at 2006</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
 <tr><td><code>20_outcome_and_partisanship.R</code></td><td>How closely the outcome in each election follows Democratic vote share</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
-<tr><td><code>prep.R</code></td><td>Builds the panel the other scripts use</td><td></td></tr>
+<tr><td><code>21_controls_and_benchmarks.R</code></td><td>The main estimates with and without the paper's controls, and the paper's sensitivity benchmarks computed by its own code</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>22_placebo_window.R</code></td><td>The elections the paper's housing-bond placebo covers</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a></td></tr>
+<tr><td><code>23_build_votes.R</code></td><td>The votes, the outcome and the partisanship control rebuilt from the study's own build script and inputs, against the replication file</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>24_build_fires.R</code></td><td>The fire measures against the build's own saved results for each year</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>25_build_precip_area.R</code></td><td>Precipitation and block-group area rebuilt from the study's own build script and inputs, against the replication file</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>27_supplement_items.R</code></td><td>The descriptive numbers under Treatment Measurement, Appendix Table 2, the 293 block groups of Appendix A.6 and Figures 2, 6 and 8, against their printed values</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>28_conley_se.R</code></td><td>The main and adjusted estimates with standard errors grouped by county and allowing for correlation between nearby block groups, at four distances fixed in advance</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-1">2020-APSR-1</a>, <a class="id" href="#2020-APSR-6">2020-APSR-6</a></td></tr>
+<tr><td><code>29_precip_window.R</code></td><td>The paper's models with precipitation summed over the two years before election day, as the article defines it</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-5">2020-APSR-5</a></td></tr>
+<tr><td><code>30_group_not_yet_burned.R</code></td><td>A check written down before it was run, inside each of the paper's partisan groups, of a fire that had happened against a fire in the next cycle, which had not happened when the vote was held</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2020-APSR-4">2020-APSR-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
