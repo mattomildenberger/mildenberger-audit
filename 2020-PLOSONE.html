@@ -207,7 +207,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the counts from earlier stages of recruitment, from 6,428 eligible applicants to 499 complete responses, which need the study's own list of sampled applicants;</li>
 <li>the matching of applicants to donation records, which was done by name.</li>
 </ul>
-<p>None of the four can be produced from the replication files. That is a status of its own, not a finding against them; they are taken here as printed.</p>
+<p>None of the four can be produced from the replication files. That is not a finding against them; they are taken here as printed.</p>
 <p>Not examined for other reasons:</p>
 <ul>
 <li>the share registered to vote, which the Discussion reports and which has no variable in the files;</li>
@@ -346,7 +346,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <h3>The replication script posted with the paper does not run as posted, and missing answers in the posted survey file are filled in with averages.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the misprints in <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a> and the rank statistics of the supplement's Table 10. Those depend on the order of the rows in the data file, so a run gives values close to the printed ones but not equal to them; each printed value lies inside the range over 200 random orders of the rows, and the P values, printed and reproduced, are all above 0.95.</p>
+<p>Nothing in the results. With these points fixed, the script runs to the end, and its results match the paper apart from the misprints in <a class="id" href="#2020-PLOSONE-2">2020-PLOSONE-2</a> and the rank statistics of the supplement's Table 10. Those depend on the order of the rows in the data file, so a run gives values close to the printed ones but not equal to them; every printed value lies within the range that reordering the rows produces, and every P value, printed or reproduced, is above 0.95.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <p>The script does not load two packages whose functions it uses. It uses a list of table labels that is defined only inside a block of code that is switched off. It calls a function that is not defined anywhere in the replication files; the call repeats a randomization test that the line before has already run. One line relies on a feature of a package that has since changed, and one supplementary table fails to print under current software after its estimates are computed. The two data files are posted with a file extension for R Markdown documents, but they are R data files. The axis label the posted script draws for the supplement's Figure 2 has the scale reversed; the published figure's label is correct.</p>
