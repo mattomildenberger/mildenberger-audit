@@ -1,4 +1,4 @@
-"GeoType","GEOID","name","measure","description","posted","corrected","difference","corrected_dk_not_supporting","corrected_dk_left_out"
+"GeoType","GEOID","name","measure","description","posted","corrected","difference","corrected_published_base","corrected_dk_left_out"
 "National","National","Canada, ten provinces","happening","There is solid evidence the Earth is getting warmer",78.609,78.8,0.191,,
 "Province","48","Alberta","happening","There is solid evidence the Earth is getting warmer",66.952,66.784,-0.168,,
 "Province","59","British Columbia","happening","There is solid evidence the Earth is getting warmer",82.135,82.084,-0.051,,
@@ -65,17 +65,17 @@
 "Province","11","Prince Edward Island","realhumanOppose","Every other answer, including don't know (100 minus realhuman)",58.867,58.736,-0.131,,
 "Province","24","Quebec","realhumanOppose","Every other answer, including don't know (100 minus realhuman)",47.438,46.895,-0.543,,
 "Province","47","Saskatchewan","realhumanOppose","Every other answer, including don't know (100 minus realhuman)",67.072,67.441,0.369,,
-"National","National","Canada, ten provinces","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",65.93,66.066,0.136,62.519,69.995
-"Province","48","Alberta","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",62.2,61.876,-0.324,61.11,65.513
-"Province","59","British Columbia","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",62.843,62.305,-0.538,59.782,66.576
-"Province","46","Manitoba","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",65.012,64.975,-0.037,61.304,69.097
-"Province","13","New Brunswick","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",66.62,67.07,0.45,62.988,71.118
-"Province","10","Newfoundland","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",62.124,61.616,-0.508,59.324,64.365
-"Province","12","Nova Scotia","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",66.719,66.676,-0.043,62.609,70.318
-"Province","35","Ontario","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",65.768,65.636,-0.132,61.737,69.664
-"Province","11","Prince Edward Island","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",70.404,70.8,0.396,65.775,74.477
-"Province","24","Quebec","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",70.964,71.38,0.416,66.457,75.187
-"Province","47","Saskatchewan","captradebin","Support cap and trade (published base for don't-know answers; see the two extra columns)",62.775,62.663,-0.112,60.706,66.409
+"National","National","Canada, ten provinces","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",65.93,62.519,-3.411,66.066,69.995
+"Province","48","Alberta","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",62.2,61.11,-1.09,61.876,65.513
+"Province","59","British Columbia","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",62.843,59.782,-3.061,62.305,66.576
+"Province","46","Manitoba","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",65.012,61.304,-3.708,64.975,69.097
+"Province","13","New Brunswick","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",66.62,62.988,-3.632,67.07,71.118
+"Province","10","Newfoundland","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",62.124,59.324,-2.8,61.616,64.365
+"Province","12","Nova Scotia","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",66.719,62.609,-4.11,66.676,70.318
+"Province","35","Ontario","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",65.768,61.737,-4.031,65.636,69.664
+"Province","11","Prince Edward Island","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",70.404,65.775,-4.629,70.8,74.477
+"Province","24","Quebec","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",70.964,66.457,-4.507,71.38,75.187
+"Province","47","Saskatchewan","captradebin","Support cap and trade (don't-know answers counted as not supporting, as for every other measure; the posted value is on a different base: see the two extra columns)",62.775,60.706,-2.069,62.663,66.409
 "National","National","Canada, ten provinces","captradebinOppose","Oppose cap and trade",26.926,26.736,-0.19,,
 "Province","48","Alberta","captradebinOppose","Oppose cap and trade",31.79,32.066,0.276,,
 "Province","59","British Columbia","captradebinOppose","Oppose cap and trade",29.466,29.973,0.507,,
