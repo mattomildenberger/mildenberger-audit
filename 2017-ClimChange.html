@@ -176,35 +176,38 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ol>
 <li><a href="#summary">Summary</a></li>
 <li><a href="#what-was-examined">What was examined</a></li>
-<li><a href="#corrections">Corrections</a> (3)</li>
+<li><a href="#corrections">Corrections</a> (5)</li>
 <li><a href="#reproduce">Reproduce this page</a></li>
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper combines eight years of national climate opinion surveys with voter-file counts of Republicans and Democrats by age, sex, race and place, and uses multilevel regression and poststratification to estimate the opinions of each party's members in every state and congressional district. It finds wide variation among Republicans: a plurality in every state think global warming is happening, none think it is mostly human-caused, and majorities support regulating carbon dioxide everywhere but Wyoming. Democrats hold high levels of belief and support everywhere, with less variation on some policies. An erratum of December 2017 corrected the Democratic estimates, which had been built with Republican counts in the 32 states with party registration, and replaced Figs. 2, 3 and 4.</p>
-<p>The results stand. The state-level statements, the totals of Table 1 across all 435 districts, and the spread of district estimates given in the paper and in the erratum agree with the saved estimates. The erratum's account of the error, and its statements about how far the Democratic estimates moved, agree with the saved estimates before and after the fix. Three things do not hold as printed. One sentence says Republicans in every Democratic-held district think global warming will harm the United States; at most 28 of the 194 do (<a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>). The national Republican averages in the text and map legends, 53 percent for belief that global warming is happening and 61 percent for regulating carbon dioxide, are higher than any average of the published estimates, which is 50.8 and 58.6 weighted by party members (<a class="id" href="#2017-ClimChange-2">2017-ClimChange-2</a>). And the erratum did not replace Fig. 5, whose Democratic panel still shows the uncorrected estimates (<a class="id" href="#2017-ClimChange-3">2017-ClimChange-3</a>). None of these changes a finding about variation within either party.</p>
-<p>For anyone using the data: the &quot;National&quot; row of the released estimates is the unweighted mean of the 50 state estimates. Weighted by the number of party members in each state it differs by up to one point.</p>
-<p>This page has 3 notes.</p>
+<p>The results stand. Refitted from the 2017 code, the models reproduce every saved estimate, for both parties, before and after the correction, for states and districts, to within 0.1 point. The state-level statements, every cell of Table 1 split by the party holding each seat, the count of 50 districts, the spread of district estimates and the article's Fig. 3 agree with the published estimates. The erratum's account of the error agrees with the voter-file counts the models used: before the correction, the Democratic counts were the Republican counts in exactly the 32 registration states. Its statements about how far the Democratic estimates moved agree with the saved estimates.</p>
+<p>Five things do not hold as printed. One sentence says Republicans in every Democratic-held district think global warming will harm the United States; they do in 28 of the 194 (<a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>). Another counts 11 further Republican-held districts where Republicans are within 5 points of evenly split on whether global warming is human-caused; there are none (<a class="id" href="#2017-ClimChange-5">2017-ClimChange-5</a>). The national Republican averages in the text and map legends, 53 percent for belief that global warming is happening and 61 percent for regulating carbon dioxide, are higher than any average of the published estimates, which is 50.8 and 58.6 weighted by party members (<a class="id" href="#2017-ClimChange-2">2017-ClimChange-2</a>). The Republican panel of the erratum's Fig. 3 lies about 5 points below the published Republican estimates, which the correction did not change (<a class="id" href="#2017-ClimChange-4">2017-ClimChange-4</a>). And the erratum did not replace Fig. 5, whose Democratic panel still shows the uncorrected estimates (<a class="id" href="#2017-ClimChange-3">2017-ClimChange-3</a>). None of these changes a finding about variation within either party.</p>
+<p>The sample sizes in the Methods, 5,696 Republicans and 6,383 Democrats, cannot be produced from the files, and no other printed number depends on them. In the 32 registration states the models use respondents registered with each party, about 2,400 to 3,100 Republicans and 2,600 to 3,300 Democrats depending on the question; in the other 18 states the estimates average two models of respondents classed by a modelled partisanship score, calibrated against the registration-based estimates.</p>
+<p>That the estimates reproduce does not show they are accurate, and the evidence of accuracy is narrow. The internal cross-validation covers Republican estimates for two questions, in two large states and a set of districts; there the model's errors, under 2 points by state and under 5 by district, were below those of simple subgroup means in every comparison. The external comparison with the Cooperative Congressional Election Study covers Republican support for regulating carbon dioxide in 14 states; its figure gives r = .78, as its drawn points do, but it cannot be rebuilt from the survey files on hand, which give .74 from 11 states. No external check of the district or Democratic estimates is on hand. The saved margins of error average about 10 points for Republican state estimates and 11 for district ones, and, before the correction, about 6.6 for Democrats at both levels. The paper itself advises caution about single districts.</p>
+<p>For anyone using the data: the &quot;National&quot; row of the released estimates is the unweighted mean of the 50 state estimates. Weighted by the number of party members in each state it differs by up to one point. The district estimates are for the boundaries of the 113th Congress. Florida, North Carolina and Virginia were redrawn for the 115th Congress, so there they describe the earlier districts; pairing the old districts with the new seats differently, Table 1's count of Republican-held districts supporting renewable portfolio standards could be anywhere from 107 to 116 rather than 111. The voter-file counts behind the estimates equal the cross-tabulations they were built from; nationally they are within 3 percent of the active and inactive registrants in the original voter-file delivery, though no state's total equals it exactly.</p>
+<p>This page has 5 notes.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
 <ul>
 <li>every number and statement in the text, Table 1 and the legends of Figs. 1 to 5, against the saved state and district estimates before and after the correction;</li>
-<li>the erratum's own statements;</li>
+<li>the erratum's own statements, and its Fig. 3;</li>
 <li>the completeness of the saved estimates by state and district;</li>
+<li>the models, refitted from the 2017 code for both parties, states and districts, before and after the correction, against every saved table;</li>
+<li>the voter-file counts by area that the models used, against the cross-tabulations they were built from and the original voter-file delivery;</li>
+<li>Table 1 and the counts of 50 and 11 districts in the text, split by the party holding each seat, and the count of 11 against every saved version of the estimates;</li>
+<li>the article's Fig. 3 and the saved margins of error of the state and district estimates;</li>
+<li>the internal cross-validation and the comparison with the Cooperative Congressional Election Study, against the results saved for them and the survey files;</li>
 <li>the national averages, against every saved version of the estimates and against the code that drew the maps;</li>
-<li>the printed party samples, against definitions of party in the survey data and in the model code;</li>
+<li>the printed party samples, against definitions of party in the survey data and in the model code, and against the samples the refitted models use;</li>
 <li>the model code and the code that fixed the Democratic estimates, which were read.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the models themselves, which were not rerun; the estimates were checked against the saved tables only;</li>
-<li>the sample sizes of 5,696 Republicans and 6,383 Democrats, which depend on how respondents were assigned to the two samples;</li>
-<li>the split of Table 1, and of the counts of 50 and 11 districts in the text, by the party holding each seat; the totals across all districts were checked;</li>
-<li>the confidence intervals in Fig. 3, the uncertainty of the district estimates, and the erratum's statement about margins of error;</li>
-<li>the internal cross-validation and the comparison with the Cooperative Congressional Election Study;</li>
-<li>the online supplementary material, with the survey wording and the details of the model;</li>
-<li>the voter-file counts by area that the models used;</li>
+<li>the intervals, which were not regenerated, so the confidence level given for Fig. 3 and the erratum's statement that the corrected values lie within the margins of error of the previous ones are unchecked;</li>
+<li>the online supplementary material, with the survey wording, the details of the model and the validation, of which no copy is on hand;</li>
 <li>the works the paper cites, against the sentences that cite them.</li>
 </ul>
 
@@ -214,7 +217,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2017-ClimChange-1">2017-ClimChange-1</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Republicans in at most 28 of the 194 Democratic-held districts think global warming will harm the United States, not in all of them.</h3>
+<h3>Republicans in 28 of the 194 Democratic-held districts think global warming will harm the United States, not in all of them.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>One example in the Results. The paragraph's point, that Republicans in Democratic-held districts are somewhat more concerned than those in Republican-held ones, holds on the paper's own Table 1: in every row where the two kinds of district differ, the opinion is held by a plurality of Republicans in a larger share of Democratic-held districts. The sentence names the wrong opinion.</p>
@@ -225,7 +228,28 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>Across all 435 districts, more Republicans think global warming will harm the United States than think it will not in 28. Table 1 gives the same total, 0 Republican-held and 28 Democratic-held. So at most 28 of the 194 Democratic-held districts fit the sentence. The opinions held by a plurality of Republicans in enough districts for the sentence to be true are that global warming is happening (all 435 districts), support for funding renewable energy research (435) and support for regulating carbon dioxide (427).</p>
+<p>Across all 435 districts, more Republicans think global warming will harm the United States than think it will not in 28. With the party holding each seat in the 115th Congress, all 28 are Democratic-held, as Table 1 gives. So 28 of the 194 Democratic-held districts fit the sentence. The opinions held by a plurality of Republicans in all 194 Democratic-held districts are that global warming is happening, support for funding renewable energy research and support for regulating carbon dioxide, as Table 1 also shows.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
+<article class="entry" id="2017-ClimChange-5">
+<header>
+<span class="id"><a href="#2017-ClimChange-5">2017-ClimChange-5</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>Apart from the one Republican-held district where more Republicans think global warming is human-caused than not, there are no Republican-held districts, not 11, where that gap is under 5 points.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One example in the Results. The paragraph's point, that Republican opinion varies more than one might expect even where there is no plurality, holds on its other example: in 50 further Republican-held districts, Republican support for and opposition to renewable portfolio standards are within 5 points of each other, as printed. On whether global warming is human-caused, Republicans in Republican-held districts are not close to evenly split: in every such district but one, those who think it is human-caused trail by at least 5 points.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Results</p>
+<blockquote>
+<p>Likewise, in an additional 11 Republican-held congressional districts, the gap between Republican voters who think that global warming is human-caused and not human-caused is less than 5 percentage points.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>With the party holding each seat in the 115th Congress, every cell of Table 1 and the count of 50 reproduce. By the same rule, the count for whether global warming is human-caused is 0. Across all 435 districts it is 7, all of them Democratic-held. In the Republican-held districts nearest to an even split, Republicans who think global warming is human-caused trail by 5 to 9.7 points in the closest 11; at a 10-point threshold the count is 13. No saved version of the Republican estimates gives 11, and neither do the other questions, the Democratic-held seats, the states or the Democratic estimates. The printed 11 cannot be produced.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -254,6 +278,30 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
+<article class="entry" id="2017-ClimChange-4">
+<header>
+<span class="id"><a href="#2017-ClimChange-4">2017-ClimChange-4</a></span>
+<span class="sev sev-minor">Minor</span>
+<h3>The Republican panel of the erratum's Fig. 3 lies on average 5.1 points below the published Republican estimates, which the correction did not change.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>One panel of the erratum. Fig. 3 of the erratum replaces Fig. 3 of the article, and a reader of it would put Republican support for renewable portfolio standards in the 32 registration states about 5 points lower than the published estimates, and as much as 9 points lower in one state. The order of the states is much the same, and the text's statements that draw on the figure, about Florida and about Democrats, hold in either version.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Erratum</p>
+<blockquote>
+<p>The error does not affect the Republican opinion estimates</p>
+</blockquote>
+<blockquote>
+<p>Figures 2, 3, and 4 here replace Figs. 2, 3, and 4, respectively, in the paper.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>The article's Fig. 3 shows the estimates published with it, for both parties, to within about 0.1 point, and the Democratic panel of the erratum's Fig. 3 shows the corrected Democratic estimates to within 0.1 point. The Republican panel of the erratum's Fig. 3 lies below the published Republican estimates in all 32 states, by 5.1 points on average and by 0.2 to 9.0 points; it correlates with them at 0.97. In both versions Florida has the highest Republican support among the states without a portfolio standard. The panel matches no saved version of the Republican or Democratic estimates, for this question or any other, and no setting of the refitted model tried, by survey year, frame or party sample: none comes within 1 point in every state, and the closest differ by 1.2 to 1.6 points at the median. What the panel shows cannot be produced.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 <article class="entry" id="2017-ClimChange-3">
 <header>
 <span class="id"><a href="#2017-ClimChange-3">2017-ClimChange-3</a></span>
@@ -277,12 +325,20 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tbody>
 <tr><td><code>03_printed_vs_saved.R</code></td><td>Every number and statement in the text, Table 1, the figure legends and the erratum, against the saved estimates before and after the correction</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>04_floor.R</code></td><td>Completeness of the saved tables, by state and district</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>05_sample_candidates.R</code></td><td>The printed party samples against 210 definitions of party in the survey data</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>05_sample_candidates.R</code></td><td>The printed party samples against 210 definitions of party in the survey data</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>06_group_counts.R</code></td><td>Respondents in each party sample, from the counts written alongside the 2017 maps</td><td></td></tr>
 <tr><td><code>07_sample_by_registration.R</code></td><td>The printed party samples against definitions that switch between registration and modelled party by state</td><td></td></tr>
 <tr><td><code>08_national_and_legends.R</code></td><td>The national averages in the text and legends against every saved version of the estimates, and how the legends are built</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-2">2017-ClimChange-2</a></td></tr>
-<tr><td><code>09_sample_code_definitions.R</code></td><td>The printed party samples against the three samples the model code defines</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>09_sample_code_definitions.R</code></td><td>The printed party samples against the three samples the model code defines</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>10_erratum_and_text.R</code></td><td>The erratum's own statements, the Democratic panel of Fig. 5, and the sentence on Republicans in Democratic-held districts</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>, <a class="id" href="#2017-ClimChange-3">2017-ClimChange-3</a></td></tr>
+<tr><td><code>11_models.R</code></td><td>The state and district models refitted from the 2017 code, for both parties before and after the correction, against every saved table, and the samples each model uses</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>12_frames_and_voter_file.R</code></td><td>The voter-file counts the models use, against the cross-tabulations they were built from and the original voter-file delivery, and the pre-correction Democratic counts against the Republican ones</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>13_margins.R</code></td><td>The saved margins of error, Fig. 3 of the article and of the erratum against the saved estimates and margins, and the erratum's statement about margins of error</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-4">2017-ClimChange-4</a></td></tr>
+<tr><td><code>13_fig3_vectors.py</code></td><td>Reads the dots and intervals of Fig. 3 from the figure's drawing, for 13_margins.R</td><td></td></tr>
+<tr><td><code>14_validation_cces.R</code></td><td>The internal cross-validation and the comparison with the Cooperative Congressional Election Study, against the results saved for them and the survey files</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>15_supplement_and_samples.R</code></td><td>The online supplementary material, and 120 further definitions of the printed party samples</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>16_table1_by_seat.R</code></td><td>Table 1 and the counts of 50 and 11 districts, split by the party holding each seat in the 115th Congress</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-1">2017-ClimChange-1</a>, <a class="id" href="#2017-ClimChange-5">2017-ClimChange-5</a></td></tr>
+<tr><td><code>17_review.R</code></td><td>The count of 11 districts against every saved version of the estimates, and the Republican panel of the erratum's Fig. 3 against every saved table and other settings of the model</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2017-ClimChange-5">2017-ClimChange-5</a>, <a class="id" href="#2017-ClimChange-4">2017-ClimChange-4</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

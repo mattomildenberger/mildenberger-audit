@@ -1,6 +1,7 @@
-Output of J20_replication.R, run on 7 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
-Run as: Rscript J20_replication.R  (exit status 0). Run again from a different working folder with the script's full path: exit status 0, same output apart from stargazer's date stamps.
+Output of J20_replication.R, run on 20 December 2026 with R 4.5.1 in a folder holding only the script and the posted files.
+Run as: Rscript J20_replication.R.
 Package start-up messages are omitted. The posted script prints no rows of data; everything below is estimates, test statistics, means and counts.
+The rank statistics of the randomization tests (S1 Table 10) depend on the order of rows in the data file, so their last digits can differ from the printed table; every P value stays above 0.95.
 
 ===== Rscript J20_replication.R =====
 -----------------------------------------------------
@@ -172,7 +173,7 @@ Fig2.pdf written
 S1 Table 9: naive balance test
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:40
+% Date and time: Sun, Dec 20, 2026 - 23:30:42
 \begin{table}[!htbp] \centering 
   \caption{Naive Balance Test: Simple Difference-in-Means Between Winners and Non-winners} 
   \label{} 
@@ -276,7 +277,7 @@ Fig4.pdf written
 S1 Table 3: effects on political donations, with covariates
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:40
+% Date and time: Sun, Dec 20, 2026 - 23:30:42
 \begin{table}[!htbp] \centering 
   \caption{} 
   \label{} 
@@ -440,7 +441,7 @@ Table: Donations to Republicans (in USD)
 S1 Table 4: effects on political donations, without covariates
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:40
+% Date and time: Sun, Dec 20, 2026 - 23:30:42
 \begin{table}[!htbp] \centering 
   \caption{} 
   \label{} 
@@ -462,12 +463,12 @@ ri_function_wilcox_raw() is not defined; the result from ri_function_wilcox() ab
 
 S1 Table 10: randomization inference (Wilcoxon rank statistic, two-sided p-value)
                        outcome estimate p_value
-                Amount Donated 526513.5   0.989
-   Amount Donated to Democrats 534439.0   0.957
- Amount Donated to Republicans 511791.5   0.998
+                Amount Donated 526315.5   0.986
+   Amount Donated to Democrats 534021.0   0.966
+ Amount Donated to Republicans 512014.0   0.999
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:49
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{Effect of Being Awarded the NSF Graduate Research Fellowship on Political Donation Amounts: Randomization Inference Results} 
   \label{} 
@@ -476,9 +477,9 @@ S1 Table 10: randomization inference (Wilcoxon rank statistic, two-sided p-value
 \hline \\[-1.8ex] 
 Outcome & Wilcoxon rank statistic & Two-sided p-value \\ 
 \hline \\[-1.8ex] 
-Amount Donated & $526,513.500$ & $0.989$ \\ 
-Amount Donated to Democrats & $534,439$ & $0.957$ \\ 
-Amount Donated to Republicans & $511,791.500$ & $0.998$ \\ 
+Amount Donated & $526,315.500$ & $0.986$ \\ 
+Amount Donated to Democrats & $534,021$ & $0.966$ \\ 
+Amount Donated to Republicans & $512,014$ & $0.999$ \\ 
 \hline \\[-1.8ex] 
 \end{tabular} 
 \end{table} 
@@ -647,7 +648,7 @@ S1_Fig1.pdf written
 S1 Table 7: survey sample by award (IPW)
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:50
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{Summary Statistics of Survey Respondents} 
   \label{} 
@@ -671,7 +672,7 @@ Self-reported Born in the US & 0.891 & 0.888 & -0.003 (0.034) \\
 S1 Table 8: predicting award in the survey sample
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:50
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{Predicting Award Using Respondents' Characteristics} 
   \label{} 
@@ -881,7 +882,7 @@ Fig3.pdf written
 S1 Table: effects on political attitudes and behavior, with covariates
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:50
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{} 
   \label{} 
@@ -1089,7 +1090,7 @@ S1 Table 2: effects on political attitudes and behavior, without covariates
  -0.144240975 0.09198156 0.1176249  4.07667010 408
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:50
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{} 
   \label{} 
@@ -1117,7 +1118,7 @@ Political Ideology (1=Very Con., 5= Very Lib.) & -0.144 (0.092) & $4.077$ & $0.1
 Experiment 1: March for Science support by partisan cue condition
 
 % Table created by stargazer v.5.2.3 by Marek Hlavac, Social Policy Institute. E-mail: marek.hlavac at gmail.com
-% Date and time: Mon, Dec 07, 2026 - 12:37:50
+% Date and time: Sun, Dec 20, 2026 - 23:30:52
 \begin{table}[!htbp] \centering 
   \caption{Experiment 1 Results: March for Science Support as a Function of Exposure to Partisan Cue Conditions} 
   \label{} 
@@ -1252,11 +1253,3 @@ award:condition_rep  0.10712    0.12508  0.8564 3.923e-01  -0.1388   0.3530 404
 
 Multiple R-squared:  0.02421 ,	Adjusted R-squared:  0.01696 
 F-statistic: 3.441 on 3 and 404 DF,  p-value: 0.0169
-
-===== Files written =====
-Figures/Fig1.pdf  (1 pages, 5589 bytes)
-Figures/Fig2.pdf  (1 pages, 5833 bytes)
-Figures/Fig3.pdf  (1 pages, 6921 bytes)
-Figures/Fig4.pdf  (1 pages, 5717 bytes)
-Figures/S1_Fig1.pdf  (1 pages, 6953 bytes)
-Figures/S1_Fig2.pdf  (1 pages, 5406 bytes)

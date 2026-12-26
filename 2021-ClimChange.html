@@ -183,11 +183,11 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </ol>
 </div>
 <h2 id="summary">Summary</h2>
-<p>The paper estimates what the United Kingdom's carbon emissions per person would have been without its 2001 Climate Change Programme, using a synthetic control: a weighted blend of 51 countries without a carbon price whose emissions tracked the UK's from 1990 to 2001. It finds UK emissions per person 9.8 percent below the blend's by 2005, a gap that adds up to 148 Mt of CO2 over 2002 to 2005, and no placebo country with a break as large.</p>
-<p>Nothing substantive in the paper changes. Its conclusion that the programme lowered UK emissions stands: every specification and every leave-one-out run puts UK emissions below the comparison, and the UK ranks first of 51 in the placebo test.</p>
-<p>What changes is the context in which some of its numbers are interpreted. The 9.8 percent is the gap in 2005, the last year of a gap that widened year by year, and it comes from the best-fitting specification; the paper's other per-capita specifications give 4.4 to 7.7 percent (<a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>). An illustration of scale in the Discussion is about four times too large (<a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>).</p>
-<p>For anyone rerunning the code: current software can reach a slightly different optimiser solution for a few specifications, and no conclusion depends on which is used (<a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a>).</p>
-<p>This page lists 3 corrections (3 Minor); 1 clarity note; 1 on the replication materials.</p>
+<p>The paper estimates what the United Kingdom's carbon emissions per person would have been without its 2001 Climate Change Programme, using a synthetic control: a weighted blend of 51 countries without a carbon price whose emissions tracked the UK's from 1990 to 2001. It finds UK emissions per person 9.8 percent below the blend's by 2005, a gap that adds up to 148 Mt of CO2 over 2002 to 2005, and no placebo country with a break as large relative to its fit before 2001.</p>
+<p>Nothing substantive in the paper changes. That the programme lowered UK emissions holds in every specification the paper reports and in every leave-one-out run of the main specification, and the UK ranks first of 51 in the main placebo test (P 0.02).</p>
+<p>The size is held less firmly than the direction. The 9.8 percent is the gap in 2005, the last year of a gap that widened year by year, and it is the paper's preferred estimate: the best-fitting, and the largest, of its five specifications with emissions per person as the outcome. The other four give 4.4 percent with covariates added (P 0.053), 6.8 percent fitted from 1980 (P 0.058), 7.7 percent on a pool of OECD and high-income countries (P 0.030) and 5.3 percent on OECD countries alone (P 0.043). Within the main specification, the original run without the Bahamas gives 5.4 percent, sixth of 51 in the placebo test (P 0.12). Each of these points the same way; what they change is how large a reader should take the effect to be (<a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>). An illustration of scale in the Discussion is about four times too large (<a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>).</p>
+<p>The posted data match the sources the paper names, and the tables and figures reproduce from the posted files. For anyone rerunning the code: current software can reach a slightly different optimiser solution for a few specifications, and no conclusion depends on which is used (<a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a>).</p>
+<p>This page lists 3 corrections (1 Moderate, 2 Minor); 1 clarity note; 1 on the replication materials.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -195,6 +195,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the paper's two analysis scripts, rerun in full on the posted replication files;</li>
 <li>every number in the main text, and the results the supplement prints for each specification;</li>
 <li>the placebo and leave-one-out tests, against the results the original run stored;</li>
+<li>the leave-one-out runs of every specification, and the three specifications the paper's script runs and the paper does not report;</li>
 <li>the figures in the main text and the supplement, against the figures the scripts draw;</li>
 <li>the supplement's tables, including the donor weights;</li>
 <li>the posted data, against the sources the paper names, and the values the paper fills in itself;</li>
@@ -205,11 +206,33 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <ul>
 <li>the paper's argument that its estimate is a lower bound, because some comparison countries had climate commitments of their own; it is stated and not tested;</li>
 <li>the statements in the policy history that rest on books and archives;</li>
+<li>the main text's account of UK climate policy (Section 1.2), and its statement that the UK was the only country in the sample to pass major climate legislation before 2005 (Section 2.1);</li>
 <li>the works the paper cites.</li>
 </ul>
 
 <h2 id="corrections">Corrections</h2>
 <p class="lede">Most serious first. A severity describes the consequence for someone using the paper, whether its claims, its estimates or its data. It is not a judgment about anyone's conduct.</p>
+<article class="entry" id="2021-ClimChange-2">
+<header>
+<span class="id"><a href="#2021-ClimChange-2">2021-ClimChange-2</a></span>
+<span class="sev sev-moderate">Moderate</span>
+<h3>In Figure 3 the UK is not at the edge of the comparison countries: two of the seven have larger gaps, and their lines run off the axis. The paper's formal test is unaffected.</h3>
+</header>
+<div class="part changes"><p class="lab">What changes</p>
+<p>The sentence that places the UK at the edge of the comparison countries in Figure 3. On the gaps the figure plots, the UK is third of eight in 2005. The paper's formal test, on which the UK ranks first of 51, and the estimated effect are unchanged.</p>
+</div>
+<div class="part"><p class="lab">The paper says · Section 3.2</p>
+<blockquote>
+<p>The causal effect of the CCP in the UK lies at the edge of this null distribution.</p>
+</blockquote>
+</div>
+<div class="part"><p class="lab">What the check shows</p>
+<p>Figure 3 draws the UK's gap beside the gaps of seven placebo countries, and its axis stops at −1 t per person. Two of the seven, Israel and New Zealand, end 2005 at −1.62 and −1.87 t, beyond the UK's −0.97, and their lines leave the bottom of the frame. On the raw gap, then, the UK is not at the edge of the countries shown. The paper's test does not use the raw gap. It compares each country's gap after 2001 with how closely the country was tracked before, and on that measure the UK is well ahead of both.</p>
+</div>
+<div class="part"><p class="lab">Action taken</p>
+<p>None.</p>
+</div>
+</article>
 <article class="entry" id="2021-ClimChange-1">
 <header>
 <span class="id"><a href="#2021-ClimChange-1">2021-ClimChange-1</a></span>
@@ -236,43 +259,20 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>None.</p>
 </div>
 </article>
-<article class="entry" id="2021-ClimChange-2">
-<header>
-<span class="id"><a href="#2021-ClimChange-2">2021-ClimChange-2</a></span>
-<span class="sev sev-minor">Minor</span>
-<h3>Figure 3 cuts off two comparison countries whose gaps are larger than the UK's. The test the paper relies on is unaffected.</h3>
-</header>
-<div class="part changes"><p class="lab">What changes</p>
-<p>How Figure 3 looks. The paper's placebo test, on which the UK ranks first of 51, is unchanged.</p>
-</div>
-<div class="part"><p class="lab">The paper says · Section 3.2</p>
-<blockquote>
-<p>The causal effect of the CCP in the UK lies at the edge of this null distribution.</p>
-</blockquote>
-</div>
-<div class="part"><p class="lab">What the check shows</p>
-<p>Figure 3 draws the UK's gap beside the gaps of seven placebo countries, and its axis stops at −1 t per person. Two of the seven, Israel and New Zealand, end 2005 at −1.62 and −1.87 t, beyond the UK's −0.97, and their lines leave the bottom of the frame. On the raw gap, then, the UK is not at the edge of the countries shown. The paper's test does not use the raw gap. It compares each country's gap after 2001 with how closely the country was tracked before, and on that measure the UK is well ahead of both.</p>
-</div>
-<div class="part"><p class="lab">Action taken</p>
-<p>None.</p>
-</div>
-</article>
 <article class="entry" id="2021-ClimChange-3">
 <header>
 <span class="id"><a href="#2021-ClimChange-3">2021-ClimChange-3</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Five small slips: a count of countries, the treatment year, a rule as the supplement states it, two dates in the supplement's policy history, and a line in a figure. None changes a result.</h3>
+<h3>Three small slips: the treatment year, the counts of countries, and a date in the supplement's policy history. None changes a result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on. Two items touch the data or an estimate: the text's counts of countries differ from the study's own table of countries, and ending the period before treatment in 2000 rather than 2001 gives a 2005 gap of 10.0 percent in place of 9.8. The rest are statements in the supplement, and one line in a figure, that differ slightly from the record or from the main text.</p>
+<p>Nothing a reader would act on. Two items touch the data or an estimate: the treatment year, which moves the 2005 gap from 9.8 to 10.0 percent, and the counts of countries, which differ from the study's own table of countries. The third is a date in the supplement.</p>
 </div>
 <div class="part"><p class="lab">The problem</p>
 <ul>
-<li>The counts of countries. The text counts 47 high-income and 38 upper-middle-income countries in 2001. The World Bank's list for that year has 50 and 38, and the study's own table of countries, from which the comparison countries are drawn, has 47 and 37.</li>
 <li>The treatment year. The paper treats 2001 both as the year of treatment and as the last year before it. Ending the earlier period in 2000 gives a 2005 gap of 10.0 percent in place of 9.8.</li>
-<li>The rule for dropping placebo countries. The supplement's Section D says placebo countries with a &quot;pre-treatment MSPE larger than 30&quot; (the mean squared error of the fit before treatment) are dropped. The rule, as the main text states it, is 30 times the UK's.</li>
-<li>Two dates in the supplement's history of UK climate policy. They are a year or two out: the programme's report, dated 2001, was published in November 2000, and the business task force dated 2005 was set up in 2007.</li>
-<li>Figure 5. One line runs slightly below the axis.</li>
+<li>The counts of countries. The text counts 47 high-income and 38 upper-middle-income countries in 2001. The World Bank's list for that year has 50 and 38, and the study's own table of countries, from which the comparison countries are drawn, has 47 and 37.</li>
+<li>A date in the supplement's history of UK climate policy. The business task force it dates to 2005 was announced in January 2007.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -286,18 +286,30 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2021-ClimChange-4">2021-ClimChange-4</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The paper's other per-capita specifications give 2005 gaps of 4.4 to 7.7 percent against the headline 9.8, which the main text describes as similar.</h3>
+<h3>The main text describes its robustness checks more strongly than their results: the other specifications give smaller gaps, and the size of the main estimate, though not its direction, turns on single donor countries.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>How the robustness checks are described, not which estimate to prefer. The 9.8 percent is the gap in 2005 from the best-fitting specification, and it remains the estimate to use. The direction holds in every specification.</p>
+<p>How large a reader should take the effect to be, not its direction and not which estimate the paper prefers. The 9.8 percent is the paper's preferred estimate, from its best-fitting specification, and the largest of its five with emissions per person as the outcome. Every specification the paper reports, and every leave-one-out run of the main specification, puts UK emissions below the comparison. Those with P above 0.05 point the same way and are suggestive on their own, not null.</p>
 </div>
-<div class="part"><p class="lab">The paper says · Section 3.1</p>
+<div class="part"><p class="lab">The paper says · Sections 3.1 and 3.3</p>
+<blockquote>
+<p>We show that the findings are not dependent on the inclusion of any single country in the donor pool.</p>
+</blockquote>
 <blockquote>
 <p>The treatment effect attenuates slightly from -9.8% per capita emissions in 2005 to -5.3% per capita emissions, but retains statistical significance (p &lt; 0.05).</p>
 </blockquote>
+<blockquote>
+<p>The treatment effect of the CCP is substantively large and statistically significant in both of those cases too.</p>
+</blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The paper's four other specifications with emissions per person as the outcome give 2005 gaps of 4.4, 5.3, 6.8 and 7.7 percent. The main text describes them as similar, and the drop from 9.8 to 5.3 as slight. The supplement prints each.</p>
+<ul>
+<li>The other specifications. The four other specifications with emissions per person as the outcome give 2005 gaps of 4.4 percent with covariates added (P 0.053), 6.8 percent fitted from 1980 (P 0.058), 7.7 percent on the pool of OECD and high-income countries (P 0.030) and 5.3 percent on the OECD pool (P 0.043). The supplement prints each. Section 2.3 calls the estimates from the last two pools &quot;similar&quot;, and Section 3.1 calls the fall from 9.8 to 5.3 slight. Section 3.3 calls the first two statistically significant; at P 0.053 and 0.058 they pass the 10 percent level the section names later, not 5 percent; the supplement calls them &quot;barely larger&quot; than 0.05.</li>
+<li>Single countries. In the original run, every leave-one-out run of the main specification leaves the UK below the comparison in 2005, by 10.8 to 5.4 percent. The main text reports the run without Luxembourg: 8.5 percent, P 0.02. Without Trinidad and Tobago, a run the supplement reports, the gap is 6.3 percent (P 0.059); without Poland, 7.3 percent (P 0.078); without the Bahamas, 5.4 percent, with the UK sixth of 51 in the placebo test (P 0.12). The direction does not depend on any single country; the size and the P value do.</li>
+<li>The alternate specifications. The supplement's Section G.1 says the gap &quot;remains large and negative&quot; in every leave-one-out run of specifications 2 to 11. On the main pool (specifications 2, 3, 6 and 9) every run keeps at least half of its specification's gap. On the two smaller pools, the run without Luxembourg keeps 10 percent of the gap in specification 5, 11 percent in specification 7, 14 percent in specification 8, 3 percent in specification 10 and 15 percent in specification 11, and in specification 4 it ends above the comparison, by 0.31 t per person. Each of those runs fits the years up to 2001 at least 8.8 times less closely than its full specification, and the main text says that a good fit on the smaller pools depends on Luxembourg.</li>
+<li>Placebo years. The main text shows the placebo year 2000 and refers to the supplement for the others, where the run with treatment moved to 1998 is reported as failing: it puts the UK 0.51 t per person below its synthetic control, on average, over 1999 to 2001.</li>
+<li>Neighbours. Section 2.3 rules out spillovers because &quot;neighbors such as France and Germany are not part of the effective sample&quot;. Their weights are 0.001 and 0.003; Belgium carries 0.16 and Luxembourg 0.04.</li>
+</ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -316,7 +328,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <p>Nothing a reader would act on. The printed numbers are the ones the paper's own weights give. A rerun on current software finds slightly different weights in a few places, and the results move a little in both directions.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>A synthetic control's weights come from a numerical optimiser (the paper uses the Synth package's defaults, footnote 2). Two runs of the same specification can stop at different solutions, especially when several blends of countries fit almost equally well. The rerun used Synth 1.1.10 on R 4.5.1. The main specification is identical in the rerun: same weights, same fit, same estimates, same placebo rank. So are specifications 2, 4 and 5 and the run without Luxembourg (−8.49 percent, P 0.0196). A full rerun of the paper's script for specifications 2 to 14 gives the posted weights to six decimals, and the same fit, in every specification but the third. Elsewhere:</p>
+<p>A synthetic control's weights come from a numerical optimiser (the paper uses the Synth package's defaults, footnote 2). Two runs of the same specification can stop at different solutions, especially when several blends of countries fit almost equally well. The rerun used Synth 1.1.10 on R 4.5.1. The main specification is identical in the rerun: same weights, same fit, same estimates, same placebo rank. So are specifications 2, 4 and 5 and the run without Luxembourg (−8.49 percent, P 0.0196). A full rerun of the paper's script for specifications 2 to 14 gives the posted weights to six decimals, and the same fit, in every specification but the third. That script holds three specifications the paper does not report, though Table 1 is said to summarise &quot;all the specifications that have been run&quot;: specifications 12 to 14 take as the outcome emissions per person less each country's own mean before treatment, one on each donor pool. They give 2005 gaps of 10.0 percent on the main pool (P 0.041), 7.7 percent on the OECD and high-income pool (P 0.094) and 5.2 percent on the OECD pool (P 0.043), beside 9.8, 7.7 and 5.3 percent for specifications 1, 4 and 5 on the same pools. Elsewhere:</p>
 <ul>
 <li>Specification 3. The paper's posted weights give the printed results: pre-treatment error 7.864e-3, a 2005 gap of −6.83 percent, and P 3/52 = 0.0577. The rerun finds a solution that fits slightly better before treatment, 7.757e-3. Its weights differ by at most 0.085 (Macao), and it gives −6.05 percent and P 4/52 = 0.0769.</li>
 <li>Leave-one-out. Neither the text nor the supplement prints the range; Figure 5 draws it. Figure 5 matches the original run's stored results, whose 2005 gaps run from −10.82 to −5.36 percent. The rerun gives −11.15 to −4.13. The two differ by up to 0.12 t in any year, and by more than 0.01 t in 14 of 52 runs.</li>
@@ -324,6 +336,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>Placebo countries. Their gaps differ by up to 0.27 t between solutions; the UK ranks first in both. Two of the placebo-year runs in the supplement, 1996 and 1997, also differ between solutions.</li>
 </ul>
 <p>The paper's statement that every specification rejects no effect at 10 percent holds under both solutions for specification 3. No sentence in the paper turns on which solution is used.</p>
+<p>The data, tables and figures reproduce. The posted emissions match the national inventory on which the World Bank's figures rest: of 1,341 country-years from 1980 to 2005, none differs by more than 1 percent (median 0.009 percent). The analysis file equals the downloaded figures in 1,338 of 1,352 country-years; the other 14 are the values the paper fills in itself, for Germany before 1991, rebuilt as the supplement describes, and for Kuwait in 1992 to 1994, whose population figures equal the UN file in the deposit. Tables S1 and S2 reproduce to the printed digits; all 403 weights printed in Table S3 equal the posted weights; and the supplement's tables for specifications 2 to 11 match the posted results. All 110 figures S11 to S120 match the original run's figure files to within a hundredth of the figure's width, and the synthetic lines of the 50 placebo panels lie within 0.002 t per person of the stored results. The main text's figures draw the values the scripts compute; the one exception, the axis of Figure 3, is <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a>.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None for these differences. The paper's two scripts are posted here in a form that runs on any computer, to be run in this order: <a href="J25/J25_1_synthetic_control_analysis.R">J25_1_synthetic_control_analysis.R</a> and <a href="J25/J25_2_alternative_specifications.R">J25_2_alternative_specifications.R</a>, each with the output it prints (<a href="J25/J25_1_synthetic_control_analysis_output.txt">1</a>, <a href="J25/J25_2_alternative_specifications_output.txt">2</a>). They are the paper's scripts with the changes needed for them to run from the posted data files, each marked in the file, and instructions at the top. No analysis is changed: the donor pool, the predictors, the optimisation window and the optimiser settings are as posted. The first was run to the end twice. The second takes an hour or more, and in checking it was run through its first alternative specification only. Donor weights, and results that depend on them, may differ in the second or third significant digit on another machine. They read the posted data files, which are not posted here.</p>
@@ -340,10 +353,15 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>02_floor.R</code></td><td>The counts printed in the paper against the data, the completeness of each variable by country, the rebuilt data against the posted data, and arithmetic on the paper's own numbers</td><td><a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>03_key_numbers.R</code></td><td>Each number printed in the main text against the rerun, with specifications 2 to 5 of Table 1 rerun and their placebo tests</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a></td></tr>
 <tr><td><code>03b_loo_and_stored.R</code></td><td>The leave-one-out and placebo results of the rerun against the stored results of the original run, the run without Luxembourg, and candidates for footnote 4</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
-<tr><td><code>05_standard.R</code></td><td>The donor pool's make-up, the headline quantities, the placebo tests and leave-one-out runs under both optimiser solutions, the treatment-timing check, specification 3, the supplement's tables and results for specifications 2 to 11, the omnibus P values, and the Discussion's comparison with the 2030 budget</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>, <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a>, <a class="id" href="#2021-ClimChange-3">2021-ClimChange-3</a>, <a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>05_standard.R</code></td><td>The donor pool's make-up, the headline quantities, the placebo tests and leave-one-out runs under both optimiser solutions, the treatment-timing check, specification 3, the supplement's tables and results for specifications 2 to 11, the omnibus P values, and the Discussion's comparison with the 2030 budget</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-2">2021-ClimChange-2</a>, <a class="id" href="#2021-ClimChange-1">2021-ClimChange-1</a>, <a class="id" href="#2021-ClimChange-3">2021-ClimChange-3</a>, <a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
 <tr><td><code>06_alternative_specifications_rerun.R</code></td><td>The full rerun of specifications 2 to 14 against the posted weights, fit and placebo ranks</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
-<tr><td><code>07_germany_imputation.R</code></td><td>The paper's block that rebuilds Germany's emissions before 1991, run on the posted files, and the leave-one-out runs without Germany</td><td><a href="#what-was-examined">What was examined</a></td></tr>
-<tr><td><code>08_table_s3_typeset_cells.py</code></td><td>Every printed cell of Table S3 against the posted weights</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>07_germany_imputation.R</code></td><td>The paper's block that rebuilds Germany's emissions before 1991, run on the posted files, and the leave-one-out runs without Germany</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>08_table_s3_typeset_cells.py</code></td><td>Every printed cell of Table S3 against the posted weights</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>09_section_h_facts.py</code></td><td>The statements of fact in the supplement's history of UK climate policy, each with the source reached and what it says</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-3">2021-ClimChange-3</a></td></tr>
+<tr><td><code>11_data_against_sources.R</code></td><td>The posted emissions against the inventory the paper's source rests on, emissions per person against emissions over population, and the values the paper fills in itself</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>12_figures_as_drawn.py</code></td><td>Figures S11 to S120 as drawn, against the figure files of the original run and against the same figures drawn again on current software</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>13_placebo_panels_against_stored.py</code></td><td>The synthetic line in each placebo-country panel, S11 to S60, against the original run's stored results (its input is written by 13_placebo_panels_against_stored.R)</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
+<tr><td><code>14_leave_one_out_by_specification.R</code></td><td>The leave-one-out runs of every specification from the original run's stored results, specifications 12 to 14 of the paper's script, and the weights of the UK's neighbours in the main specification</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2021-ClimChange-4">2021-ClimChange-4</a>, <a class="id" href="#2021-ClimChange-5">2021-ClimChange-5</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>

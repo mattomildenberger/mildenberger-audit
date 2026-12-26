@@ -184,7 +184,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a national survey experiment, fielded in August 2015 with 6,301 respondents, in which half read that 97 percent of climate scientists agree that human-caused global warming is happening. Using multilevel regression and post-stratification, a model that estimates opinion for small areas from a national sample, it estimates the message's effect in each state and congressional district. It reports that the effect is largest where prior belief in the consensus is lowest, in more conservative places.</p>
-<p>Nothing substantive in the paper changes, and its results reproduce. Fitting the paper's model again from the study's data gives all 51 published state estimates. The central claim also holds in the survey answers themselves, with no model: the message moved people more in more Republican states.</p>
+<p>Nothing substantive in the paper changes, and its results reproduce. Fitting the paper's model again from the study's data gives all 51 published state estimates. The central claim also holds in the survey answers themselves, with no model: the message moved people more in more Republican states. Figure 4 is drawn from the study's own district estimates: read from the figure's drawing, each district's colour lies in the legend band of its estimate or the band next to it in 98.6 percent of the 435 districts, and the two correlate at 0.98.</p>
 <p>A supplementary figure that tests the method measures three of its four states against California's effect instead of each state's own. Measured correctly, the method does better than the figure shows (<a class="id" href="#2018-NCC-1">2018-NCC-1</a>). Two pairs of neighbouring states that the Discussion compares are in the order it gives, but they are too close for the estimates to tell apart (<a class="id" href="#2018-NCC-3">2018-NCC-3</a>).</p>
 <p>For anyone using the study's files: fit the model again, with total CO2 per person as its emissions measure, and do not rely on the fitted models saved there, which are an earlier version (<a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a>).</p>
 <p>This page lists 2 corrections (2 Minor); 1 clarity note; 1 on the replication materials.</p>
@@ -197,13 +197,13 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the state-by-state levels of belief behind Figure 3 and the Methods, and the intervals in Figure 2, rebuilt with that model;</li>
 <li>the geographic claims in the survey answers themselves, without the model;</li>
 <li>the district map in Figure 4 and the sentence on rural districts, on two sets of district estimates;</li>
+<li>the value each district is drawn at in Figure 4, read from the figure's drawing, against the study's own district estimates and against a refit;</li>
 <li>the supplementary tables and figures;</li>
 <li>the test of the method in Supplementary Fig. 3, rerun for all four states;</li>
 <li>each place the paper cites a reference, read by an AI reader under my review against the cited work where a text of it could be reached.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the district estimates behind Figure 4 one by one: the paper prints none, so its pattern was checked and its values were not;</li>
 <li>the citations whose sources could not be reached, about a third of them.</li>
 </ul>
 
@@ -310,6 +310,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>06_methods_model.R</code></td><td>The model the Methods describe, fitted from the study's data under each combination of its choices, against the 51 published state estimates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a></td></tr>
 <tr><td><code>07_levels_intervals_model_figures.R</code></td><td>With that model, the supplement's model figures, the state levels behind Figure 3 and the Methods, and Figure 2's intervals by the Methods' procedure</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-3">2018-NCC-3</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a></td></tr>
 <tr><td><code>08_districts.R</code></td><td>The district map and the sentence on rural districts, on the study's own district estimates and on a refit with district covariates</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>11_figure4_values.R</code></td><td>The value each district is drawn at in Figure 4, read from the figure's drawing, against the study's district estimates and the refit</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>09_validation.R</code></td><td>The validation exercise of Supplementary Fig. 3, rerun for the four states with each state's own effect as the benchmark</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-1">2018-NCC-1</a></td></tr>
 <tr><td><code>09b_validation_benchmark.R</code></td><td>The same exercise for Florida, Texas and New York, with the error measured against the state's own effect and against California's, beside the published figure</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-1">2018-NCC-1</a></td></tr>
 <tr><td><code>10_citations.py</code></td><td>The tally of the reading of each place the paper cites a reference</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a></td></tr>

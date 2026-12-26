@@ -28,10 +28,8 @@
 # and writes Fig1, Fig2, Fig3, Fig4, S1_Fig1 and S1_Fig2 (.pdf) to Figures/, which it creates.
 #
 # What it does not produce. The comparison of survey respondents with non-respondents (S1 Tables 5
-# and 6) is switched off in the posted script; the posted files do not include what it needs.
-# The analyses by application year (S1 Tables 12 and 13) are likewise switched off; the posted
-# files do not include what they need. The posted script's own notes say both cannot be run
-# from the public data.
+# and 6) and the analyses by application year (S1 Tables 12 and 13) are switched off in the posted
+# script, with notes beside them, and are kept switched off here.
 #
 # Checked with R 4.5.1 and estimatr 2.1.0, randomizr 2.0.1, ri2 0.5.0, ggplot2 4.0.1,
 # stargazer 5.2.3, pander 0.6.6, dplyr 1.1.4, stringr 1.5.1, survey 4.5, readxl 1.6.0,
@@ -477,7 +475,7 @@ stargazer(donate_res_nc[c(4:6, 1:3),c("caption", "est", "base", "pval")], digits
           rownames = FALSE)
 
 # Interaction effect: treatment interacted with decision year
-# [fix 10] switched off in the posted script and kept switched off: the posted files do not include what it needs.
+# [fix 10] switched off in the posted script and kept switched off.
 # Note: This analysis will not be possible with the publicly available data.
 # To protect subjects' privacy, we have anonymized the application year variable.
 # Please contact us and we can run the analysis for you.
@@ -715,7 +713,7 @@ save_fig(fig, "S1_Fig1.pdf", height = 10)   # [fix 8]
 ######################################################################
 # Comparing survey respondents versus non-respondents
 # [fix 10] switched off in the posted script and kept switched off, except the char_vars
-# definition ([fix 7]): the posted files do not include what the rest needs.
+# definition ([fix 7]).
 # Note: This analysis will not be possible with the publicly available data.
 # To protect subjects' privacy, we have anonymized the year applied and field of study variables.
 # Please contact us and we can run the analysis for you.
@@ -1062,7 +1060,7 @@ stargazer(qs_res_nc[,c("caption", "est_c", "base", "pval")], digits = NA,
           rownames = FALSE)
 
 # Interaction effect: treatment interacted with decision year
-# [fix 10] switched off in the posted script and kept switched off: the posted files do not include what it needs.
+# [fix 10] switched off in the posted script and kept switched off.
 # Note: This analysis will not be possible with the publicly available data.
 # To protect subjects' privacy, we have anonymized the application year variable.
 # Please contact us and we can run the analysis for you.
