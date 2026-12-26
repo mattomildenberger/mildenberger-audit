@@ -184,10 +184,9 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </div>
 <h2 id="summary">Summary</h2>
 <p>The paper reports a national survey experiment, fielded in August 2015 with 6,301 respondents, in which half read that 97 percent of climate scientists agree that human-caused global warming is happening. Using multilevel regression and post-stratification, a model that estimates opinion for small areas from a national sample, it estimates the message's effect in each state and congressional district. It reports that the effect is largest where prior belief in the consensus is lowest, in more conservative places.</p>
-<p>Nothing substantive in the paper changes, and its results reproduce. Fitting the paper's model again from the study's data gives all 51 published state estimates. The central claim also holds in the survey answers themselves, with no model: the message moved people more in more Republican states. Figure 4 is drawn from the study's own district estimates: read from the figure's drawing, each district's colour lies in the legend band of its estimate or the band next to it in 98.6 percent of the 435 districts, and the two correlate at 0.98.</p>
-<p>A supplementary figure that tests the method measures three of its four states against California's effect instead of each state's own. Measured correctly, the method does better than the figure shows (<a class="id" href="#2018-NCC-1">2018-NCC-1</a>). Two pairs of neighbouring states that the Discussion compares are in the order it gives, but they are too close for the estimates to tell apart (<a class="id" href="#2018-NCC-3">2018-NCC-3</a>).</p>
+<p>Nothing substantive in the paper changes, and its state estimates reproduce: fitting the paper's model again from the study's data gives all 51 of them. The central claim also holds in the survey answers themselves, with no model: the message's effect falls by 1.3 points for every ten points of a state's 2012 Democratic vote (P 0.014). Differences across the nine census divisions in those answers are suggestive, not established (P 0.07), and the Northeast and Southeast differ by 0.9 points, which fits the paper's statement that the two do not differ much. Figure 4 is drawn from the study's own district estimates (the two correlate at 0.98), but those estimates are not producible exactly from the study's files: the paper's model with district measures, fitted again, correlates with them at 0.95. In them the effect is lower in denser districts, and on average the gap is between the densest quarter of districts (13.4 points) and the other three (16.6 to 17.0), so the paper's strong effects in rural districts are better read as weaker effects in urban ones.</p>
+<p>Estimates for any one state carry wide uncertainty. A state's estimated effect has an interval about ten points wide, and only West Virginia's excludes the national average of 16.2, though the extremes do differ: West Virginia's effect is 11.9 points above California's (interval 3.9 to 20.2). The district estimates have no intervals and no test. The paper's test of the method measures three of its four states against California's effect instead of their own; measured correctly, the model's error is smaller than shown, but the test does not reach a state with few respondents (<a class="id" href="#2018-NCC-1">2018-NCC-1</a>). Two pairs of neighbouring states that the Discussion compares are in the order it gives, but they are too close for the estimates to tell apart (<a class="id" href="#2018-NCC-3">2018-NCC-3</a>). Read the state and district estimates as a pattern, not a ranking.</p>
 <p>For anyone using the study's files: fit the model again, with total CO2 per person as its emissions measure, and do not rely on the fitted models saved there, which are an earlier version (<a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a>).</p>
-<p>This page lists 2 corrections (2 Minor); 1 clarity note; 1 on the replication materials.</p>
 
 <h2 id="what-was-examined">What was examined</h2>
 <p>Examined:</p>
@@ -199,12 +198,12 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <li>the district map in Figure 4 and the sentence on rural districts, on two sets of district estimates;</li>
 <li>the value each district is drawn at in Figure 4, read from the figure's drawing, against the study's own district estimates and against a refit;</li>
 <li>the supplementary tables and figures;</li>
-<li>the test of the method in Supplementary Fig. 3, rerun for all four states;</li>
-<li>each place the paper cites a reference, read by an AI reader under my review against the cited work where a text of it could be reached.</li>
+<li>the test of the method in Supplementary Fig. 3, rerun for all four states.</li>
 </ul>
 <p>Not examined:</p>
 <ul>
-<li>the citations whose sources could not be reached, about a third of them.</li>
+<li>how the population counts used to weight the model's estimates to states and districts were built, which were taken as given;</li>
+<li>how the state and district measures the model uses were built from their sources, which were taken as given apart from which emissions measure was used.</li>
 </ul>
 
 <h2 id="corrections">Corrections</h2>
@@ -213,10 +212,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2018-NCC-1">2018-NCC-1</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>In the supplementary figure that tests the method, the panels for Florida, Texas and New York measure error against California's effect, not each state's own. Measured against each state's own effect, the model's error is smaller than the figure shows.</h3>
+<h3>In the supplementary figure that tests the method, the panels for Florida, Texas and New York measure error against California's effect, not each state's own, and measured correctly the model's error is smaller than shown.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Three of the four panels of Supplementary Fig. 3. For simulated samples of 25 to 200 respondents, the model's error in those states is 0.5 to 1.7 points, where the figure shows about 3.3. The correction strengthens the figure's conclusion: when a state has few respondents, the model does far better than the simple difference between the two groups in that state's sample.</p>
+<p>Three of the four panels of Supplementary Fig. 3. For simulated samples of 25 to 200 respondents, the model's error in those states is smaller than the figure shows (about 3.3 points, read by eye from the figure, approximate). The test fits the model with the rest of the data, which keeps most of that state's own respondents in it: it shows that the model recovers a large state's effect, and does not show how the model does for a state with few respondents.</p>
 </div>
 <div class="part"><p class="lab">The paper says · Supplementary Fig. 3, caption</p>
 <blockquote>
@@ -224,8 +223,8 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 </blockquote>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The test draws small samples from a large state, estimates the state's effect from each, and measures how far each estimate is from the effect among all of that state's respondents. It does this twice: with the model, and with the simple difference in the sample. In the figure's panels for Florida, Texas and New York, the simple difference's error levels off at 3.7, 3.9 and 4.9 points at the largest sample, which is most of the state's respondents. Those three values are each state's effect minus California's: 3.6, 3.9 and 4.8. The code saved with the study measures every state against California's effect, and a rerun that does the same comes close to the three panels.</p>
-<p>Measured against each state's own effect, the model's error is 0.5 to 1.7 points for samples of 25 to 200, against 1.4 to 6.3 for the simple difference, and it is the lower of the two in 15 of those 16 comparisons. At 400 the sample is most of the state, and the comparison says little.</p>
+<p>The test draws small samples from a large state, fits the model on the rest of the data and predicts the state's effect for each sample, and measures how far each estimate is from the effect among all of that state's respondents. It does the same with the simple difference between the two groups in the sample. In the figure's panels for Florida, Texas and New York, the simple difference's error levels off at 3.7, 3.9 and 4.9 points at the largest sample, which is most of the state's respondents. Those three values are each state's effect minus California's: 3.6, 3.9 and 4.8. The code saved with the study measures every state against California's effect, and a rerun that does the same comes close to the three panels.</p>
+<p>Measured against each state's own effect, the model's error is 0.5 to 1.7 points for samples of 25 to 200, against 1.4 to 6.3 for the simple difference, and lower in all but one comparison. Only at 400 does a sample take nearly all of a state's respondents (400 of Texas's 439 and of New York's 406), leaving the model few of that state's own; there its error is 0.7 and 4.4 points, two rows that settle nothing either way.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
 <p>None.</p>
@@ -235,16 +234,15 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2018-NCC-2">2018-NCC-2</a></span>
 <span class="sev sev-minor">Minor</span>
-<h3>Three small slips: one description of the model, one range in the text and one citation. None changes a reported result.</h3>
+<h3>Two small slips, one description of the model's emissions measure and one range in the text, neither of which changes a reported result.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
-<p>Nothing a reader would act on. No item changes an estimate. The first describes the model differently from what was fitted: the emissions measure that reproduces the estimates is total CO2 per person, not point-source emissions. The other two are a range in the text that differs slightly from the state estimates, and a citation to a report that does not give the result it is cited for.</p>
+<p>Nothing a reader would act on. No item changes an estimate. The first describes the model in one place differently from what was fitted: the emissions measure that reproduces the estimates is total CO2 per person, not point-source emissions. The other is a range in the text that differs slightly from the state estimates.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
 <ul>
-<li>The emissions covariate. The Methods call the emissions covariate point-source carbon emissions. The variable that reproduces the estimates is total CO2 per person from all sources.</li>
+<li>The emissions covariate. The Methods name it two ways: &quot;per-capita CO2 emissions&quot; in describing the model, and &quot;point source carbon emissions&quot; a little later, which is also the label in Supplementary Fig. 7. The variable that reproduces the estimates is total CO2 per person from all sources, so the first description is right.</li>
 <li>The range of state outcomes. The text says post-treatment state outcomes in the treatment group &quot;ranged from 81 to 87%&quot;. The state estimates run from 81.4 to 89.8; Utah, the darkest state in Supplementary Fig. 2, is at 89.8 and the next highest at 87.3. The Methods' mean and standard deviation of the same estimates reproduce.</li>
-<li>Familiarity with the consensus by ideology. The sentence that liberals are about five times more familiar with the scientific consensus than conservatives cites a survey report that gives no results by political ideology. A companion report on the same survey gives results by party.</li>
 </ul>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -258,7 +256,7 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2018-NCC-3">2018-NCC-3</a></span>
 <span class="sev sev-clarity-note">Clarity note</span>
-<h3>The Discussion's two pairs of states are in the order the text states. The estimates cannot tell either pair apart.</h3>
+<h3>The Discussion's two pairs of neighbouring states are in the order the text states, but the estimates cannot tell either pair apart.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>How to read one passage of the Discussion, which uses the two pairs to suggest that the geography of the effect is not driven by politics alone. The orderings are the model's estimates, as the text says. The differences are small next to their uncertainty.</p>
@@ -282,14 +280,14 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <header>
 <span class="id"><a href="#2018-NCC-4">2018-NCC-4</a></span>
 <span class="sev sev-reproduction">Replication materials</span>
-<h3>The published state estimates come from the model the Methods describe, and fitting it again from the study's data reproduces them. The fitted models saved in the study's files are an earlier version.</h3>
+<h3>The published state estimates come from the model the Methods describe, and fitting it again from the study's data reproduces them, while the fitted models saved in the study's files are an earlier version.</h3>
 </header>
 <div class="part changes"><p class="lab">What changes</p>
 <p>Nothing in the paper. Anyone working from the study's files should fit the model again, and not use the models or the intervals saved there.</p>
 </div>
 <div class="part"><p class="lab">What the check shows</p>
-<p>The Methods' model has random effects for race, education, gender, their interaction, state and region, and four state covariates. Fitted in each arm on the 6,151 completed interviews that have a state, and post-stratified with the study's own function and population counts, it gives all 51 published state estimates to within 0.001 points. The same model gives the state means and standard deviations in the Methods, the pre-treatment estimates drawn in Figure 3, and the coefficients drawn in Supplementary Figs 4 to 7.</p>
-<p>The two fitted models saved in the study's files leave out the interaction and use the 2008 vote in place of 2012. They come within 0.8 points of the published estimates.</p>
+<p>The Methods' model, fitted in each arm on the 6,151 completed interviews that have a state and weighted to each state's population with the study's own code and counts, gives all 51 published state estimates to within 0.001 points. The same model gives the state means and standard deviations in the Methods, the pre-treatment estimates drawn in Figure 3, and the coefficients drawn in Supplementary Figs 4 to 7, as read from the figures.</p>
+<p>The two fitted models saved in the study's files leave out the interaction of race, education and gender and use the 2008 vote in place of 2012. They come within 0.8 points of the published estimates.</p>
 <p>Figure 2's intervals are close to what the Methods' procedure gives when carried out here, with ends a median of 0.4 points apart. The intervals saved in the study's results file are not the ones drawn.</p>
 </div>
 <div class="part"><p class="lab">Action taken</p>
@@ -309,11 +307,10 @@ table.nums td.in { padding-left: 1.25rem; color: #4a5568; }
 <tr><td><code>05_standard.R</code></td><td>The samples, the average effect, tests of variation in the raw experiment, the stored state intervals and the contrasts the text draws, one rerun of the state estimates, the figures, every part of the supplement, and the Methods' model against the stored models</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a></td></tr>
 <tr><td><code>06_methods_model.R</code></td><td>The model the Methods describe, fitted from the study's data under each combination of its choices, against the 51 published state estimates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a></td></tr>
 <tr><td><code>07_levels_intervals_model_figures.R</code></td><td>With that model, the supplement's model figures, the state levels behind Figure 3 and the Methods, and Figure 2's intervals by the Methods' procedure</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a>, <a class="id" href="#2018-NCC-3">2018-NCC-3</a>, <a class="id" href="#2018-NCC-4">2018-NCC-4</a></td></tr>
-<tr><td><code>08_districts.R</code></td><td>The district map and the sentence on rural districts, on the study's own district estimates and on a refit with district covariates</td><td><a href="#what-was-examined">What was examined</a></td></tr>
+<tr><td><code>08_districts.R</code></td><td>The district map and the sentence on rural districts, on the study's own district estimates and on a refit with district covariates</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>11_figure4_values.R</code></td><td>The value each district is drawn at in Figure 4, read from the figure's drawing, against the study's district estimates and the refit</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a></td></tr>
 <tr><td><code>09_validation.R</code></td><td>The validation exercise of Supplementary Fig. 3, rerun for the four states with each state's own effect as the benchmark</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-1">2018-NCC-1</a></td></tr>
 <tr><td><code>09b_validation_benchmark.R</code></td><td>The same exercise for Florida, Texas and New York, with the error measured against the state's own effect and against California's, beside the published figure</td><td><a href="#summary">Summary</a>, <a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-1">2018-NCC-1</a></td></tr>
-<tr><td><code>10_citations.py</code></td><td>The tally of the reading of each place the paper cites a reference</td><td><a href="#what-was-examined">What was examined</a>, <a class="id" href="#2018-NCC-2">2018-NCC-2</a></td></tr>
 </tbody>
 </table></div>
 <footer>Entry identifiers are provisional while this is a working draft and may be renumbered; they will be fixed when the entries are deposited with a DOI.</footer>
